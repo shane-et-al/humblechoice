@@ -161,7 +161,7 @@ h2 { font-size: 23px; line-height: 1.28; font-weight: 680; letter-spacing: -.03e
 .card:has(.toggle:hover) { border-color: #4a4d62; background: #1f212c }
 .card:has(.toggle[aria-expanded=true]) { border-color: #454858 }
 .summary { position: relative }
-.toggle { text-align: left; border-radius: 12px; display: grid; width: 100%; align-items: center; gap: 23px; padding: 12px 20px 12px 12px; grid-template-columns: 20% 1fr 31% 78px }
+.toggle { text-align: left; border-radius: 12px; display: grid; width: 100%; align-items: center; gap: 23px; padding: 12px 20px 12px 12px; grid-template-columns: 24% 1fr 31% 78px }
 .cover { width: 100%; aspect-ratio: 460/215; background: #101118; border-radius: 7px; overflow: hidden; display: grid; place-items: center }
 .cover img { height: 100%; object-fit: cover }
 .identity { display: block; min-width: 0 }
@@ -193,7 +193,8 @@ h2 { font-size: 23px; line-height: 1.28; font-weight: 680; letter-spacing: -.03e
 .empty button { margin-top: 12px }
 
 /* Open cards and the media viewer */
-.details { display: grid; grid-template-columns: minmax(0,42%) minmax(0,1fr); gap: 30px; border-top: 1px solid var(--line); margin: 1px 20px 0; padding: 22px 3px 25px; font-size: 14px; line-height: 1.55; color: var(--soft) }
+.details { display: grid; grid-template-columns: minmax(0,min(42%,var(--gallery-fit,100%))) minmax(0,1fr); gap: 30px; border-top: 1px solid var(--line); margin: 1px 20px 0; padding: 22px 3px 25px; font-size: 14px; line-height: 1.55; color: var(--soft) }
+.details.beside { grid-template-columns: minmax(0,min(42%,var(--gallery-fit,100%))) minmax(0,1fr) }
 .information:only-child { grid-column: 1/-1 }
 .preview { width: 100%; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; background: #11121b; display: block; position: relative; cursor: zoom-in }
 .preview img,.thumbs img { height: 100%; object-fit: cover }
@@ -247,22 +248,22 @@ dialog::backdrop { background: #06060de6 }
 
 @media (max-width: 1150px) {
   .wrap { width: 93% }
-  .toggle { grid-template-columns: 21% minmax(0,1fr) 31% 67px; gap: 16px; padding-right: 16px }
+  .toggle { grid-template-columns: 25.2% minmax(0,1fr) 31% 67px; gap: 16px; padding-right: 16px }
   .save { right: 48px }
   .game-name { font-size: 19px }
   .identity .chips { margin-top: 8px; gap: 5px }
   .chip { font-size: 11.5px; padding: 4px 7px }
   .toolbar { gap: 9px }
-  .details { gap: 20px; grid-template-columns: 39% minmax(0,1fr) }
+  .details { gap: 20px; grid-template-columns: min(39%,var(--gallery-fit,100%)) minmax(0,1fr) }
 }
 @media (max-width: 930px) {
-  .toggle { grid-template-columns: 24% minmax(0,1fr) 24% 67px; gap: 13px }
+  .toggle { grid-template-columns: 28.8% minmax(0,1fr) 24% 67px; gap: 13px }
   .metrics { grid-template-columns: repeat(2,1fr) }
   .metric strong { font-size: 15px; gap: 5px }
   .price { display: none }
   .byline { font-size: 13px }
   .details { grid-template-columns: 1fr }
-  .gallery { max-width: 590px; width: 100%; margin-inline: auto }
+  .gallery { max-width: min(590px,var(--gallery-fit,100%)); width: 100%; margin-inline: auto }
   .masthead .wrap { padding-block: 32px }
   .masthead::after { background: linear-gradient(90deg,#141420fc 0%,#141420eb 25%,#141420ac 40%,transparent 68%) }
 }
@@ -295,7 +296,7 @@ dialog::backdrop { background: #06060de6 }
   .line { margin: 0 }
   .total { font-size: 11px; padding: 3px 6px }
   .card { border-radius: 11px }
-  .toggle { grid-template-columns: 34% 1fr 27px; gap: 12px; padding: 12px 10px 11px 12px }
+  .toggle { grid-template-columns: 40.8% 1fr 27px; gap: 12px; padding: 12px 10px 11px 12px }
   .game-name { font-size: 17px }
   .byline { font-size: 12.5px; margin-top: 4px }
   .identity .chips { display: none }
@@ -364,7 +365,7 @@ dialog::backdrop { background: #06060de6 }
   #library { grid-row: 4; container-type: inline-size }
 }
 @container (max-width: 830px) {
-  .toggle { grid-template-columns: 26% minmax(0,1fr) 68px; gap: 12px 17px; padding-right: 16px }
+  .toggle { grid-template-columns: 31.2% minmax(0,1fr) 68px; gap: 12px 17px; padding-right: 16px }
   .cover { grid-row: 1/3 }
   .identity { align-self: end }
   .game-name { font-size: 19px }
@@ -376,7 +377,7 @@ dialog::backdrop { background: #06060de6 }
   .chevron { grid-area: 1 / 3 / 3 / 4 }
   .save { right: 49px }
   .details { grid-template-columns: minmax(0,1fr); gap: 22px }
-  .gallery { width: 100%; max-width: 590px; margin-inline: auto }
+  .gallery { width: 100%; max-width: min(590px,var(--gallery-fit,100%)); margin-inline: auto }
 }
 @container (max-width: 720px) {
   .metric > span { display: none }

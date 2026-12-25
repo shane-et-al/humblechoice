@@ -340,6 +340,34 @@ function details(g) {
     </div>
   </div>`;
 }
+// Shrink the open card's screenshots until the whole card fits in the viewport.
+const minGalleryWidth = 200;
+function fitGallery() {
+  const card = $('library').querySelector('.toggle[aria-expanded="true"]')?.closest('.card');
+  const gallery = card?.querySelector('.gallery');
+  if (!gallery) return;
+  const panel = card.querySelector('.details');
+  const fittedWidth = () => {
+    // clientHeight stays put when a mobile browser's address bar slides away.
+    const room = document.documentElement.clientHeight - (card.offsetHeight - gallery.offsetHeight) - 2;
+    const images = gallery.querySelector('.preview').offsetHeight + gallery.querySelector('.thumbs').offsetHeight;
+    const content = gallery.lastElementChild.getBoundingClientRect().bottom - gallery.getBoundingClientRect().top;
+    if (content <= room) return Infinity;
+    // Image heights scale with the gallery width. Gaps and captions do not.
+    return Math.floor(gallery.offsetWidth * (room - (content - images)) / images);
+  };
+  panel.style.removeProperty('--gallery-fit');
+  panel.classList.remove('beside');
+  let width = fittedWidth();
+  // When height is tight, put stacked screenshots beside the text if there is room.
+  if (width < 320 && panel.clientWidth >= 560) {
+    panel.classList.add('beside');
+    width = fittedWidth();
+  }
+  if (width < Infinity) panel.style.setProperty('--gallery-fit', Math.max(minGalleryWidth, width) + 'px');
+}
+new ResizeObserver(fitGallery).observe($('library'));
+addEventListener('resize', fitGallery);
 function toggleCard(button, game) {
   const previous = $('library').querySelector('.toggle[aria-expanded="true"]');
   if (previous) {
@@ -353,8 +381,9 @@ function toggleCard(button, game) {
   if (!panel.hasChildNodes()) panel.innerHTML = details(game);
   panel.hidden = false;
   button.setAttribute('aria-expanded', 'true');
+  fitGallery();
   // Closing a tall card above this one can move the new heading offscreen.
-  button.scrollIntoView({block: 'nearest'});
+  button.closest('.card').scrollIntoView({block: 'start'});
 }
 function selectShot(el,g,i) {
   el.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed', Number(b.dataset.shot)===i));
