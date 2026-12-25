@@ -211,8 +211,8 @@ function card(g, grouped) {
   const open = openGameId === g.id;
   return `<article class="card" data-game="${g.id}">
     <div class="summary">
-      <button class="toggle" aria-expanded="${open}" aria-controls="details-${g.id}" aria-label="${esc(g.name)}">
-        <span class="cover">${g.cover ? `<img src="${esc(local(g.cover.path))}" alt="" loading="lazy">` : icon('game')}</span>
+      <button class="toggle" aria-expanded="${open}" aria-controls="details-${g.id}" aria-label="${esc(g.name)}${g.release.early_access ? ', Early Access' : ''}">
+        <span class="cover">${g.cover ? `<img src="${esc(local(g.cover.path))}" alt="" loading="lazy">` : icon('game')}${g.release.early_access ? '<span class="early-access">Early Access</span>' : ''}</span>
         <span class="identity">
           <span class="game-name">${esc(g.name)}</span>
           <span class="byline">${sub.filter(Boolean).map(esc).join(' <b>·</b> ')}</span>
@@ -221,7 +221,7 @@ function card(g, grouped) {
         <span class="metrics">
           ${meta ? metric('thumb',g.ratings.metacritic.score ?? '—','Metacritic','Metacritic score out of 100',scoreClass('metacritic',g.ratings.metacritic.score)) :
             metric('thumb',percent(g.steam),'Steam','Positive Steam reviews · ' + (g.ratings.steam.scope || 'Steam'), scoreClass('steam',g.steam))}
-          ${metric('time',hours(g.story),'Main story','HowLongToBeat main story','story')}
+          ${metric('time',hours(g.story),'HowLongToBeat','HowLongToBeat main story','story')}
           ${metric('tag',money(g.price,g.pricing.currency),'List price','Regular base game price','price')}
         </span>
         <span class="chevron">${icon('down')}</span>
@@ -278,12 +278,12 @@ function facts(pairs) {
 }
 function overview(g) {
   const p = g.pricing;
-  const edition = [g.edition, g.release.early_access && 'Early access'].filter(Boolean).join(' · ');
+  const edition = [g.edition && {text:g.edition}, g.release.early_access && {text:'Early Access', cls:'early'}].filter(Boolean);
   const dlc = g.included_dlc.map(d =>
     link(d.storefront_url,d.name) + (d.regular_price_usd == null ? '' : ' (' + money(d.regular_price_usd) + ')'));
   return `<p class="description">${esc(g.description.short || 'No description available.')}</p>
     ${facts([
-      ['Edition',edition], ['PC release',g.release.pc_release_date],
+      ['Edition',edition.length ? edition : null], ['PC release',g.release.pc_release_date],
       ['Original release',g.release.original_publication_year !== g.release.publication_year ? g.release.original_publication_year : null],
       ['Publisher',g.credits.publishers.join(', ')], ['Genres',g.genres.join(', ')],
       ['Base price',money(g.price,p.currency) + (p.current_base_game_price != null && p.current_base_game_price !== g.price ?
