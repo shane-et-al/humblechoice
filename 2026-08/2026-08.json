@@ -1,0 +1,1711 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-08",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Monetary values in US dollars, excluding tax. Regular and current prices refer to the base game unless specified.",
+    "Null means unavailable or not independently verified; do not interpret null as zero.",
+    "Steam Deck, review and median playtime fields describe the Steam release even when the redemption storefront is Battle.net.",
+    "YouTube embed availability may depend on publisher permissions and browser configuration. All image paths are relative to the archive root.",
+    "Game descriptions and images are sourced from Steam except where otherwise noted."
+  ],
+  "games": [
+    {
+      "name": "Like a Dragon: Infinite Wealth",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2072450,
+      "release": {
+        "pc_release_date": "Jan 25, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2072450/",
+        "steam_listing_url": "https://store.steampowered.com/app/2072450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 69.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/2072450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Two larger-than-life heroes, Ichiban Kasuga and Kazuma Kiryu are brought together by the hand of fate, or perhaps something more sinister… Live it up in Japan and explore all that Hawaii has to offer in an RPG adventure so big it spans the Pacific.",
+        "source": "https://store.steampowered.com/app/2072450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "JRPG",
+        "Turn-Based Combat",
+        "Sexual Content",
+        "Comedy",
+        "Singleplayer",
+        "Story Rich",
+        "Funny",
+        "Emotional",
+        "Violent",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2072450"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/like-a-dragon-infinite-wealth?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 90,
+          "source": "https://www.dekudeals.com/items/like-a-dragon-infinite-wealth"
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 16748,
+          "positive_count": 15069,
+          "negative_count": 1679,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2072450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 64,
+            "review_count": 170,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2072450/_?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 57.0,
+          "main_plus_extras_hours": 84.0,
+          "completionist_hours": 118.5,
+          "source": "https://www.dekudeals.com/items/like-a-dragon-infinite-wealth",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 2481,
+        "steam_median_hours": 41.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2072450",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Yakuza: Like a Dragon",
+        "Persona 5 Royal",
+        "Dragon Quest XI S"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Like a Dragon- Infinite Wealth",
+        "images": [
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg?t=1797348813",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/capsule_231x87.jpg?t=1797348813",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/capsule_184x69.jpg?t=1797348813",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_615e436b89587d0685578972f946ee2880bb847b.1920x1080.jpg?t=1797348813",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_9b4b2dcd253762e5c7fd5dc620bc57d342bbada5.1920x1080.jpg?t=1797348813",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_b45521ff0f42ad4c3ac57d0b37fee51364f543c1.1920x1080.jpg?t=1797348813",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_a8bf355f28619cdb8b7a3db96e7ab411261cc1b6.1920x1080.jpg?t=1797348813",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Like a Dragon- Infinite Wealth/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2072450/ss_f1c79d3f7e5bae02d0302bda412f145d07c5627a.1920x1080.jpg?t=1797348813",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Like a Dragon: Infinite Wealth - Gameplay Reveal Trailer | PS5 & PS4 Games",
+          "video_id": "ZcYdoEju54c",
+          "watch_url": "https://www.youtube.com/watch?v=ZcYdoEju54c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ZcYdoEju54c"
+        },
+        "local_media_page": "2026-08/Like a Dragon- Infinite Wealth/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Game Overview (West)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257067717/56545804ded225c56c526ce5855ff9fa0bfeaa8b/movie_600x337.jpg?t=1729695011",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2072450/776049/066c7e961e9bfbf1f86e023d9c67e25f3c5121de/1750749961/hls_264_master.m3u8?t=1729695011"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256992322/movie.293x165.jpg?t=1704466194",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2072450/646800/1dd0d6033209ead97034093db90b81b850903f36/1750837073/hls_264_master.m3u8?t=1704466194"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2072450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dead Cells",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "The Bad Seed",
+          "storefront_url": "https://store.steampowered.com/app/1204130/",
+          "regular_price_usd": 4.99
+        }
+      ],
+      "steam_app_id": 588650,
+      "release": {
+        "pc_release_date": "Aug 6, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Motion Twin"
+        ],
+        "publishers": [
+          "Motion Twin"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/588650/",
+        "steam_listing_url": "https://store.steampowered.com/app/588650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/588650/",
+        "included_content_regular_price": 29.98
+      },
+      "description": {
+        "short": "Dead Cells is a roguelite, metroidvania inspired, action-platformer. You'll explore a sprawling, ever-changing castle... assuming you’re able to fight your way past its keepers in 2D souls-lite combat. No checkpoints. Kill, die, learn, repeat.",
+        "source": "https://store.steampowered.com/app/588650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Rogue-like",
+        "Pixel Graphics",
+        "Metroidvania",
+        "Action Roguelike",
+        "2D",
+        "Rogue-lite",
+        "Souls-like",
+        "Hack and Slash",
+        "Replay Value",
+        "Singleplayer",
+        "Platformer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=588650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/dead-cells?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/dead-cells"
+        },
+        "steam": {
+          "positive_percent": 97.0,
+          "review_count": 158334,
+          "positive_count": 153589,
+          "negative_count": 4745,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=588650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 671,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/588650/STEAM",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14.0,
+          "main_plus_extras_hours": 32.5,
+          "completionist_hours": 92.0,
+          "source": "https://www.dekudeals.com/items/dead-cells",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 921,
+        "steam_median_hours": 15.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=588650",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Hades",
+        "Rogue Legacy 2",
+        "Hollow Knight"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Dead Cells",
+        "images": [
+          {
+            "path": "2026-08/Dead Cells/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1796953849",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/capsule_231x87.jpg?t=1796953849",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/capsule_184x69.jpg?t=1796953849",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_ac28000ade40cc2fe5c128f32ac98ba33c008a7a.1920x1080.jpg?t=1796953849",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_7bde51ea6c8f6289e85ea1d8c1c941e1f8bfee91.1920x1080.jpg?t=1796953849",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_e87e72a247918d8493892e035d5e1b4b84470d2f.1920x1080.jpg?t=1796953849",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_a099416b9f3e09d47c42f87667e6ad6f394ba652.1920x1080.jpg?t=1796953849",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dead Cells/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_a8b0439ad7750cab1bdec86ecef0daa280e9f93f.1920x1080.jpg?t=1796953849",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dead Cells Release Date Announcement Trailer",
+          "video_id": "02G3GUt6Nzo",
+          "watch_url": "https://www.youtube.com/watch?v=02G3GUt6Nzo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/02G3GUt6Nzo"
+        },
+        "local_media_page": "2026-08/Dead Cells/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Dead Cells - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256755089/movie.293x165.jpg?t=1581426951",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/588650/231061/8fe407db503493211097e9898f58ae600559a2a3/1750557235/hls_264_master.m3u8?t=1581426951"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=588650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "edition": "Ultimate Edition",
+      "included_dlc": [
+        {
+          "name": "Dimension Shellshock",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "Radical Reptiles",
+          "regular_price_usd": 3.99
+        }
+      ],
+      "steam_app_id": 1361510,
+      "release": {
+        "pc_release_date": "Jun 16, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tribute Games Inc."
+        ],
+        "publishers": [
+          "Dotemu"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1361510/",
+        "steam_listing_url": "https://store.steampowered.com/app/1361510/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1361510/",
+        "included_content_regular_price": 36.97
+      },
+      "description": {
+        "short": "Teenage Mutant Ninja Turtles: Shredder’s Revenge reunites Leonardo, Michelangelo, Donatello and Raphael as they kick shell in a beautifully realized beat ’em up.",
+        "source": "https://store.steampowered.com/app/1361510/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Beat 'em up",
+        "Multiplayer",
+        "Pixel Graphics",
+        "Side Scroller",
+        "Co-op Campaign",
+        "2D",
+        "Action-Adventure",
+        "Arcade",
+        "Ninja",
+        "Action",
+        "Martial Arts",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1361510"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/teenage-mutant-ninja-turtles-shredders-revenge?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/teenage-mutant-ninja-turtles-shredders-revenge"
+        },
+        "steam": {
+          "positive_percent": 94.5,
+          "review_count": 13121,
+          "positive_count": 12399,
+          "negative_count": 722,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1361510",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 42,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1361510/Teenage_Mutant_Ninja_Turtles%3A_Shredder%27s_Revenge?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.0,
+          "main_plus_extras_hours": 4.0,
+          "completionist_hours": 20.5,
+          "source": "https://www.dekudeals.com/items/teenage-mutant-ninja-turtles-shredders-revenge",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 139,
+        "steam_median_hours": 2.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1361510",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Streets of Rage 4",
+        "River City Girls 2",
+        "Scott Pilgrim vs. The World: The Game"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge",
+        "images": [
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg?t=1782982752",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/capsule_231x87.jpg?t=1782982752",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/capsule_184x69.jpg?t=1782982752",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/ss_3c0c96a66b61231bfa9f0689fb9c9b38f9c88fd8.1920x1080.jpg?t=1782982752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/ss_b02e0168a86d43489e65f8be98cd001f7c0491f0.1920x1080.jpg?t=1782982752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/ss_7ca10cb8a7de33eb53af128d333d2dd1a65bec27.1920x1080.jpg?t=1782982752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/ss_fc85a357383fc35dc1e63c87af8a7e7e7834770e.1920x1080.jpg?t=1782982752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/ss_b1a1570b341f0db716715b6cca5ba271c66d00b7.1920x1080.jpg?t=1782982752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge - Launch trailer",
+          "video_id": "Rq7SbLdFtIY",
+          "watch_url": "https://www.youtube.com/watch?v=Rq7SbLdFtIY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Rq7SbLdFtIY"
+        },
+        "local_media_page": "2026-08/Teenage Mutant Ninja Turtles- Shredder's Revenge/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TMNT - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892266/movie.293x165.jpg?t=1655392446",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/472634/e777520b8879195ca9e2e0e0718c2a38759e536b/1750677983/hls_264_master.m3u8?t=1655392446"
+          },
+          {
+            "title": "TMNT - Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890902/movie.293x165.jpg?t=1655390456",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/470551/f077b1178e33ebb73951a8d656e30654e55225d5/1750677978/hls_264_master.m3u8?t=1655390456"
+          },
+          {
+            "title": "TMNT - Splinter Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256873224/movie.293x165.jpg?t=1654816117",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/438976/8b8ec4979fafee097fdd1e63ffd6e98251b874a9/1750677977/hls_264_master.m3u8?t=1654816117"
+          },
+          {
+            "title": "TMNT - April Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849236/movie.293x165.jpg?t=1644507123",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/396812/1dd2d74033d03dd0ad89bcc77093e1a69d73ec9e/1750677949/hls_264_master.m3u8?t=1644507123"
+          },
+          {
+            "title": "TMNT - GP Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256873216/movie.293x165.jpg?t=1644507128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/438965/9894c2fbfe76711f40bb78ca8d66f4ab2b41ba00/1750677969/hls_264_master.m3u8?t=1644507128"
+          },
+          {
+            "title": "TMNT - Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825298/movie.293x165.jpg?t=1631121320",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361510/353134/b3ac374c01c841b6a7f17b0eb23fbebea0a919c8/1750677947/hls_264_master.m3u8?t=1631121320"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1361510&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Decktamer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2870340,
+      "release": {
+        "pc_release_date": "Oct 27, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Horizon Edge"
+        ],
+        "publishers": [
+          "Assemble Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2870340/",
+        "steam_listing_url": "https://store.steampowered.com/app/2870340/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 15.99,
+        "current_base_game_price": 9.59,
+        "source": "https://store.steampowered.com/app/2870340/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Deck-building meets monster catching in this turn-based roguelike. Recruit enemy cards to your party as you dive into the depths of the abyss. Will you kill them or will you tame them?",
+        "source": "https://store.steampowered.com/app/2870340/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2870340"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85,
+          "review_count": 2261,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://tildes.net/~games/1vg8/humble_choice_august_2026",
+          "scope": "bundle-release snapshot",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 58,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2870340/Decktamer/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026",
+          "review_count_source": "https://store.steampowered.com/app/2870340/_Decktamer/",
+          "review_count_scope": "Steam storefront total reviews across all languages; rating is from bundle-release snapshot"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 7.0,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/decktamer",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 234,
+        "steam_median_hours": 3.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2870340",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Slay the Spire",
+        "Monster Train",
+        "Monster Sanctuary"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Decktamer",
+        "images": [
+          {
+            "path": "2026-08/Decktamer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/9354cad1e99492b990b86a4bb2ee01aac11e4e95/header_alt_assets_5.jpg?t=1796904496",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/426c4e8d5bd3df2e86d6ca0c10a7198623b63824/capsule_231x87_alt_assets_5.jpg?t=1796904496",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/426c4e8d5bd3df2e86d6ca0c10a7198623b63824/capsule_184x69_alt_assets_5.jpg?t=1796904496",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/8de87f8ad8abc6630dc485046ae6f3594e489d80/ss_8de87f8ad8abc6630dc485046ae6f3594e489d80.1920x1080.jpg?t=1796904496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/a40274c0f6c3881edd5c42a4f2721621aeb1e5c3/ss_a40274c0f6c3881edd5c42a4f2721621aeb1e5c3.1920x1080.jpg?t=1796904496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/46c4c60793c60b4eee8877fdcc2bb5f2f404cf8b/ss_46c4c60793c60b4eee8877fdcc2bb5f2f404cf8b.1920x1080.jpg?t=1796904496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/15e334425e0eec75e344f43773e682e60f94b0b3/ss_15e334425e0eec75e344f43773e682e60f94b0b3.1920x1080.jpg?t=1796904496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Decktamer/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870340/869ed0917bd9c4e94cee81fac6d3ccd7c3db5174/ss_869ed0917bd9c4e94cee81fac6d3ccd7c3db5174.1920x1080.jpg?t=1796904496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Decktamer - Official Launch Trailer",
+          "video_id": "itf27BbS-rU",
+          "watch_url": "https://www.youtube.com/watch?v=itf27BbS-rU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/itf27BbS-rU"
+        },
+        "local_media_page": "2026-08/Decktamer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223062/fbbf3abf0e6e9caa1f3257f7f9d0abe1a5be39f4/movie_600x337.jpg?t=1761565621",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2870340/591771999/031acd9afa51e5e4859b2c830de3ed58672de093/1761560385/hls_264_master.m3u8?t=1761565621"
+          },
+          {
+            "title": "Release Date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257216991/48958069c688ab6ea9c94fe3323930d31f883b55/movie_600x337.jpg?t=1760362469",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2870340/1648954547/1902661333ce2dfeade54182d9df3076a58cae8f/1760359998/hls_264_master.m3u8?t=1760362469"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2870340&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Conquest Dark",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 3238670,
+      "release": {
+        "pc_release_date": "Apr 30, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": true
+      },
+      "credits": {
+        "developers": [
+          "Eldritch Sword Games"
+        ],
+        "publishers": [
+          "Mad Mushroom"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/3238670/",
+        "steam_listing_url": "https://store.steampowered.com/app/3238670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/3238670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience an ARPG's rapid ascension to power in minutes, packed with savage, survivors-like action and devastating sword & sorcery combat. Perfect your builds through Dark Ritual runs that will decide humanity's future as you battle endless hordes across haunting ruins and cursed kingdoms.",
+        "source": "https://store.steampowered.com/app/3238670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Action RPG",
+        "Action Roguelike",
+        "Rogue-lite",
+        "RPG",
+        "Rogue-like",
+        "Bullet Hell",
+        "Isometric",
+        "Dark Fantasy",
+        "Alternate History",
+        "Fantasy",
+        "Nudity"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=3238670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 92.7,
+          "review_count": 1580,
+          "positive_count": 1465,
+          "negative_count": 115,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=3238670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 20,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/3238670",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.0,
+          "main_plus_extras_hours": 8.0,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/conquest-dark",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 430,
+        "steam_median_hours": 7.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=3238670",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Vampire Survivors",
+        "Halls of Torment",
+        "Death Must Die"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Conquest Dark",
+        "images": [
+          {
+            "path": "2026-08/Conquest Dark/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/6955d80aea32e76b194b768f1506f63d27731623/header.jpg?t=1794235138",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/bbf17c67dce642d62956783c7b272165e8f5df44/capsule_231x87.jpg?t=1794235138",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/bbf17c67dce642d62956783c7b272165e8f5df44/capsule_184x69.jpg?t=1794235138",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/c6db3806a04dd7e52a78687f5b9d2c5f60915076/ss_c6db3806a04dd7e52a78687f5b9d2c5f60915076.1920x1080.jpg?t=1794235138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/164043b2a7f3c6f36f2669c128d2b7906b9b956c/ss_164043b2a7f3c6f36f2669c128d2b7906b9b956c.1920x1080.jpg?t=1794235138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/58a3499777b8e8aaa9fb64d893a4e43bb2eb2bd5/ss_58a3499777b8e8aaa9fb64d893a4e43bb2eb2bd5.1920x1080.jpg?t=1794235138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/289c12e498b7410adf4e26fe7ff27202040331e6/ss_289c12e498b7410adf4e26fe7ff27202040331e6.1920x1080.jpg?t=1794235138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Conquest Dark/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3238670/37ca4488218d3aa08c349ebaf608b78d9fd78917/ss_37ca4488218d3aa08c349ebaf608b78d9fd78917.1920x1080.jpg?t=1794235138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Conquest Dark - Official Early Access Launch Trailer",
+          "video_id": "DMPnKUfJOoc",
+          "watch_url": "https://www.youtube.com/watch?v=DMPnKUfJOoc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DMPnKUfJOoc"
+        },
+        "local_media_page": "2026-08/Conquest Dark/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Necrolord Class Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257426793/03e56d23c87175db631f9c992b3a7084350cd62f/movie_600x337.jpg?t=1789653662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3238670/500966362/9981a1e656832ae18a9b2b407f4d9349a208b76e/1789581172/hls_264_master.m3u8?t=1789653662"
+          },
+          {
+            "title": "Early Access Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257130033/aca794a89179b85441bb3e025d39aca22d8b0f4a/movie_600x337.jpg?t=1745946365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3238670/876601/6b60e4a1c3a9c992130a7caba617b0fd972ba681/1750825043/hls_264_master.m3u8?t=1745946365"
+          },
+          {
+            "title": "Expo Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234675/3bfa3dee07b1732ffa081bc310b73863ae6fd639/movie_600x337.jpg?t=1763840030",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3238670/1016771098/9dc9e44ea7fc075d403e61239049ef317b72054a/1763589413/hls_264_master.m3u8?t=1763840030"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=3238670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Gatekeeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2106670,
+      "release": {
+        "pc_release_date": "Aug 1, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gravity Lagoon"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2106670/",
+        "steam_listing_url": "https://store.steampowered.com/app/2106670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 8.24,
+        "source": "https://store.steampowered.com/app/2106670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gatekeeper is a fast-paced rogue-like. Go on a quest to chase down Chaos and reclaim the stolen Heart of Time, fighting your way through relentless enemy forces. Play solo or in 4-player co-op and become the next Gatekeeper!",
+        "source": "https://store.steampowered.com/app/2106670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Online Co-Op",
+        "Action Roguelike",
+        "Bullet Hell",
+        "Aliens",
+        "Rogue-lite",
+        "Top-Down Shooter",
+        "Multiplayer",
+        "PvE",
+        "Arena Shooter",
+        "Shooter",
+        "Combat"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2106670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.2,
+          "review_count": 1653,
+          "positive_count": 1409,
+          "negative_count": 244,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2106670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2106670?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.0,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 49.5,
+          "source": "https://www.dekudeals.com/items/gatekeeper",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 237,
+        "steam_median_hours": 3.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2106670",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Risk of Rain 2",
+        "Gunfire Reborn",
+        "Ravenswatch"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Gatekeeper",
+        "images": [
+          {
+            "path": "2026-08/Gatekeeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/97ff42508f66f09a37d7f5108262344659ad6428/header.jpg?t=1792679327",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/18944fc7fb3fca14f3ae765439dd318aa1cc0fe9/capsule_231x87.jpg?t=1792679327",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/18944fc7fb3fca14f3ae765439dd318aa1cc0fe9/capsule_184x69.jpg?t=1792679327",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/fc613cc89941c8ab9bd94dad9c82ea4fbb63234c/ss_fc613cc89941c8ab9bd94dad9c82ea4fbb63234c.1920x1080.jpg?t=1792679327",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/690f903ad5ae0d3edcd2a4f0d4c4edf95be1003d/ss_690f903ad5ae0d3edcd2a4f0d4c4edf95be1003d.1920x1080.jpg?t=1792679327",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/ss_9dbe9ea5b4f48df76e141543137772532d750e4c.1920x1080.jpg?t=1792679327",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/ss_a3e1b171f2e247bd9266665d317317f9a13cd588.1920x1080.jpg?t=1792679327",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Gatekeeper/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/b83144332f8911daf35e448c91591b0fcd41ae67/ss_b83144332f8911daf35e448c91591b0fcd41ae67.1920x1080.jpg?t=1792679327",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Gatekeeper - Official Reveal Trailer",
+          "video_id": "pWBA6KeD6fg",
+          "watch_url": "https://www.youtube.com/watch?v=pWBA6KeD6fg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pWBA6KeD6fg"
+        },
+        "local_media_page": "2026-08/Gatekeeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257148346/6cb2f1e9245255279046b0af256c8cab36de3a9e/movie_600x337.jpg?t=1748625168",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2106670/444433618/b38dd098c48a6006cac422bf27ef496931bf5ca2/1750746779/hls_264_master.m3u8?t=1748625168"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2106670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Pile Up!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2094910,
+      "release": {
+        "pc_release_date": "Jul 23, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Remoob"
+        ],
+        "publishers": [
+          "Catoptric Games",
+          "IndieArk"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2094910/",
+        "steam_listing_url": "https://store.steampowered.com/app/2094910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/2094910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "\"Pile Up!\" is a strategic building game which you need to build houses, fulfill your people’s requests and manage your risky buildings in different ways on a small land. But don’t let your guard down in this chill environment, we only get you relaxed so you destroy everything you did.",
+        "source": "https://store.steampowered.com/app/2094910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Relaxing",
+        "Indie",
+        "Base-Building",
+        "Casual",
+        "Atmospheric",
+        "Sandbox",
+        "Minimalist",
+        "Stylized",
+        "Colorful",
+        "Rogue-lite",
+        "Cute",
+        "Building"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2094910"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 80.1,
+          "review_count": 788,
+          "positive_count": 631,
+          "negative_count": 157,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2094910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2094910",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 74,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.7,
+          "main_plus_extras_hours": 8.0,
+          "completionist_hours": null,
+          "source": "https://gamelog.gg/games/pile-up",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 53,
+        "steam_median_hours": 0.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2094910",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Townscaper",
+        "ISLANDERS",
+        "Dorfromantik"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Pile Up!",
+        "images": [
+          {
+            "path": "2026-08/Pile Up!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/a520ca294c6fd14dd8f8bb148c2e168ff52bb958/header.jpg?t=1788951969",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/5de8da7f48c4d0b6caa8c5a258e66fe55c4ad4d4/capsule_231x87.jpg?t=1788951969",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/5de8da7f48c4d0b6caa8c5a258e66fe55c4ad4d4/capsule_184x69.jpg?t=1788951969",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/ss_3e0c4242630b4857b8179f98a67e617fd15a45c6.1920x1080.jpg?t=1788951969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/ss_0c44aa899f5ce29bf8a89d77a151221416caf2c4.1920x1080.jpg?t=1788951969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/ss_6a3577a26a070f988c013dd900d1e52ddbddaba4.1920x1080.jpg?t=1788951969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/ss_d1d0cd6a621f56e054f053c1dc4ae0405844621b.1920x1080.jpg?t=1788951969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Pile Up!/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094910/ss_35ee115436fefb28d149726a94a47db29eeb1c9e.1920x1080.jpg?t=1788951969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pile Up! | Early Access Release Trailer",
+          "video_id": "XrFzip-TJZ8",
+          "watch_url": "https://www.youtube.com/watch?v=XrFzip-TJZ8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XrFzip-TJZ8"
+        },
+        "local_media_page": "2026-08/Pile Up!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Pile Up! Full Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257166134/6e9fa6e71e0c617462f622308b901019ba9128eb/movie_600x337.jpg?t=1751899591",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2094910/473272930/cbae22fb2762099866a51c9af9a925909398e55c/1751896697/hls_264_master.m3u8?t=1751899591"
+          },
+          {
+            "title": "Pile Up! Full Release Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257147866/df10540034f074aab68925735fc2abc489a73ff9/movie_600x337.jpg?t=1748537807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2094910/2064837174/8898ee88ff04ccdaabb460cdd98fd0f0721b9045/1751075052/hls_264_master.m3u8?t=1748537807"
+          },
+          {
+            "title": "Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949804/movie.293x165.jpg?t=1685543229",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2094910/573009/110c2e4cde7a5e621574e5316816083d2da1b007/1751075052/hls_264_master.m3u8?t=1685543229"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2094910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dark Envoy",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 945770,
+      "release": {
+        "pc_release_date": "Oct 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Event Horizon"
+        ],
+        "publishers": [
+          "Event Horizon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/945770/",
+        "steam_listing_url": "https://store.steampowered.com/app/945770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/945770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lead a party of relic hunters in an epic cRPG adventure set in a war-torn Guns N’ Sorcery world. Experiment with a tactical slo-mo and a modern combat system!",
+        "source": "https://store.steampowered.com/app/945770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "Steampunk",
+        "Real Time Tactics",
+        "Exploration",
+        "Dungeon Crawler",
+        "Party-Based RPG",
+        "Real-Time with Pause",
+        "Isometric",
+        "RPG",
+        "Action RPG",
+        "Dark Fantasy",
+        "Atmospheric",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=945770"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dark-envoy/",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/dark-envoy"
+        },
+        "steam": {
+          "positive_percent": 69.9,
+          "review_count": 798,
+          "positive_count": 558,
+          "negative_count": 240,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=945770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/945770/Dark_Envoy",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 69,
+          "bundle_release_source": "https://tildes.net/~games/1vg8/humble_choice_august_2026"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22.5,
+          "main_plus_extras_hours": 32.0,
+          "completionist_hours": 40.0,
+          "source": "https://www.dekudeals.com/items/dark-envoy",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 194,
+        "steam_median_hours": 3.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=945770",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Divinity: Original Sin 2",
+        "Pillars of Eternity II: Deadfire",
+        "Pathfinder: Wrath of the Righteous"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-08/Dark Envoy",
+        "images": [
+          {
+            "path": "2026-08/Dark Envoy/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/108eb549382750b09a6e0cb4d62ae3b05f258e1e/header.jpg?t=1790101126",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/c423c5adeaca959d97c1df2e217fcf34af296be4/capsule_231x87.jpg?t=1790101126",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/c423c5adeaca959d97c1df2e217fcf34af296be4/capsule_184x69.jpg?t=1790101126",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/ss_b9094419bfb12f0b5da9b64f107f3de59bd96b20.1920x1080.jpg?t=1790101126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/ss_a923c443d47bc24e0aa7a95e8753d0ff3306a1fb.1920x1080.jpg?t=1790101126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/ss_b98ce012806f98a3045cf73188092e419a2d0b9e.1920x1080.jpg?t=1790101126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/ss_06aa06cb75bc6048ae1426793c80bc472f64c52e.1920x1080.jpg?t=1790101126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-08/Dark Envoy/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945770/ss_37c4ead3e09994b08fbcaede722eb3b82a8814ff.1920x1080.jpg?t=1790101126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dark Envoy | Gameplay Trailer",
+          "video_id": "1RNGB8IP3Yw",
+          "watch_url": "https://www.youtube.com/watch?v=1RNGB8IP3Yw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1RNGB8IP3Yw"
+        },
+        "local_media_page": "2026-08/Dark Envoy/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Dark Envoy | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256977908/094d69159092850257afcf6f144318a67076eba8/movie_600x337.jpg?t=1732446383",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/945770/622128/37f79fae3968310cd236b1cf926b7d811e58a1e5/1751167265/hls_264_master.m3u8?t=1732446383"
+          },
+          {
+            "title": "Dark Envoy | Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256965750/69d1fb9e9ae3272c6916012fb9cbc51a0b544ce6/movie_600x337.jpg?t=1732449275",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/945770/600733/574e66d799787f31188bd7f29fd08ea688aac19e/1751167264/hls_264_master.m3u8?t=1732449275"
+          },
+          {
+            "title": "Dark Envoy | Directors Cut Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257023382/movie.293x165.jpg?t=1732447664",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/945770/700503/3973099f7faa638e37f149f04f77338875817edc/1751167265/hls_264_master.m3u8?t=1732447664"
+          },
+          {
+            "title": "Dark Envoy | Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832126/d52b99bba60589e7bb92a9adf89a5e20b806c0d4/movie_600x337.jpg?t=1732447668",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/945770/364770/6a82c2c67f405a6e8fc1367a329046f462e8a00e/1751167263/hls_264_master.m3u8?t=1732447668"
+          },
+          {
+            "title": "Dark Envoy | Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758016/b5dc097dfafd4aee451d9ea00c41e1e291c353f3/movie_600x337.jpg?t=1732447672",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/945770/236347/e36beb58a192a2f1bf3bb70f729a501848fa10fe/1751167263/hls_264_master.m3u8?t=1732447672"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/08/humble-choice-for-august-2026-brings-tmnt-shredders-revenge-like-a-dragon-infinite-wealth-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=945770&cc=us&l=en"
+      }
+    }
+  ]
+}

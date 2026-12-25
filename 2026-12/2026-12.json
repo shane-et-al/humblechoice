@@ -1,0 +1,1913 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-12",
+  "retrieved_on": "2026-12-25",
+  "game_count": 9,
+  "notes": [
+    "Monetary values in US dollars, excluding tax. Regular and current prices refer to the base game unless specified.",
+    "Null means unavailable or not independently verified; do not interpret null as zero.",
+    "Steam Deck, review and median playtime fields describe the Steam release even when the redemption storefront is Battle.net.",
+    "YouTube embed availability may depend on publisher permissions and browser configuration. All image paths are relative to the archive root.",
+    "Game descriptions and images are sourced from Steam except where otherwise noted."
+  ],
+  "games": [
+    {
+      "name": "DOOM: The Dark Ages",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 3017860,
+      "release": {
+        "pc_release_date": "May 14, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "id Software"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Battle.net",
+        "listing_url": "https://us.shop.battle.net/en-us/product/doom-the-dark-ages",
+        "steam_listing_url": "https://store.steampowered.com/app/3017860/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 24.99,
+        "source": "https://www.nexarda.com/stores/blizzard-shop-%289%29",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DOOM: The Dark Ages is the prequel to the critically acclaimed DOOM (2016) and DOOM Eternal that tells an epic cinematic story worthy of the DOOM Slayer’s legend. Players will step into the blood-stained boots of the DOOM Slayer, in this never-before-seen dark and sinister medieval war against Hell.",
+        "source": "https://store.steampowered.com/app/3017860/",
+        "source_storefront": "Steam",
+        "note": "Alternate official storefront; Battle.net listing could not be accessed."
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "FPS",
+        "Demons",
+        "Dark Fantasy",
+        "Singleplayer",
+        "Gore",
+        "Sci-fi",
+        "First-Person",
+        "Cinematic",
+        "Shooter",
+        "Story Rich",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=3017860"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "#category_contrast_controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://comicbook.com/gaming/news/doom-dark-ages-metacritic-reviews/",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/doom-the-dark-ages"
+        },
+        "steam": {
+          "positive_percent": 88.3,
+          "review_count": 34122,
+          "positive_count": 30126,
+          "negative_count": 3996,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=3017860",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 727,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/3017860/DOOM_The_Dark_Ages?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14.5,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 24.5,
+          "source": "https://www.dekudeals.com/items/doom-the-dark-ages",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 883,
+        "steam_median_hours": 14.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=3017860",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "DOOM (2016)",
+        "DOOM Eternal",
+        "Warhammer 40,000: Boltgun"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/DOOM- The Dark Ages",
+        "images": [
+          {
+            "path": "2026-12/DOOM- The Dark Ages/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
+            "type": "header_image",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/4b39d554fb3b3a48ff02e2f05bba7186a58052ce/capsule_231x87.jpg?t=1793834110",
+            "type": "capsule_image",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/4b39d554fb3b3a48ff02e2f05bba7186a58052ce/capsule_184x69.jpg?t=1793834110",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_ba66d42e3d1ea78e5b085682484210b390eb9ccc.1920x1080.jpg?t=1793834110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_bbb5ead71b9321c6ba9bfc8941917136f9961fdb.1920x1080.jpg?t=1793834110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_3c894cfd44c1c12a539d2dbcb93cbecfbdbbb383.1920x1080.jpg?t=1793834110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-12/DOOM- The Dark Ages/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_18de5ba08a6468e26bdc7a991fb00d3383e36d0c.1920x1080.jpg?t=1793834110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DOOM: The Dark Ages | Official Launch Trailer (4K) | Available May 15, 2025",
+          "video_id": "S7IEg0_qNXs",
+          "watch_url": "https://www.youtube.com/watch?v=S7IEg0_qNXs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/S7IEg0_qNXs"
+        },
+        "local_media_page": "2026-12/DOOM- The Dark Ages/slideshow.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": false,
+        "steam_trailers": [
+          {
+            "title": "Revelations Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257352127/d1667d69102a5d2d16814f666e4691e3595860c9/movie_600x337.jpg?t=1780927893",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/1719368325/d3698c600d70bfb1ccc00054f681ac1c52a1da76/1780926238/hls_264_master.m3u8?t=1780927893"
+          },
+          {
+            "title": "Update 2 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257178139/6c67dd03340eacb3a7ee824495bf7e46421328e3/movie_600x337.jpg?t=1754593163",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/1887810588/d4f35bb9492b43d897e8cb987c7893a0571be0f2/1754336852/hls_264_master.m3u8?t=1754593163"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257140224/212a39856efac72e5c3575704b2ac9ebeadbdc3d/movie_600x337.jpg?t=1747324264",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/1777709634/e3e986d894e749e052531d184d6de468a5d35e53/1748584907/hls_264_master.m3u8?t=1747324264"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257137103/44fab7fbaa09581f8127161c8388ad1c348a6d94/movie_600x337.jpg?t=1746799292",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/1768853770/2b6ad8e1a92a17da1e2a2900aef053ae14e73074/1748584906/hls_264_master.m3u8?t=1746799292"
+          },
+          {
+            "title": "Premium Edition Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257132994/b94c14500c689dc0bbf92882c207b31cfb6a428a/movie_600x337.jpg?t=1745961914",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/881223/d565a5ef481f1a75cdedef453ad8a5b1a8483c4a/1748584216/hls_264_master.m3u8?t=1745961914"
+          },
+          {
+            "title": "Trailer 2 EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257128825/47399d49c86a13ec9dedd94bf1bec18350bb8015/movie_600x337.jpg?t=1745254434",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/874639/02d3a1162122a2692806591c234ddda793a91d4c/1748583880/hls_264_master.m3u8?t=1745254434"
+          },
+          {
+            "title": "Developer Direct EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257091635/a7867ea4ff84682733225365a256d394126f8411/movie_600x337.jpg?t=1737658116",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/817483/fea60a243efb9229f554ef34ba69477d7ae0288f/1748583267/hls_264_master.m3u8?t=1737658116"
+          },
+          {
+            "title": "Reveal Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257030737/movie.293x165.jpg?t=1718213268",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3017860/713072/039e636e97b16ac8b107c7579861e24e180d7960/1748583236/hls_264_master.m3u8?t=1718213268"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=3017860&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Echo Point Nova",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1836730,
+      "release": {
+        "pc_release_date": "Sep 24, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Greylock Studio"
+        ],
+        "publishers": [
+          "Greylock Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1836730/",
+        "steam_listing_url": "https://store.steampowered.com/app/1836730/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/1836730/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Echo Point Nova is an open-world FPS that offers unparalleled freedom and thrilling speed. Designed for both singleplayer and coop. From the creators of Severed Steel.",
+        "source": "https://store.steampowered.com/app/1836730/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Shooter",
+        "Online Co-Op",
+        "Exploration",
+        "Arena Shooter",
+        "Action",
+        "First-Person",
+        "Parkour",
+        "3D",
+        "Stylized",
+        "Adventure",
+        "Voxel"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1836730"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/echo-point-nova/",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 96.6,
+          "review_count": 7733,
+          "positive_count": 7468,
+          "negative_count": 265,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1836730",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 55,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1836730/Echo_Point_Nova",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.0,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 12.0,
+          "source": "https://www.dekudeals.com/items/echo-point-nova",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 218,
+        "steam_median_hours": 3.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1836730",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Severed Steel",
+        "ULTRAKILL",
+        "Titanfall 2"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Echo Point Nova",
+        "images": [
+          {
+            "path": "2026-12/Echo Point Nova/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/80d80e7510d9df1659801115516cf0100bc85cf2/header.jpg?t=1775572906",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/8c5f8b1e2b0ec313f069f2c5db9a28af7e758fd5/capsule_231x87.jpg?t=1775572906",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/8c5f8b1e2b0ec313f069f2c5db9a28af7e758fd5/capsule_184x69.jpg?t=1775572906",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/ss_eca963737f912183bba995d2a64fa15c6dd3e626.1920x1080.jpg?t=1775572906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/ss_4c6c7ffc7cc38c13397e7af7cf1911ce271e66b5.1920x1080.jpg?t=1775572906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/ss_660e4721b309926f1b7203c0b0b8d6dd6eb5d764.1920x1080.jpg?t=1775572906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Echo Point Nova/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/ss_aae2d6ea6204eea81f8b40ea3980ebf39d37369b.1920x1080.jpg?t=1775572906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Echo Point Nova | Official Launch Trailer",
+          "video_id": "kL7dc5mrw1I",
+          "watch_url": "https://www.youtube.com/watch?v=kL7dc5mrw1I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kL7dc5mrw1I"
+        },
+        "local_media_page": "2026-12/Echo Point Nova/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257057744/movie.293x165.jpg?t=1727186410",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1836730/760168/e1d72be6aa1aa99be13e86b26de5567d81643ad9/1750738110/hls_264_master.m3u8?t=1727186410"
+          },
+          {
+            "title": "LaunchAnnounce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257055666/movie.293x165.jpg?t=1726581150",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1836730/756724/4e107f96fb269a82c2927beaeda8e5249a073ad4/1750738110/hls_264_master.m3u8?t=1726581150"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1836730&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Neva",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2420660,
+      "release": {
+        "pc_release_date": "Oct 15, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nomada Studio"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2420660/",
+        "steam_listing_url": "https://store.steampowered.com/app/2420660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/2420660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience the moving tale of a young woman and her lifelong bond with a magnificent wolf as they embark on a thrilling adventure through a rapidly dying world.",
+        "source": "https://store.steampowered.com/app/2420660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Platformer",
+        "Atmospheric",
+        "Puzzle",
+        "Indie",
+        "Emotional",
+        "2D Platformer",
+        "Colorful",
+        "Female Protagonist",
+        "2D",
+        "Beautiful",
+        "Nature"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2420660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Playable without Timed Input",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/neva?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/neva"
+        },
+        "steam": {
+          "positive_percent": 94.3,
+          "review_count": 6976,
+          "positive_count": 6580,
+          "negative_count": 396,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2420660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 177,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2420660/Neva",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.0,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6.0,
+          "source": "https://www.dekudeals.com/items/neva",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 319,
+        "steam_median_hours": 5.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2420660",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "GRIS",
+        "Ori and the Blind Forest",
+        "Somerville"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Neva",
+        "images": [
+          {
+            "path": "2026-12/Neva/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg?t=1771587898",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/capsule_231x87.jpg?t=1771587898",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/capsule_184x69.jpg?t=1771587898",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_62a1d600f868ac02023335d29a4c744f71fc4f97.1920x1080.jpg?t=1771587898",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_25875a2bbb2656d449ce512ffcfad6fd7c66807a.1920x1080.jpg?t=1771587898",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_835f96b38d13781397beb6ca5a0046ff23b692ee.1920x1080.jpg?t=1771587898",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Neva/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/ss_f8c9358149ccd86f1046d031bc749b6ff13bc64e.1920x1080.jpg?t=1771587898",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Neva - Official Launch Trailer",
+          "video_id": "B8ZO9zyot14",
+          "watch_url": "https://www.youtube.com/watch?v=B8ZO9zyot14",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B8ZO9zyot14"
+        },
+        "local_media_page": "2026-12/Neva/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257065609/f5108399e3f540f0b1f7931537436589f619027a/movie_600x337.jpg?t=1729036622",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2420660/772577/73f0540d49d426cf08503cb8bf44c27ee4325350/1750814473/hls_264_master.m3u8?t=1729036622"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028830/movie.293x165.jpg?t=1717795534",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2420660/710140/ec5c86605b93fa8f20f6c612fe7e661abad66993/1750814463/hls_264_master.m3u8?t=1717795534"
+          },
+          {
+            "title": "Neva Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256945020/movie.293x165.jpg?t=1717795539",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2420660/564352/797ffb0e80e09fd7eab287cffba3bf86bfc19209/1750814458/hls_264_master.m3u8?t=1717795539"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2420660&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Star Trucker",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2380050,
+      "release": {
+        "pc_release_date": "Sep 3, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Monster and Monster"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2380050/",
+        "steam_listing_url": "https://store.steampowered.com/app/2380050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2380050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Haul cargo, trade salvage and keep your space suit close as you search for fame and fortune among the stars in a game that puts an interstellar twist on the truck sim genre.",
+        "source": "https://store.steampowered.com/app/2380050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Transportation",
+        "Space Sim",
+        "Automobile Sim",
+        "Driving",
+        "Space",
+        "Simulation",
+        "Futuristic",
+        "Exploration",
+        "Relaxing",
+        "Open World",
+        "Physics",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2380050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/star-trucker/",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/star-trucker"
+        },
+        "steam": {
+          "positive_percent": 79.0,
+          "review_count": 4271,
+          "positive_count": 3373,
+          "negative_count": 898,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2380050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 71,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2380050/Star_Trucker/?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.0,
+          "main_plus_extras_hours": 31.5,
+          "completionist_hours": 34.0,
+          "source": "https://www.dekudeals.com/items/star-trucker",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 599,
+        "steam_median_hours": 9.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2380050",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Euro Truck Simulator 2",
+        "Elite Dangerous",
+        "Hardspace: Shipbreaker"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Star Trucker",
+        "images": [
+          {
+            "path": "2026-12/Star Trucker/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/header.jpg?t=1796237436",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/capsule_231x87.jpg?t=1796237436",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/capsule_184x69.jpg?t=1796237436",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/9a9439445a361e260e691ef72eb3b02b68eaf158/ss_9a9439445a361e260e691ef72eb3b02b68eaf158.1920x1080.jpg?t=1796237436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/81cc05caa8f9ed61be2e1ecdf1a1321beeda6cc9/ss_81cc05caa8f9ed61be2e1ecdf1a1321beeda6cc9.1920x1080.jpg?t=1796237436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/2c479b029a91621cd9898e628d34c9c9275f8897/ss_2c479b029a91621cd9898e628d34c9c9275f8897.1920x1080.jpg?t=1796237436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Star Trucker/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/f268f5579a1ac80e3dec75c3d075a19bb76eaebb/ss_f268f5579a1ac80e3dec75c3d075a19bb76eaebb.1920x1080.jpg?t=1796237436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Star Trucker - Official Launch Trailer",
+          "video_id": "ElsY46zPILg",
+          "watch_url": "https://www.youtube.com/watch?v=ElsY46zPILg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ElsY46zPILg"
+        },
+        "local_media_page": "2026-12/Star Trucker/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Plants & Post update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413498/4cd9a7d8292672af350daeac8a57815228961131/movie_600x337.jpg?t=1788271036",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/1998012852/df31c836e43dd0441f133698d29edd5d9ee939ef/1788173039/hls_264_master.m3u8?t=1788271036"
+          },
+          {
+            "title": "Business Ventures Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324245/9d7acdfc676829f5fad4dcc0191e2811019c2523/movie_600x337.jpg?t=1776866769",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/1148477736/cb4bc8df6266366836af9f32d025b5842eb37d08/1776865514/hls_264_master.m3u8?t=1776866769"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257048176/movie.293x165.jpg?t=1725371743",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/743710/41a363bae79aa869ebeece386ea54d644e6e035f/1750813832/hls_264_master.m3u8?t=1725371743"
+          },
+          {
+            "title": "Star Trucker - Date Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028525/movie.293x165.jpg?t=1717968473",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/709655/79efa29854745b9abd6f4c78906c9030c153d5af/1750813450/hls_264_master.m3u8?t=1717968473"
+          },
+          {
+            "title": "Gameplay trailer - Cargo Jobs",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256989695/movie.293x165.jpg?t=1702997026",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/641812/dd0f41f41db213024ef8a695874adbbef4b97ba0/1750813450/hls_264_master.m3u8?t=1702997026"
+          },
+          {
+            "title": "Announcement trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256950990/movie.293x165.jpg?t=1686738628",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2380050/574997/ffabbd67f908b8a6f0eef62f0435efbd1db2834c/1750814553/hls_264_master.m3u8?t=1686738628"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2380050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Die in the Dungeon",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2026820,
+      "release": {
+        "pc_release_date": "May 1, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATICO"
+        ],
+        "publishers": [
+          "HypeTrain Digital",
+          "Sidekick Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2026820/",
+        "steam_listing_url": "https://store.steampowered.com/app/2026820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 8.24,
+        "source": "https://store.steampowered.com/app/2026820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Fight your way through a mysterious dungeon in this deck-building, turn-based roguelike game where you don't use cards, but dice! Deal with enemies by combining powerful dice on your board, boost their effects with magical relics, and risk it all hoping for a good roll on unexpected encounters.",
+        "source": "https://store.steampowered.com/app/2026820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Turn-Based Strategy",
+        "Dungeon Crawler",
+        "Choices Matter",
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Card Battler",
+        "Deckbuilding",
+        "Rogue-like",
+        "RPG",
+        "Turn-Based",
+        "Replay Value"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2026820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.1,
+          "review_count": 1897,
+          "positive_count": 1728,
+          "negative_count": 169,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2026820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 141,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2026820/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.0,
+          "main_plus_extras_hours": 17.0,
+          "completionist_hours": 26.5,
+          "source": "https://www.dekudeals.com/items/die-in-the-dungeon",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 713,
+        "steam_median_hours": 11.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2026820",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Dicey Dungeons",
+        "Slice & Dice",
+        "Slay the Spire"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Die in the Dungeon",
+        "images": [
+          {
+            "path": "2026-12/Die in the Dungeon/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/42a0cf38c5dec51fb73f6483faf6e5e68ad19170/header.jpg?t=1789059198",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/52cd98512901f798da435aae917511b81db6fff7/capsule_231x87.jpg?t=1789059198",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/52cd98512901f798da435aae917511b81db6fff7/capsule_184x69.jpg?t=1789059198",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/84d9b32afacd93b40dd12a0da7d7a6c662fd3ee1/ss_84d9b32afacd93b40dd12a0da7d7a6c662fd3ee1.1920x1080.jpg?t=1789059198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/ss_d3a25730f35e532ca6ccc651a98efc5e686f585b.1920x1080.jpg?t=1789059198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/ss_c71df85c8f29ba2a1b1c9ba63bd04dc383bf2b4e.1920x1080.jpg?t=1789059198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Die in the Dungeon/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/ss_d8721a88bc1154a7d23e9415a116dbd2e96d53de.1920x1080.jpg?t=1789059198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Die in the Dungeon - Official 1.0 Launch Trailer",
+          "video_id": "nwwp-8zIBGU",
+          "watch_url": "https://www.youtube.com/watch?v=nwwp-8zIBGU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nwwp-8zIBGU"
+        },
+        "local_media_page": "2026-12/Die in the Dungeon/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257330001/489cb5f5858f70975d14870353a05c6f72607c6a/movie_600x337.jpg?t=1777658927",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2026820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Enigma of Fear",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1507580,
+      "release": {
+        "pc_release_date": "Nov 28, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dumativa",
+          "Cellbit"
+        ],
+        "publishers": [
+          "Dumativa",
+          "CriticalLeap"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1507580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1507580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 20.99,
+        "source": "https://store.steampowered.com/app/1507580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become Mia, a paranormal detective searching for her missing father inside the Perimeter - a place that doesn't exist. Investigate clues like a real detective and unravel the mysteries behind the Enigma of Fear, defeating the terrible monsters who'll try to stop you.",
+        "source": "https://store.steampowered.com/app/1507580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Mystery",
+        "Investigation",
+        "Supernatural",
+        "Detective",
+        "Survival Horror",
+        "Pixel Graphics",
+        "Puzzle",
+        "Female Protagonist",
+        "2D",
+        "Story Rich",
+        "Dogs",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1507580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/enigma-of-fear?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.1,
+          "review_count": 3166,
+          "positive_count": 3011,
+          "negative_count": 155,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1507580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 31,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1507580/Enigma_of_Fear/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.0,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 25.0,
+          "source": "https://www.dekudeals.com/items/enigma-of-fear?platform=all",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 129,
+        "steam_median_hours": 2.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1507580",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "SIGNALIS",
+        "Crow Country",
+        "The Case of the Golden Idol"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Enigma of Fear",
+        "images": [
+          {
+            "path": "2026-12/Enigma of Fear/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/d2eaee8dd8ac01fa84b5197e44fd1492d0c82dae/header.jpg?t=1793066019",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/5aa53cf04ea0c5ec1ab9708ea168cae8601205e3/capsule_231x87.jpg?t=1793066019",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/5aa53cf04ea0c5ec1ab9708ea168cae8601205e3/capsule_184x69.jpg?t=1793066019",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/ss_2f70d288bc029ed4b3a8dc975fbca84960d054eb.1920x1080.jpg?t=1793066019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/ss_85609218e5a521f8f0ac8ce6a37fdbc67d73034b.1920x1080.jpg?t=1793066019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/ss_d8df20e10e31b772a06625f3b04b5cf1e07eb625.1920x1080.jpg?t=1793066019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Enigma of Fear/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/ss_bb866e1f8e671d011c7e571191772141da7ce525.1920x1080.jpg?t=1793066019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Enigma of Fear | Launch Trailer",
+          "video_id": "cRqywIJpO6Q",
+          "watch_url": "https://www.youtube.com/watch?v=cRqywIJpO6Q",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cRqywIJpO6Q"
+        },
+        "local_media_page": "2026-12/Enigma of Fear/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Relaunch Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257427653/d0b158dfe969cae4b0f16f71f823f07721e2d7be/movie_600x337.jpg?t=1789721950",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1507580/328451988/51b0a16c4a5b8f80be61e8f69cbc0da0a4da298d/1789662654/hls_264_master.m3u8?t=1789721950"
+          },
+          {
+            "title": "Release Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257076790/2f8f0f1ce4f55a8bf466b41f04e817813f9495fb/movie_600x337.jpg?t=1732837714",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1507580/791415/7db3082fb18cc61f085fae5523883addc9b8dab4/1750996677/hls_264_master.m3u8?t=1732837714"
+          },
+          {
+            "title": "Release Date Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257068195/88bcb59b0cdccea6dea11efb032758a52d04b39e/movie_600x337.jpg?t=1730138606",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1507580/776836/97a68fbc29715c3ed55ee329d2b447222c1375e5/1750996676/hls_264_master.m3u8?t=1730138606"
+          },
+          {
+            "title": "Narrative Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257011014/movie.293x165.jpg?t=1730138616",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1507580/679293/cd8c975bd74a6c6b7efac185737ca12053d4c50b/1750996669/hls_264_master.m3u8?t=1730138616"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1507580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cuisineer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1963570,
+      "release": {
+        "pc_release_date": "Nov 9, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "BattleBrew Productions"
+        ],
+        "publishers": [
+          "Marvelous Europe",
+          "XSEED Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1963570/",
+        "steam_listing_url": "https://store.steampowered.com/app/1963570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1963570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A super cute and tasty roguelite-flavored dungeon crawler! Explore a lush world and defeat monsters with your trusty spatula and some boba tea, then gather delicious ingredients and bring them home to cook and serve at your restaurant!",
+        "source": "https://store.steampowered.com/app/1963570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Cooking",
+        "Anime",
+        "Casual",
+        "Management",
+        "Wholesome",
+        "Dungeon Crawler",
+        "Hack and Slash",
+        "Cute",
+        "Simulation",
+        "Female Protagonist",
+        "JRPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1963570"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/cuisineer?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/cuisineer"
+        },
+        "steam": {
+          "positive_percent": 77.3,
+          "review_count": 1825,
+          "positive_count": 1411,
+          "negative_count": 414,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1963570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1963570/Cuisineer",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25.5,
+          "main_plus_extras_hours": 36.0,
+          "completionist_hours": 46.0,
+          "source": "https://www.dekudeals.com/items/cuisineer",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 163,
+        "steam_median_hours": 2.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1963570",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Moonlighter",
+        "Recettear: An Item Shop's Tale",
+        "Dave the Diver"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Cuisineer",
+        "images": [
+          {
+            "path": "2026-12/Cuisineer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/header.jpg?t=1762794644",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ac2feaa1c9a28651abdc0c7e28943063aaab30d9/capsule_231x87.jpg?t=1762794644",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ac2feaa1c9a28651abdc0c7e28943063aaab30d9/capsule_184x69.jpg?t=1762794644",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ss_e4e595753c80c7ca52e2ee2539a4a20547091f9d.1920x1080.jpg?t=1762794644",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ss_c4832713921735be80c12be31f53dbda4fd3f35f.1920x1080.jpg?t=1762794644",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ss_1aad595e34194254ed73574b2d871d28e169a840.1920x1080.jpg?t=1762794644",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Cuisineer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/ss_b9e8a101595593a9555f3cb12d54ec111d1a098a.1920x1080.jpg?t=1762794644",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cuisineer - Launch Trailer",
+          "video_id": "afcgAi5eZEQ",
+          "watch_url": "https://www.youtube.com/watch?v=afcgAi5eZEQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/afcgAi5eZEQ"
+        },
+        "local_media_page": "2026-12/Cuisineer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Cuisineer Fresh Features Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257090634/a9d77152fb19d15b9890d36b595d428902bf614d/movie_600x337.jpg?t=1738052104",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/815604/56bc3768abe3b3bf471579e6c24e5b6d2572bf39/1750742991/hls_264_master.m3u8?t=1738052104"
+          },
+          {
+            "title": "Cuisineer Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979896/movie.293x165.jpg?t=1699551181",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/625533/cc6df0dbb0864611c2e65fb8209df8c4668e4c0a/1750742989/hls_264_master.m3u8?t=1699551181"
+          },
+          {
+            "title": "Cuisineer 101",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256992996/movie.293x165.jpg?t=1704829705",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/648102/201952e5f95023a9b1cd0694d35e00ea78d11dd0/1750742990/hls_264_master.m3u8?t=1704829705"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256966780/movie.293x165.jpg?t=1693507800",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/602598/658e1ef46ee052786cfa8e0a417ff688756d9667/1750742989/hls_264_master.m3u8?t=1693507800"
+          },
+          {
+            "title": "Dungeon-to-Table Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953296/movie.293x165.jpg?t=1686927677",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/578867/4cf83fa5ca0cfab4f5db12a098828368ac712446/1750742987/hls_264_master.m3u8?t=1686927677"
+          },
+          {
+            "title": "Early Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883065/movie.293x165.jpg?t=1686926334",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/456802/5ab5c4397ff62f4ad8c60fb9e96a0f89c9b0e8e3/1750742986/hls_264_master.m3u8?t=1686926334"
+          },
+          {
+            "title": "Early Production Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256881672/movie.293x165.jpg?t=1686926338",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1963570/454293/c1529bfbcd304d25b70a11af81a52ef76e39c87b/1750742986/hls_264_master.m3u8?t=1686926338"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1963570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Turnip Boy Robs a Bank",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2097230,
+      "release": {
+        "pc_release_date": "Jan 18, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Snoozy Kazoo"
+        ],
+        "publishers": [
+          "Graffiti Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2097230/",
+        "steam_listing_url": "https://store.steampowered.com/app/2097230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/2097230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Turnip Boy is back! This time he’s teaming up with the fearsome Pickled Gang to plan and execute the weirdest heist of all time. Shake down hostages, steal precious valuables, battle the fuzz, and use wacky tools bought off the dark web to move further into the vaults of the Botanical Bank.",
+        "source": "https://store.steampowered.com/app/2097230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Shoot 'Em Up",
+        "Top-Down Shooter",
+        "Rogue-lite",
+        "Action-Adventure",
+        "Rogue-like",
+        "Hack and Slash",
+        "Twin Stick Shooter",
+        "2D",
+        "Cute",
+        "Dark Comedy",
+        "Dark Humor",
+        "Linear"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2097230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.pcgamingwiki.com/wiki/Turnip_Boy_Robs_a_Bank",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/turnip-boy-robs-a-bank"
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 1879,
+          "positive_count": 1800,
+          "negative_count": 79,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2097230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2097230/Turnip_Boy_Robs_a_Bank/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.0,
+          "main_plus_extras_hours": 5.0,
+          "completionist_hours": 6.0,
+          "source": "https://www.dekudeals.com/items/turnip-boy-robs-a-bank",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 125,
+        "steam_median_hours": 2.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2097230",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Turnip Boy Commits Tax Evasion",
+        "Enter the Gungeon",
+        "Nuclear Throne"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Turnip Boy Robs a Bank",
+        "images": [
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/header.jpg?t=1791332253",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/capsule_231x87.jpg?t=1791332253",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/capsule_184x69.jpg?t=1791332253",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/ss_37c49254149605e28d54ecb486143144c3d48e94.1920x1080.jpg?t=1791332253",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/ss_b5a20ae679651dd1b18c9ffdcb170830162c842f.1920x1080.jpg?t=1791332253",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/ss_28167ef5778a7779357b9fc7f08bc2760c6dfecc.1920x1080.jpg?t=1791332253",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Turnip Boy Robs a Bank/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/ss_9f722455657ad36cb023a6403bd6727565926026.1920x1080.jpg?t=1791332253",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Turnip Boy Robs a Bank - Official Launch Trailer",
+          "video_id": "j-LLO-QHmqk",
+          "watch_url": "https://www.youtube.com/watch?v=j-LLO-QHmqk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/j-LLO-QHmqk"
+        },
+        "local_media_page": "2026-12/Turnip Boy Robs a Bank/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Available Now!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256993432/movie.293x165.jpg?t=1705590244",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097230/648943/1b9d2922e73de08aa797e387199eff9c530dddbd/1751075416/hls_264_master.m3u8?t=1705590244"
+          },
+          {
+            "title": "console announce switch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955409/movie.293x165.jpg?t=1694635587",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097230/582386/ff4a3dfd28c78ad37dc01595987e5a6019a43897/1751075409/hls_264_master.m3u8?t=1694635587"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904625/movie.293x165.jpg?t=1663181492",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097230/494116/8f562078adffd33f6bb81a1823df9f3ba197f8f6/1751075408/hls_264_master.m3u8?t=1663181492"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2097230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dwarves: Glory, Death and Loot",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2205850,
+      "release": {
+        "pc_release_date": "Jan 22, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hamma Studios"
+        ],
+        "publishers": [
+          "Sidekick Publishing",
+          "Gamersky Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2205850/",
+        "steam_listing_url": "https://store.steampowered.com/app/2205850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/2205850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build and command your own party of Dwarves in a chaotic mix of Auto Battler, Strategy, and RPG. Prepare formations, assign equipment, and decide the fate of up to 10 Beardlings, as you lead the raid party through reckless runs filled with Glory, Death, and Loot!",
+        "source": "https://store.steampowered.com/app/2205850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Dwarf",
+        "Auto Battler",
+        "RPG",
+        "Character Customization",
+        "Strategy",
+        "Rogue-like",
+        "Tactical RPG",
+        "Inventory Management",
+        "Pixel Graphics",
+        "Rogue-lite",
+        "Procedural Generation"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2205850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 81.6,
+          "review_count": 1654,
+          "positive_count": 1350,
+          "negative_count": 304,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2205850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 77,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2205850?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/dwarves-glory-death-and-loot",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 1147,
+        "steam_median_hours": 19.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2205850",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Gladiator Guild Manager",
+        "Backpack Battles",
+        "Dungeon of the Endless"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-12/Dwarves- Glory, Death and Loot",
+        "images": [
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/header.jpg?t=1797220268",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ecbea50f94dbd3e85f2c04fae42450ffdfa46006/capsule_231x87.jpg?t=1797220268",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ecbea50f94dbd3e85f2c04fae42450ffdfa46006/capsule_184x69.jpg?t=1797220268",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ss_ee3117e76f1676724a59041c3bcb8d95841feb77.1920x1080.jpg?t=1797220268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ss_6e97f579699685078c8302564a5301bdd665e9d6.1920x1080.jpg?t=1797220268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ss_80b2424cfb030b6a1760ae1784bb48ac87f5cc52.1920x1080.jpg?t=1797220268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-12/Dwarves- Glory, Death and Loot/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/ss_30b3879795d767eea8e02ac9389735591f22a59b.1920x1080.jpg?t=1797220268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dwarves: Glory, Death and Loot - Official Launch Trailer",
+          "video_id": "gegr07QM_5w",
+          "watch_url": "https://www.youtube.com/watch?v=gegr07QM_5w",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gegr07QM_5w"
+        },
+        "local_media_page": "2026-12/Dwarves- Glory, Death and Loot/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Releaes Trailer_VO",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257270064/6dca7593a5366f2dd2a1194a6216a352b2e12cc2/movie_600x337.jpg?t=1774333013",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2205850/1441955233/cf4dd05cc0bec6f573a05dad53094ac13e1e55f8/1769074097/hls_264_master.m3u8?t=1774333013"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/12/decembers-humble-choice-brings-doom-the-dark-ages-and-echo-point-nova/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2205850&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1668 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-10",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Monetary values in US dollars, excluding tax. Regular and current prices refer to the base game unless specified.",
+    "Null means unavailable or not independently verified; do not interpret null as zero.",
+    "Steam Deck, review and median playtime fields describe the Steam release even when the redemption storefront is Battle.net.",
+    "YouTube embed availability may depend on publisher permissions and browser configuration. All image paths are relative to the archive root.",
+    "Game descriptions and images are sourced from Steam except where otherwise noted."
+  ],
+  "games": [
+    {
+      "name": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 3061810,
+      "release": {
+        "pc_release_date": "Feb 20, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/3061810/",
+        "steam_listing_url": "https://store.steampowered.com/app/3061810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/3061810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on an over-the-top, modern-day pirate adventure with an ex-yakuza, now pirate captain & his crew. Engage in exhilarating combat on land and sea in the hunt for lost memories and treasure.",
+        "source": "https://store.steampowered.com/app/3061810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "RPG",
+        "Pirates",
+        "Naval Combat",
+        "Hack and Slash",
+        "Funny",
+        "Action RPG",
+        "Third Person",
+        "JRPG",
+        "Character Customization",
+        "Action-Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=3061810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/like-a-dragon-pirate-yakuza-in-hawaii?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/like-a-dragon-pirate-yakuza-in-hawaii"
+        },
+        "steam": {
+          "positive_percent": 90.8,
+          "review_count": 6646,
+          "positive_count": 6033,
+          "negative_count": 613,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=3061810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 79,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/3061810",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.0,
+          "main_plus_extras_hours": 32.5,
+          "completionist_hours": 44.0,
+          "source": "https://www.dekudeals.com/items/like-a-dragon-pirate-yakuza-in-hawaii",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 1401,
+        "steam_median_hours": 23.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=3061810",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Like a Dragon: Infinite Wealth",
+        "Yakuza 0",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii",
+        "images": [
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/header.jpg?t=1797348869",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/99ff0f2acf35c829ffea33c2c463beae64999b3a/capsule_231x87.jpg?t=1797348869",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/99ff0f2acf35c829ffea33c2c463beae64999b3a/capsule_184x69.jpg?t=1797348869",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/ss_499b45a4b23d3a0be4db580b438abf79a65ef3c0.1920x1080.jpg?t=1797348869",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/ss_57384e54173bf628f97c6b1f8c47381e5c1d7439.1920x1080.jpg?t=1797348869",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/ss_a334a13337028ee1ac328daffd4c03e51bb00d8b.1920x1080.jpg?t=1797348869",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/ss_5a7eb0f6f7ca7048630528f5715563147340c2a6.1920x1080.jpg?t=1797348869",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Like a Dragon: Pirate Yakuza in Hawaii | Launch Trailer",
+          "video_id": "B0B9NbawsHI",
+          "watch_url": "https://www.youtube.com/watch?v=B0B9NbawsHI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B0B9NbawsHI"
+        },
+        "local_media_page": "2026-10/Like a Dragon- Pirate Yakuza in Hawaii/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Direct 101 (West)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257092766/164eeda2cf83f78b303a62c6e51bac710262f251/movie_600x337.jpg?t=1739207739",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3061810/819522/06b5c400d509cae1d7136fe872c8d224c124fafc/1750823306/hls_264_master.m3u8?t=1739207739"
+          },
+          {
+            "title": "Story Trailer (West)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257096338/89fcd0dd2d49de985f82e029c7837d0c1e027791/movie_600x337.jpg?t=1739284144",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3061810/825876/6e97410adaa13f4465c6416ada550d2a62d8afa4/1750823313/hls_264_master.m3u8?t=1739284144"
+          },
+          {
+            "title": "Naval Combat Trailer (EN voice over)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257092767/039411123397da4a902e505a3b0bba2de36295f8/movie_600x337.jpg?t=1738147730",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3061810/819525/dbffd05590623fb700b39e6241a96142d336d497/1750823306/hls_264_master.m3u8?t=1738147730"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Prince of Persia The Lost Crown",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2751000,
+      "release": {
+        "pc_release_date": "Aug 8, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ubisoft Montpellier"
+        ],
+        "publishers": [
+          "Ubisoft"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2751000/",
+        "steam_listing_url": "https://store.steampowered.com/app/2751000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/2751000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate.",
+        "source": "https://store.steampowered.com/app/2751000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Exploration",
+        "2D Platformer",
+        "Side Scroller",
+        "Action",
+        "Precision Platformer",
+        "Adventure",
+        "Action-Adventure",
+        "Action RPG",
+        "Controller",
+        "Colorful",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2751000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Captions available",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/prince-of-persia-the-lost-crown?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/prince-of-persia-the-lost-crown"
+        },
+        "steam": {
+          "positive_percent": 85.1,
+          "review_count": 3983,
+          "positive_count": 3388,
+          "negative_count": 595,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2751000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 117,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2751000/Prince_of_Persia_The_Lost_Crown/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 24.5,
+          "completionist_hours": 31.0,
+          "source": "https://www.dekudeals.com/items/prince-of-persia-the-lost-crown",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 605,
+        "steam_median_hours": 10.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2751000",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Hollow Knight",
+        "Ori and the Will of the Wisps",
+        "Metroid Dread"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Prince of Persia- The Lost Crown",
+        "images": [
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/capsule_231x87.jpg?t=1797946494",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/capsule_184x69.jpg?t=1797946494",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_33461dd5d03ff17cb6f697cd0e5581179d2a79bb.1920x1080.jpg?t=1797946494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_501d258f3625fe03cb9bca175d5c98082470f742.1920x1080.jpg?t=1797946494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_11ba725868d030749cfea0aef6a832bcdc86808d.1920x1080.jpg?t=1797946494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Prince of Persia- The Lost Crown/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_29386f461b838966bd9233339f58ceba75eff803.1920x1080.jpg?t=1797946494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Prince of Persia: The Lost Crown - Launch Trailer",
+          "video_id": "n4vaxKwZ5rQ",
+          "watch_url": "https://www.youtube.com/watch?v=n4vaxKwZ5rQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/n4vaxKwZ5rQ"
+        },
+        "local_media_page": "2026-10/Prince of Persia- The Lost Crown/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mask of Darkness Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257055864/movie.293x165.jpg?t=1727131126",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2751000/757060/ac318cf07572ae55dd50a9f8c31a3ad3d0a07477/1750819532/hls_264_master.m3u8?t=1727131126"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028572/movie.293x165.jpg?t=1718294456",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2751000/709720/95f8b5181da9518fc71482c172c55c976cb8393c/1750819530/hls_264_master.m3u8?t=1718294456"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Psychonauts 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 607080,
+      "release": {
+        "pc_release_date": "Aug 24, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Double Fine Productions"
+        ],
+        "publishers": [
+          "Double Fine Productions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/607080/",
+        "steam_listing_url": "https://store.steampowered.com/app/607080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/607080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Combining quirky missions and mysterious conspiracies, Psychonauts 2 is a platform-adventure game with cinematic style and tons of customizable psychic powers.",
+        "source": "https://store.steampowered.com/app/607080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Story Rich",
+        "Singleplayer",
+        "Comedy",
+        "Psychological",
+        "Adventure",
+        "Funny",
+        "Psychedelic",
+        "Platformer",
+        "Cartoony",
+        "Colorful",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=607080"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/psychonauts-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/psychonauts-2"
+        },
+        "steam": {
+          "positive_percent": 95.2,
+          "review_count": 12522,
+          "positive_count": 11924,
+          "negative_count": 598,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=607080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 56,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/607080/Psychonauts_2",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.0,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 26.5,
+          "source": "https://www.dekudeals.com/items/psychonauts-2",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 705,
+        "steam_median_hours": 11.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=607080",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Psychonauts",
+        "A Hat in Time",
+        "Ratchet & Clank: Rift Apart"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Psychonauts 2",
+        "images": [
+          {
+            "path": "2026-10/Psychonauts 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/header.jpg?t=1797448348",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/capsule_231x87.jpg?t=1797448348",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/capsule_184x69.jpg?t=1797448348",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_76c8bac20ceb6f143c6647d289e9e4183366087b.1920x1080.jpg?t=1797448348",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_842ea7e52cdff28d9c7ee04ed65897a4b23fb33d.1920x1080.jpg?t=1797448348",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ac156309813136d5a3154bee324335695af3e428.1920x1080.jpg?t=1797448348",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Psychonauts 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ee2375942ad59bb2027fc5a845bad9936b788b6e.1920x1080.jpg?t=1797448348",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Psychonauts 2 - Official Gameplay Trailer - Xbox & Bethesda Games Showcase 2021",
+          "video_id": "EUfUnA2iEZ0",
+          "watch_url": "https://www.youtube.com/watch?v=EUfUnA2iEZ0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EUfUnA2iEZ0"
+        },
+        "local_media_page": "2026-10/Psychonauts 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Psychonauts 2 // Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850720/movie.293x165.jpg?t=1631143569",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607080/399707/dd325fd4be0ba8834af8868c983117e61780115c/1750561704/hls_264_master.m3u8?t=1631143569"
+          },
+          {
+            "title": "Psychonauts 2 // Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843249/movie.293x165.jpg?t=1626707236",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607080/385346/79755182f77dd4a62cac0c02d0b6403bceafb4e2/1750561700/hls_264_master.m3u8?t=1626707236"
+          },
+          {
+            "title": "Psychonauts 2 // Action Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839072/movie.293x165.jpg?t=1623790749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607080/377468/07d6e15bcd86c148ae333cd4352b76b689dd4c96/1750561694/hls_264_master.m3u8?t=1623790749"
+          },
+          {
+            "title": "Psychonauts 2 // Brain in a Jar Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800685/movie.293x165.jpg?t=1599887601",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607080/311708/02622d497d19fe52f80a26925a3c096bbffe54c0/1750561691/hls_264_master.m3u8?t=1599887601"
+          },
+          {
+            "title": "Psychonauts 2 // Official First Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256752883/movie.293x165.jpg?t=1560116657",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607080/227137/ea965c9d6bc83df8106e12a67598d88372a0c0d0/1750561691/hls_264_master.m3u8?t=1560116657"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=607080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Deep Rock Galactic: Survivor",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2321470,
+      "release": {
+        "pc_release_date": "Sep 17, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Funday Games"
+        ],
+        "publishers": [
+          "Ghost Ship Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2321470/",
+        "steam_listing_url": "https://store.steampowered.com/app/2321470/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 6.49,
+        "source": "https://store.steampowered.com/app/2321470/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DEEP ROCK GALACTIC: SURVIVOR is a single player survivor-like auto-shooter. Take on hordes of lethal aliens, mine riches, and unlock powerful upgrades to survive, as you wield the full arsenal of Deep Rock Galactic. It's one dwarf against all of Planet Hoxxes!",
+        "source": "https://store.steampowered.com/app/2321470/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Dwarves",
+        "Action Roguelike",
+        "Bullet Heaven",
+        "Rogue-lite",
+        "Bullet Hell",
+        "Top-Down Shooter",
+        "PvE",
+        "Top-Down",
+        "Procedural Generation",
+        "Arena Shooter",
+        "Action",
+        "Arcade"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2321470"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://gamefaqs.gamespot.com/pc/398266-deep-rock-galactic-survivor/reviews",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/deep-rock-galactic-survivor"
+        },
+        "steam": {
+          "positive_percent": 86.2,
+          "review_count": 47141,
+          "positive_count": 40614,
+          "negative_count": 6527,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2321470",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 420,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2321470/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.0,
+          "main_plus_extras_hours": 41.5,
+          "completionist_hours": 163.5,
+          "source": "https://www.dekudeals.com/items/deep-rock-galactic-survivor",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 648,
+        "steam_median_hours": 10.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2321470",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Vampire Survivors",
+        "Brotato",
+        "Halls of Torment"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Deep Rock Galactic- Survivor",
+        "images": [
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg?t=1797256349",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/82a1a92836c83b32f83ceb8bff5f9133efb98442/capsule_231x87.jpg?t=1797256349",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/82a1a92836c83b32f83ceb8bff5f9133efb98442/capsule_184x69.jpg?t=1797256349",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/ss_7580f5af5c21da17f7b19b92ca6c6acf8ffb4776.1920x1080.jpg?t=1797256349",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/8823cd46d53efa2bf15862c35ab511937e5cc1c6/ss_8823cd46d53efa2bf15862c35ab511937e5cc1c6.1920x1080.jpg?t=1797256349",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/ss_8dc842e7bd24f6acfffc799117a1513589e02778.1920x1080.jpg?t=1797256349",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Deep Rock Galactic- Survivor/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/ss_abb2df34612b560519fcea9e62ef9ce0cd09d256.1920x1080.jpg?t=1797256349",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "[OFFICIAL] Deep Rock Galactic: Survivor 1.0 Launch Trailer",
+          "video_id": "UFAHKmgswio",
+          "watch_url": "https://www.youtube.com/watch?v=UFAHKmgswio",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UFAHKmgswio"
+        },
+        "local_media_page": "2026-10/Deep Rock Galactic- Survivor/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257199628/e6a6e9e921816e5d07691aee78492dd51d2a6001/movie_600x337.jpg?t=1758177979",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2321470/1362435163/08f575bd5584259123600c82d91ea6f3b3bbe4f2/1758103181/hls_264_master.m3u8?t=1758177979"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256997966/movie.293x165.jpg?t=1706795883",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2321470/657286/c203b60b6750d59487795fb887a18bc755c88e73/1750811708/hls_264_master.m3u8?t=1706795883"
+          },
+          {
+            "title": "Update 4 Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069024/2aef8ffd7a17e92c4ef1f49bd5226887876037f5/movie_600x337.jpg?t=1730122636",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2321470/778197/03101b151286167371152c41e9a64f23e2916473/1750811708/hls_264_master.m3u8?t=1730122636"
+          },
+          {
+            "title": "Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257000919/movie.293x165.jpg?t=1707911745",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2321470/662271/e0afc6936ab4b31668725217d6c2c5e23160f6c7/1750811708/hls_264_master.m3u8?t=1707911745"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2321470&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cataclismo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1422440,
+      "release": {
+        "pc_release_date": "Mar 20, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Digital Sun"
+        ],
+        "publishers": [
+          "Hooded Horse"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1422440/",
+        "steam_listing_url": "https://store.steampowered.com/app/1422440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1422440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Design and build fortresses brick by brick to stand against endless hordes of Horrors in this real-time strategy game with resource management, siege defense, and exploration. Lead from the ramparts, push back the darkness, and hold fast against the creatures of the Mist.",
+        "source": "https://store.steampowered.com/app/1422440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "City Builder",
+        "Base-Building",
+        "Grand Strategy",
+        "Management",
+        "Building",
+        "Historical",
+        "Economy",
+        "Colony Sim",
+        "Sandbox",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1422440"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/cataclismo?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 88.3,
+          "review_count": 4006,
+          "positive_count": 3537,
+          "negative_count": 469,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1422440",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 35,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1422440/Cataclismo",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19.5,
+          "main_plus_extras_hours": 26.0,
+          "completionist_hours": 34.0,
+          "source": "https://xbxprices.com/game/15927-cataclismo",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 232,
+        "steam_median_hours": 3.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1422440",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "They Are Billions",
+        "Age of Darkness: Final Stand",
+        "Diplomacy is Not an Option"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Cataclismo",
+        "images": [
+          {
+            "path": "2026-10/Cataclismo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/header.jpg?t=1797518066",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/ce6bf5ba11052aacaa2cb7ff7bff32b9e8dc08f1/capsule_231x87.jpg?t=1797518066",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/ce6bf5ba11052aacaa2cb7ff7bff32b9e8dc08f1/capsule_184x69.jpg?t=1797518066",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/55cdfd7b39b3e1bea00e297c77822666f7936a4d/ss_55cdfd7b39b3e1bea00e297c77822666f7936a4d.1920x1080.jpg?t=1797518066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/df6736b733e8967d77239044e35fcdc48b58323b/ss_df6736b733e8967d77239044e35fcdc48b58323b.1920x1080.jpg?t=1797518066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/892e711ae0dc8d80efd3d438dc45c18f40276c1f/ss_892e711ae0dc8d80efd3d438dc45c18f40276c1f.1920x1080.jpg?t=1797518066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Cataclismo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422440/a8460ce13d64099590f99c6898cfddcb73ff1568/ss_a8460ce13d64099590f99c6898cfddcb73ff1568.1920x1080.jpg?t=1797518066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cataclismo: Gameplay Reveal Trailer | Humble Games",
+          "video_id": "9eEY4um36Ok",
+          "watch_url": "https://www.youtube.com/watch?v=9eEY4um36Ok",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9eEY4um36Ok"
+        },
+        "local_media_page": "2026-10/Cataclismo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257111664/2677fccb614fac9f132606b9d889e0dce6f0d6d8/movie_600x337.jpg?t=1742488894",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1422440/846943/f6fdb027d0044366c8380b5053719de1040bc3e8/1750686683/hls_264_master.m3u8?t=1742488894"
+          },
+          {
+            "title": "Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257097595/80d1fdd4b50a69a10ef73eb03c712c933548f5bf/movie_600x337.jpg?t=1741197776",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1422440/827801/de03cef8298d7173c282b751795f43df8a7cd1c3/1750686662/hls_264_master.m3u8?t=1741197776"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1422440&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Toy Shire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2361460,
+      "release": {
+        "pc_release_date": "Oct 6, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bluespy Studios"
+        ],
+        "publishers": [
+          "Catoptric Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2361460/",
+        "steam_listing_url": "https://store.steampowered.com/app/2361460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/2361460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Are you prepared for a thrilling toy army tower defense adventure? Welcome to the Toy Shire! Battle diverse foes in various locations, defend your family, and repel foes from your area. Save the world by strengthening your defense with toy towers!",
+        "source": "https://store.steampowered.com/app/2361460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Tower Defense",
+        "Strategy",
+        "RTS",
+        "Cute",
+        "Wholesome",
+        "Family Friendly",
+        "Real Time Tactics",
+        "Action",
+        "Military",
+        "Wargame",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2361460"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 90.2,
+          "review_count": 539,
+          "positive_count": 486,
+          "negative_count": 53,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2361460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 50,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2361460/Toy_Shire",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.0,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 21.5,
+          "source": "https://www.dekudeals.com/items/toy-shire",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 95,
+        "steam_median_hours": 1.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2361460",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Toy Soldiers",
+        "Defense Grid: The Awakening",
+        "Kingdom Rush"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Toy Shire",
+        "images": [
+          {
+            "path": "2026-10/Toy Shire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/306437abe2d39fe5010fada60a171d4a59afbe9d/header_alt_assets_3.jpg?t=1791295208",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/e2e27288a2caddd3948f5509acf14e769e1a1c64/capsule_231x87_alt_assets_3.jpg?t=1791295208",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/e2e27288a2caddd3948f5509acf14e769e1a1c64/capsule_184x69_alt_assets_3.jpg?t=1791295208",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/ss_57c26f8d25b3a19637af36154e0fe4306ed4d1c9.1920x1080.jpg?t=1791295208",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/ss_d19ef72565267b63bb0de142d69a48e0c8f2cc14.1920x1080.jpg?t=1791295208",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/ss_53407e29ace85218ac4437220eefd7ae6dab6589.1920x1080.jpg?t=1791295208",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Toy Shire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361460/ss_15127da38a39aff679d4d519573d71a5d418d9c8.1920x1080.jpg?t=1791295208",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Toy Shire - Early Access Release Date Announcement",
+          "video_id": "-v7XQpODoAU",
+          "watch_url": "https://www.youtube.com/watch?v=-v7XQpODoAU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-v7XQpODoAU",
+          "note": "Trailer link obtained from third-party trailer listing; YouTube playback not independently verified."
+        },
+        "local_media_page": "2026-10/Toy Shire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Toy Shire Gameplay Video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257049055/movie.293x165.jpg?t=1724487496",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361460/745265/4bd46daa55acd845907bec9ae106309ae6694455/1750911127/hls_264_master.m3u8?t=1724487496"
+          },
+          {
+            "title": "Toy Shire Early Access Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257050620/movie.293x165.jpg?t=1725023444",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361460/748051/8a50699959c9cc8b1053e04d0096219f2e406ad9/1750911127/hls_264_master.m3u8?t=1725023444"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2361460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dungeons & Degenerate Gamblers",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2400510,
+      "release": {
+        "pc_release_date": "Aug 8, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Purple Moss Collectors"
+        ],
+        "publishers": [
+          "Yogscast Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2400510/",
+        "steam_listing_url": "https://store.steampowered.com/app/2400510/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2400510/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Battle your way through a seedy tavern filled with gambling addicted townspeople in this Blackjack Roguelike Adventure. From aces and face cards to tarot cards, business cards and more, create your unique deck to beat the house.",
+        "source": "https://store.steampowered.com/app/2400510/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Strategy",
+        "Rogue-like",
+        "Card Game",
+        "Deckbuilding",
+        "Card Battler",
+        "Rogue-lite",
+        "Singleplayer",
+        "RPG",
+        "Replay Value",
+        "2D",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2400510"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "#category_playable_at_your_own_pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dungeons-degenerate-gamblers/",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 81.0,
+          "review_count": 2691,
+          "positive_count": 2179,
+          "negative_count": 512,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2400510",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 58,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.0,
+          "main_plus_extras_hours": 14.0,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/dungeons-and-degenerate-gamblers",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 205,
+        "steam_median_hours": 3.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2400510",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Balatro",
+        "Slay the Spire",
+        "Luck be a Landlord"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Dungeons & Degenerate Gamblers",
+        "images": [
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/header.jpg?t=1793807090",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/capsule_231x87.jpg?t=1793807090",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/capsule_184x69.jpg?t=1793807090",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/ss_000fd64f92c7c52c50902cdc81446466133b81a8.1920x1080.jpg?t=1793807090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/82783cd142dbc1ac5f957c7aa6c6c528d84e0e9d/ss_82783cd142dbc1ac5f957c7aa6c6c528d84e0e9d.1920x1080.jpg?t=1793807090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/fba11c6a166c510d7eaf0757551d382c5dc9cd88/ss_fba11c6a166c510d7eaf0757551d382c5dc9cd88.1920x1080.jpg?t=1793807090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Dungeons & Degenerate Gamblers/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/ss_69613299c2ea67a5c31345a349aea686cb86827d.1920x1080.jpg?t=1793807090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dungeons & Degenerate Gamblers - Announcement Trailer",
+          "video_id": "Q3IzShOv9Fk",
+          "watch_url": "https://www.youtube.com/watch?v=Q3IzShOv9Fk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q3IzShOv9Fk"
+        },
+        "local_media_page": "2026-10/Dungeons & Degenerate Gamblers/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "2.0 Doubling Down Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257388251/2f4947cda329869b593cc5f2fddfbd967f375567/movie_600x337.jpg?t=1785430630",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2400510/196559162/a97eeb9e36f47a78d764957b9ddcca7be2a0ba7c/1785405209/hls_264_master.m3u8?t=1785430630"
+          },
+          {
+            "title": "1.3 Update - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257124440/c19d219914efd6029de44c6db140d17947c71044/movie_600x337.jpg?t=1744287508",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2400510/867442/cafe1ca90f0ae5ea93d7743acc7d4418aed7042b/1750813834/hls_264_master.m3u8?t=1744287508"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2400510&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Asgard's Fall — Viking Survivors",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2780710,
+      "release": {
+        "pc_release_date": "Sep 9, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Soulpotion"
+        ],
+        "publishers": [
+          "Assemble Entertainment",
+          "Sidekick Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2780710/",
+        "steam_listing_url": "https://store.steampowered.com/app/2780710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/2780710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on an epic saga in Asgard's Fall, a norse Survivors-like Roguelite. Fight your way through hordes of creatures and let the gods feel your relentless wrath. How will your saga unfold?",
+        "source": "https://store.steampowered.com/app/2780710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Action Roguelike",
+        "Bullet Hell",
+        "Rogue-lite",
+        "Casual",
+        "Pixel Graphics",
+        "Indie",
+        "2D",
+        "Rogue-like",
+        "Hack and Slash",
+        "Strategy",
+        "Top-Down Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2780710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.4,
+          "review_count": 822,
+          "positive_count": 710,
+          "negative_count": 112,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2780710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 53,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2780710/Asgards_Fall_Viking_Survivors",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/asgards-fall?platform=all",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 741,
+        "steam_median_hours": 12.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2780710",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Vampire Survivors",
+        "Death Must Die",
+        "Nordic Ashes: Survivors of Ragnarok"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-10/Asgard's Fall — Viking Survivors",
+        "images": [
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/1c622a1a0b975d3202448e2a17e6778a6dc95469/header.jpg?t=1792679720",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_231x87.jpg?t=1792679720",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8ad19c21726f6d958a774477cd0cf22378d2ebb1/capsule_184x69.jpg?t=1792679720",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/160a688eda88743e5271eae87829c79eeec7bf57/ss_160a688eda88743e5271eae87829c79eeec7bf57.1920x1080.jpg?t=1792679720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/2bcf08e34d1977e2f0ccab29474b94331075db7b/ss_2bcf08e34d1977e2f0ccab29474b94331075db7b.1920x1080.jpg?t=1792679720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/66bb028eeba1e6049153fc8c1452d5f30ba2d842/ss_66bb028eeba1e6049153fc8c1452d5f30ba2d842.1920x1080.jpg?t=1792679720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-10/Asgard's Fall — Viking Survivors/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780710/8d2d5f097d99971fec7e95acf77787af65156c95/ss_8d2d5f097d99971fec7e95acf77787af65156c95.1920x1080.jpg?t=1792679720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Asgard's Fall - Viking Survivors | 1.0 Out Now",
+          "video_id": "p5UQtmAL1UQ",
+          "watch_url": "https://www.youtube.com/watch?v=p5UQtmAL1UQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/p5UQtmAL1UQ"
+        },
+        "local_media_page": "2026-10/Asgard's Fall — Viking Survivors/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Full Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420854/bb5d5b2a2c623b69baf3c51a0fd8a768b1c6a6fb/movie_600x337.jpg?t=1788959809",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2780710/1011089604/6b9aa2fd07db40bc154c525af7b2e285b2f32d42/1788959140/hls_264_master.m3u8?t=1788959809"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/10/humble-choice-for-october-2026-has-like-a-dragon-pirate-yakuza-in-hawaii-prince-of-persia-the-lost-crown-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2780710&cc=us&l=en"
+      }
+    }
+  ]
+}

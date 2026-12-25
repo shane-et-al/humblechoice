@@ -1,0 +1,1648 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-09",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Monetary values in US dollars, excluding tax. Regular and current prices refer to the base game unless specified.",
+    "Null means unavailable or not independently verified; do not interpret null as zero.",
+    "Steam Deck, review and median playtime fields describe the Steam release even when the redemption storefront is Battle.net.",
+    "YouTube embed availability may depend on publisher permissions and browser configuration. All image paths are relative to the archive root.",
+    "Game descriptions and images are sourced from Steam except where otherwise noted."
+  ],
+  "games": [
+    {
+      "name": "Frostpunk 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1601580,
+      "release": {
+        "pc_release_date": "Sep 20, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "11 bit studios"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1601580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1601580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 20.24,
+        "source": "https://store.steampowered.com/app/1601580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Develop, expand, and advance your city in a society survival game set 30 years after an apocalyptic blizzard ravaged Earth. In Frostpunk 2, you face not only the perils of never-ending winter, but also the powerful factions that watch your every step inside the Council Hall.",
+        "source": "https://store.steampowered.com/app/1601580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Strategy",
+        "Survival",
+        "Resource Management",
+        "Post-apocalyptic",
+        "Simulation",
+        "Singleplayer",
+        "Steampunk",
+        "Management",
+        "Base-Building",
+        "Atmospheric",
+        "Choices Matter"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1601580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Steam Input API Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/frostpunk-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/frostpunk-2"
+        },
+        "steam": {
+          "positive_percent": 74.3,
+          "review_count": 21628,
+          "positive_count": 16071,
+          "negative_count": 5557,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1601580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 329,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1601580%29?l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 74,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 54.5,
+          "source": "https://www.dekudeals.com/items/frostpunk-2",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 383,
+        "steam_median_hours": 6.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1601580",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "Against the Storm",
+        "Endzone: A World Apart"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Frostpunk 2",
+        "images": [
+          {
+            "path": "2026-09/Frostpunk 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/4af7adceec264de3ad884dd352400631d45bb101/header_alt_assets_8.jpg?t=1797276661",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/2c5b053c630a9cb57fa71e6eb018c2a0b008c05b/capsule_231x87.jpg?t=1797276661",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/2c5b053c630a9cb57fa71e6eb018c2a0b008c05b/capsule_184x69.jpg?t=1797276661",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/5fcef70d6bc626f4c0cfc74826c3a27125bd1376/ss_5fcef70d6bc626f4c0cfc74826c3a27125bd1376.1920x1080.jpg?t=1797276661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/c6ef7c158fb7021f840c9ef00331265b9a34ecf1/ss_c6ef7c158fb7021f840c9ef00331265b9a34ecf1.1920x1080.jpg?t=1797276661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/672ff9b24ea49282857a311e0c86c94d60c311fb/ss_672ff9b24ea49282857a311e0c86c94d60c311fb.1920x1080.jpg?t=1797276661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/623b84b461383a8d8c6e3b71edd05c5ad84a92cb/ss_623b84b461383a8d8c6e3b71edd05c5ad84a92cb.1920x1080.jpg?t=1797276661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Frostpunk 2/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/67a30c353e9e1cdd14a28350303d6a2873de6326/ss_67a30c353e9e1cdd14a28350303d6a2873de6326.1920x1080.jpg?t=1797276661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Frostpunk 2 | Launch Trailer",
+          "video_id": "BuvJAcptUd0",
+          "watch_url": "https://www.youtube.com/watch?v=BuvJAcptUd0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BuvJAcptUd0"
+        },
+        "local_media_page": "2026-09/Frostpunk 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Final Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257139670/0b3978fb0ff523f0efd8076fcd604bf7d485c33a/movie_600x337.jpg?t=1747236650",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601580/2081179672/a51d6a89ce7cb594bf01d5c08904b3888a8593a0/1750709792/hls_264_master.m3u8?t=1747236650"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257056906/movie.293x165.jpg?t=1727165569",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601580/758764/4b8f07ec321d17e8999e44f3eb022062639ff186/1750709781/hls_264_master.m3u8?t=1727165569"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257056631/movie.293x165.jpg?t=1727165577",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601580/758297/a71dfcf0388a84c597984a1017a1473a02afe40d/1750709750/hls_264_master.m3u8?t=1727165577"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1601580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SONIC X SHADOW GENERATIONS",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2513280,
+      "release": {
+        "pc_release_date": "Oct 24, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sonic Team"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2513280/",
+        "steam_listing_url": "https://store.steampowered.com/app/2513280/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/2513280/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Shadow the Hedgehog is back with Classic and Modern Sonic in SONIC X SHADOW GENERATIONS, an all-new collection featuring two unique experiences!",
+        "source": "https://store.steampowered.com/app/2513280/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "3D Platformer",
+        "Fast-Paced",
+        "Great Soundtrack",
+        "Platformer",
+        "Singleplayer",
+        "3D",
+        "2D Platformer",
+        "Adventure",
+        "Soundtrack",
+        "Replay Value",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2513280"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/sonic-x-shadow-generations"
+        },
+        "steam": {
+          "positive_percent": 96.5,
+          "review_count": 12706,
+          "positive_count": 12259,
+          "negative_count": 447,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2513280",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 222,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2513280?cc=en&l=english",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 29.0,
+          "source": "https://www.dekudeals.com/items/sonic-x-shadow-generations",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 536,
+        "steam_median_hours": 8.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2513280",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Sonic Generations",
+        "Sonic Frontiers",
+        "Sonic Forces"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/SONIC X SHADOW GENERATIONS",
+        "images": [
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/header.jpg?t=1783614811",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/capsule_231x87.jpg?t=1783614811",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/capsule_184x69.jpg?t=1783614811",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/ss_999691f6eaf3e893e98e5ca7220956ed5545a61f.1920x1080.jpg?t=1783614811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/ss_b9efdacae3f0cb1df10206b61e1e9b94d61bdf8e.1920x1080.jpg?t=1783614811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/ss_44984a7484025e3fd66ece25467fed03b6d59ce4.1920x1080.jpg?t=1783614811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/ss_2468217796a72956af1a0aa66bf724b6e0f4629d.1920x1080.jpg?t=1783614811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/SONIC X SHADOW GENERATIONS/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2513280/ss_06767c4c50b7ad1b1d0ece26ad402fdd502f1761.1920x1080.jpg?t=1783614811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SONIC X SHADOW GENERATIONS - Launch Trailer",
+          "video_id": "yzK7gQWDnRk",
+          "watch_url": "https://www.youtube.com/watch?v=yzK7gQWDnRk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/yzK7gQWDnRk"
+        },
+        "local_media_page": "2026-09/SONIC X SHADOW GENERATIONS/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SONIC X SHADOW GENERATIONS Trailer (2026) (ESRB) ",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257357459/de2f13d780198a29a93b294d29a82b845ad78040/movie_600x337.jpg?t=1781292982",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2513280/16421399/f4c7db3e6906effc8d5b512b548c998a8e469ebc/1781290955/hls_264_master.m3u8?t=1781292982"
+          },
+          {
+            "title": "Launch Trailer (EN)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257068243/220e263de156ed0c96304e34ec4871f35b885ea2/movie_600x337.jpg?t=1729872060",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2513280/776927/c19fe1224c81f36c300080243ce44a6130d6fec5/1750816567/hls_264_master.m3u8?t=1729872060"
+          },
+          {
+            "title": "Pre-Purchase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257029082/movie.293x165.jpg?t=1719487001",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2513280/710533/ecbd4106b593a22e45d6bd02b47af5ca610f3e54/1750816067/hls_264_master.m3u8?t=1719487001"
+          },
+          {
+            "title": "Coming Soon Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257002471/movie.293x165.jpg?t=1717801086",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2513280/665040/a439830b340beb052d36f0b70b7107221aba2c44/1750816063/hls_264_master.m3u8?t=1717801086"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2513280&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Voidtrain",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1159690,
+      "release": {
+        "pc_release_date": "Nov 7, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "HypeTrain Digital"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1159690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1159690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1159690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become a crew member of an Interdimensional Express Train! Discover a new world full of mysterious creatures, enemies and places. Upgrade and customize your train, gather new materials and build better weapons. Play solo or online сo-op with up to 4 people.",
+        "source": "https://store.steampowered.com/app/1159690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Open World Survival Craft",
+        "Co-op",
+        "Trains",
+        "Multiplayer",
+        "Survival",
+        "Base-Building",
+        "Open World",
+        "Crafting",
+        "Online Co-Op",
+        "Adventure",
+        "First-Person",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1159690"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/voidtrain?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/voidtrain"
+        },
+        "steam": {
+          "positive_percent": 73.2,
+          "review_count": 8927,
+          "positive_count": 6535,
+          "negative_count": 2392,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1159690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 105,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1159690/Voidtrain/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.0,
+          "main_plus_extras_hours": 26.0,
+          "completionist_hours": 26.5,
+          "source": "https://www.dekudeals.com/items/voidtrain",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 333,
+        "steam_median_hours": 5.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1159690",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Raft",
+        "Forever Skies",
+        "Subnautica"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Voidtrain",
+        "images": [
+          {
+            "path": "2026-09/Voidtrain/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/c37f0d9c54c79a8267602beecba728872753f847/header.jpg?t=1791822408",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/49e20cccdd4c896a2bf2870c688a60f49839b8d0/capsule_231x87.jpg?t=1791822408",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/49e20cccdd4c896a2bf2870c688a60f49839b8d0/capsule_184x69.jpg?t=1791822408",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/ss_550efaeb7c9397f3406606c49b427485a9183620.1920x1080.jpg?t=1791822408",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/ss_35713a525f77a72998c4e24734db9a21ecf75447.1920x1080.jpg?t=1791822408",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/ss_b6d329f45ab86ea61ed46e732c4954b386561941.1920x1080.jpg?t=1791822408",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/ss_6fd89f786eedb5bc2d816a32f4d94f02471a5c8e.1920x1080.jpg?t=1791822408",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Voidtrain/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159690/ss_4aed9c156ceaf2b822eed7b1f8e85436547b933a.1920x1080.jpg?t=1791822408",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Voidtrain - Official Launch Trailer",
+          "video_id": "-8xF43HFIY0",
+          "watch_url": "https://www.youtube.com/watch?v=-8xF43HFIY0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-8xF43HFIY0"
+        },
+        "local_media_page": "2026-09/Voidtrain/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257228304/7b4af6e070ad8a9006f1307981d33a509f201756/movie_600x337.jpg?t=1762539786",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1159690/168142397/41eb3648bb8b8e3a5b5d219ea1445d50e3a69599/1762536882/hls_264_master.m3u8?t=1762539786"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1159690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ballionaire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2667120,
+      "release": {
+        "pc_release_date": "Dec 10, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "newobject"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2667120/",
+        "steam_listing_url": "https://store.steampowered.com/app/2667120/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.34,
+        "current_base_game_price": 3.94,
+        "source": "https://store.steampowered.com/app/2667120/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "BALLIONAIRE is a fast-paced, kinetic roguelike where strategy meets physics to create outrageous wealth! Find and exploit game-breaking synergies as you theorycraft your way to victory. Welcome to the autobonker genre!",
+        "source": "https://store.steampowered.com/app/2667120/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "2D",
+        "Casual",
+        "Rogue-like",
+        "Deckbuilding",
+        "Strategy",
+        "Rogue-lite",
+        "Pinball",
+        "Physics",
+        "Cute",
+        "Pixel Graphics",
+        "Card Game"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2667120"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.dekudeals.com/items/ballionaire",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/ballionaire"
+        },
+        "steam": {
+          "positive_percent": 86.2,
+          "review_count": 1828,
+          "positive_count": 1575,
+          "negative_count": 253,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2667120",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2667120/Ballionaire",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/ballionaire",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 274,
+        "steam_median_hours": 4.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2667120",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Peglin",
+        "Luck be a Landlord",
+        "Balatro"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Ballionaire",
+        "images": [
+          {
+            "path": "2026-09/Ballionaire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/header.jpg?t=1794830863",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/c2e9a5970105d5babc0c0ad6e80f57d533d880d2/capsule_231x87.jpg?t=1794830863",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/c2e9a5970105d5babc0c0ad6e80f57d533d880d2/capsule_184x69.jpg?t=1794830863",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_0b9188304e5f8c80f03281fd71d412ae40296edf.1920x1080.jpg?t=1794830863",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_5f836f54098937cc0acbd1c2db4e7d7418750fdc.1920x1080.jpg?t=1794830863",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_3c5e842add0b58ecf34ab9d2f14469f22255254e.1920x1080.jpg?t=1794830863",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_bce5357d4e934f6fb7685398b30941b263add195.1920x1080.jpg?t=1794830863",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Ballionaire/screenshot_05.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/ss_b209a327d3cc9afdc9998b2b7d3090f545683f8f.1920x1080.jpg?t=1794830863",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ballionaire | Launching on December 10th!",
+          "video_id": "hsTdrncy6q4",
+          "watch_url": "https://www.youtube.com/watch?v=hsTdrncy6q4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hsTdrncy6q4"
+        },
+        "local_media_page": "2026-09/Ballionaire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257078919/f58ee4a021aeb6d5561f72ebf92e300a8e5f4c8c/movie_600x337.jpg?t=1733839114",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2667120/795055/17d391a87a9b6a09143a19be054d74b8e8972b25/1750818143/hls_264_master.m3u8?t=1733839114"
+          },
+          {
+            "title": "Partnership Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257061720/14fa5211ef94975e7edc792524d1ab827296d7f9/movie_600x337.jpg?t=1729001787",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2667120/766435/078b4c02d2f4c796754bdff7f80deeaacbb20a44/1750818137/hls_264_master.m3u8?t=1729001787"
+          },
+          {
+            "title": "Date Annoucement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257076478/1f4dfb8d65725211f876b1c79196d969dc158fef/movie_600x337.jpg?t=1733245134",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2667120/790859/4af60dc25d30ab644bd48aead2df23c596f9fefe/1750818139/hls_264_master.m3u8?t=1733245134"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2667120&cc=us&l=en"
+      }
+    },
+    {
+      "name": "GUNTOUCHABLES",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2543510,
+      "release": {
+        "pc_release_date": "Aug 7, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Game Swing"
+        ],
+        "publishers": [
+          "Ghost Ship Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2543510/",
+        "steam_listing_url": "https://store.steampowered.com/app/2543510/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/2543510/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Guntouchables is an online co-op doomsday roguelite for 1-4 players. You play as a gun-toting group of 'preppers' trying to reclaim the world from an ever-evolving horde of mutants, constantly working to develop new unique ways to kill you.",
+        "source": "https://store.steampowered.com/app/2543510/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2543510"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 76,
+          "review_count": 344,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://store.steampowered.com/app/2543510/GUNTOUCHABLES/?l=english",
+          "scope": "Steam storefront All Reviews",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2543510/GUNTOUCHABLES/?l=english",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.0,
+          "main_plus_extras_hours": 6.0,
+          "completionist_hours": 38.5,
+          "source": "https://www.dekudeals.com/items/guntouchables",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 66,
+        "steam_median_hours": 1.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2543510",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Helldivers 2",
+        "Risk of Rain 2",
+        "Alien Swarm: Reactive Drop"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/GUNTOUCHABLES",
+        "images": [
+          {
+            "path": "2026-09/GUNTOUCHABLES/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/e27c2729a08364e82860ec4d9a68ab168055968b/header.jpg?t=1772628586",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/452c2ec9694f7d0e95ae24e17af85bdf251260cb/capsule_231x87.jpg?t=1772628586",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/452c2ec9694f7d0e95ae24e17af85bdf251260cb/capsule_184x69.jpg?t=1772628586",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/579cd66ba49caf572c1648b4804798adc15cda5d/ss_579cd66ba49caf572c1648b4804798adc15cda5d.1920x1080.jpg?t=1772628586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/ss_db6efff3b1b22e91aad62827deea62990e937df9.1920x1080.jpg?t=1772628586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/bb2579e6e4ec2425a2b89b1c00c11b2a1f5528df/ss_bb2579e6e4ec2425a2b89b1c00c11b2a1f5528df.1920x1080.jpg?t=1772628586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/GUNTOUCHABLES/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543510/702773d8b026e6fc48c06f9da96d8e53de2d44bd/ss_702773d8b026e6fc48c06f9da96d8e53de2d44bd.1920x1080.jpg?t=1772628586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GUNTOUCHABLES - Release Date Trailer",
+          "video_id": "dH0l1Q03ins",
+          "watch_url": "https://www.youtube.com/watch?v=dH0l1Q03ins",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dH0l1Q03ins"
+        },
+        "local_media_page": "2026-09/GUNTOUCHABLES/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "GUNTOUCHABLES - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257178948/cc8fc6cbdb8f55c7fabe7aef53dbc97b292bcf97/movie_600x337.jpg?t=1754553540",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2543510/1722726417/8313289811b7f1a5e7db43d809961d5213e94bc2/1754468107/hls_264_master.m3u8?t=1754553540"
+          },
+          {
+            "title": "GUNTOUCHABLES - Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257153643/a39e3ca21a9eb22aa9669d1a8c60a9598fd7cbd6/movie_600x337.jpg?t=1749417294",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2543510/1074069309/73424981830b61a3da785b83fe52d8745c427206/1750929857/hls_264_master.m3u8?t=1749417294"
+          },
+          {
+            "title": "Guntouchables - Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257075331/db6efff3b1b22e91aad62827deea62990e937df9/movie_600x337.jpg?t=1740568646",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2543510/788893/f4b1796e1cfd78dd98e680b2131da15c9ab66ca1/1750929856/hls_264_master.m3u8?t=1740568646"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2543510&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Urban Jungle",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2744010,
+      "release": {
+        "pc_release_date": "Mar 21, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KYLYK"
+        ],
+        "publishers": [
+          "Assemble Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2744010/",
+        "steam_listing_url": "https://store.steampowered.com/app/2744010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 3.59,
+        "source": "https://store.steampowered.com/app/2744010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Use luscious plants to turn your ordinary home into a green haven in Urban Jungle. Find the best place for each plant in your small apartment and enjoy gardening without worries. And don't forget to pet your cat!",
+        "source": "https://store.steampowered.com/app/2744010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Relaxing",
+        "Cute",
+        "Casual",
+        "Simulation",
+        "Cozy",
+        "Indie",
+        "Puzzle",
+        "Colorful",
+        "Family Friendly",
+        "Singleplayer",
+        "Atmospheric",
+        "Isometric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2744010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 94.4,
+          "review_count": 391,
+          "positive_count": 369,
+          "negative_count": 22,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2744010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 13,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2744010",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.0,
+          "main_plus_extras_hours": 4.0,
+          "completionist_hours": 4.5,
+          "source": "https://www.dekudeals.com/items/urban-jungle",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 606,
+        "steam_median_hours": 10.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2744010",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Unpacking",
+        "House Flipper",
+        "Garden Galaxy"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Urban Jungle",
+        "images": [
+          {
+            "path": "2026-09/Urban Jungle/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/6bf4526218a217c8695c367e7f5f2f9ea3719001/header.jpg?t=1796297436",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/64c0654b74202d4e40f9d9be978818d743c278aa/capsule_231x87.jpg?t=1796297436",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/64c0654b74202d4e40f9d9be978818d743c278aa/capsule_184x69.jpg?t=1796297436",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/00ce4897c0f01791f3a32ec2da0ebde2bbf82111/ss_00ce4897c0f01791f3a32ec2da0ebde2bbf82111.1920x1080.jpg?t=1796297436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/458a87e9aaa003057970fb33812ad56c0967462e/ss_458a87e9aaa003057970fb33812ad56c0967462e.1920x1080.jpg?t=1796297436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/487ea2929225f59b8dace1405972000e972d9bca/ss_487ea2929225f59b8dace1405972000e972d9bca.1920x1080.jpg?t=1796297436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Urban Jungle/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744010/0abec5d8e19bde636ef67530679c51ef7decb6aa/ss_0abec5d8e19bde636ef67530679c51ef7decb6aa.1920x1080.jpg?t=1796297436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Urban Jungle - Official Gameplay Trailer | Southeast Asian Games Showcase 2025",
+          "video_id": "W9NBWNsUqo0",
+          "watch_url": "https://www.youtube.com/watch?v=W9NBWNsUqo0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/W9NBWNsUqo0"
+        },
+        "local_media_page": "2026-09/Urban Jungle/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257117108/10a7d02c4d0051083abdb3bcc123603eebed5517/movie_600x337.jpg?t=1742565758",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2744010/855372/7c424336222db1eb6903d42c152b71eb33f71d13/1750819479/hls_264_master.m3u8?t=1742565758"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2744010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Pocket Mirror ~ GoldenerTraum",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1899060,
+      "release": {
+        "pc_release_date": "May 19, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AstralShift",
+          "VisuStella"
+        ],
+        "publishers": [
+          "KOMODO"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1899060/",
+        "steam_listing_url": "https://store.steampowered.com/app/1899060/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.79,
+        "source": "https://store.steampowered.com/app/1899060/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Delve into the enthralling world of Pocket Mirror ~ GoldenerTraum, the acclaimed RPG Maker gothic horror game that'll take you on a moving journey of self-discovery.",
+        "source": "https://store.steampowered.com/app/1899060/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Horror",
+        "RPG",
+        "Adventure",
+        "Pixel Graphics",
+        "2D",
+        "Puzzle",
+        "Casual",
+        "Anime",
+        "Singleplayer",
+        "Interactive Fiction",
+        "Female Protagonist",
+        "Choose Your Own Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1899060"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 1351,
+          "positive_count": 1263,
+          "negative_count": 88,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1899060",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 21,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1899060/Pocket_Mirror_GoldenerTraum/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 19.5,
+          "source": "https://www.dekudeals.com/items/pocket-mirror-goldenertraum",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 45,
+        "steam_median_hours": 0.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1899060",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Ib",
+        "The Witch's House MV",
+        "Mad Father"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Pocket Mirror ~ GoldenerTraum",
+        "images": [
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/4cd657ef5427bd85ed5101366b4ebdc1a7853828/header.jpg?t=1791968163",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/8578619bca030e416068d5082fcf0e529b469e9f/capsule_231x87.jpg?t=1791968163",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/8578619bca030e416068d5082fcf0e529b469e9f/capsule_184x69.jpg?t=1791968163",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/ss_95fd9fe1edd5c80ebab5f716de0bfb2323ff23bf.1920x1080.jpg?t=1791968163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/ss_6edcabc14b35bb69a81c393781303716529e8a0c.1920x1080.jpg?t=1791968163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/ss_d4f2ae1c1369b427e21c83ba15de507bcbc60aca.1920x1080.jpg?t=1791968163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Pocket Mirror ~ GoldenerTraum/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1899060/ss_4d1a64827b25322acb25e745b1f9703a5b7a968c.1920x1080.jpg?t=1791968163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pocket Mirror ~ GoldenerTraum - Announce Trailer | PS5 & PS4 Games",
+          "video_id": "ayDiIKFBgvY",
+          "watch_url": "https://www.youtube.com/watch?v=ayDiIKFBgvY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ayDiIKFBgvY"
+        },
+        "local_media_page": "2026-09/Pocket Mirror ~ GoldenerTraum/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256943395/movie.293x165.jpg?t=1684809274",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1899060/561834/968f44d63093da30280ed9ecb432ce73871b7255/1750740815/hls_264_master.m3u8?t=1684809274"
+          },
+          {
+            "title": "Teaser Trailer (Komodo)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256889702/movie.293x165.jpg?t=1654267262",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1899060/468664/621b8320be0496fcac4371f8ffad61117d18608a/1750740414/hls_264_master.m3u8?t=1654267262"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1899060&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Keylocker | Turn Based Cyberpunk Action",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1325040,
+      "release": {
+        "pc_release_date": "Sep 18, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Moonana"
+        ],
+        "publishers": [
+          "Serenity Forge"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1325040/",
+        "steam_listing_url": "https://store.steampowered.com/app/1325040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 10.99,
+        "source": "https://store.steampowered.com/app/1325040/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a silent world where music is outlawed, play as a singer to shatter the strings of fate and sing the melody of freedom in this unforgiving Turn Based Rhythm JRPG.",
+        "source": "https://store.steampowered.com/app/1325040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "JRPG",
+        "Cyberpunk",
+        "Turn-Based",
+        "RPG",
+        "Rhythm",
+        "Female Protagonist",
+        "Turn-Based Combat",
+        "Story Rich",
+        "Pixel Graphics",
+        "Dystopian ",
+        "Multiple Endings",
+        "Party-Based RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1325040"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/keylocker"
+        },
+        "steam": {
+          "positive_percent": 84.5,
+          "review_count": 232,
+          "positive_count": 196,
+          "negative_count": 36,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1325040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1325040",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/09/humble-choice-for-september-26-includes-frostpunk-2-sonic-x-shadow-generations/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.0,
+          "main_plus_extras_hours": 25.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/keylocker",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 11,
+        "steam_median_hours": 0.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1325040",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Everhood",
+        "Undertale",
+        "Crypt of the NecroDancer"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-09/Keylocker",
+        "images": [
+          {
+            "path": "2026-09/Keylocker/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/header.jpg?t=1785778084",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ed8f46afa234db7586ec636e33c6a0f0797eb2be/capsule_231x87.jpg?t=1785778084",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ed8f46afa234db7586ec636e33c6a0f0797eb2be/capsule_184x69.jpg?t=1785778084",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ss_c16323d24bf6e61b74d3155376811235f2a141a9.1920x1080.jpg?t=1785778084",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ss_c78a82323353561095cd3cc514cad23f4d743264.1920x1080.jpg?t=1785778084",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ss_4217222a99fed887eb80a2b4c1a585489a25ee95.1920x1080.jpg?t=1785778084",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-09/Keylocker/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325040/ss_261db79ce4fe011f7a180a06b8d45da7f12ed329.1920x1080.jpg?t=1785778084",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Keylocker - Official Launch Trailer | Game Devs of Color Expo 2024",
+          "video_id": "Ea7X4uaN9TM",
+          "watch_url": "https://www.youtube.com/watch?v=Ea7X4uaN9TM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Ea7X4uaN9TM"
+        },
+        "local_media_page": "2026-09/Keylocker/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Publishing Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257018672/movie.293x165.jpg?t=1714411206",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325040/692184/03f025798b4c6e817c842d89afdefdd3780a24fb/1750672458/hls_264_master.m3u8?t=1714411206"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257056328/movie.293x165.jpg?t=1726698345",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325040/757799/d7c79ab944f99ad81eb3347e10b0de9bd0b13db8/1750672471/hls_264_master.m3u8?t=1726698345"
+          },
+          {
+            "title": "Keylocker GDoC Expo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788597/movie.293x165.jpg?t=1743021833",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325040/291445/5660dddabd996ff9ab313498ab70f2b3cbf388c4/1750672454/hls_264_master.m3u8?t=1743021833"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://gg.deals/bundle/humble-choice-september-2026-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1325040&cc=us&l=en"
+      }
+    }
+  ]
+}

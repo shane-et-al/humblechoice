@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Game Library · Humble Choice</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 10'%3E%3Cpath fill='%23ff7865' fill-rule='evenodd' d='M2 0h1v1h1v1h5V1h1V0h1v1h-1v1H9v1h2v1h1v1h1v3h-2V6h-1v3H8V8H5v1H3V6H2v2H0V5h1V4h1V3h2V2H3V1H2zm1 4v2h2V4zm5 0v2h2V4z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="viewer.css">
+  <script src="landscape.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <canvas id="landscape" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="brand">
+        <svg viewBox="0 0 13 10" aria-hidden="true" shape-rendering="crispEdges">
+          <path fill="currentColor" fill-rule="evenodd" d="M2 0h1v1h1v1h5V1h1V0h1v1h-1v1H9v1h2v1h1v1h1v3h-2V6h-1v2H3V6H2v2H0V5h1V4h1V3h2V2H3V1H2zm1 4v2h2V4zm5 0v2h2V4zM3 8v1H1v1h3V8zm6 0v2h3V9h-2V8z"/>
+        </svg>
+        Humble Choice
+      </div>
+      <h1>Game Library</h1>
+      <div class="stats" id="stats">Loading library…</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="tools" hidden>
+      <div class="toolbar" role="search" aria-label="Search and filter games">
+        <label class="control search">
+          <span data-icon="search"></span>
+          <input type="search" id="search" placeholder="Search games, genres, tags…" aria-label="Search games, genres, tags or developers" aria-keyshortcuts="/">
+          <kbd>/</kbd>
+        </label>
+        <label class="control select sort">
+          <span data-icon="sort"></span>
+          <select id="sort" aria-label="Sort games">
+            <option value="new">Newest bundles</option>
+            <option value="old">Oldest bundles</option>
+            <option value="release-new">Newest releases</option>
+            <option value="release-old">Oldest releases</option>
+            <option value="title">Title A–Z</option>
+            <option value="steam">Steam rating</option>
+            <option value="meta">Metacritic</option>
+            <option value="short">Shortest first</option>
+            <option value="long">Longest first</option>
+            <option value="price">Highest price</option>
+          </select>
+          <span data-icon="down"></span>
+        </label>
+      </div>
+      <div id="filter-panel">
+        <div class="filter-heading">
+          <button class="control" id="saved" aria-pressed="false">
+            <span data-icon="bookmark"></span>Saved<span class="badge" hidden></span>
+          </button>
+          <button class="text-button" id="reset-filters">Reset filters</button>
+        </div>
+        <div class="genre-filter">
+          <div id="genre-label">Genres <span>Match any</span></div>
+          <div id="genres" role="group" aria-labelledby="genre-label"></div>
+        </div>
+        <div class="slider" role="group" aria-labelledby="year-heading">
+          <span id="year-heading">PC release year</span>
+          <output for="release-from release-to" id="year-label"></output>
+          <div class="rail dual" id="year-range">
+            <input type="range" id="release-from" aria-label="Minimum release year">
+            <input type="range" id="release-to" aria-label="Maximum release year">
+          </div>
+        </div>
+        <div class="slider">
+          <label for="min-steam">Minimum Steam rating</label>
+          <output for="min-steam" id="steam-label"></output>
+          <div class="rail" id="steam-range">
+            <input type="range" id="min-steam" min="0" max="100" value="0" step="10">
+          </div>
+        </div>
+        <div class="slider story-filter" role="group" aria-labelledby="story-heading">
+          <span id="story-heading">Main story</span>
+          <output for="story-from story-to" id="story-label"></output>
+          <div class="rail dual" id="story-range">
+            <input type="range" id="story-from" step="0.5" aria-label="Minimum main story hours">
+            <input type="range" id="story-to" step="0.5" aria-label="Maximum main story hours">
+          </div>
+        </div>
+        <label>Steam Deck<select id="deck"><option value="">Any rating</option></select></label>
+        <label>Operating system<select id="os"><option value="">All systems</option></select></label>
+      </div>
+      <div id="results" hidden>
+        <span role="status" id="result-count"></span>
+        <button class="text-button" id="reset">Clear all</button>
+      </div>
+    </div>
+    <div id="notice" role="alert" hidden></div>
+    <div id="library" aria-busy="true"></div>
+    <noscript>Enable JavaScript to load the monthly game files.</noscript>
+  </main>
+  <dialog id="lightbox" aria-labelledby="media-title">
+    <div class="media-bar">
+      <h2 id="media-title"></h2>
+      <button id="close" class="icon-button" aria-label="Close media" autofocus><span data-icon="close"></span></button>
+    </div>
+    <div id="media-content"></div>
+    <div id="media-footer"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,1659 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-11",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Monetary values in US dollars, excluding tax. Regular and current prices refer to the base game unless specified.",
+    "Null means unavailable or not independently verified; do not interpret null as zero.",
+    "Steam Deck, review and median playtime fields describe the Steam release even when the redemption storefront is Battle.net.",
+    "YouTube embed availability may depend on publisher permissions and browser configuration. All image paths are relative to the archive root.",
+    "Game descriptions and images are sourced from Steam except where otherwise noted."
+  ],
+  "games": [
+    {
+      "name": "Mafia: The Old Country",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Gatto Nero Pack"
+        },
+        {
+          "name": "Padrino Pack"
+        }
+      ],
+      "steam_app_id": 1941540,
+      "release": {
+        "pc_release_date": "Aug 7, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hangar 13"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1941540/",
+        "steam_listing_url": "https://store.steampowered.com/app/1941540/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 29.99,
+        "source": "https://store.steampowered.com/app/1941540/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Uncover the origins of organized crime in Mafia: The Old Country, a gritty mob story set in the brutal underworld of 1900s Sicily. Fight to survive as Enzo Favara and prove your worth to the Family in this immersive third-person action-adventure.",
+        "source": "https://store.steampowered.com/app/1941540/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1941540"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://en.wikipedia.org/wiki/Mafia%3A_The_Old_Country",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/mafia-the-old-country"
+        },
+        "steam": {
+          "positive_percent": 71,
+          "review_count": 21760,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "scope": "bundle-release snapshot",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 294,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1941540/Mafia_The_Old_Country/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "review_count_source": "https://store.steampowered.com/app/1941540/Mafia_The_Old_Country",
+          "review_count_scope": "Steam storefront total reviews across all languages; rating is from bundle-release snapshot"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.0,
+          "main_plus_extras_hours": 15.0,
+          "completionist_hours": 25.0,
+          "source": "https://www.dekudeals.com/items/mafia-the-old-country",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 746,
+        "steam_median_hours": 12.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1941540",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Mafia: Definitive Edition",
+        "Mafia II",
+        "Red Dead Redemption 2"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/Mafia- The Old Country",
+        "images": [
+          {
+            "path": "2026-11/Mafia- The Old Country/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/4cba4ed7de77ea84d94e22eef5cd8c9b284e5b25/capsule_231x87.jpg?t=1788898865",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/4cba4ed7de77ea84d94e22eef5cd8c9b284e5b25/capsule_184x69.jpg?t=1788898865",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/abe3b20e3bdddb8dad947828efbf7f7110c3cae5/ss_abe3b20e3bdddb8dad947828efbf7f7110c3cae5.1920x1080.jpg?t=1788898865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/a6ab7a19e69f59d741072c089ca7ad9f6bb60814/ss_a6ab7a19e69f59d741072c089ca7ad9f6bb60814.1920x1080.jpg?t=1788898865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/ss_3bc232192813ab9250abafd627333f1d8bd53bb9.1920x1080.jpg?t=1788898865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Mafia- The Old Country/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/ss_8c5af3a1b47337fe9d2f4f48d21975964eb23ccb.1920x1080.jpg?t=1788898865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mafia: The Old Country - “Whatever it Takes” Gameplay Trailer | PS5 Games",
+          "video_id": "KTmJDf6CuZs",
+          "watch_url": "https://www.youtube.com/watch?v=KTmJDf6CuZs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/KTmJDf6CuZs"
+        },
+        "local_media_page": "2026-11/Mafia- The Old Country/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Free Ride Update - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234664/ec93c603837b7f6778270a6f0d7db48aeb32cc7d/movie_600x337.jpg?t=1763654658",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1941540/197335505/3e70c61cecd8342761083339636211c655abc18f/1763588068/hls_264_master.m3u8?t=1763654658"
+          },
+          {
+            "title": "Launch - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257179583/411316caa90eb3625e77b9f993a0b2d7696ea46c/movie_600x337.jpg?t=1754582411",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1941540/673848320/a697837e4cf72d0e92abb37575c9ff89f80f93af/1754550203/hls_264_master.m3u8?t=1754582411"
+          },
+          {
+            "title": "Loyalty is Everything - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257152135/1813fa7750251ae85d85757b31113fc8bd73829a/movie_600x337.jpg?t=1749247635",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1941540/63016853/77c9e4bec9622286acfe318c95e642e1f04e957a/1750742057/hls_264_master.m3u8?t=1749247635"
+          },
+          {
+            "title": "Prepurchase - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257136786/d6ab2c8b3b0bf446cb08af368375bb1fdfac2ab1/movie_600x337.jpg?t=1746716858",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1941540/1875945334/6dc69436cd0b507aa3ab91aa0fc1b7835a4fb353/1750742074/hls_264_master.m3u8?t=1746716858"
+          },
+          {
+            "title": "Announce - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257080767/c095ecc94cd4854c829035a202d7cb6c6a200078/movie_600x337.jpg?t=1746809408",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1941540/798030/1099e339facde59d8403945f1064c488ed44e6a3/1750742016/hls_264_master.m3u8?t=1746809408"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1941540&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Outer Worlds 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1449110,
+      "release": {
+        "pc_release_date": "Oct 29, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Obsidian Entertainment"
+        ],
+        "publishers": [
+          "Xbox Game Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Battle.net",
+        "listing_url": "https://us.shop.battle.net/product/the-outer-worlds-2",
+        "steam_listing_url": "https://store.steampowered.com/app/1449110/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 69.99,
+        "current_base_game_price": null,
+        "source": "https://theouterworlds2.org/buy/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Outer Worlds 2 is the sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment.",
+        "source": "https://store.steampowered.com/app/1449110/",
+        "source_storefront": "Steam",
+        "note": "Alternate official storefront; Battle.net listing could not be accessed."
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Singleplayer",
+        "Open World",
+        "Action RPG",
+        "First-Person",
+        "Exploration",
+        "Adventure",
+        "Sci-fi",
+        "Character Customization",
+        "Action",
+        "Choices Matter",
+        "Violent"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1449110"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.fanatical.com/en/game/the-outer-worlds-2",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/the-outer-worlds-2"
+        },
+        "steam": {
+          "positive_percent": 72.7,
+          "review_count": 8967,
+          "positive_count": 6523,
+          "negative_count": 2444,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1449110",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 71,
+            "review_count": 287,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1449110/The_Outer_Worlds_2/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19.0,
+          "main_plus_extras_hours": 43.0,
+          "completionist_hours": 63.5,
+          "source": "https://www.dekudeals.com/items/the-outer-worlds-2",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 1348,
+        "steam_median_hours": 22.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1449110",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "The Outer Worlds",
+        "Fallout: New Vegas",
+        "Mass Effect Legendary Edition"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/The Outer Worlds 2",
+        "images": [
+          {
+            "path": "2026-11/The Outer Worlds 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/fe273e39cbaf4997d1c8e53879800f07dba0ee03/header.jpg?t=1794935549",
+            "type": "header_image",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/da980550b308768b5a9b3ba451e3e25ed00aae06/capsule_231x87.jpg?t=1794935549",
+            "type": "capsule_image",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/da980550b308768b5a9b3ba451e3e25ed00aae06/capsule_184x69.jpg?t=1794935549",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/aed9141f12c197a06fb1d6a68b06ac9251f80370/ss_aed9141f12c197a06fb1d6a68b06ac9251f80370.1920x1080.jpg?t=1794935549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/28c22a02a2c6341d94372826b24e163e59d4154c/ss_28c22a02a2c6341d94372826b24e163e59d4154c.1920x1080.jpg?t=1794935549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/ab26c9f54d15037f18b4dd39f9c12b790d5bfb2f/ss_ab26c9f54d15037f18b4dd39f9c12b790d5bfb2f.1920x1080.jpg?t=1794935549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          },
+          {
+            "path": "2026-11/The Outer Worlds 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/08a867275ba289445985a9249d519f264284735b/ss_08a867275ba289445985a9249d519f264284735b.1920x1080.jpg?t=1794935549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Alternate official Steam storefront for the same title; Battle.net media unavailable."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Outer Worlds 2 - Official Gameplay Trailer",
+          "video_id": "EQ_PNu2c87A",
+          "watch_url": "https://www.youtube.com/watch?v=EQ_PNu2c87A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EQ_PNu2c87A"
+        },
+        "local_media_page": "2026-11/The Outer Worlds 2/slideshow.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": false,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257224097/bed41ed769255ab43f8cf4c00a78bedbfdc5fea2/movie_600x337.jpg?t=1761757084",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/263496221/3c500481c625a813ebe5e96a8db588322330b428/1761734460/hls_264_master.m3u8?t=1761757084"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223090/d66c6288f8d79b78afbccb9b5cc1c720d34bcde1/movie_600x337.jpg?t=1761757085",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/255536334/a0efaee9e7c35421bc879088ab21939bc2edacb4/1761566186/hls_264_master.m3u8?t=1761757085"
+          },
+          {
+            "title": "Early Access",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257220973/d66c6288f8d79b78afbccb9b5cc1c720d34bcde1/movie_600x337.jpg?t=1761336817",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/869941871/5668ae9aa1c1ba98368404743b0eb86e5a3dd5f6/1761129815/hls_264_master.m3u8?t=1761336817"
+          },
+          {
+            "title": "Gamescom Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257185464/736d452e23abfddbb7e91269444360c955fbde21/movie_600x337.jpg?t=1755640376",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/1709350528/7ba6dc92d23130e8f9d1bab456badb05453d9bac/1755614815/hls_264_master.m3u8?t=1755640376"
+          },
+          {
+            "title": "Story",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257153513/42e33f2bd7a2be01290f081b7dc203b2f73b4452/movie_600x337.jpg?t=1749411919",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/1543940640/4edee98a6b97af2958e3fc768ef07204af0737eb/1750689839/hls_264_master.m3u8?t=1749411919"
+          },
+          {
+            "title": "The Game Awards",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257081556/750264047853f84e1ab13459cbd82d449b73c2a3/movie_600x337.jpg?t=1734053869",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1449110/799241/85a15a6b1f57368837b4f35dfef6fd5b39bd732c/1750689831/hls_264_master.m3u8?t=1734053869"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1449110&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SHINOBI: Art of Vengeance",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2361770,
+      "release": {
+        "pc_release_date": "Aug 28, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SEGA",
+          "Lizardcube"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2361770/",
+        "steam_listing_url": "https://store.steampowered.com/app/2361770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/2361770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The iconic SHINOBI returns in an all-new 2D action platformer with a unique hand-drawn look created by the team behind the hit brawler Streets of Rage 4.",
+        "source": "https://store.steampowered.com/app/2361770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2361770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/shinobi-art-of-vengeance?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/shinobi-art-of-vengeance"
+        },
+        "steam": {
+          "positive_percent": 84,
+          "review_count": 3798,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "scope": "bundle-release snapshot",
+          "recent": {
+            "positive_percent": 77,
+            "review_count": 84,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2361770/SHINOBI_Art_of_Vengeance/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "review_count_source": "https://store.steampowered.com/app/2361770/SHINOBI_Art_of_Vengeance",
+          "review_count_scope": "Steam storefront total reviews across all languages; rating is from bundle-release snapshot"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.0,
+          "main_plus_extras_hours": 14.0,
+          "completionist_hours": 18.0,
+          "source": "https://www.dekudeals.com/items/shinobi-art-of-vengeance",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 497,
+        "steam_median_hours": 8.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2361770",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "The Messenger",
+        "Ninja Gaiden: Ragebound",
+        "Katana ZERO"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/SHINOBI- Art of Vengeance",
+        "images": [
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/e9ea86d314aee27fd903e95c626598c09244d468/header.jpg?t=1779224050",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/49177b5f0d0b3bca951ff2c57ad8ed3646105635/capsule_231x87.jpg?t=1779224050",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/49177b5f0d0b3bca951ff2c57ad8ed3646105635/capsule_184x69.jpg?t=1779224050",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/50de218a1305f4eeaf7e7af881d89a3d31478ae2/ss_50de218a1305f4eeaf7e7af881d89a3d31478ae2.1920x1080.jpg?t=1779224050",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/875f6f64ded4c15a0e6ffee871310d9f49f9b266/ss_875f6f64ded4c15a0e6ffee871310d9f49f9b266.1920x1080.jpg?t=1779224050",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/a4ec11cc55aab246cf7be82596ddc10374eed9a7/ss_a4ec11cc55aab246cf7be82596ddc10374eed9a7.1920x1080.jpg?t=1779224050",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/SHINOBI- Art of Vengeance/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2361770/445399c6ae822b84a68e134f8b2091ee18c00769/ss_445399c6ae822b84a68e134f8b2091ee18c00769.1920x1080.jpg?t=1779224050",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SHINOBI: Art of Vengeance ❘ Launch Trailer",
+          "video_id": "QGLvm8hASbw",
+          "watch_url": "https://www.youtube.com/watch?v=QGLvm8hASbw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QGLvm8hASbw"
+        },
+        "local_media_page": "2026-11/SHINOBI- Art of Vengeance/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257198146/04f5dc0bfc8919330798563e8623b8127eac129a/movie_600x337.jpg?t=1757952790",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361770/1180178715/388b327820c78b111da0037bf142327528640d3d/1757951067/hls_264_master.m3u8?t=1757952790"
+          },
+          {
+            "title": "Launch Trailer (EN)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257189023/00e69d89fcd0c368c55b3d43917c7af2f79789b5/movie_600x337.jpg?t=1756444329",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361770/366905552/f0714221ee631e592d9e136b80c8ab650b400135/1756196871/hls_264_master.m3u8?t=1756444329"
+          },
+          {
+            "title": "Combat Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257154790/d89b00df04551bb0c767987939e6ad789005a1f5/movie_600x337.jpg?t=1749691515",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361770/1805788384/943593613162a132cd3b7477a93de6395b42b194/1750812911/hls_264_master.m3u8?t=1749691515"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257096322/5d0e9425c9cc8ffcb13686ce77a8eee5783d026a/movie_600x337.jpg?t=1756452443",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2361770/825853/9368a3f3ff6a9b1da56b51a319b11786ab754fba/1750812910/hls_264_master.m3u8?t=1756452443"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2361770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yakuza 6: The Song of Life",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1388590,
+      "release": {
+        "pc_release_date": "Mar 25, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2016,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1388590/",
+        "steam_listing_url": "https://store.steampowered.com/app/1388590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1388590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Step into Japan's criminal underworld in this explosive action brawler starring legendary yakuza, Kazuma Kiryu, who is hellbent on unraveling the truth around his daughter's tragic accident.",
+        "source": "https://store.steampowered.com/app/1388590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Open World",
+        "Beat 'em up",
+        "RPG",
+        "Crime",
+        "Action RPG",
+        "Story Rich",
+        "Third Person",
+        "Comedy",
+        "Violent",
+        "JRPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1388590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.pcgamingwiki.com/wiki/Yakuza_6%3A_The_Song_of_Life",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/yakuza-6-the-song-of-life"
+        },
+        "steam": {
+          "positive_percent": 92.6,
+          "review_count": 7131,
+          "positive_count": 6600,
+          "negative_count": 531,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1388590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 74,
+            "review_count": 63,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1388590/Yakuza_6_The_Song_of_Life/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.5,
+          "main_plus_extras_hours": 32.0,
+          "completionist_hours": 55.0,
+          "source": "https://www.dekudeals.com/items/yakuza-6-the-song-of-life",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 1065,
+        "steam_median_hours": 17.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1388590",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Yakuza 0",
+        "Yakuza Kiwami 2",
+        "Judgment"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/Yakuza 6- The Song of Life",
+        "images": [
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/header.jpg?t=1781263976",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/capsule_231x87.jpg?t=1781263976",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/capsule_184x69.jpg?t=1781263976",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/ss_ef1d13688594fc3abb30293a978898e6a00ceab1.1920x1080.jpg?t=1781263976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/ss_8b9c41d15a8210ed5347b2ceafd39a43a955eee2.1920x1080.jpg?t=1781263976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/ss_a85ae0fdc5c38a1cb73b2ff0425e0109bd72e77d.1920x1080.jpg?t=1781263976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Yakuza 6- The Song of Life/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/ss_a11e87a5d52f6524e0ec46d2c8938638bfd23599.1920x1080.jpg?t=1781263976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yakuza 6: The Song of Life | Launch Trailer",
+          "video_id": "1Tw5qn-QSG8",
+          "watch_url": "https://www.youtube.com/watch?v=1Tw5qn-QSG8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1Tw5qn-QSG8"
+        },
+        "local_media_page": "2026-11/Yakuza 6- The Song of Life/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer 1 ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825143/movie.293x165.jpg?t=1616688246",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1388590/352851/cbe68bcd4c6f056f75b6a39efbd31965479e5625/1750682998/hls_264_master.m3u8?t=1616688246"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1388590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Crisol: Theater of Idols",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1790930,
+      "release": {
+        "pc_release_date": "Feb 10, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Vermila Studios"
+        ],
+        "publishers": [
+          "Blumhouse Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1790930/",
+        "steam_listing_url": "https://store.steampowered.com/app/1790930/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 10.79,
+        "source": "https://store.steampowered.com/app/1790930/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Crisol is a survival horror adventure set in a twisted version of Spain. As a soldier captured by religious dogmatism, you must use your own blood as ammunition, without draining to the point of death. Explore the cursed island of Tormentosa, uncover dark secrets, and battle horrifying enemies.",
+        "source": "https://store.steampowered.com/app/1790930/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Horror",
+        "FPS",
+        "Shooter",
+        "Action-Adventure",
+        "First-Person",
+        "Story Rich",
+        "Linear",
+        "Puzzle",
+        "Action",
+        "Realistic",
+        "Dystopian ",
+        "Lore-Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1790930"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://en.wikipedia.org/wiki/Crisol%3A_Theater_of_Idols",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/crisol-theater-of-idols?platform=all"
+        },
+        "steam": {
+          "positive_percent": 85.8,
+          "review_count": 4553,
+          "positive_count": 3906,
+          "negative_count": 647,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1790930",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 179,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1790930/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.0,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 19.0,
+          "source": "https://www.dekudeals.com/items/crisol-theater-of-idols?platform=all",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 98,
+        "steam_median_hours": 1.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1790930",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Resident Evil Village",
+        "Amnesia: The Bunker",
+        "Blood West"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/Crisol- Theater of Idols",
+        "images": [
+          {
+            "path": "2026-11/Crisol- Theater of Idols/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/5799bc1838d75053880ab421cb5cbc3f54a7f667/header.jpg?t=1787153277",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/9d9c93063a266629cc5cb5e806b1deb0b5602839/capsule_231x87.jpg?t=1787153277",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/9d9c93063a266629cc5cb5e806b1deb0b5602839/capsule_184x69.jpg?t=1787153277",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/2bb3d7bb426012c1a2063f150d3f91e304e2240d/ss_2bb3d7bb426012c1a2063f150d3f91e304e2240d.1920x1080.jpg?t=1787153277",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/03d136c0a737a086a92008560fd9b3cb5c173c86/ss_03d136c0a737a086a92008560fd9b3cb5c173c86.1920x1080.jpg?t=1787153277",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/f2edd17c6697a76333838879723ac12fa4a9e375/ss_f2edd17c6697a76333838879723ac12fa4a9e375.1920x1080.jpg?t=1787153277",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Crisol- Theater of Idols/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790930/dfa6d4869a93dce010349bca15d16e7c4289aab5/ss_dfa6d4869a93dce010349bca15d16e7c4289aab5.1920x1080.jpg?t=1787153277",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Blumhouse Games | Crisol: Theater of Idols | Launch Trailer",
+          "video_id": "IxJVYWpjcJs",
+          "watch_url": "https://www.youtube.com/watch?v=IxJVYWpjcJs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IxJVYWpjcJs"
+        },
+        "local_media_page": "2026-11/Crisol- Theater of Idols/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257365082/c980fc888ded677d3538b76a7a2a0ac7bee39cc8/movie_600x337.jpg?t=1782406824",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1790930/2142742151/b30c9d11419f39f6ff00bee5b45cc19163b79224/1782334105/hls_264_master.m3u8?t=1782406824"
+          },
+          {
+            "title": "Crisol Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257277942/859937e2dbaff69a64c2dcf3dd95784a44f9adf3/movie_600x337.jpg?t=1770743358",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1790930/101048420/4829c6c8eb0dad449b8928160438ef099acac26f/1770056960/hls_264_master.m3u8?t=1770743358"
+          },
+          {
+            "title": "Crisol Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257150654/b89c0ecf05b599287af3923705f83b49f434297f/movie_600x337.jpg?t=1749326972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1790930/585460208/aa9e105087c3d3367ac970c24e1745dc5e775e4b/1751031315/hls_264_master.m3u8?t=1749326972"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1790930&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Space Haven",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 979110,
+      "release": {
+        "pc_release_date": "May 13, 2026",
+        "publication_year": 2026,
+        "original_publication_year": 2026,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bugbyte Ltd."
+        ],
+        "publishers": [
+          "Bugbyte Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/979110/",
+        "steam_listing_url": "https://store.steampowered.com/app/979110/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 8.49,
+        "source": "https://store.steampowered.com/app/979110/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a space voyage with your ragtag crew of civilians in search of a new home. Build spaceships tile by tile, create optimal gas conditions, manage the needs and moods of their crew, encounter other space-faring groups, and explore the universe in this spaceship colony simulation.",
+        "source": "https://store.steampowered.com/app/979110/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Colony Sim",
+        "Base-Building",
+        "Survival",
+        "Space",
+        "Strategy",
+        "Management",
+        "Simulation",
+        "Sandbox",
+        "Building",
+        "Sci-fi",
+        "City Builder",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=979110"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/space-haven?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam appdetails"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.8,
+          "review_count": 10682,
+          "positive_count": 9163,
+          "negative_count": 1519,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=979110",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 278,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/979110",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 38.5,
+          "completionist_hours": 97.0,
+          "source": "https://www.dekudeals.com/items/space-haven?platform=all",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 237,
+        "steam_median_hours": 3.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=979110",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "RimWorld",
+        "Stardeus",
+        "Oxygen Not Included"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/Space Haven",
+        "images": [
+          {
+            "path": "2026-11/Space Haven/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/73529f7afc14ec281cad99fe0284cbed06c552f0/header.jpg?t=1793876862",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_231x87.jpg?t=1793876862",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_184x69.jpg?t=1793876862",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg?t=1793876862",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/4aa2ed3080854ea5d26cc02f10c2f68b6921785b/ss_4aa2ed3080854ea5d26cc02f10c2f68b6921785b.1920x1080.jpg?t=1793876862",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_7720a13a5b083a3837d3653ae1a6d662ad56cc8f.1920x1080.jpg?t=1793876862",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Space Haven/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.1920x1080.jpg?t=1793876862",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Space Haven | Trailer [GOG]",
+          "video_id": "2Gc7vPCVnTo",
+          "watch_url": "https://www.youtube.com/watch?v=2Gc7vPCVnTo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2Gc7vPCVnTo"
+        },
+        "local_media_page": "2026-11/Space Haven/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Space Haven Trailer 2026",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234481/e11c3d310d119a4ac12f5b9c9d4bbb4bfa66bf10/movie_600x337.jpg?t=1775135122",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979110/1772701820/5bede06b18540127b763ac8d733eeb8b895cc920/1775133942/hls_264_master.m3u8?t=1775135122"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=979110&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DYSMANTLE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 846770,
+      "release": {
+        "pc_release_date": "Nov 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "10tons Ltd"
+        ],
+        "publishers": [
+          "10tons Ltd"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/846770/",
+        "steam_listing_url": "https://store.steampowered.com/app/846770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/846770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Ascend from your shelter. Ruin everything. Escape the wretched island. ⚔️🔨🎣🌱🌵🍰 Explore. Fight. Level up. Survive. Gather. Craft. Harvest. Hunt. Build. Farm. Solve puzzles. Fish. Cook. Live. Enjoy the bittersweet post-apocalypse.",
+        "source": "https://store.steampowered.com/app/846770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Open World",
+        "Crafting",
+        "Zombies",
+        "Base-Building",
+        "RPG",
+        "Adventure",
+        "Exploration",
+        "Action",
+        "Destruction",
+        "Top-Down",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=846770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://en.wikipedia.org/wiki/Dysmantle",
+          "retrieved_via": "secondary source"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/dysmantle"
+        },
+        "steam": {
+          "positive_percent": 91.0,
+          "review_count": 11138,
+          "positive_count": 10135,
+          "negative_count": 1003,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=846770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/846770/DYSMANTLEsteam",
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 32.5,
+          "main_plus_extras_hours": 55.5,
+          "completionist_hours": 74.0,
+          "source": "https://www.dekudeals.com/items/dysmantle",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 778,
+        "steam_median_hours": 12.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=846770",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Project Zomboid",
+        "The Last Stand: Aftermath",
+        "Forager"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/DYSMANTLE",
+        "images": [
+          {
+            "path": "2026-11/DYSMANTLE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/header.jpg?t=1772050662",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/capsule_231x87.jpg?t=1772050662",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/capsule_184x69.jpg?t=1772050662",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/ss_13369ed97d45aa3c12e503bd68955e9b16cbc6bd.1920x1080.jpg?t=1772050662",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/ss_e22f4d73c153d6bd2e1943566092f0eea53be5bc.1920x1080.jpg?t=1772050662",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/ss_7ca4910e0cbba01b52b4c5a521bd4c0ebef4a8d0.1920x1080.jpg?t=1772050662",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/DYSMANTLE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846770/ss_713a10dff64dd3a052ad4c4e47a4cf9b4f5be4b2.1920x1080.jpg?t=1772050662",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DYSMANTLE Launch Trailer",
+          "video_id": "8ivEzdN3-9I",
+          "watch_url": "https://www.youtube.com/watch?v=8ivEzdN3-9I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8ivEzdN3-9I"
+        },
+        "local_media_page": "2026-11/DYSMANTLE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "DYSMANTLE Launch Trailer 2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860486/movie.293x165.jpg?t=1636979868",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/846770/417100/08f3e4ab81e17e8759bb798031e4285c966af516/1750588775/hls_264_master.m3u8?t=1636979868"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=846770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Squeakross: Home Squeak Home",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2871440,
+      "release": {
+        "pc_release_date": "Jun 7, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Alblune"
+        ],
+        "publishers": [
+          "Alblune"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2871440/",
+        "steam_listing_url": "https://store.steampowered.com/app/2871440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 9.74,
+        "source": "https://store.steampowered.com/app/2871440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In Squeakross: Home Squeak Home, solve and transform 800+ puzzles into furniture to decorate the perfect home for your rodent friend. Collect hundreds of decorations, accessories and stickers in this cozy game full of charm!",
+        "source": "https://store.steampowered.com/app/2871440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2871440"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": "PC",
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 98,
+          "review_count": 2068,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "scope": "bundle-release snapshot",
+          "recent": {
+            "positive_percent": 98,
+            "review_count": 58,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2871440/",
+            "language_scope": "as displayed on Steam"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+          "review_count_source": "https://store.steampowered.com/app/2871440/Squeakross_Home_Squeak_Home/?curator_clanid=45701086",
+          "review_count_scope": "Steam storefront total reviews across all languages; rating is from bundle-release snapshot"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 30.5,
+          "main_plus_extras_hours": 52.5,
+          "completionist_hours": 76.0,
+          "source": "https://www.dekudeals.com/items/squeakross-home-squeak-home",
+          "scope": "base game"
+        },
+        "steam_median_minutes": 1285,
+        "steam_median_hours": 21.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2871440",
+        "steam_median_scope": "estimated all-time Steam playtime, including players who have not finished the game"
+      },
+      "similar_games": [
+        "Picross S",
+        "Murder by Numbers",
+        "Unpacking"
+      ],
+      "similar_games_source": "editorial recommendations based on gameplay and genre (not an official similarity score)",
+      "media": {
+        "directory": "2026-11/Squeakross- Home Squeak Home",
+        "images": [
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/e864f365045e9ddfe0a06510f2394fe27ff3e30c/header.jpg?t=1789677798",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/e048c00e5b87e9f7aafe0b5cbc9c4e1227df87eb/capsule_231x87.jpg?t=1789677798",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/e048c00e5b87e9f7aafe0b5cbc9c4e1227df87eb/capsule_184x69.jpg?t=1789677798",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/fc780ea881c00169af60fdc079a1e2374fe50f34/ss_fc780ea881c00169af60fdc079a1e2374fe50f34.1920x1080.jpg?t=1789677798",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/059da4bafd66e657b5d3bb9786c419c35c7b978c/ss_059da4bafd66e657b5d3bb9786c419c35c7b978c.1920x1080.jpg?t=1789677798",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/ce87c711459603925f9b3894306d5ceef0279462/ss_ce87c711459603925f9b3894306d5ceef0279462.1920x1080.jpg?t=1789677798",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-11/Squeakross- Home Squeak Home/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/9c92b63f226efa77d72270ff117d2dfb67bb58b8/ss_9c92b63f226efa77d72270ff117d2dfb67bb58b8.1920x1080.jpg?t=1789677798",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Squeakross: Home Squeak Home Launch Trailer | Wholesome Direct 2025",
+          "video_id": "s65hSJ_safU",
+          "watch_url": "https://www.youtube.com/watch?v=s65hSJ_safU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/s65hSJ_safU"
+        },
+        "local_media_page": "2026-11/Squeakross- Home Squeak Home/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Free content update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257280737/8b5b3c772ad18f35984ae1b8ee25d0f824a02dc5/movie_600x337.jpg?t=1770400882",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2871440/1987361128/b527d8a8db0896a47e405a0b32b8f2f47e9eddec/1770347860/hls_264_master.m3u8?t=1770400882"
+          },
+          {
+            "title": "Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257038281/b966566565bcafb4acafa67770187de500cb2ae7/movie_600x337.jpg?t=1749234512",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2871440/2063329732/6f4100947980bd872bcb40955712aa6961a22731/1750820868/hls_264_master.m3u8?t=1749234512"
+          },
+          {
+            "title": "Decoration Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257038280/d6459d89da4fc9059ca54b3a92663f8a82909776/movie_600x337.jpg?t=1749234652",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2871440/624745872/eaac8a5baacfef408db07348cdcf7b9f3f5f4d75/1750820866/hls_264_master.m3u8?t=1749234652"
+          },
+          {
+            "title": "Squeakross: Home Squeak Home - Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257015392/movie.293x165.jpg?t=1717862619",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2871440/686522/3be7aa6de55b8af88e86be62f08ecf305cad2b50/1750820865/hls_264_master.m3u8?t=1717862619"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/11/humble-choice-for-november-2026-has-a-stacked-cast-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2871440&cc=us&l=en"
+      }
+    }
+  ]
+}
