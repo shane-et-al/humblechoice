@@ -375,7 +375,10 @@ function toggleCard(button, game) {
     $(previous.getAttribute('aria-controls')).hidden = true;
   }
   openGameId = openGameId === game.id ? null : game.id;
-  if (openGameId === null) return;
+  if (openGameId === null) {
+    button.closest('.card').scrollIntoView({block: 'center'});
+    return;
+  }
 
   const panel = $(button.getAttribute('aria-controls'));
   if (!panel.hasChildNodes()) panel.innerHTML = details(game);
@@ -431,6 +434,37 @@ dialog.addEventListener('close',() => {
   $('media-content').replaceChildren();
   activeShot = null;
 });
+// Up/down arrows step through open cards, or move the selection (keyboard focus) when none is open.
+function stepCard(step) {
+  const cards = [...$('library').querySelectorAll('.card')];
+  if (!cards.length) return;
+  const toggle = card => card.querySelector('.toggle');
+  const open = cards.findIndex(card => toggle(card).getAttribute('aria-expanded') === 'true');
+  if (open >= 0) {
+    const next = cards[open + step];
+    if (!next) return;
+    toggle(next).focus({preventScroll:true});
+    toggleCard(toggle(next), games[next.dataset.game]);
+    return;
+  }
+  const height = document.documentElement.clientHeight;
+  const selected = cards.indexOf(document.activeElement.closest('.card'));
+  const rect = cards[selected]?.getBoundingClientRect();
+  if (rect && rect.bottom > 0 && rect.top < height) {
+    const next = cards[selected + step];
+    if (!next) return;
+    toggle(next).focus({preventScroll:true});
+    next.scrollIntoView({block:'center'});
+    return;
+  }
+  const distance = card => {
+    const {top, bottom} = card.getBoundingClientRect();
+    return Math.abs((top + bottom - height) / 2);
+  };
+  const nearest = cards.reduce((a,b) => distance(b) < distance(a) ? b : a);
+  toggle(nearest).focus({preventScroll:true});
+  nearest.scrollIntoView({block:'nearest'});
+}
 document.addEventListener('keydown',e=>{
   if (dialog.open) {
     if (activeShot && ['ArrowLeft','ArrowRight'].includes(e.key)) {
@@ -440,6 +474,9 @@ document.addEventListener('keydown',e=>{
   } else if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches('input,select')) {
     e.preventDefault();
     $('search').focus();
+  } else if (['ArrowUp','ArrowDown'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
+    e.preventDefault();
+    stepCard(e.key==='ArrowUp' ? -1 : 1);
   }
 });
 $('library').addEventListener('click',e => {
