@@ -465,6 +465,18 @@ function stepCard(step) {
   toggle(nearest).focus({preventScroll:true});
   nearest.scrollIntoView({block:'nearest'});
 }
+// Left/right arrows cycle through the open card's information tabs.
+function stepPane(step) {
+  const card = $('library').querySelector('.toggle[aria-expanded="true"]')?.closest('.card');
+  if (!card) return false;
+  const tabs = [...card.querySelectorAll('[data-pane]')];
+  const current = tabs.findIndex(tab => tab.getAttribute('aria-pressed') === 'true');
+  const next = tabs[(current + step + tabs.length) % tabs.length];
+  // Replacing the pane would drop focus from any link inside it.
+  if (document.activeElement.closest('.tabs,.pane')) next.focus({preventScroll:true});
+  next.click();
+  return true;
+}
 document.addEventListener('keydown',e=>{
   if (dialog.open) {
     if (activeShot && ['ArrowLeft','ArrowRight'].includes(e.key)) {
@@ -477,6 +489,8 @@ document.addEventListener('keydown',e=>{
   } else if (['ArrowUp','ArrowDown'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
     e.preventDefault();
     stepCard(e.key==='ArrowUp' ? -1 : 1);
+  } else if (['ArrowLeft','ArrowRight'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
+    if (stepPane(e.key==='ArrowLeft' ? -1 : 1)) e.preventDefault();
   }
 });
 $('library').addEventListener('click',e => {
