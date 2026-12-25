@@ -477,7 +477,32 @@ function stepPane(step) {
   next.click();
   return true;
 }
+// Space opens and closes the open card's full-size screenshot. Enter still activates focused buttons.
+let spaceHandled = false;
+function toggleScreenshot() {
+  if (dialog.open) {
+    if (!activeShot) return false;
+    dialog.close();
+    return true;
+  }
+  const card = $('library').querySelector('.toggle[aria-expanded="true"]')?.closest('.card');
+  if (!card?.querySelector('.preview')) return false;
+  openMedia(card, games[card.dataset.game], false);
+  return true;
+}
+document.addEventListener('keyup',e=>{
+  // Some browsers click the focused button when Space is released.
+  if (e.key===' ' && spaceHandled) {
+    e.preventDefault();
+    spaceHandled = false;
+  }
+});
 document.addEventListener('keydown',e=>{
+  if (e.key===' ' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
+    // Holding the key down should toggle only once.
+    if (e.repeat ? spaceHandled : (spaceHandled = toggleScreenshot())) e.preventDefault();
+    return;
+  }
   if (dialog.open) {
     if (activeShot && ['ArrowLeft','ArrowRight'].includes(e.key)) {
       e.preventDefault();
