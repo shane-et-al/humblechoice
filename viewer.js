@@ -52,6 +52,7 @@ const fold = s => s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replac
 const storageKey = 'humble-choice:saved';
 const games = [];
 let openGameId = null;
+let selectedPane = 'Overview'; // Shared by every card
 let saved = new Set();
 let savedOnly = false;
 try { saved = new Set(JSON.parse(localStorage.getItem(storageKey) || '[]')); } catch { /* Optional browser storage */ }
@@ -357,9 +358,9 @@ function details(g) {
     ${!g.media.storefront_media_verified && g.shots[0].source_storefront ? '<small>Images from ' + esc(g.shots[0].source_storefront) + '</small>' : ''}
   </div>` : '';
   return `${gallery}<div class="information">
-    <div class="tabs" role="group" aria-label="Game information">${Object.keys(panes).map((name,i)=>
-      `<button data-pane="${esc(name)}" aria-pressed="${!i}">${esc(name)}</button>`).join('')}</div>
-    <div class="pane">${overview(g)}</div>
+    <div class="tabs" role="group" aria-label="Game information">${Object.keys(panes).map(name=>
+      `<button data-pane="${esc(name)}" aria-pressed="${name===selectedPane}">${esc(name)}</button>`).join('')}</div>
+    <div class="pane">${panes[selectedPane](g)}</div>
     <div class="actions">
       ${g.media.local_media_page || g.media.youtube_trailer ? `<button class="action primary trailer">${icon('play')}${g.media.youtube_trailer ? 'Watch trailer' : 'View media'}</button>` : ''}
       ${link(g.redemption.listing_url, 'View on ' + g.redemption.storefront, 'action')}
@@ -408,11 +409,16 @@ function toggleCard(button, game) {
 
   const panel = $(button.getAttribute('aria-controls'));
   if (!panel.hasChildNodes()) panel.innerHTML = details(game);
+  else showPane(button.closest('.card'), game);
   panel.hidden = false;
   button.setAttribute('aria-expanded', 'true');
   fitGallery();
   // Closing a tall card above this one can move the new heading offscreen.
   button.closest('.card').scrollIntoView({block: 'start'});
+}
+function showPane(el,g) {
+  el.querySelectorAll('[data-pane]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pane===selectedPane));
+  el.querySelector('.pane').innerHTML = panes[selectedPane](g);
 }
 function selectShot(el,g,i) {
   el.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed', Number(b.dataset.shot)===i));
@@ -562,8 +568,8 @@ $('library').addEventListener('click',e => {
     updateSaved();
     if (savedOnly) render();
   } else if (btn.hasAttribute('data-pane')) {
-    el.querySelectorAll('[data-pane]').forEach(b=>b.setAttribute('aria-pressed',b===btn));
-    el.querySelector('.pane').innerHTML = panes[btn.dataset.pane](g);
+    selectedPane = btn.dataset.pane;
+    showPane(el,g);
   } else if (btn.hasAttribute('data-shot')) selectShot(el,g,Number(btn.dataset.shot));
   else if (btn.matches('.preview,.trailer')) openMedia(el,g,btn.matches('.trailer'));
 });
