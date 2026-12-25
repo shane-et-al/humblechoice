@@ -184,8 +184,10 @@ h2 { font-size: 23px; line-height: 1.28; font-weight: 680; letter-spacing: -.03e
 .metric { display: grid; justify-items: center; gap: 6px; text-align: center; font-size: 12.5px; font-weight: 460; color: var(--muted); white-space: nowrap }
 .metric strong { font-variant-numeric: tabular-nums; font-size: 16px; font-weight: 630; color: #f2f2fa; display: flex; align-items: center; gap: 7px }
 .metric .icon { width: 17px; height: 17px; color: #babece }
-.rating strong,.rating .icon { color: var(--mint) }
-.mixed strong,.mixed .icon { color: #f5c47c }
+.good,.metric.good :is(strong,.icon) { color: var(--mint) }
+.mixed,.metric.mixed :is(strong,.icon) { color: #f5c47c }
+.bad,.metric.bad :is(strong,.icon) { color: #ff8b8b }
+.metric { color: var(--muted) }
 .story .icon { color: #b3abef }
 .chevron { display: flex; justify-content: flex-end; align-items: center; color: #bdc1d1 }
 .chevron .icon { transition: transform .2s; width: 22px; height: 22px }
@@ -228,6 +230,9 @@ dl { display: grid; gap: 5px }
 dl div { display: grid; grid-template-columns: 120px 1fr; gap: 10px }
 dt,small { color: var(--muted) }
 dd { color: #dedfea; overflow-wrap: anywhere }
+.fact { display: inline-flex; align-items: center; gap: 6px; margin-right: 14px }
+.fact:last-child { margin-right: 0 }
+.fact .icon { width: 15px; height: 15px }
 small { display: block; font-size: 12px; margin-top: 9px }
 .split { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 25px }
 .split dl div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 3px }
