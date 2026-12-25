@@ -128,7 +128,8 @@ function initFilters() {
 }
 
 function readFilters() {
-  const genres = new Set([...$('genres').querySelectorAll(':checked')].map(el => el.value));
+  const genres = [...$('genres').querySelectorAll(':checked')].map(el => el.value);
+  const matchAll = $('match-all').checked;
   const year = years.read();
   const duration = story.read();
   // The slider's lowest stop, one step below 30%, means no minimum.
@@ -142,14 +143,14 @@ function readFilters() {
   $('steam-label').value = threshold ? percent(threshold) : 'Any';
   minimum.setAttribute('aria-valuetext', $('steam-label').value);
   const count = filterKeys.filter(k => $(k).value).length
-    + Number(genres.size > 0) + Number(year.active) + Number(duration.active) + Number(threshold > 0);
-  return {genres, year, duration, threshold, count};
+    + Number(genres.length > 0) + Number(year.active) + Number(duration.active) + Number(threshold > 0);
+  return {genres, matchAll, year, duration, threshold, count};
 }
 
 function matches(g, terms, filters) {
   return terms.every(term => g.searchText.includes(term))
     && (!savedOnly || saved.has(g.key))
-    && (!filters.genres.size || g.genres.some(genre => filters.genres.has(genre)))
+    && (!filters.genres.length || filters.genres[filters.matchAll ? 'every' : 'some'](genre => g.genres.includes(genre)))
     && filters.year.includes(g.year)
     && (!filters.threshold || (g.steam != null && g.steam >= filters.threshold))
     && (!$('deck').value || g.deck === $('deck').value)
@@ -549,6 +550,7 @@ $('library').addEventListener('click',e => {
 function reset(all = true) {
   filterKeys.forEach(k=>$(k).value = '');
   $('genres').querySelectorAll('input').forEach(input => input.checked = false);
+  $('match-any').checked = true;
   years.reset();
   story.reset();
   minimum.value = minimum.min;

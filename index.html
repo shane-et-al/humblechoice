@@ -57,7 +57,13 @@
           <button class="text-button" id="reset-filters">Reset filters</button>
         </div>
         <div class="genre-filter">
-          <div id="genre-label">Genres <span>Match any</span></div>
+          <div class="genre-heading">
+            <span id="genre-label">Genres</span>
+            <div class="match-toggle" role="radiogroup" aria-label="Genre matching">
+              <label><input type="radio" name="genre-match" id="match-any" checked><span>Match Any</span></label>
+              <label><input type="radio" name="genre-match" id="match-all"><span>Match All</span></label>
+            </div>
+          </div>
           <div id="genres" role="group" aria-labelledby="genre-label"></div>
         </div>
         <div class="slider" role="group" aria-labelledby="year-heading">
