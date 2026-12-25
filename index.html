@@ -72,15 +72,15 @@
           <label for="min-steam">Minimum Steam rating</label>
           <output for="min-steam" id="steam-label"></output>
           <div class="rail" id="steam-range">
-            <input type="range" id="min-steam" min="0" max="100" value="0" step="10">
+            <input type="range" id="min-steam" min="20" max="90" value="20" step="10">
           </div>
         </div>
         <div class="slider story-filter" role="group" aria-labelledby="story-heading">
           <span id="story-heading">Main story</span>
           <output for="story-from story-to" id="story-label"></output>
           <div class="rail dual" id="story-range">
-            <input type="range" id="story-from" step="0.5" aria-label="Minimum main story hours">
-            <input type="range" id="story-to" step="0.5" aria-label="Maximum main story hours">
+            <input type="range" id="story-from" aria-label="Minimum main story hours">
+            <input type="range" id="story-to" aria-label="Maximum main story hours">
           </div>
         </div>
         <label>Steam Deck<select id="deck"><option value="">Any rating</option></select></label>

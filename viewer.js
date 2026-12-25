@@ -112,14 +112,15 @@ async function load() {
 const filterKeys = ['deck','os'];
 const minimum = $('min-steam');
 const years = dualRange('year-range');
-const story = dualRange('story-range');
+// Main story stops in hours. The last one means no maximum.
+const storyStops = [0, 5, 15, 30, Infinity];
+const story = dualRange('story-range', {stops: storyStops, gap: 1});
 
 function initFilters() {
   const dates = games.map(g => g.year).filter(Number.isInteger);
   years.configure(dates.length ? Math.min(...dates) : 0, dates.length ? Math.max(...dates) : 0);
   $('year-range').closest('.slider').hidden = !dates.length;
-  const times = games.map(g => g.story).filter(Number.isFinite);
-  story.configure(0, Math.ceil(Math.max(35, ...times) / 5) * 5);
+  story.configure(0, storyStops.length - 1);
   const genres = unique(games.flatMap(g => g.genres)).sort();
   $('genres').innerHTML = genres.map(genre =>
     `<label><input type="checkbox" value="${esc(genre)}"><span>${esc(genre)}</span></label>`
@@ -130,10 +131,14 @@ function readFilters() {
   const genres = new Set([...$('genres').querySelectorAll(':checked')].map(el => el.value));
   const year = years.read();
   const duration = story.read();
-  const threshold = minimum.valueAsNumber;
+  // The slider's lowest stop, one step below 30%, means no minimum.
+  const threshold = minimum.value === minimum.min ? 0 : minimum.valueAsNumber;
   $('year-label').value = year.label;
-  $('story-label').value = duration.active ? duration.label + ' h' : 'Any length';
-  $('steam-range').style.setProperty('--end', percent(threshold));
+  $('story-label').value = !duration.active ? 'Any length'
+    : duration.high === Infinity ? duration.low + 'hr+' : duration.label + 'hr';
+  $('story-from').setAttribute('aria-valuetext', duration.low + ' hours');
+  $('story-to').setAttribute('aria-valuetext', duration.high === Infinity ? 'Any' : duration.high + ' hours');
+  $('steam-range').style.setProperty('--end', percent(100 * (minimum.value - minimum.min) / (minimum.max - minimum.min)));
   $('steam-label').value = threshold ? percent(threshold) : 'Any';
   minimum.setAttribute('aria-valuetext', $('steam-label').value);
   const count = filterKeys.filter(k => $(k).value).length
@@ -557,7 +562,9 @@ $('saved').onclick = () => { savedOnly = !savedOnly; render(); };
 $('search').addEventListener('input',render);
 $('sort').addEventListener('change',render);
 // The native inputs provide keyboard controls. Pointer drags share a single track.
-function dualRange(id) {
+// With stops, the handles move between list positions and read() returns the listed values.
+// gap is the smallest distance allowed between the handles.
+function dualRange(id, {stops, gap = 0} = {}) {
   const rail = $(id);
   const [from, to] = rail.querySelectorAll('input');
   let drag = null;
@@ -572,11 +579,11 @@ function dualRange(id) {
     reset();
   }
   function read() {
-    const low = from.valueAsNumber, high = to.valueAsNumber;
+    const [low, high] = [from, to].map(input => stops ? stops[input.value] : input.valueAsNumber);
     const active = from.value !== from.min || to.value !== to.max;
     const span = to.max - from.min || 1;
-    rail.style.setProperty('--start', percent(100 * (low - from.min) / span));
-    rail.style.setProperty('--end', percent(100 * (high - from.min) / span));
+    rail.style.setProperty('--start', percent(100 * (from.value - from.min) / span));
+    rail.style.setProperty('--end', percent(100 * (to.value - from.min) / span));
     rail.classList.toggle('coincident', low === high);
     return {
       low, high, active, label: low === high ? String(low) : low + '–' + high,
@@ -584,7 +591,7 @@ function dualRange(id) {
     };
   }
   function set(handle, value) {
-    handle.valueAsNumber = handle === from ? Math.min(value, to.valueAsNumber) : Math.max(value, from.valueAsNumber);
+    handle.valueAsNumber = handle === from ? Math.min(value, to.valueAsNumber - gap) : Math.max(value, from.valueAsNumber + gap);
   }
   rail.addEventListener('input', e => set(e.target, e.target.valueAsNumber));
   function move(e) {
