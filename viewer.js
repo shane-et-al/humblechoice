@@ -466,6 +466,26 @@ dialog.addEventListener('close',() => {
   $('media-content').replaceChildren();
   activeShot = null;
 });
+// The focused card counts as selected only while part of it is on screen.
+function selectedCard() {
+  const card = document.activeElement.closest('.card');
+  const rect = card?.getBoundingClientRect();
+  return rect && rect.bottom > 0 && rect.top < document.documentElement.clientHeight ? card : null;
+}
+// F saves or unsaves the open card, or the selected card when none is open.
+function toggleSaved() {
+  const open = $('library').querySelector('.toggle[aria-expanded="true"]')?.closest('.card');
+  const card = open || selectedCard();
+  if (!card) return;
+  const index = [...$('library').querySelectorAll('.card')].indexOf(card);
+  card.querySelector('.save').click();
+  if (card.isConnected) return;
+  // Unsaving in the Saved view removes the card, so select the one that took its place.
+  const cards = $('library').querySelectorAll('.card');
+  const next = cards[Math.min(index, cards.length - 1)];
+  next?.querySelector('.toggle').focus({preventScroll:true});
+  next?.scrollIntoView({block:'center'});
+}
 // Up/down arrows step through open cards, or move the selection (keyboard focus) when none is open.
 function stepCard(step) {
   const cards = [...$('library').querySelectorAll('.card')];
@@ -479,16 +499,15 @@ function stepCard(step) {
     toggleCard(toggle(next), games[next.dataset.game]);
     return;
   }
-  const height = document.documentElement.clientHeight;
-  const selected = cards.indexOf(document.activeElement.closest('.card'));
-  const rect = cards[selected]?.getBoundingClientRect();
-  if (rect && rect.bottom > 0 && rect.top < height) {
+  const selected = cards.indexOf(selectedCard());
+  if (selected >= 0) {
     const next = cards[selected + step];
     if (!next) return;
     toggle(next).focus({preventScroll:true});
     next.scrollIntoView({block:'center'});
     return;
   }
+  const height = document.documentElement.clientHeight;
   const distance = card => {
     const {top, bottom} = card.getBoundingClientRect();
     return Math.abs((top + bottom - height) / 2);
@@ -543,6 +562,9 @@ document.addEventListener('keydown',e=>{
   } else if (e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches('input,select')) {
     e.preventDefault();
     $('search').focus();
+  } else if (e.key.toLowerCase()==='f' && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
+    e.preventDefault();
+    if (!e.repeat) toggleSaved();
   } else if (['ArrowUp','ArrowDown'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey && !e.shiftKey && !e.target.matches('input,select')) {
     e.preventDefault();
     stepCard(e.key==='ArrowUp' ? -1 : 1);
