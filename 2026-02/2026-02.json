@@ -1,0 +1,1674 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-02",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2026/02/04/february-2026s-humble-choice-bundle-is-live/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Resident Evil Village",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1196590,
+      "release": {
+        "pc_release_date": "May 6, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "CAPCOM Co., Ltd."
+        ],
+        "publishers": [
+          "CAPCOM Co., Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1196590/",
+        "steam_listing_url": "https://store.steampowered.com/app/1196590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1196590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience survival horror like never before in the 8th major installment in the Resident Evil franchise - Resident Evil Village. With detailed graphics, intense first-person action and masterful storytelling, the terror has never felt more realistic.",
+        "source": "https://store.steampowered.com/app/1196590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Survival Horror",
+        "Horror",
+        "First-Person",
+        "Singleplayer",
+        "Action",
+        "Sexual Content",
+        "Zombies",
+        "Gore",
+        "Story Rich",
+        "VR",
+        "FPS",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1196590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/resident-evil-village?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/resident-evil-village"
+        },
+        "steam": {
+          "positive_percent": 95.7,
+          "review_count": 111097,
+          "positive_count": 106374,
+          "negative_count": 4723,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1196590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 1559,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1196590/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 38.5,
+          "source": "https://www.dekudeals.com/items/resident-evil-village",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 923,
+        "steam_median_hours": 15.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1196590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Resident Evil 7",
+        "The Evil Within 2",
+        "Outlast"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person survival horror.",
+      "media": {
+        "directory": "2026-02/Resident Evil Village",
+        "images": [
+          {
+            "path": "2026-02/Resident Evil Village/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87.jpg?t=1776927117",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_184x69.jpg?t=1776927117",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.1920x1080.jpg?t=1776927117",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.1920x1080.jpg?t=1776927117",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Resident Evil Village/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_363d9c05ee0a974b766938610a3352e7a89b9c92.1920x1080.jpg?t=1776927117",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Resident Evil Village - Launch Trailer",
+          "video_id": "QKocYiRHYlI",
+          "watch_url": "https://www.youtube.com/watch?v=QKocYiRHYlI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QKocYiRHYlI"
+        },
+        "local_media_page": "2026-02/Resident Evil Village/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Village_PV3_Multi_01_ESRB-EN_NoSub_FullHD.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825272/movie.293x165.jpg?t=1615523902",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1196590/353095/251a8a0976b88674e212a1502e7a37a50b3c1991/1750637451/hls_264_master.m3u8?t=1615523902"
+          },
+          {
+            "title": "Village_2ndTrailer_Multi_01_ESRB_NoSub_EN_FullHD.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825258/movie.293x165.jpg?t=1615524000",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1196590/353080/05060ce2b4cfe8d89bd94d7292dc65d3134d02dc/1750637335/hls_264_master.m3u8?t=1615524000"
+          },
+          {
+            "title": "Village-SpecialDevMessage_NonSubs_ESRB_1080p.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789700/movie.293x165.jpg?t=1592542835",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1196590/293068/471beaeb3429c800c40cf690aca9187127924297/1750637309/hls_264_master.m3u8?t=1592542835"
+          },
+          {
+            "title": "Village_AnnounceTrailer_Multi_01_ESRB_EN_FullHD.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788758/movie.293x165.jpg?t=1591953125",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1196590/291696/2f414f86089a7eec4fc6241dedb04ba0dd6a53a1/1750637106/hls_264_master.m3u8?t=1591953125"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1196590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Date Everything!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2201320,
+      "release": {
+        "pc_release_date": "Jun 17, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sassy Chap Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2201320/",
+        "steam_listing_url": "https://store.steampowered.com/app/2201320/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2201320/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Date Everything! is a sandbox dating simulator set in the comfort of your own home, featuring 100 fully voice acted datable characters! Let the romance flow between your bed, smoke alarm and… Overwhelming Sense of Existential Dread? Are you ready to Date Everything?",
+        "source": "https://store.steampowered.com/app/2201320/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Dating Sim",
+        "Sexual Content",
+        "LGBTQ+",
+        "Romance",
+        "Simulation",
+        "Singleplayer",
+        "Comedy",
+        "Nudity",
+        "Multiple Endings",
+        "Visual Novel",
+        "Choose Your Own Adventure",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2201320"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1quxtef/february_2026_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/date-everything"
+        },
+        "steam": {
+          "positive_percent": 93,
+          "review_count": 6274,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://store.steampowered.com/app/2201320/",
+          "scope": "English Steam reviews",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 111,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2201320/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 47,
+          "completionist_hours": 97,
+          "source": "https://www.dekudeals.com/items/date-everything",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 436,
+        "steam_median_hours": 7.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2201320",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Monster Prom",
+        "Dream Daddy",
+        "Boyfriend Dungeon"
+      ],
+      "similar_games_source": "Editorial recommendations based on comedy dating sims.",
+      "media": {
+        "directory": "2026-02/Date Everything!",
+        "images": [
+          {
+            "path": "2026-02/Date Everything!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ab3232570bb8f41f23d39545e6c34f54b0bd4fdf/header.jpg?t=1786456292",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/c5236ed8b07d1f4e654dc0312234cbe2e0d9e3e5/capsule_231x87.jpg?t=1786456292",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/c5236ed8b07d1f4e654dc0312234cbe2e0d9e3e5/capsule_184x69.jpg?t=1786456292",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/64c3e5afccddf668077d36f716dd632be5e5d1de/ss_64c3e5afccddf668077d36f716dd632be5e5d1de.1920x1080.jpg?t=1786456292",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_03248e784d058aa1e60f36513def41641a420d0d.1920x1080.jpg?t=1786456292",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/bd45e652c0791c024b800ae4528729482b2d13f1/ss_bd45e652c0791c024b800ae4528729482b2d13f1.1920x1080.jpg?t=1786456292",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Date Everything!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/de7dcf943b576f3708c96f5f37791c3970bf13ea/ss_de7dcf943b576f3708c96f5f37791c3970bf13ea.1920x1080.jpg?t=1786456292",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Date Everything! Launch Trailer",
+          "video_id": "v2Rv9zX3K24",
+          "watch_url": "https://www.youtube.com/watch?v=v2Rv9zX3K24",
+          "embed_url": "https://www.youtube-nocookie.com/embed/v2Rv9zX3K24"
+        },
+        "local_media_page": "2026-02/Date Everything!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Date Everything! Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257157539/9a359d89ff225f4570b8a0df1eccd7e4c541c09d/movie_600x337.jpg?t=1750175703",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2201320/1314981983/e62ec5c686e9b3c16c712988a32ed8a6af6941f7/1750309736/hls_264_master.m3u8?t=1750175703"
+          },
+          {
+            "title": "Date Everything! Release Date and Gameplay Trailer ESRB 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257124467/d00232360a45420a2568161d01c3d30e70389644/movie_600x337.jpg?t=1744293639",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2201320/867502/07716df2d8c60c61d4113efe037fb7d75f287568/1750309733/hls_264_master.m3u8?t=1744293639"
+          },
+          {
+            "title": "Date Everything! Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257039877/movie.293x165.jpg?t=1721941786",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2201320/729722/5b88c5dc52d612734d2c6f661d7cc67367440629/1750309728/hls_264_master.m3u8?t=1721941786"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2201320&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Core Keeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1621690,
+      "release": {
+        "pc_release_date": "Aug 27, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pugstorm"
+        ],
+        "publishers": [
+          "Fireshine Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1621690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1621690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1621690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore a vast cavern of creatures, relics and resources in a mining sandbox adventure for 1-8 players. Mine, build, fight, craft and farm to unravel the mystery of the ancient Core.",
+        "source": "https://store.steampowered.com/app/1621690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Survival",
+        "Pixel Graphics",
+        "Multiplayer",
+        "Exploration",
+        "Sandbox",
+        "Crafting",
+        "Co-op",
+        "Building",
+        "Base-Building",
+        "Action",
+        "Online Co-Op"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1621690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/core-keeper?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/core-keeper"
+        },
+        "steam": {
+          "positive_percent": 92.9,
+          "review_count": 52249,
+          "positive_count": 48553,
+          "negative_count": 3696,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1621690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 658,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1621690/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 39.5,
+          "main_plus_extras_hours": 50.5,
+          "completionist_hours": 121.5,
+          "source": "https://www.dekudeals.com/items/core-keeper",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1032,
+        "steam_median_hours": 17.2,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1621690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Terraria",
+        "Necesse",
+        "Starbound"
+      ],
+      "similar_games_source": "Editorial recommendations based on underground crafting and exploration.",
+      "media": {
+        "directory": "2026-02/Core Keeper",
+        "images": [
+          {
+            "path": "2026-02/Core Keeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg?t=1797928645",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_231x87.jpg?t=1797928645",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/5b19828e142f23d88e5213280d8e226408dabbbf/capsule_184x69.jpg?t=1797928645",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/632a42b91e005b2d2daf99fee946732c95a9737c/ss_632a42b91e005b2d2daf99fee946732c95a9737c.1920x1080.jpg?t=1797928645",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/bca1feb5ec1bf64543f80c74effdcaed4216033c/ss_bca1feb5ec1bf64543f80c74effdcaed4216033c.1920x1080.jpg?t=1797928645",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/804585b7772d3ae5c7d56fc80401469d5bf6fd27/ss_804585b7772d3ae5c7d56fc80401469d5bf6fd27.1920x1080.jpg?t=1797928645",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Core Keeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/ss_1e162c49418038f8042c92810fe3c753449e204b.1920x1080.jpg?t=1797928645",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Core Keeper – Launch Trailer (ESRB)",
+          "video_id": "BDeKh18TLSI",
+          "watch_url": "https://www.youtube.com/watch?v=BDeKh18TLSI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BDeKh18TLSI"
+        },
+        "local_media_page": "2026-02/Core Keeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Riders of the Underground",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257428623/428fb6a6f6219dad63810c8109bcb75529814220/movie_600x337.jpg?t=1789981169",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1621690/419992208/922464bc06b3e0d01eb490d2d6a592cda18a7a31/1789749445/hls_264_master.m3u8?t=1789981169"
+          },
+          {
+            "title": "Void and Voltage - Out Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257294260/d9e2a3dc8a4a3636806cef1702f4944e7cc890c9/movie_600x337.jpg?t=1772014474",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1621690/2040870540/530dbddb1393f13743b7cb62575edb0e1ccab748/1772013931/hls_264_master.m3u8?t=1772014474"
+          },
+          {
+            "title": "Bags and Blasts ",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257192050/578598a18bd3567b26d4a89fbbe9ab37138af972/movie_600x337.jpg?t=1756801461",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1621690/1076238022/cd92107690fbe4d9c76ca7ab601e88b77f3f3b41/1756799789/hls_264_master.m3u8?t=1756801461"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1621690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "StarVaders",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2097570,
+      "release": {
+        "pc_release_date": "Apr 30, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pengonauts"
+        ],
+        "publishers": [
+          "Joystick Ventures",
+          "Beep Japan"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2097570/",
+        "steam_listing_url": "https://store.steampowered.com/app/2097570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/2097570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Pilot a powerful mech to fight off the alien invasion in this ULTIMATE fusion of deckbuilding and grid-based tactics. Discover game-breaking combos, rewind time to alter your fate, and protect the future of humanity in this endlessly replayable roguelike.",
+        "source": "https://store.steampowered.com/app/2097570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Turn-Based Tactics",
+        "Rogue-lite",
+        "Visual Novel",
+        "Difficult",
+        "Card Game",
+        "Turn-Based Strategy",
+        "Board Game",
+        "Rogue-like",
+        "Female Protagonist",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2097570"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/starvaders?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 88,
+          "source": "https://www.dekudeals.com/items/starvaders"
+        },
+        "steam": {
+          "positive_percent": 98.2,
+          "review_count": 1955,
+          "positive_count": 1919,
+          "negative_count": 36,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2097570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 41,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2097570/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 72,
+          "source": "https://www.dekudeals.com/items/starvaders",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 149,
+        "steam_median_hours": 2.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2097570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Into the Breach",
+        "Slay the Spire",
+        "Fights in Tight Spaces"
+      ],
+      "similar_games_source": "Editorial recommendations based on tactical deckbuilding.",
+      "media": {
+        "directory": "2026-02/StarVaders",
+        "images": [
+          {
+            "path": "2026-02/StarVaders/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/header.jpg?t=1796927658",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/92aa5cc8b6a89d33c3270aacabcc8ea48c756ee5/capsule_231x87.jpg?t=1796927658",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/92aa5cc8b6a89d33c3270aacabcc8ea48c756ee5/capsule_184x69.jpg?t=1796927658",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/facd67fa2843c16d2fdab904679967e29fdef364/ss_facd67fa2843c16d2fdab904679967e29fdef364.1920x1080.jpg?t=1796927658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/9bff48ef93728cb015e1207f38da73f06f11d903/ss_9bff48ef93728cb015e1207f38da73f06f11d903.1920x1080.jpg?t=1796927658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/b86d9765267725ecdb74bec239908ca395c03f3f/ss_b86d9765267725ecdb74bec239908ca395c03f3f.1920x1080.jpg?t=1796927658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/StarVaders/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/ff8221a99d1232c94c53c109e8b464adc599974a/ss_ff8221a99d1232c94c53c109e8b464adc599974a.1920x1080.jpg?t=1796927658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "StarVaders - Official Launch Trailer",
+          "video_id": "MgEh9mWKrdo",
+          "watch_url": "https://www.youtube.com/watch?v=MgEh9mWKrdo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MgEh9mWKrdo"
+        },
+        "local_media_page": "2026-02/StarVaders/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "StarVaders Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257132842/6f805034e201f77922844448900406645033baa7/movie_600x337.jpg?t=1746026207",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097570/881016/97b03af52ebc47874f2cde31b757863cbea03b75/1750746683/hls_264_master.m3u8?t=1746026207"
+          },
+          {
+            "title": "StarVaders 2.0 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257236045/198766b2fa46b48f4824a04be8c6854f6f2ff505/movie_600x337.jpg?t=1763754827",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097570/1757699268/89e8771a31a5043e32c68898a9b74a5f242d63b4/1763753716/hls_264_master.m3u8?t=1763754827"
+          },
+          {
+            "title": "StarVaders Full Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257064805/55737d429b58dd58a45991a909e3423d23331982/movie_600x337.jpg?t=1743100023",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2097570/771409/6f012be50e8fe7d03ece21b71d8afb2cb9b66a5e/1750746679/hls_264_master.m3u8?t=1743100023"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2097570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Squirrel with a Gun",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2067050,
+      "release": {
+        "pc_release_date": "Aug 29, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dee Dee Creations LLC"
+        ],
+        "publishers": [
+          "Maximum Entertainment France"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2067050/",
+        "steam_listing_url": "https://store.steampowered.com/app/2067050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/2067050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Squirrel, meet gun. As the neighborhood’s most obnoxious rodent, develop a knack (and a love?) for crime and mayhem in pursuit of golden acorns in this nutty sandbox shooter and puzzle platformer. Fight tooth, claw, and gun to escape a secret underground facility and defeat the Agents.",
+        "source": "https://store.steampowered.com/app/2067050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Action",
+        "Simulation",
+        "Third-Person Shooter",
+        "Sandbox",
+        "Shooter",
+        "Platformer",
+        "Action-Adventure",
+        "3D Platformer",
+        "Collectathon",
+        "Exploration",
+        "Shoot 'Em Up",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2067050"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 63,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1quxtef/february_2026_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/squirrel-with-a-gun"
+        },
+        "steam": {
+          "positive_percent": 88.0,
+          "review_count": 2903,
+          "positive_count": 2556,
+          "negative_count": 347,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2067050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 38,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2067050/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/squirrel-with-a-gun",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 147,
+        "steam_median_hours": 2.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2067050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Goat Simulator",
+        "Untitled Goose Game",
+        "DEEEER Simulator"
+      ],
+      "similar_games_source": "Editorial recommendations based on physics-driven sandbox comedy.",
+      "media": {
+        "directory": "2026-02/Squirrel with a Gun",
+        "images": [
+          {
+            "path": "2026-02/Squirrel with a Gun/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/header.jpg?t=1797517465",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/capsule_231x87.jpg?t=1797517465",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/capsule_184x69.jpg?t=1797517465",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_37692f108610749f9ea1758a25a675229f930c3f.1920x1080.jpg?t=1797517465",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_4aa47494a2a0161c69753c9b6aac2422086b101f.1920x1080.jpg?t=1797517465",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_0494d79e7b07ded42a5360b3a61208b2eb0c48d9.1920x1080.jpg?t=1797517465",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Squirrel with a Gun/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2067050/ss_3c994b6e7d1108ad1d5867800ed445c234e56e63.1920x1080.jpg?t=1797517465",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Squirrel With a Gun - Launch Trailer | PS5 Games",
+          "video_id": "gG_VKwHwuh0",
+          "watch_url": "https://www.youtube.com/watch?v=gG_VKwHwuh0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gG_VKwHwuh0"
+        },
+        "local_media_page": "2026-02/Squirrel with a Gun/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SWAG Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257053976/movie.293x165.jpg?t=1726003128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2067050/753798/5cec5f7645cca77b0f96eb021c63ec4e961c0027/1750745794/hls_264_master.m3u8?t=1726003128"
+          },
+          {
+            "title": "SWAG Varmint Collection Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257242517/3c370908683cef025c95519357e855b04c0c80ce/movie_600x337.jpg?t=1764867619",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2067050/1734370199/69e979fed0fd7516577ca538aa71c9741113ae34/1764695303/hls_264_master.m3u8?t=1764867619"
+          },
+          {
+            "title": "SWAG Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257050082/movie.293x165.jpg?t=1724947228",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2067050/747080/9f93dfc714e02c1622b8003073814e7d55f7d5be/1750746872/hls_264_master.m3u8?t=1724947228"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2067050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SteamWorld Build",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2134770,
+      "release": {
+        "pc_release_date": "Dec 1, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Station"
+        ],
+        "publishers": [
+          "Thunderful Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2134770/",
+        "steam_listing_url": "https://store.steampowered.com/app/2134770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/2134770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "SteamWorld Build is a casual city-building and dungeon-management cross-over set in the SteamWorld Universe, where you build and manage a town on a dying planet. You'll need to balance resources, construction, and exploration to its depths to ensure your town's survival and eventual escape.",
+        "source": "https://store.steampowered.com/app/2134770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Relaxing",
+        "Casual",
+        "Economy",
+        "Singleplayer",
+        "Resource Management",
+        "Cartoony",
+        "Colorful",
+        "Controller",
+        "Cute",
+        "Management",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2134770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/steamworld-build/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/steamworld-build"
+        },
+        "steam": {
+          "positive_percent": 83.7,
+          "review_count": 1616,
+          "positive_count": 1352,
+          "negative_count": 264,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2134770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 32.5,
+          "source": "https://www.dekudeals.com/items/steamworld-build",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 514,
+        "steam_median_hours": 8.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2134770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SteamWorld Dig",
+        "Anno 1800",
+        "The Colonists"
+      ],
+      "similar_games_source": "Editorial recommendations based on town building and resource management.",
+      "media": {
+        "directory": "2026-02/SteamWorld Build",
+        "images": [
+          {
+            "path": "2026-02/SteamWorld Build/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/header.jpg?t=1759330706",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/capsule_231x87.jpg?t=1759330706",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/capsule_184x69.jpg?t=1759330706",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/ss_288cc5974d8ed5cc4daf2f9bbb69517b221dd064.1920x1080.jpg?t=1759330706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/ss_d848414138d38cc8360832bfd71800eb0227ad13.1920x1080.jpg?t=1759330706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/ss_327ce110f7c6e647a8cccb2134fc740cf17c51fd.1920x1080.jpg?t=1759330706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/SteamWorld Build/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/ss_5d45d2f7a99c80a5b01df06302c95b267ed0d0e6.1920x1080.jpg?t=1759330706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SteamWorld Build | Launch Trailer",
+          "video_id": "Enxq9uHyE0o",
+          "watch_url": "https://www.youtube.com/watch?v=Enxq9uHyE0o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Enxq9uHyE0o"
+        },
+        "local_media_page": "2026-02/SteamWorld Build/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Commercial",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257083149/b2574445f5385aa3ec35703f1dd6bb355dc9e08e/movie_600x337.jpg?t=1734533430",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/801841/10fe32087dede23a09202c358afe4a6ab2cc1f12/1750747436/hls_264_master.m3u8?t=1734533430"
+          },
+          {
+            "title": "Steam Fright",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257063657/1ff6ed5eeb5e4bf325e1bb201e836096cb2bb5c9/movie_600x337.jpg?t=1728551678",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/769614/9c822f6478651e4bf1c9449001b37a824360b0d3/1750747431/hls_264_master.m3u8?t=1728551678"
+          },
+          {
+            "title": "Skull Valley",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257039835/movie.293x165.jpg?t=1724317035",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/729637/410cc21d18958ba278e755d6d1f961cec21612f9/1750747430/hls_264_master.m3u8?t=1724317035"
+          },
+          {
+            "title": "Steam Wave",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257030669/movie.293x165.jpg?t=1718269856",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/712958/c39f766b3e4f889f2cac2f65e34d941f4f730f3c/1750747429/hls_264_master.m3u8?t=1718269856"
+          },
+          {
+            "title": "Crash Site",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257025066/movie.293x165.jpg?t=1718269861",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/703570/45bd44cdbd219300638ab14ee8c57da24bdedb11/1750747424/hls_264_master.m3u8?t=1718269861"
+          },
+          {
+            "title": "Mechanical Meadows",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257009847/movie.293x165.jpg?t=1711015490",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/677381/741766152d3e667165e9d36f9d6c79f848a8b423/1750747417/hls_264_master.m3u8?t=1711015490"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256985422/movie.293x165.jpg?t=1701439297",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2134770/634778/fa3ac431370518181285fcf47f584310c89e946b/1750837100/hls_264_master.m3u8?t=1701439297"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Bus Simulator 21 Next Stop",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 976590,
+      "release": {
+        "pc_release_date": "Sep 7, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "stillalive studios"
+        ],
+        "publishers": [
+          "astragon Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/976590/",
+        "steam_listing_url": "https://store.steampowered.com/app/976590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/976590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bus Simulator 21 Next Stop offers the most comprehensive bus fleet in the history of the series with 30 officially licensed buses. Drive on two vastly different maps, alone or with friend. Play with extended management elements or just enjoy your time on the road.",
+        "source": "https://store.steampowered.com/app/976590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Automobile Sim",
+        "Driving",
+        "3D",
+        "Realistic",
+        "First-Person",
+        "Immersive Sim",
+        "Colorful",
+        "Third Person",
+        "Family Friendly",
+        "Multiplayer",
+        "Modern"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=976590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/bus-simulator-21?platform=all"
+        },
+        "steam": {
+          "positive_percent": 74.2,
+          "review_count": 4020,
+          "positive_count": 2983,
+          "negative_count": 1037,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=976590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 23,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/976590/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 26,
+          "completionist_hours": 48.5,
+          "source": "https://www.dekudeals.com/items/bus-simulator-21?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 327,
+        "steam_median_hours": 5.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=976590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Bus Simulator 18",
+        "OMSI 2",
+        "Fernbus Simulator"
+      ],
+      "similar_games_source": "Editorial recommendations based on public transit simulation.",
+      "media": {
+        "directory": "2026-02/Bus Simulator 21 Next Stop",
+        "images": [
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/header.jpg?t=1768874089",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/capsule_231x87.jpg?t=1768874089",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/capsule_184x69.jpg?t=1768874089",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/ss_415a1c5ae442acf3b0bc44377d27909bb446b0c5.1920x1080.jpg?t=1768874089",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/ss_4db5f83906f352af9ad21d7f11873ed98cf36dfd.1920x1080.jpg?t=1768874089",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/ss_918fb6f099b94b157d1737e9d56ec9e069e57289.1920x1080.jpg?t=1768874089",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Bus Simulator 21 Next Stop/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976590/ss_30c909efea47be15ea05684a64a0bb2a93e73afd.1920x1080.jpg?t=1768874089",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bus Simulator 21 Next Stop - Official Release Trailer",
+          "video_id": "v529HTtkWe8",
+          "watch_url": "https://www.youtube.com/watch?v=v529HTtkWe8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/v529HTtkWe8"
+        },
+        "local_media_page": "2026-02/Bus Simulator 21 Next Stop/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Bus Simulator Next Stop - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257017195/movie.293x165.jpg?t=1713537208",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/976590/689616/b606936f0a46bb78eeb4f82240001c1046adf7e3/1750603083/hls_264_master.m3u8?t=1713537208"
+          },
+          {
+            "title": "Bus Simulator Next Stop - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256945764/movie.293x165.jpg?t=1684249252",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/976590/565734/18b83101906b5633a829a6bdf2a073f7f95032fa/1750603080/hls_264_master.m3u8?t=1684249252"
+          },
+          {
+            "title": "Bus Simulator 21 - Multiplayer Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836437/movie.293x165.jpg?t=1713783333",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/976590/372924/044717f7698835fefed9e9e3b290b94a5b68d93c/1750603063/hls_264_master.m3u8?t=1713783333"
+          },
+          {
+            "title": "Bus Simulator 21 - Brands Showcase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843693/movie.293x165.jpg?t=1713783339",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/976590/386395/dbbfcbe069d4006ad2f71141244f510938a7f26a/1750603076/hls_264_master.m3u8?t=1713783339"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=976590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Big Helmet Heroes",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2397250,
+      "release": {
+        "pc_release_date": "Feb 6, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Exalted Studio"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2397250/",
+        "steam_listing_url": "https://store.steampowered.com/app/2397250/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2397250/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Throw yourself into an epic 3D beat’em up adventure with adorable knights, full of surprising worlds and situations. Grab your buddy and play in 2 player co-op to save the princess, but this is only the beginning!",
+        "source": "https://store.steampowered.com/app/2397250/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "Beat 'em up",
+        "Hack and Slash",
+        "Arcade",
+        "Local Co-Op",
+        "Side Scroller",
+        "Funny",
+        "Action",
+        "Adventure",
+        "Cartoony",
+        "Linear",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2397250"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/big-helmet-heroes/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/big-helmet-heroes"
+        },
+        "steam": {
+          "positive_percent": 79.8,
+          "review_count": 476,
+          "positive_count": 380,
+          "negative_count": 96,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2397250",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/big-helmet-heroes",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 27,
+        "steam_median_hours": 0.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2397250",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Castle Crashers",
+        "Battletoads",
+        "Streets of Rage 4"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative beat ’em ups.",
+      "media": {
+        "directory": "2026-02/Big Helmet Heroes",
+        "images": [
+          {
+            "path": "2026-02/Big Helmet Heroes/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/header.jpg?t=1744895598",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/capsule_231x87.jpg?t=1744895598",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/capsule_184x69.jpg?t=1744895598",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/ss_4c26f2540de153e97ac7899330af1bf617a53934.1920x1080.jpg?t=1744895598",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/ss_24dda12059fa111b1083d88ab4b7f1659d756ce3.1920x1080.jpg?t=1744895598",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/ss_dade4605205e2156b271136dce9f5ac68f4a02a6.1920x1080.jpg?t=1744895598",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-02/Big Helmet Heroes/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397250/ss_659f56017afba2f146f3f886d40e2b385709b8a9.1920x1080.jpg?t=1744895598",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Big Helmet Heroes - Official Launch Trailer",
+          "video_id": "LHGYjUMnDXs",
+          "watch_url": "https://www.youtube.com/watch?v=LHGYjUMnDXs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LHGYjUMnDXs"
+        },
+        "local_media_page": "2026-02/Big Helmet Heroes/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257089956/ea9bf26d0b370897628c94439c0b5d5fc243f9d7/movie_600x337.jpg?t=1738857533",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2397250/814487/aac469bf6412b147761cfcceb2e845fb2b413ce1/1750813721/hls_264_master.m3u8?t=1738857533"
+          },
+          {
+            "title": "REVEAL TRAILER",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257022887/movie.293x165.jpg?t=1715617942",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2397250/699601/a7f7a3637920b49ddc50e270255f4f84a136d95e/1750813721/hls_264_master.m3u8?t=1715617942"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/02/resident-evil-village-and-more-available-in-humble-choice-for-february-2026/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2397250&cc=us&l=en"
+      }
+    }
+  ]
+}

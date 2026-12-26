@@ -1,0 +1,1650 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-04",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2026/04/08/april-2026s-humble-choice-bundle-out-now/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Assassin's Creed Valhalla first released on PC before Steam. https://news.ubisoft.com/en-us/article/7zWzx1eIi4qKPVklwfyAk1/assassins-creed-valhalla-launches-worldwide-november-10",
+    "The Lord of the Rings: Return to Moria first released on PC before Steam. https://www.returntomoria.com/news-updates/rtm-available-now-on-pc"
+  ],
+  "games": [
+    {
+      "name": "Assassin's Creed Valhalla",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2208920,
+      "release": {
+        "pc_release_date": "Nov 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ubisoft Montreal"
+        ],
+        "publishers": [
+          "Ubisoft"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2208920/",
+        "steam_listing_url": "https://store.steampowered.com/app/2208920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/2208920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Assassin’s Creed Valhalla is an action-adventure game in which you are a Viking warrior raised on tales of battle and glory. Explore a dynamic open world set in England’s Dark Ages. Raid your enemies and grow your settlement to earn your place among the gods in Valhalla.",
+        "source": "https://store.steampowered.com/app/2208920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Vikings",
+        "Action-Adventure",
+        "RPG",
+        "Mythology",
+        "Naval",
+        "Exploration",
+        "Historical",
+        "Singleplayer",
+        "Assassins",
+        "Multiple Endings",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2208920"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Captions available",
+          "In-App Purchases",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Narrated Game Menus",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "HDR available"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://gg.deals/game/assassins-creed-valhalla/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/assassins-creed-valhalla"
+        },
+        "steam": {
+          "positive_percent": 70.1,
+          "review_count": 43442,
+          "positive_count": 30452,
+          "negative_count": 12990,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2208920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 67,
+            "review_count": 1201,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2208920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 61.5,
+          "main_plus_extras_hours": 99.5,
+          "completionist_hours": 153.5,
+          "source": "https://www.dekudeals.com/items/assassins-creed-valhalla",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 550,
+        "steam_median_hours": 9.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2208920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Assassin’s Creed Odyssey",
+        "Ghost of Tsushima",
+        "The Witcher 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on historical open-world combat.",
+      "media": {
+        "directory": "2026-04/Assassin's Creed Valhalla",
+        "images": [
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_184x69.jpg?t=1795528347",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_103481084a59b34837113daf27c04679caf743f3.1920x1080.jpg?t=1795528347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_e7310b36689ec722d2ea4643efc15bd8fa720c67.1920x1080.jpg?t=1795528347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_c3bff917ead50268eb7708ef3bf30e07b58929e9.1920x1080.jpg?t=1795528347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Assassin's Creed Valhalla/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_5e527e1e063ef041ca6680f503081274dcc5513a.1920x1080.jpg?t=1795528347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Assassin's Creed Valhalla: Launch Trailer",
+          "video_id": "gncCKXqjtaE",
+          "watch_url": "https://www.youtube.com/watch?v=gncCKXqjtaE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gncCKXqjtaE"
+        },
+        "local_media_page": "2026-04/Assassin's Creed Valhalla/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolade trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917310/6b54cbb0edb84d2871946b008db255e1feafb2d8/movie_600x337.jpg?t=1795528346",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2208920/515678/08b6d5b1267d155673daea051094ee1046ddfff7/1750809553/hls_264_master.m3u8?t=1795528346"
+          },
+          {
+            "title": "Arise Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257520778/7db99c1d542fb6c970d8166f5cb3b0a939444c04/movie_600x337.jpg?t=1795527982",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2208920/1927338947/4ebbd30ab7d084493e5a2af9225d754ffad660f9/1795527457/hls_264_master.m3u8?t=1795527982"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2208920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Daemon X Machina: Titanic Scion",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1342490,
+      "release": {
+        "pc_release_date": "Sep 5, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Marvelous Inc."
+        ],
+        "publishers": [
+          "XSEED Games",
+          "Marvelous USA, Inc.",
+          "Marvelous Europe"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1342490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1342490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 69.99,
+        "current_base_game_price": 27.99,
+        "source": "https://store.steampowered.com/app/1342490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Feel the exhilaration of fast-paced combat in your fully customized armored suit as you freely explore a deadly and dangerous world on land or in the air. Take on titanic boss battles with alone or with up to two other friends in online co-op!",
+        "source": "https://store.steampowered.com/app/1342490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Mechs",
+        "Open World",
+        "Sci-fi",
+        "Hack and Slash",
+        "Exploration",
+        "Anime",
+        "Character Customization",
+        "Story Rich",
+        "Futuristic",
+        "PvE",
+        "Beat 'em up",
+        "Transhumanism"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1342490"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/daemon-x-machina-titanic-scion?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/daemon-x-machina-titanic-scion?platform=all"
+        },
+        "steam": {
+          "positive_percent": 63.4,
+          "review_count": 1888,
+          "positive_count": 1197,
+          "negative_count": 691,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1342490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 25,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1342490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 63,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 30.5,
+          "completionist_hours": 56.5,
+          "source": "https://www.dekudeals.com/items/daemon-x-machina-titanic-scion?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 766,
+        "steam_median_hours": 12.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1342490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Daemon X Machina",
+        "Armored Core VI",
+        "MechWarrior 5"
+      ],
+      "similar_games_source": "Editorial recommendations based on mech customization and combat.",
+      "media": {
+        "directory": "2026-04/Daemon X Machina- Titanic Scion",
+        "images": [
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/2d181de76d76db99bb377ebaf69e3f4915f54fce/header.jpg?t=1779123309",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/6b22efc1fa8eeeedf5f708946d06bf2e77a886c7/capsule_231x87.jpg?t=1779123309",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/6b22efc1fa8eeeedf5f708946d06bf2e77a886c7/capsule_184x69.jpg?t=1779123309",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/beaaeb9ed8bbf23bd980d7d2f70ec1708258c01c/ss_beaaeb9ed8bbf23bd980d7d2f70ec1708258c01c.1920x1080.jpg?t=1779123309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/9e7a03c06c5572c31f4650d4ab09d8b0329ceab8/ss_9e7a03c06c5572c31f4650d4ab09d8b0329ceab8.1920x1080.jpg?t=1779123309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/6a44a028f357fe340546f3da10b686e8d38244b1/ss_6a44a028f357fe340546f3da10b686e8d38244b1.1920x1080.jpg?t=1779123309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Daemon X Machina- Titanic Scion/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342490/de1849631c177ef4f2b4323564dd8c6f3f4d93a5/ss_de1849631c177ef4f2b4323564dd8c6f3f4d93a5.1920x1080.jpg?t=1779123309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Daemon X Machina: Titanic Scion - Launch Trailer | PS5 Games",
+          "video_id": "l96e9ADA9jY",
+          "watch_url": "https://www.youtube.com/watch?v=l96e9ADA9jY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/l96e9ADA9jY"
+        },
+        "local_media_page": "2026-04/Daemon X Machina- Titanic Scion/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257193718/996240338ff21f55938ba1b200c2416df0ae5815/movie_600x337.jpg?t=1757093154",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/547529635/676e6c201d37a1d58fdf1c74b2030227635a0270/1757084854/hls_264_master.m3u8?t=1757093154"
+          },
+          {
+            "title": "Demo Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257190408/a711db244e6ea714e52ba1ac516bc1d1712c7297/movie_600x337.jpg?t=1756424665",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/2057218171/9285824810f272e142a342303cc694c1be8ba7bd/1756418505/hls_264_master.m3u8?t=1756424665"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257155672/ce9d159c778aa449d6009bba49f01836a2762a3c/movie_600x337.jpg?t=1749750225",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/270918771/8ee721e276c80781674edcdc02e124686a1c22a6/1750675787/hls_264_master.m3u8?t=1749750225"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257121550/5f265be26991622458f20de02d6e28a4e105dda5/movie_600x337.jpg?t=1748392284",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/862732/1b104770e76489631ee66e3c2b6cec4d430c5138/1750675553/hls_264_master.m3u8?t=1748392284"
+          },
+          {
+            "title": "Action Trailer (EN)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257134465/52e5e50aed4e9aba289957ead97ca8a71ac5c017/movie_600x337.jpg?t=1746379377",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/883468/69ab705703fec2be2fd83c96177c60904d34c371/1750675775/hls_264_master.m3u8?t=1746379377"
+          },
+          {
+            "title": "Customization Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257146793/a2e5e9932b095999a66aff210a1d5afdff927197/movie_600x337.jpg?t=1748392292",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/34027189/7badb4ba9ceeb3ec85758a13e3f3155fb8989ccc/1750675779/hls_264_master.m3u8?t=1748392292"
+          },
+          {
+            "title": "Particle Weapons Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257155677/b45b0ff9bec54b80f2cecf7059344cc2873cabec/movie_600x337.jpg?t=1749750298",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342490/1141213902/3541f87633116180e3429942dcf68c2ae74bb504/1750675893/hls_264_master.m3u8?t=1749750298"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1342490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Lord of the Rings: Return to Moria",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2933130,
+      "release": {
+        "pc_release_date": "Oct 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Free Range Games"
+        ],
+        "publishers": [
+          "North Beach Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2933130/",
+        "steam_listing_url": "https://store.steampowered.com/app/2933130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/2933130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A survival crafting adventure set in the Fourth Age of Middle-earth. Lead the Dwarves to reclaim Moria - mine, build, and battle through procedurally generated depths alone or with up to 8 players in co-op. It is time to return to Moria!",
+        "source": "https://store.steampowered.com/app/2933130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World Survival Craft",
+        "Base-Building",
+        "Dwarf",
+        "Survival",
+        "Exploration",
+        "Crafting",
+        "Online Co-Op",
+        "Building",
+        "Adventure",
+        "Action-Adventure",
+        "Open World",
+        "Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2933130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 59,
+          "platform": "PC",
+          "source": "https://gg.deals/au/game/the-lord-of-the-rings-return-to-moria/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 60,
+          "source": "https://www.dekudeals.com/items/the-lord-of-the-rings-return-to-moria"
+        },
+        "steam": {
+          "positive_percent": 83.0,
+          "review_count": 8244,
+          "positive_count": 6840,
+          "negative_count": 1404,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2933130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 90,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2933130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 36.5,
+          "main_plus_extras_hours": 46,
+          "completionist_hours": 62,
+          "source": "https://www.dekudeals.com/items/the-lord-of-the-rings-return-to-moria",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 812,
+        "steam_median_hours": 13.53,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2933130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Valheim",
+        "Deep Rock Galactic",
+        "Enshrouded"
+      ],
+      "similar_games_source": "Editorial recommendations based on underground cooperative survival.",
+      "media": {
+        "directory": "2026-04/The Lord of the Rings- Return to Moria",
+        "images": [
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/6b8f8cf6304969c5c1d72fb3b33e5a31a1255f83/header.jpg?t=1790022388",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/93b8cebe7e5a647354333a3725358c92b1678d41/capsule_231x87.jpg?t=1790022388",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/93b8cebe7e5a647354333a3725358c92b1678d41/capsule_184x69.jpg?t=1790022388",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/ss_9454e92cc8de822782883eda741a37d20775e290.1920x1080.jpg?t=1790022388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/ss_c2e8267e544a51bd83a28aaa37765728d6a5f338.1920x1080.jpg?t=1790022388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/ss_b6aa4f64853798919e2f9ded08505796c289b64d.1920x1080.jpg?t=1790022388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Lord of the Rings- Return to Moria/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933130/ss_49a8dea386588b65b123c774cc019cdcd0be77ef.1920x1080.jpg?t=1790022388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Lord of the Rings: Return to Moria - Official Launch Trailer",
+          "video_id": "L5hIxc58YhQ",
+          "watch_url": "https://www.youtube.com/watch?v=L5hIxc58YhQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/L5hIxc58YhQ"
+        },
+        "local_media_page": "2026-04/The Lord of the Rings- Return to Moria/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Lord of the Rings: Return to Moria™",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257014563/movie.293x165.jpg?t=1718147120",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933130/685274/b0071d4a617e8621f4592434bd455299187be4d4/1750821709/hls_264_master.m3u8?t=1718147120"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2933130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Until Then",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1574820,
+      "release": {
+        "pc_release_date": "Jun 25, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Polychroma Games"
+        ],
+        "publishers": [
+          "Maximum Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1574820/",
+        "steam_listing_url": "https://store.steampowered.com/app/1574820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1574820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A fateful meeting sets off a chain reaction, upending Mark's life. People disappear and memories prove unreliable. Uncover a hidden truth with Mark and his friends in this narrative adventure and race to unravel the mystery before it's too late.",
+        "source": "https://store.steampowered.com/app/1574820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Emotional",
+        "Pixel Graphics",
+        "Story Rich",
+        "Interactive Fiction",
+        "Psychological",
+        "2D",
+        "Romance",
+        "Mystery",
+        "Adventure",
+        "LGBTQ+",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1574820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/until-then/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/until-then"
+        },
+        "steam": {
+          "positive_percent": 96.7,
+          "review_count": 16793,
+          "positive_count": 16246,
+          "negative_count": 547,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1574820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 479,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1574820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/until-then",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 211,
+        "steam_median_hours": 3.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1574820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Space for the Unbound",
+        "Life is Strange",
+        "Night in the Woods"
+      ],
+      "similar_games_source": "Editorial recommendations based on coming-of-age narrative adventures.",
+      "media": {
+        "directory": "2026-04/Until Then",
+        "images": [
+          {
+            "path": "2026-04/Until Then/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/header.jpg?t=1792006715",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/capsule_231x87.jpg?t=1792006715",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/capsule_184x69.jpg?t=1792006715",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_8403d06de2c801d99bc743c105cd6ef049743d60.1920x1080.jpg?t=1792006715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_ff91546cd6ee7c38fbf4afff9d86547cafe38716.1920x1080.jpg?t=1792006715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_08313dfafae7c5654cb7b02797b12cfaf2a92bf3.1920x1080.jpg?t=1792006715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Until Then/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_e0624b2df615d8ef8b9c76425b78a7114860f773.1920x1080.jpg?t=1792006715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Until Then - Launch Trailer | PS5 Games",
+          "video_id": "BFoW4gIDbmU",
+          "watch_url": "https://www.youtube.com/watch?v=BFoW4gIDbmU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BFoW4gIDbmU"
+        },
+        "local_media_page": "2026-04/Until Then/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Until Then - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257036508/movie.293x165.jpg?t=1720466017",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1574820/723571/24f6dc9ba26c9137e9b8210c0def04a5dc610b3c/1750702972/hls_264_master.m3u8?t=1720466017"
+          },
+          {
+            "title": "Until Then - Afterimages DLC Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257359706/80f07d8a0f0f607d2a2cd154885df1f9cf24e7b2/movie_600x337.jpg?t=1781798352",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1574820/63957817/2c3b250104450ffa5ac5e22aa9690b572f97870a/1781542989/hls_264_master.m3u8?t=1781798352"
+          },
+          {
+            "title": "Until Then - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257033033/f2be4cc1702e0b91fe5b96c6e0b4e4185448e56c/movie_600x337.jpg?t=1771633958",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1574820/717232/e0406a57b78a10d91fd90208be637fdfcf2648ae/1750702967/hls_264_master.m3u8?t=1771633958"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1574820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Planet of Lana",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1608230,
+      "release": {
+        "pc_release_date": "May 23, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Wishfully"
+        ],
+        "publishers": [
+          "Thunderful Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1608230/",
+        "steam_listing_url": "https://store.steampowered.com/app/1608230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1608230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a world torn between nature’s grace and cold machine invasion, one girl and her companion must rely on their bond to survive and protect what they hold dear. Their story of hope, loss, and love will stay with you long after the journey ends.",
+        "source": "https://store.steampowered.com/app/1608230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Puzzle-Platformer",
+        "Female Protagonist",
+        "Atmospheric",
+        "2D Platformer",
+        "Puzzle",
+        "Singleplayer",
+        "Platformer",
+        "Adventure",
+        "Indie",
+        "Anime",
+        "Emotional"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1608230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/planet-of-lana?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/planet-of-lana"
+        },
+        "steam": {
+          "positive_percent": 93.1,
+          "review_count": 10128,
+          "positive_count": 9426,
+          "negative_count": 702,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1608230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 220,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1608230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/planet-of-lana",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 261,
+        "steam_median_hours": 4.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1608230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "INSIDE",
+        "Limbo",
+        "Little Nightmares"
+      ],
+      "similar_games_source": "Editorial recommendations based on cinematic puzzle platformers.",
+      "media": {
+        "directory": "2026-04/Planet of Lana",
+        "images": [
+          {
+            "path": "2026-04/Planet of Lana/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/afc987687f2f80c5c4a93293f2f0f53a62032212/header.jpg?t=1772728759",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/b00c729a886eca256812f55c3c9df64cff0dde8d/capsule_231x87.jpg?t=1772728759",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/b00c729a886eca256812f55c3c9df64cff0dde8d/capsule_184x69.jpg?t=1772728759",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/ss_73b0b2da6ced61844f4ad07e97613ebbb2c7bd65.1920x1080.jpg?t=1772728759",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/ss_6f4a2ba6f5946be25ef2cd5cc9b8bf932b9178ff.1920x1080.jpg?t=1772728759",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/ss_393d5e36d6c9d3e920e9f8066bf420ca61215709.1920x1080.jpg?t=1772728759",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Planet of Lana/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608230/ss_d62aa7852b06c638a777235bf93b642fb5e7e2e3.1920x1080.jpg?t=1772728759",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Planet of Lana - Official Launch Trailer",
+          "video_id": "5tRSaEEJjac",
+          "watch_url": "https://www.youtube.com/watch?v=5tRSaEEJjac",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5tRSaEEJjac"
+        },
+        "local_media_page": "2026-04/Planet of Lana/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "New Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257093457/52082f6249c11b79ab68b9e70835c8a8ed510331/movie_600x337.jpg?t=1738259555",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608230/820704/ba06fd59f6d6028ab4c7621976cf7e18c47cb76f/1750710815/hls_264_master.m3u8?t=1738259555"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948506/movie.293x165.jpg?t=1684853784",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608230/570734/ea748c470cbadb69c397ed2287cd813df7507c3a/1750710802/hls_264_master.m3u8?t=1684853784"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891854/movie.293x165.jpg?t=1655235903",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608230/471988/9451c5292168b386a75795b3ed27de7f0ec00319/1750710797/hls_264_master.m3u8?t=1655235903"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832643/movie.293x165.jpg?t=1684853792",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608230/365838/3a796b5a839baba882f9c553b8dacbe41658c028/1750710791/hls_264_master.m3u8?t=1684853792"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1608230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Artisan TD",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2224640,
+      "release": {
+        "pc_release_date": "Jul 22, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "4rtisans"
+        ],
+        "publishers": [
+          "Unexpected"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2224640/",
+        "steam_listing_url": "https://store.steampowered.com/app/2224640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 7.64,
+        "source": "https://store.steampowered.com/app/2224640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Artisan TD is a puzzle-oriented Tower Defense game where you must survive by building mazes.",
+        "source": "https://store.steampowered.com/app/2224640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tower Defense",
+        "Strategy",
+        "Difficult",
+        "Puzzle",
+        "Building",
+        "Tactical",
+        "Real Time Tactics",
+        "Fantasy",
+        "Singleplayer",
+        "Stylized",
+        "3D",
+        "Top-Down"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2224640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 88.9,
+          "review_count": 2079,
+          "positive_count": 1848,
+          "negative_count": 231,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2224640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": 45,
+          "source": "https://www.dekudeals.com/items/artisan-td",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 157,
+        "steam_median_hours": 2.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2224640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Defense Grid",
+        "Isle of Arrows",
+        "Kingdom Rush"
+      ],
+      "similar_games_source": "Editorial recommendations based on tower defense and path planning.",
+      "media": {
+        "directory": "2026-04/Artisan TD",
+        "images": [
+          {
+            "path": "2026-04/Artisan TD/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/header.jpg?t=1777362000",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/capsule_231x87.jpg?t=1777362000",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/capsule_184x69.jpg?t=1777362000",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/ss_ef8370c1d1f0c4f9fcdb5a4fd641616ac9d20e67.1920x1080.jpg?t=1777362000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/ss_d62ab6b98a7f7ed64ef5fa18b390bc4dd3bab2a1.1920x1080.jpg?t=1777362000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/ss_f88b4f6e1073bf0bb5614f6f075d84b612ee4fa1.1920x1080.jpg?t=1777362000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Artisan TD/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2224640/ss_3df66dd336c09e85f6c5cf8c325ac5cad3a55a68.1920x1080.jpg?t=1777362000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Artisan TD - Release Date Trailer",
+          "video_id": "WG-AxGzKV38",
+          "watch_url": "https://www.youtube.com/watch?v=WG-AxGzKV38",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WG-AxGzKV38"
+        },
+        "local_media_page": "2026-04/Artisan TD/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Artisan TD - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021846/3a9003582a31e2b2396c4b28e325b31b365965d5/movie_600x337.jpg?t=1739892879",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2224640/697810/9717280972e9a4dfcbc9fc55a3f2c5328934d36b/1751093224/hls_264_master.m3u8?t=1739892879"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2224640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Procession to Calvary",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1071130,
+      "release": {
+        "pc_release_date": "Apr 9, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Joe Richardson"
+        ],
+        "publishers": [
+          "Akupara Games "
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1071130/",
+        "steam_listing_url": "https://store.steampowered.com/app/1071130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1071130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Pilfer from pirates, conspire with cardinals and perform miracles with an incompetent magician. The Procession to Calvary is a Pythonesque adventure game made from Renaissance paintings, and a spiritual successor to the critically acclaimed Four Last Things.",
+        "source": "https://store.steampowered.com/app/1071130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Dark Comedy",
+        "Medieval",
+        "Funny",
+        "Point & Click",
+        "Surreal",
+        "Indie",
+        "Female Protagonist",
+        "Story Rich",
+        "Comedy",
+        "Puzzle",
+        "Singleplayer",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1071130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-procession-to-calvary?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/the-procession-to-calvary"
+        },
+        "steam": {
+          "positive_percent": 97.1,
+          "review_count": 1265,
+          "positive_count": 1228,
+          "negative_count": 37,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1071130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1071130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 3,
+          "source": "https://www.dekudeals.com/items/the-procession-to-calvary",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 148,
+        "steam_median_hours": 2.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1071130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Four Last Things",
+        "The Holy Gosh Darn",
+        "Sam & Max Hit the Road"
+      ],
+      "similar_games_source": "Editorial recommendations based on surreal point-and-click comedy.",
+      "media": {
+        "directory": "2026-04/The Procession to Calvary",
+        "images": [
+          {
+            "path": "2026-04/The Procession to Calvary/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/6c64983755c816be3f5a00c652ff681f9bd64952/header.jpg?t=1790981955",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/5da6a5796ea02f1cd251284fd5caf4efc9481229/capsule_231x87.jpg?t=1790981955",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/5da6a5796ea02f1cd251284fd5caf4efc9481229/capsule_184x69.jpg?t=1790981955",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/20f56ba8f5f4bae292b24efb80381ce9f3797f5d/ss_20f56ba8f5f4bae292b24efb80381ce9f3797f5d.1920x1080.jpg?t=1790981955",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/43e5df026889ab22b1441ed916f57fbf6cd8cd16/ss_43e5df026889ab22b1441ed916f57fbf6cd8cd16.1920x1080.jpg?t=1790981955",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/fbe8b0b342cdb1f17717b817363b91dea25dbf63/ss_fbe8b0b342cdb1f17717b817363b91dea25dbf63.1920x1080.jpg?t=1790981955",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/The Procession to Calvary/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1071130/2c152354bd478f63848e67200e1c4519a2a6d6df/ss_2c152354bd478f63848e67200e1c4519a2a6d6df.1920x1080.jpg?t=1790981955",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Procession to Calvary - Kickstarter Trailer",
+          "video_id": "Yxc7KK-3S9U",
+          "watch_url": "https://www.youtube.com/watch?v=Yxc7KK-3S9U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Yxc7KK-3S9U"
+        },
+        "local_media_page": "2026-04/The Procession to Calvary/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trailer_1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748950/9eb3701f840565b30423022df2c78508572679f8/movie_600x337.jpg?t=1758807650",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1071130/326507646/ee09cb80ca28b6d3762ac791c4812c1c75629a98/1758805880/hls_264_master.m3u8?t=1758807650"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1071130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Buddy Simulator 1984",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1269950,
+      "release": {
+        "pc_release_date": "Feb 18, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Not a Sailor Studios"
+        ],
+        "publishers": [
+          "Not a Sailor Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1269950/",
+        "steam_listing_url": "https://store.steampowered.com/app/1269950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/1269950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Thanks to next generation AI technology, BUDDY SIMULATOR 1984 simulates the experience of hanging out with a best buddy! Your buddy learns from you, constantly adapting to your interests and personality. But most importantly, your buddy can play games with you!",
+        "source": "https://store.steampowered.com/app/1269950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Psychological Horror",
+        "Indie",
+        "Retro",
+        "Horror",
+        "Story Rich",
+        "Pixel Graphics",
+        "1980s",
+        "Simulation",
+        "RPG",
+        "Cute",
+        "Text-Based",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1269950"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/buddy-simulator-1984-switch"
+        },
+        "steam": {
+          "positive_percent": 93.8,
+          "review_count": 3805,
+          "positive_count": 3570,
+          "negative_count": 235,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1269950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/buddy-simulator-1984-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 166,
+        "steam_median_hours": 2.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1269950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pony Island",
+        "OneShot",
+        "KinitoPET"
+      ],
+      "similar_games_source": "Editorial recommendations based on meta horror and simulated desktops.",
+      "media": {
+        "directory": "2026-04/Buddy Simulator 1984",
+        "images": [
+          {
+            "path": "2026-04/Buddy Simulator 1984/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/6565c6ce539591aa5a95c005b95bb525b11007a9/header.jpg?t=1747255411",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/9241a5faa2c7d31033c217af469f5a8fd397ccfa/capsule_231x87.jpg?t=1747255411",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/9241a5faa2c7d31033c217af469f5a8fd397ccfa/capsule_184x69.jpg?t=1747255411",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/ss_d6f3eb1741c3d22b6a1338870de61d8e996bf505.1920x1080.jpg?t=1747255411",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/ss_c983a07316fbab778791df3c199c4f725494ac95.1920x1080.jpg?t=1747255411",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/ss_7556a1041f8e4f16357e76de4838097e090884c9.1920x1080.jpg?t=1747255411",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-04/Buddy Simulator 1984/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269950/ss_443be8fdb09f6631bb2bf264ad20131583f92765.1920x1080.jpg?t=1747255411",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Buddy Simulator 1984 | Official Gameplay Trailer",
+          "video_id": "matlaLDM-iM",
+          "watch_url": "https://www.youtube.com/watch?v=matlaLDM-iM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/matlaLDM-iM"
+        },
+        "local_media_page": "2026-04/Buddy Simulator 1984/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Buddy Simulator 1984 Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797842/movie.293x165.jpg?t=1598114810",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1269950/306843/cc649959213c47a42bfb2f21a7c4f2c26dc00d65/1751212439/hls_264_master.m3u8?t=1598114810"
+          },
+          {
+            "title": "Buddy Simulator 1984 Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256780081/movie.293x165.jpg?t=1598114818",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1269950/275813/7e7fe57c64b7d1e9e836c3fe49c74f71e03e89e2/1751212439/hls_264_master.m3u8?t=1598114818"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/04/humble-choice-for-april-2026-includes-assassins-creed-valhalla-and-more-indie-gems/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1269950&cc=us&l=en"
+      }
+    }
+  ]
+}

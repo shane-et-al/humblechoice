@@ -1,0 +1,1744 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-06",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2026/06/04/june-2026s-humble-choice-bundle-out-now/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "OCTOPATH TRAVELER II",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1971650,
+      "release": {
+        "pc_release_date": "Feb 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Square Enix",
+          "ACQUIRE Corp."
+        ],
+        "publishers": [
+          "Square Enix"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1971650/",
+        "steam_listing_url": "https://store.steampowered.com/app/1971650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 23.99,
+        "source": "https://store.steampowered.com/app/1971650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "This game is a brand-new entry in the OCTOPATH TRAVELER series, the first installment of which was initially released in 2018 and sold over 3 million copies worldwide.",
+        "source": "https://store.steampowered.com/app/1971650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Turn-Based",
+        "JRPG",
+        "2.5D",
+        "Party-Based RPG",
+        "Pixel Graphics",
+        "Story Rich",
+        "Open World",
+        "Turn-Based Combat",
+        "Choices Matter",
+        "Strategy",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1971650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/octopath-traveler-ii/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/octopath-traveler-ii-switch"
+        },
+        "steam": {
+          "positive_percent": 93.2,
+          "review_count": 13855,
+          "positive_count": 12910,
+          "negative_count": 945,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1971650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 125,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1971650/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 60,
+          "main_plus_extras_hours": 82,
+          "completionist_hours": 94.5,
+          "source": "https://www.dekudeals.com/items/octopath-traveler-ii-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 433,
+        "steam_median_hours": 7.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1971650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Octopath Traveler",
+        "Live A Live",
+        "Bravely Default II"
+      ],
+      "similar_games_source": "Editorial recommendations based on ensemble turn-based rpgs.",
+      "media": {
+        "directory": "2026-06/OCTOPATH TRAVELER II",
+        "images": [
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg?t=1788247720",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/capsule_231x87.jpg?t=1788247720",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/capsule_184x69.jpg?t=1788247720",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/ss_063d6228ccd9256814aec0cd46ebb4c093b56fea.1920x1080.jpg?t=1788247720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/ss_dd347306294990fbb93e88a9fb6d694a7a2eec13.1920x1080.jpg?t=1788247720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/ss_ffcc9f56fdf7d36ad4c0414dd2d85ed7389b42fe.1920x1080.jpg?t=1788247720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/OCTOPATH TRAVELER II/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/ss_d94d1bdba59a0a021225949f13fa8036b85808a7.1920x1080.jpg?t=1788247720",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "OCTOPATH TRAVELER II - Launch Trailer - Nintendo Switch",
+          "video_id": "lgmLN1NHXyE",
+          "watch_url": "https://www.youtube.com/watch?v=lgmLN1NHXyE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lgmLN1NHXyE"
+        },
+        "local_media_page": "2026-06/OCTOPATH TRAVELER II/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB EN - BP Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257081807/317731ca566c161fb57a5dbabdf36414702c7281/movie_600x337.jpg?t=1734425550",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/799601/91577050e592180ddb9a8701204feec56a8faea7/1750743288/hls_264_master.m3u8?t=1734425550"
+          },
+          {
+            "title": "ESRB EN Accolades",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256933709/movie.293x165.jpg?t=1678490053",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/544600/5e4163d075f694698cad76d3834d3624b4ae3e54/1750743281/hls_264_master.m3u8?t=1678490053"
+          },
+          {
+            "title": "ESRB EN Demo",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929567/movie.293x165.jpg?t=1675962118",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/537362/6f9f3f80e6ae27981e75e7e10ca335428c150890/1750743268/hls_264_master.m3u8?t=1675962118"
+          },
+          {
+            "title": "ESRB EN December",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256921375/movie.293x165.jpg?t=1671121365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/522546/f19941b302f500e2549dba239df4671c9d712185/1750743233/hls_264_master.m3u8?t=1671121365"
+          },
+          {
+            "title": "NOV trailer - EN ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256914291/movie.293x165.jpg?t=1667432620",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/510550/9aa64d1e080a3967a1f8bdb3b4bc9d843e4408d3/1750743224/hls_264_master.m3u8?t=1667432620"
+          },
+          {
+            "title": "ESEB EN Pre-Purchase",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256905644/movie.293x165.jpg?t=1663083162",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1971650/495929/eb3684f9466939716ed3dbe54cd50a0cc8e08414/1750743192/hls_264_master.m3u8?t=1663083162"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1971650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Citizen Sleeper 2: Starward Vector",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2442460,
+      "release": {
+        "pc_release_date": "Jan 31, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Jump Over The Age"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2442460/",
+        "steam_listing_url": "https://store.steampowered.com/app/2442460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/2442460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A dice-driven RPG, in a human and heartfelt sci-fi world. You are an escaped android, with a malfunctioning body, a price on your head and no memory of your past. Get a ship, find a crew, and take on contracts while you navigate across the Starward Belt.",
+        "source": "https://store.steampowered.com/app/2442460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Dice",
+        "Cyberpunk",
+        "Story Rich",
+        "Sci-fi",
+        "Narrative",
+        "Tabletop",
+        "Hand-drawn",
+        "Dystopian ",
+        "Artificial Intelligence",
+        "Interactive Fiction",
+        "Text-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2442460"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/citizen-sleeper-2-starward-vector?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/citizen-sleeper-2-starward-vector"
+        },
+        "steam": {
+          "positive_percent": 94.1,
+          "review_count": 1316,
+          "positive_count": 1239,
+          "negative_count": 77,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2442460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 111,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2442460/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": 18,
+          "source": "https://www.dekudeals.com/items/citizen-sleeper-2-starward-vector",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 256,
+        "steam_median_hours": 4.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2442460",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Citizen Sleeper",
+        "Disco Elysium",
+        "I Was a Teenage Exocolonist"
+      ],
+      "similar_games_source": "Editorial recommendations based on choice-driven science fiction.",
+      "media": {
+        "directory": "2026-06/Citizen Sleeper 2- Starward Vector",
+        "images": [
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg?t=1797545823",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/fcb39295b23d3766f019c9a08c81ae175f4db98b/capsule_231x87.jpg?t=1797545823",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/fcb39295b23d3766f019c9a08c81ae175f4db98b/capsule_184x69.jpg?t=1797545823",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/ss_859c7899bb0395bce013043b96af878966847a7d.1920x1080.jpg?t=1797545823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/ss_6c1ca7e48af414d17ef78567aa64b694ae53b011.1920x1080.jpg?t=1797545823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/ss_dec2a941a6072a82ec7256bb7a827cd0c8b763e7.1920x1080.jpg?t=1797545823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Citizen Sleeper 2- Starward Vector/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2442460/ss_9c422460222eca604bc9b75f40d3cbbe516bd5e5.1920x1080.jpg?t=1797545823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Citizen Sleeper 2: Starward Vector – Launch Trailer – Nintendo Switch",
+          "video_id": "_RMbYkIMkBg",
+          "watch_url": "https://www.youtube.com/watch?v=_RMbYkIMkBg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_RMbYkIMkBg"
+        },
+        "local_media_page": "2026-06/Citizen Sleeper 2- Starward Vector/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257091787/75ecfb0ff8763fd4080ab8d16facb6c563eebcf6/movie_600x337.jpg?t=1759978886",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2442460/817751/db77238f3b84092be1ae98012b934aab7e8f4f9f/1750815029/hls_264_master.m3u8?t=1759978886"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948970/a8b8b8240263af878ca62ca621e1193ce6c17a50/movie_600x337.jpg?t=1733430489",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2442460/571541/adf9e389131d2022ddfc33289de2366e8c831966/1750815021/hls_264_master.m3u8?t=1733430489"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2442460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Life is Strange: Double Exposure",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1874000,
+      "release": {
+        "pc_release_date": "Oct 29, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Deck Nine Games"
+        ],
+        "publishers": [
+          "Square Enix"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1874000/",
+        "steam_listing_url": "https://store.steampowered.com/app/1874000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1874000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "When Max Caulfield finds her friend Safi dead in the snow, she tears open the way to a parallel timeline. Here, Safi is still alive - and still in danger! With her new power to Shift between two timelines – can Max solve and prevent the same murder?",
+        "source": "https://store.steampowered.com/app/1874000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "LGBTQ+",
+        "Female Protagonist",
+        "Story Rich",
+        "Choose Your Own Adventure",
+        "Romance",
+        "Third Person",
+        "Action",
+        "Mystery",
+        "Emotional",
+        "Drama",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1874000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/game/life-is-strange-double-exposure/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/life-is-strange-double-exposure"
+        },
+        "steam": {
+          "positive_percent": 68.5,
+          "review_count": 7607,
+          "positive_count": 5213,
+          "negative_count": 2394,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1874000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 89,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1874000/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 68,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 21,
+          "source": "https://www.dekudeals.com/items/life-is-strange-double-exposure",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 650,
+        "steam_median_hours": 10.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1874000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Life is Strange",
+        "Life is Strange: True Colors",
+        "Tell Me Why"
+      ],
+      "similar_games_source": "Editorial recommendations based on branching supernatural drama.",
+      "media": {
+        "directory": "2026-06/Life is Strange- Double Exposure",
+        "images": [
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/header.jpg?t=1796388019",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/b225a16e4e2c4a9069fc87609fc34df9f65c7943/capsule_231x87.jpg?t=1796388019",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/b225a16e4e2c4a9069fc87609fc34df9f65c7943/capsule_184x69.jpg?t=1796388019",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/ss_3356d63bf2b2fa2306a43e6a0553908e17732db8.1920x1080.jpg?t=1796388019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/ss_7fc1fbd1fbcfe04d2a32972983ff3e465483edcd.1920x1080.jpg?t=1796388019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/ss_a85aea632c7828e8084eb0f640b375bbaf6f348b.1920x1080.jpg?t=1796388019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Life is Strange- Double Exposure/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874000/ss_4eeac7642ef1bea76a8d7fb6a5e2acbbf03d70fc.1920x1080.jpg?t=1796388019",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Feel Everything - Life is Strange: Double Exposure Launch Trailer",
+          "video_id": "GjWCpLhSpfY",
+          "watch_url": "https://www.youtube.com/watch?v=GjWCpLhSpfY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/GjWCpLhSpfY"
+        },
+        "local_media_page": "2026-06/Life is Strange- Double Exposure/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB EN - accolades",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257071427/ae382ad5e25d67061ce5a99728c813cc0238c6b4/movie_600x337.jpg?t=1730921219",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1874000/782348/cd23d64ce18a8aa25691ab53d0be76852bee56e9/1750739216/hls_264_master.m3u8?t=1730921219"
+          },
+          {
+            "title": "PEGI EN FeelEverything",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069453/1d9e11fa59bd9c7a9e6cbf1030781d1d20573bb3/movie_600x337.jpg?t=1730223946",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1874000/778958/0f010b6702caa5ef974683ed0816e798d2a0960f/1750739210/hls_264_master.m3u8?t=1730223946"
+          },
+          {
+            "title": "PEGI EN Power&Suspects",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069440/8dee1680755adedf34311b34e0d1f53f8fbf1c95/movie_600x337.jpg?t=1730220640",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1874000/778939/edb2becbbeda726adfa092d9bc37f633adc93c7a/1750739201/hls_264_master.m3u8?t=1730220640"
+          },
+          {
+            "title": "ESRB EN Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028777/movie.293x165.jpg?t=1717959435",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1874000/710052/757ea2a64b1092cf110cde298c29a4c62bb0ef59/1750739200/hls_264_master.m3u8?t=1717959435"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1874000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Riftbreaker",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 780310,
+      "release": {
+        "pc_release_date": "Oct 14, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "EXOR Studios"
+        ],
+        "publishers": [
+          "EXOR Studios",
+          "Surefire.Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/780310/",
+        "steam_listing_url": "https://store.steampowered.com/app/780310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/780310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Riftbreaker is a solo or Co-op base-building, survival game with Action-RPG elements for up to 4 players. Hack & slash countless hordes of enemies. Build up your base, craft powerful weapons and research new inventions to survive.",
+        "source": "https://store.steampowered.com/app/780310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Base-Building",
+        "Online Co-Op",
+        "Multiplayer",
+        "Tower Defense",
+        "Survival",
+        "Action RPG",
+        "Hack and Slash",
+        "Exploration",
+        "Sandbox",
+        "Building",
+        "Crafting",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=780310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Includes level editor",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-riftbreaker?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/riftbreaker"
+        },
+        "steam": {
+          "positive_percent": 90.7,
+          "review_count": 22553,
+          "positive_count": 20457,
+          "negative_count": 2096,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=780310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 136,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/780310/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 34.5,
+          "completionist_hours": 59,
+          "source": "https://www.dekudeals.com/items/riftbreaker",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 549,
+        "steam_median_hours": 9.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=780310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Factorio",
+        "They Are Billions",
+        "Dyson Sphere Program"
+      ],
+      "similar_games_source": "Editorial recommendations based on base defense and automation.",
+      "media": {
+        "directory": "2026-06/The Riftbreaker",
+        "images": [
+          {
+            "path": "2026-06/The Riftbreaker/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/3f5251539a56b6a2ceb79d96657ce5bc2e09e8c5/header_alt_assets_7.jpg?t=1797363764",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/c315c1653e2315714b815677c8783e58b690ab14/capsule_231x87_alt_assets_7.jpg?t=1797363764",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/c315c1653e2315714b815677c8783e58b690ab14/capsule_184x69_alt_assets_7.jpg?t=1797363764",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/38f891f3f322b121f4e132cdb692ab31bac47b2b/ss_38f891f3f322b121f4e132cdb692ab31bac47b2b.1920x1080.jpg?t=1797363764",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/131200d5502de268835cc391bdb46ca482655ee2/ss_131200d5502de268835cc391bdb46ca482655ee2.1920x1080.jpg?t=1797363764",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/96e0d83e687eaa3d988a3a5c314c916dc89018a7/ss_96e0d83e687eaa3d988a3a5c314c916dc89018a7.1920x1080.jpg?t=1797363764",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/The Riftbreaker/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780310/96f5220c9b19ed6de2d47a3084bc79dad243b8d1/ss_96f5220c9b19ed6de2d47a3084bc79dad243b8d1.1920x1080.jpg?t=1797363764",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Riftbreaker - Launch Trailer",
+          "video_id": "BNJ5Mj8kiJA",
+          "watch_url": "https://www.youtube.com/watch?v=BNJ5Mj8kiJA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BNJ5Mj8kiJA"
+        },
+        "local_media_page": "2026-06/The Riftbreaker/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Riftbreaker - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256778423/movie.293x165.jpg?t=1685363769",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/272734/8aabee5597da56624d467f4086562fefa21bae2e/1750583288/hls_264_master.m3u8?t=1685363769"
+          },
+          {
+            "title": "The Riftbreaker - Co-Op Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186055/09dcccb717f02a9a9817e8f4ce6f3020057df7ff/movie_600x337.jpg?t=1756124145",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/1504544466/e90a8f6c16510aea1256c4a9c111a9cdd4c03e6d/1755696787/hls_264_master.m3u8?t=1756124145"
+          },
+          {
+            "title": "The Riftbreaker - Co-Op CG Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186152/b09dc43718c88315e8b2f3414a960937db95da78/movie_600x337.jpg?t=1756124153",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/2125023114/8002bdeb1cdc3b5105d92ee386add6548c1e3c3e/1755707794/hls_264_master.m3u8?t=1756124153"
+          },
+          {
+            "title": "The Riftbreaker - Base Building Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799235/movie.293x165.jpg?t=1685363773",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/309130/2be5a6f4c7c29c234e44ce439c833713fd6b9c69/1750583363/hls_264_master.m3u8?t=1685363773"
+          },
+          {
+            "title": "The Riftbreaker - Weapons Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830370/movie.293x165.jpg?t=1756124162",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/361760/8efec037a267953b9fdeda9593157e58cb6d373b/1750583384/hls_264_master.m3u8?t=1756124162"
+          },
+          {
+            "title": "The Riftbreaker",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256744601/movie.293x165.jpg?t=1685363786",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/780310/212055/57df1b311d34270aa33fcb323729a289d22883aa/1750583287/hls_264_master.m3u8?t=1685363786"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=780310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "INDIKA",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1373960,
+      "release": {
+        "pc_release_date": "May 2, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Odd Meter"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1373960/",
+        "steam_listing_url": "https://store.steampowered.com/app/1373960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1373960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Play a third-person, story-driven game set in alternative Russia at the turn of the XIX century where religious visions clash with harsh reality. INDIKA tells the story of a young nun who sets off on a journey of self-discovery with the most unusual companion by her side, the devil himself.",
+        "source": "https://store.steampowered.com/app/1373960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Surreal",
+        "Puzzle",
+        "Story Rich",
+        "Horror",
+        "Third Person",
+        "Psychedelic",
+        "Psychological",
+        "Dark",
+        "Exploration",
+        "Cinematic",
+        "Mystery",
+        "Female Protagonist"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1373960"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/indika?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/indika"
+        },
+        "steam": {
+          "positive_percent": 89.1,
+          "review_count": 7388,
+          "positive_count": 6584,
+          "negative_count": 804,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1373960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 154,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1373960/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/indika",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 370,
+        "steam_median_hours": 6.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1373960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Stanley Parable",
+        "Hellblade: Senua’s Sacrifice",
+        "The Path"
+      ],
+      "similar_games_source": "Editorial recommendations based on surreal narrative exploration.",
+      "media": {
+        "directory": "2026-06/INDIKA",
+        "images": [
+          {
+            "path": "2026-06/INDIKA/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/header.jpg?t=1796732400",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_231x87.jpg?t=1796732400",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/9c07b9beeba4b7a02cf46d930fd393eb9b13f5b0/capsule_184x69.jpg?t=1796732400",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/ss_5c65e022951d4d1a8392f5eae6e7567ed5eda0fd.1920x1080.jpg?t=1796732400",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/ss_e55bd23c8d96290d948d8b7ff4436084829ad6ee.1920x1080.jpg?t=1796732400",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/ss_e0b4aa2076f66f6b958341c8f0b09bded1253e33.1920x1080.jpg?t=1796732400",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/INDIKA/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1373960/ss_06379173cdf35151d892dbe72ea689480fad2a73.1920x1080.jpg?t=1796732400",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Indika - Official Launch Trailer",
+          "video_id": "OANaNIEAsWE",
+          "watch_url": "https://www.youtube.com/watch?v=OANaNIEAsWE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OANaNIEAsWE"
+        },
+        "local_media_page": "2026-06/INDIKA/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256998983/movie.293x165.jpg?t=1707155656",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1373960/658890/6ea562aefb3e0ff1c823f5af2894f3dbec7118b2/1750680502/hls_264_master.m3u8?t=1707155656"
+          },
+          {
+            "title": "11 Facts about INDIKA",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257023741/movie.293x165.jpg?t=1716906777",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1373960/701163/65c33ad56942544c057cce74c15eea786370e88f/1750680591/hls_264_master.m3u8?t=1716906777"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257020307/movie.293x165.jpg?t=1714658256",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1373960/695076/80c8fb1087641febd1ebcd64dedc27e911386a47/1750680535/hls_264_master.m3u8?t=1714658256"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021978/movie.293x165.jpg?t=1715266979",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1373960/698029/e744509e1119b74a3a36ecce07a0884ee80583b6/1750680579/hls_264_master.m3u8?t=1715266979"
+          },
+          {
+            "title": "Fair/Unfair Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257017942/movie.293x165.jpg?t=1713883769",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1373960/690973/87ad6aa2e614e7802a44c83a3f5f056c85ed3db7/1750680521/hls_264_master.m3u8?t=1713883769"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1373960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hell Clock",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1782460,
+      "release": {
+        "pc_release_date": "Jul 22, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rogue Snail"
+        ],
+        "publishers": [
+          "Mad Mushroom"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1782460/",
+        "steam_listing_url": "https://store.steampowered.com/app/1782460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1782460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Forge powerful builds with endless loot in this relentless combination of Roguelike and ARPG. Blast through dungeons and unleash inhuman powers in a dark fantasy twist on Brazil’s War of Canudos.",
+        "source": "https://store.steampowered.com/app/1782460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action RPG",
+        "Dark Fantasy",
+        "Horror",
+        "Indie",
+        "Demons",
+        "Loot",
+        "Action",
+        "RPG",
+        "Perma Death",
+        "Isometric",
+        "Action Roguelike",
+        "Dungeon Crawler"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1782460"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Contrast controls",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://gg.deals/game/hell-clock/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/hell-clock"
+        },
+        "steam": {
+          "positive_percent": 83.5,
+          "review_count": 3705,
+          "positive_count": 3092,
+          "negative_count": 613,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1782460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 38,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1782460/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 12.5,
+          "source": "https://www.dekudeals.com/items/hell-clock",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 504,
+        "steam_median_hours": 8.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1782460",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hades",
+        "Curse of the Dead Gods",
+        "Diablo IV"
+      ],
+      "similar_games_source": "Editorial recommendations based on isometric action roguelikes.",
+      "media": {
+        "directory": "2026-06/Hell Clock",
+        "images": [
+          {
+            "path": "2026-06/Hell Clock/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/ad535db40678e4c07263cd6378194d2f3924a36b/header_alt_assets_0.jpg?t=1794235130",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/7a68de140430fda054212c2d08a532880818d0ad/capsule_231x87_alt_assets_0.jpg?t=1794235130",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/7a68de140430fda054212c2d08a532880818d0ad/capsule_184x69_alt_assets_0.jpg?t=1794235130",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/0b3a59ae110b949908ea5f13a9a3c41abc53aa3b/ss_0b3a59ae110b949908ea5f13a9a3c41abc53aa3b.1920x1080.jpg?t=1794235130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/312e816f088978075c8c705ff68329b573b93851/ss_312e816f088978075c8c705ff68329b573b93851.1920x1080.jpg?t=1794235130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/4e9c8a6e4ab66e484f8ea22644c49d1b49b5b082/ss_4e9c8a6e4ab66e484f8ea22644c49d1b49b5b082.1920x1080.jpg?t=1794235130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Hell Clock/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782460/0cce73c8a760678e6588c810bcf9aab38bc1a0f0/ss_0cce73c8a760678e6588c810bcf9aab38bc1a0f0.1920x1080.jpg?t=1794235130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hell Clock | Launch Trailer | Play Now!",
+          "video_id": "0EXoQ_s6ppw",
+          "watch_url": "https://www.youtube.com/watch?v=0EXoQ_s6ppw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/0EXoQ_s6ppw"
+        },
+        "local_media_page": "2026-06/Hell Clock/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Journey of Miracles Update | Dev Preview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257460156/883170032bfd0d8a364e516a5200f65841a7c83c/movie_600x337.jpg?t=1792000905",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/1663801519/e64c2f45f227066313e6aaece9b79f8001130245/1791938136/hls_264_master.m3u8?t=1792000905"
+          },
+          {
+            "title": "Hell Clock: Cursed War | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257373242/5f3ea1befb51609e08817944fff57cde9933a28a/movie_600x337.jpg?t=1783620119",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/2603790/2eb5d1f8aa77b8679f60e38fdbed31b6fc835329/1783545964/hls_264_master.m3u8?t=1783620119"
+          },
+          {
+            "title": "Hell Clock: Cursed War | Skills Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257350589/4a8575f7dfdb68174106ba7ad1a63f4ae2fe130a/movie_600x337.jpg?t=1780609289",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/309992970/326a69bee9da27019e6c1719e7c79e2a601e881c/1780588012/hls_264_master.m3u8?t=1780609289"
+          },
+          {
+            "title": "Hell Clock: Cursed War | Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257340353/04d582ef77ed7d69cec79bc1881578183c621599/movie_600x337.jpg?t=1780588820",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/559059374/9a66d5d9ef4461b45c4d857eb62545998bc205eb/1779312058/hls_264_master.m3u8?t=1780588820"
+          },
+          {
+            "title": "Hell Clock Cursed War Expansion and Console Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324563/ff3a8491fa4fef5a0e74843f949283f0cd89165f/movie_600x337.jpg?t=1777065222",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/992907338/dbfa8c95fd6567b1e901fde1b7c161ae92cb018b/1776975616/hls_264_master.m3u8?t=1777065222"
+          },
+          {
+            "title": "Hell Clock Expo Update Movement Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257234758/e8574493bcca7712a60a7fd041502e7630583b70/movie_600x337.jpg?t=1763839785",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/1289182915/7198603b6ba6b773a58496bdc3386475c3e8810b/1763596393/hls_264_master.m3u8?t=1763839785"
+          },
+          {
+            "title": "Hell Clock Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257172046/352fc0a74af3f5e895e62d0ce21a9b93311e1d9d/movie_600x337.jpg?t=1763839786",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1782460/1621415786/b5465ff0c4c5c8f9819acd5436eec51c3354edf4/1753132293/hls_264_master.m3u8?t=1763839786"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1782460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Construction Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1273400,
+      "release": {
+        "pc_release_date": "Sep 20, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "weltenbauer. Software Entwicklung GmbH"
+        ],
+        "publishers": [
+          "astragon Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1273400/",
+        "steam_listing_url": "https://store.steampowered.com/app/1273400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1273400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Construction Simulator has returned – larger and more impressive than ever! Fulfil your ambition to become a successful construction entrepreneur by establishing your business from scratch, assisted by your mentor Hape.",
+        "source": "https://store.steampowered.com/app/1273400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Multiplayer",
+        "Building",
+        "Online Co-Op",
+        "Open World",
+        "Relaxing",
+        "Realistic",
+        "Driving",
+        "Education",
+        "Immersive Sim",
+        "Transportation",
+        "Automobile Sim"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1273400"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Steam Input API Support",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/construction-simulator"
+        },
+        "steam": {
+          "positive_percent": 81.5,
+          "review_count": 11611,
+          "positive_count": 9468,
+          "negative_count": 2143,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1273400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 200,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1273400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 53.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 209,
+          "source": "https://www.dekudeals.com/items/construction-simulator",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 608,
+        "steam_median_hours": 10.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1273400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Construction Simulator 2015",
+        "SnowRunner",
+        "Farming Simulator 22"
+      ],
+      "similar_games_source": "Editorial recommendations based on heavy equipment simulation.",
+      "media": {
+        "directory": "2026-06/Construction Simulator",
+        "images": [
+          {
+            "path": "2026-06/Construction Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/header.jpg?t=1797848622",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/capsule_231x87.jpg?t=1797848622",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/capsule_184x69.jpg?t=1797848622",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/ss_307bcfed98b63f356a9487780603a50be1e25a60.1920x1080.jpg?t=1797848622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/ss_a7feb4e87697894a992bb5bc1af93d0437b09664.1920x1080.jpg?t=1797848622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/ss_204550666a72db15c89f3abcb9028fc75398b350.1920x1080.jpg?t=1797848622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Construction Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1273400/ss_be28023ffe48abe37d4a5f0abef0768d46f985ee.1920x1080.jpg?t=1797848622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Construction Simulator - Official Release Trailer",
+          "video_id": "B-qFoictAc4",
+          "watch_url": "https://www.youtube.com/watch?v=B-qFoictAc4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B-qFoictAc4"
+        },
+        "local_media_page": "2026-06/Construction Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Construction Simulator - Recap",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256990174/movie.293x165.jpg?t=1703081617",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1273400/642684/47f4596fcc022be3d26a1e5aaf60380a213a7f59/1750659264/hls_264_master.m3u8?t=1703081617"
+          },
+          {
+            "title": "Release Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256906728/movie.293x165.jpg?t=1683202730",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1273400/497715/2cb0a8c887b6fad299338a1ba1c518bb27225f5e/1750659262/hls_264_master.m3u8?t=1683202730"
+          },
+          {
+            "title": "Brands Showcase Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256898335/movie.293x165.jpg?t=1683202764",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1273400/483060/49b1392f2e63b31b656e5164c9ac05fa39b7c391/1750659236/hls_264_master.m3u8?t=1683202764"
+          },
+          {
+            "title": "Multiplayer Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904039/movie.293x165.jpg?t=1683202771",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1273400/493160/1458b5ef09c393f27f074858751cea82b8a9ecfb/1750659238/hls_264_master.m3u8?t=1683202771"
+          },
+          {
+            "title": "Announcement Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256889262/movie.293x165.jpg?t=1683202744",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1273400/467704/b177cabb8e226ecf1bc3283926c2d861feaef961/1750659235/hls_264_master.m3u8?t=1683202744"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1273400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Overlooting",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 3410180,
+      "release": {
+        "pc_release_date": "Sep 1, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Posing Possums"
+        ],
+        "publishers": [
+          "Posing Possums"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/3410180/",
+        "steam_listing_url": "https://store.steampowered.com/app/3410180/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/3410180/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Adapt your strategy to a skill tree that changes every run, combine pieces of equipment to form powerful synergies and create a game-changing build capable of defeating the bosses that will try to stop you. In this Inventory Management Roguelike two games never feel the same!",
+        "source": "https://store.steampowered.com/app/3410180/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Inventory Management",
+        "Loot",
+        "Roguelite",
+        "Dungeon Crawler",
+        "Pixel Graphics",
+        "Roguelike",
+        "RPG",
+        "Character Customization",
+        "Replay Value",
+        "Turn-Based Combat",
+        "Turn-Based Strategy",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=3410180"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 80,
+          "review_count": 1436,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://store.steampowered.com/app/3410180/",
+          "scope": "All Steam store reviews",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 18,
+          "completionist_hours": 35,
+          "source": "https://www.dekudeals.com/items/overlooting",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 232,
+        "steam_median_hours": 3.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=3410180",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Backpack Hero",
+        "Backpack Battles",
+        "Loop Hero"
+      ],
+      "similar_games_source": "Editorial recommendations based on inventory-driven roguelikes.",
+      "media": {
+        "directory": "2026-06/Overlooting",
+        "images": [
+          {
+            "path": "2026-06/Overlooting/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/fe93f810b7747c58768081f7d848d417a186f3a9/header.jpg?t=1795025802",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/0777745b89bf31ec4c4a10262775f9f9cac83ecb/capsule_231x87.jpg?t=1795025802",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/0777745b89bf31ec4c4a10262775f9f9cac83ecb/capsule_184x69.jpg?t=1795025802",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/77b2a973a408bb72ff8de9f07be62656891a685f/ss_77b2a973a408bb72ff8de9f07be62656891a685f.1920x1080.jpg?t=1795025802",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/438211b7f5d57bf79f6c28c0a7b93256c39931f6/ss_438211b7f5d57bf79f6c28c0a7b93256c39931f6.1920x1080.jpg?t=1795025802",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/755e68cb142636ab292f5ccd8bf085059f028968/ss_755e68cb142636ab292f5ccd8bf085059f028968.1920x1080.jpg?t=1795025802",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-06/Overlooting/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/285a28d654c4d1658f80469628e64b228f0fc4c3/ss_285a28d654c4d1658f80469628e64b228f0fc4c3.1920x1080.jpg?t=1795025802",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Overlooting - Release Trailer",
+          "video_id": "-OftHMf2hbU",
+          "watch_url": "https://www.youtube.com/watch?v=-OftHMf2hbU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-OftHMf2hbU"
+        },
+        "local_media_page": "2026-06/Overlooting/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257191799/1a40c3038be59591618c0de61f62f00aeb26f36e/movie_600x337.jpg?t=1756747509",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/3410180/1755316481/faa6c8858f5e08c31eae7441131327a7dc0c7fd8/1756745203/hls_264_master.m3u8?t=1756747509"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/06/humble-choice-for-june-2026-brings-octopath-traveler-ii-and-citizen-sleeper-2/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=3410180&cc=us&l=en"
+      }
+    }
+  ]
+}

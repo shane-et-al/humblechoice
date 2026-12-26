@@ -1,0 +1,1729 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-03",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2026/03/04/march-2026s-humble-choice-bundle-is-here/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Tempest Rising",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1486920,
+      "release": {
+        "pc_release_date": "Apr 24, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Slipgate Ironworks™"
+        ],
+        "publishers": [
+          "3D Realms",
+          "Knights Peak",
+          "Saber Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1486920/",
+        "steam_listing_url": "https://store.steampowered.com/app/1486920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1486920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Command distinct factions in a desperate struggle for power and resources in Tempest Rising - a classic RTS set on Earth after a nuclear war.",
+        "source": "https://store.steampowered.com/app/1486920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RTS",
+        "Strategy",
+        "Base-Building",
+        "Singleplayer",
+        "Multiplayer",
+        "Isometric",
+        "3D",
+        "Real-Time",
+        "War",
+        "Action",
+        "PvP",
+        "Action RTS"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1486920"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/tempest-rising?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/tempest-rising"
+        },
+        "steam": {
+          "positive_percent": 86.9,
+          "review_count": 10309,
+          "positive_count": 8954,
+          "negative_count": 1355,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1486920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 132,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1486920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 24.5,
+          "completionist_hours": 33.5,
+          "source": "https://www.dekudeals.com/items/tempest-rising",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 257,
+        "steam_median_hours": 4.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1486920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Command & Conquer",
+        "Red Alert 2",
+        "Act of War"
+      ],
+      "similar_games_source": "Editorial recommendations based on base-building real-time strategy.",
+      "media": {
+        "directory": "2026-03/Tempest Rising",
+        "images": [
+          {
+            "path": "2026-03/Tempest Rising/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/header.jpg?t=1795526498",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/d95b5528c7c6ba1a433d5b10c47fbaa222396d0a/capsule_231x87.jpg?t=1795526498",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/d95b5528c7c6ba1a433d5b10c47fbaa222396d0a/capsule_184x69.jpg?t=1795526498",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/4f30073f14eacfbe420f3ca99839e26d35ba24a0/ss_4f30073f14eacfbe420f3ca99839e26d35ba24a0.1920x1080.jpg?t=1795526498",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/e7185cf3932f58f3635de5b366338aa12e4712e6/ss_e7185cf3932f58f3635de5b366338aa12e4712e6.1920x1080.jpg?t=1795526498",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/e63327568870625623b033cc42d57882ebfeeb7c/ss_e63327568870625623b033cc42d57882ebfeeb7c.1920x1080.jpg?t=1795526498",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Tempest Rising/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486920/cb5e131c5a505498b8db1d1e3c2d458bdac53296/ss_cb5e131c5a505498b8db1d1e3c2d458bdac53296.1920x1080.jpg?t=1795526498",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tempest Rising - Official Launch Trailer | Galaxies Gaming Showcase 2025",
+          "video_id": "mFiNt_ZEjnA",
+          "watch_url": "https://www.youtube.com/watch?v=mFiNt_ZEjnA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mFiNt_ZEjnA"
+        },
+        "local_media_page": "2026-03/Tempest Rising/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Veti Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257435075/15aebac78dad9a8369cf74534a090cd730ae6f3b/movie_600x337.jpg?t=1790694046",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/937065900/3af8f8880033707942c9042df7ce31a6d05140c2/1790347776/hls_264_master.m3u8?t=1790694046"
+          },
+          {
+            "title": "Veti Release Date Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257424463/6120c874eb16d94f8a082655bcac585e112e714f/movie_600x337.jpg?t=1789390796",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/2103927827/6564ba98803af7b63749038836d73d8216aa24be/1789382418/hls_264_master.m3u8?t=1789390796"
+          },
+          {
+            "title": "Tempest Rising Veti Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257373777/e5f797a24c993911a08e7e560c30a5b4c0fc1da0/movie_600x337.jpg?t=1783616552",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/1538030008/3219082564423378d925cbefa4939e191b9ebcaa/1783611366/hls_264_master.m3u8?t=1783616552"
+          },
+          {
+            "title": "Superior Firepower Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257241643/7944bab97c94c6a3a2cc703242498e6ef41a7be6/movie_600x337.jpg?t=1764687459",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/545841768/537357e9af1ed20ad9e73d91cbbd382a415eac4e/1764622394/hls_264_master.m3u8?t=1764687459"
+          },
+          {
+            "title": "Triple Threat Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257194983/0f5d2d21190e8de4f4ec31baba471332d521bcdb/movie_600x337.jpg?t=1757428787",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/1603064180/5b204e841402c4dd5ccb68f6a346159114fa8863/1757411034/hls_264_master.m3u8?t=1757428787"
+          },
+          {
+            "title": "Rally & Recon Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257158714/ead628c1404baabc3fea804f6d224c7d5e81db38/movie_600x337.jpg?t=1750341671",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/127923610/70c54e12fc64735c202ac4d313e221b8b81c23f2/1750328288/hls_264_master.m3u8?t=1750341671"
+          },
+          {
+            "title": "Tempest Rising - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257136368/ed1f2a5ed9e45622183be4fabea195ff0f0b77d9/movie_600x337.jpg?t=1746626551",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/1578453064/cdace906a8924cf3219201c84011bc77724c1342/1750694159/hls_264_master.m3u8?t=1746626551"
+          },
+          {
+            "title": "Tempest Rising - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257130363/dd4e02a216abaafecfa0b10144b148f59b2f30e5/movie_600x337.jpg?t=1745514076",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/877219/31f7d64a961cd5b79ed8494f3acc6a51b35bb0d0/1750694116/hls_264_master.m3u8?t=1745514076"
+          },
+          {
+            "title": "The OST Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257130868/fa703c14fc650a27749fb30e417da7d29f1c0038/movie_600x337.jpg?t=1745597966",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1486920/877986/1336b4c77a0120872e39ecbb8e0024c9f85e6d54/1750837071/hls_264_master.m3u8?t=1745597966"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1486920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Chants of Sennaar",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1931770,
+      "release": {
+        "pc_release_date": "Sep 5, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rundisc"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1931770/",
+        "steam_listing_url": "https://store.steampowered.com/app/1931770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1931770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In this award-winning puzzle adventure game, play as the Traveler on a quest to reunite the Peoples of the Tower. Observe, listen, and decipher ancient languages in a fascinating universe inspired by the Myth of Babel.",
+        "source": "https://store.steampowered.com/app/1931770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Singleplayer",
+        "Adventure",
+        "Indie",
+        "Colorful",
+        "Word Game",
+        "Point & Click",
+        "Atmospheric",
+        "Detective",
+        "Stylized",
+        "Mythology",
+        "Language Learning"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1931770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/chants-of-sennaar?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/chants-of-sennaar"
+        },
+        "steam": {
+          "positive_percent": 98.3,
+          "review_count": 32694,
+          "positive_count": 32128,
+          "negative_count": 566,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1931770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 897,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1931770/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/chants-of-sennaar",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 280,
+        "steam_median_hours": 4.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1931770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Heaven’s Vault",
+        "Return of the Obra Dinn",
+        "The Case of the Golden Idol"
+      ],
+      "similar_games_source": "Editorial recommendations based on language and deduction puzzles.",
+      "media": {
+        "directory": "2026-03/Chants of Sennaar",
+        "images": [
+          {
+            "path": "2026-03/Chants of Sennaar/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg?t=1797432275",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_231x87.jpg?t=1797432275",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/capsule_184x69.jpg?t=1797432275",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0461966d2cf288b631165c5e1e00399483bb52c7.1920x1080.jpg?t=1797432275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_0c7b55a542bab74ccb3bbab18346c0f68296ebf4.1920x1080.jpg?t=1797432275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_adcaa7de0b90bc02a927ec7119f889a0834e8484.1920x1080.jpg?t=1797432275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Chants of Sennaar/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/ss_d194cfba045634d86c99aec5ed7ecbf7270cb8a2.1920x1080.jpg?t=1797432275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Chants of Sennaar - Launch Trailer",
+          "video_id": "__hzPH3tcvA",
+          "watch_url": "https://www.youtube.com/watch?v=__hzPH3tcvA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/__hzPH3tcvA"
+        },
+        "local_media_page": "2026-03/Chants of Sennaar/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Chants of Sennaar - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256967855/movie.293x165.jpg?t=1693929330",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1931770/604477/b2da0ffce2d90b501f80e6213e122507a5ca338a/1750741385/hls_264_master.m3u8?t=1693929330"
+          },
+          {
+            "title": "Chants of Sennaar - Release Date Reveal Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942086/movie.293x165.jpg?t=1681923815",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1931770/559445/fdaf7d833b38edd65763c42f6002f272a672b543/1750741384/hls_264_master.m3u8?t=1681923815"
+          },
+          {
+            "title": "Chants of Sennaar - Reveal Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883028/movie.293x165.jpg?t=1650450496",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1931770/456742/6fa44535519b9153879992382e84ee979d96e71f/1750741373/hls_264_master.m3u8?t=1650450496"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1931770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SWORN",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1763250,
+      "release": {
+        "pc_release_date": "Sep 23, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Windwalk Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1763250/",
+        "steam_listing_url": "https://store.steampowered.com/app/1763250/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/1763250/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "SWORN is a 1-4 player co-op action rogue-like. Explore and reclaim a fallen Camelot from the reign of a corrupted Arthur and his Knights of the Round Table.",
+        "source": "https://store.steampowered.com/app/1763250/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Rogue-lite",
+        "Co-op",
+        "Action Roguelike",
+        "Indie",
+        "Hack and Slash",
+        "Action",
+        "Online Co-Op",
+        "Rogue-like",
+        "RPG",
+        "Mythology",
+        "Dungeon Crawler",
+        "Isometric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1763250"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/sworn"
+        },
+        "steam": {
+          "positive_percent": 79.8,
+          "review_count": 3958,
+          "positive_count": 3157,
+          "negative_count": 801,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1763250",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 89,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1763250/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 48,
+          "source": "https://www.dekudeals.com/items/sworn",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 345,
+        "steam_median_hours": 5.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1763250",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hades",
+        "Ember Knights",
+        "Ravenswatch"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative action roguelikes.",
+      "media": {
+        "directory": "2026-03/SWORN",
+        "images": [
+          {
+            "path": "2026-03/SWORN/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/header.jpg?t=1780480778",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/9448c656d4fc71fe3298fdda38d4bb65d3e07440/capsule_231x87.jpg?t=1780480778",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/9448c656d4fc71fe3298fdda38d4bb65d3e07440/capsule_184x69.jpg?t=1780480778",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/bdcaf044e93fc0be26f20cadeb55d5f314f68592/ss_bdcaf044e93fc0be26f20cadeb55d5f314f68592.1920x1080.jpg?t=1780480778",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/ss_eb35350fe9c269f8c0ca2d9c97c312845b0a688d.1920x1080.jpg?t=1780480778",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/ss_984229e9e375c50c9fd669d8c6860903cc50eb7a.1920x1080.jpg?t=1780480778",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/SWORN/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1763250/ss_5bdc10cafafb879fdce4cf4e3fe6f6e1a1b9def6.1920x1080.jpg?t=1780480778",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sworn - Official Launch Trailer",
+          "video_id": "vYvvNtPP9Pc",
+          "watch_url": "https://www.youtube.com/watch?v=vYvvNtPP9Pc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vYvvNtPP9Pc"
+        },
+        "local_media_page": "2026-03/SWORN/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SWORN -  1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257204554/cca6b02638951f970e49e80d2a4e7760ebc829cd/movie_600x337.jpg?t=1758643305",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1763250/1021490164/4c463eb2a95c1b1a8d0da9f6d421481849931ac1/1758621739/hls_264_master.m3u8?t=1758643305"
+          },
+          {
+            "title": "SWORN | 1.0 Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257190665/babdb7286082d51dbfd29e4e9baac755e214ec0e/movie_600x337.jpg?t=1756477540",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1763250/464501965/3d4f559d90f5bf7a70a614ccd7ec1ec628e54be9/1756463953/hls_264_master.m3u8?t=1756477540"
+          },
+          {
+            "title": "SWORN |  launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257095259/5d4186f119b0a51767e011461344b3c37fdd07fd/movie_600x337.jpg?t=1738861103",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1763250/824010/21061d662a274a183fd3c94b0e858f64df471bd5/1750733426/hls_264_master.m3u8?t=1738861103"
+          },
+          {
+            "title": "SWORN | Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257090539/f3a60466eb7e6b9ef5cbe488db3d3b3269138dd2/movie_600x337.jpg?t=1737381531",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1763250/815450/b83351cab7119dacadf5782cb2198781f216ca2e/1750733420/hls_264_master.m3u8?t=1737381531"
+          },
+          {
+            "title": "SWORN | Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257009056/movie.293x165.jpg?t=1711137463",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1763250/676355/e8ddd51d8ee602864bb39391f206bd3d7fcbeb79/1750733402/hls_264_master.m3u8?t=1711137463"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1763250&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Etrian Odyssey III HD",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1810820,
+      "release": {
+        "pc_release_date": "Jun 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATLUS"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1810820/",
+        "steam_listing_url": "https://store.steampowered.com/app/1810820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/1810820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Set sail to an undersea labyrinth in search of the Deep City of Armoroad! Lead a party of adventurers to explore the vast dungeon in search of untold technology, treasure, and lost secrets.",
+        "source": "https://store.steampowered.com/app/1810820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Dungeon Crawler",
+        "RPG",
+        "Adventure",
+        "JRPG",
+        "Turn-Based Combat",
+        "Singleplayer",
+        "2D",
+        "Party-Based RPG",
+        "Fantasy",
+        "Grid-Based Movement",
+        "3D",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1810820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 88.8,
+          "review_count": 616,
+          "positive_count": 547,
+          "negative_count": 69,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1810820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1810820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 179,
+        "steam_median_hours": 2.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1810820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Etrian Odyssey II HD",
+        "Labyrinth of Galleria",
+        "Mary Skelter"
+      ],
+      "similar_games_source": "Editorial recommendations based on party-based dungeon crawling.",
+      "media": {
+        "directory": "2026-03/Etrian Odyssey III HD",
+        "images": [
+          {
+            "path": "2026-03/Etrian Odyssey III HD/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/header.jpg?t=1798072186",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/capsule_231x87.jpg?t=1798072186",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/capsule_184x69.jpg?t=1798072186",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/ss_b012e01d49afcf244a7dda09ce79640a26ef6fe6.1920x1080.jpg?t=1798072186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/ss_e1386aadcdb97e928a3fdf95b7f4c6e448dc48b7.1920x1080.jpg?t=1798072186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/ss_39a448788d6bf71854a5477ec1d6062c972c6db1.1920x1080.jpg?t=1798072186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Etrian Odyssey III HD/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1810820/ss_78edb2db89217f563e8651907a1836367faa459c.1920x1080.jpg?t=1798072186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Etrian Odyssey Origins Collection — Launch Trailer | Nintendo Switch, Steam",
+          "video_id": "RSeXc8JwwFw",
+          "watch_url": "https://www.youtube.com/watch?v=RSeXc8JwwFw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RSeXc8JwwFw",
+          "note": "Official collection trailer covering all three HD games."
+        },
+        "local_media_page": "2026-03/Etrian Odyssey III HD/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Trailer (US)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955147/movie.293x165.jpg?t=1687783742",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1810820/581965/31797d7e1c4d27f243d6721dcf3bd82977925f81/1751033620/hls_264_master.m3u8?t=1687783742"
+          },
+          {
+            "title": "Gameplay ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942040/movie.293x165.jpg?t=1681912667",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1810820/559356/e32e233f248f94f6b51425c362891e7106bd54cc/1751033616/hls_264_master.m3u8?t=1681912667"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1810820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Bread & Fred",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1607680,
+      "release": {
+        "pc_release_date": "May 23, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SandCastles Studio"
+        ],
+        "publishers": [
+          "Infogrames",
+          "Atari"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1607680/",
+        "steam_listing_url": "https://store.steampowered.com/app/1607680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1607680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
+        "source": "https://store.steampowered.com/app/1607680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "Local Co-Op",
+        "Cute",
+        "Pixel Graphics",
+        "2D Platformer",
+        "Multiplayer",
+        "Difficult",
+        "Precision Platformer",
+        "Platformer",
+        "2D",
+        "Local Multiplayer",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1607680"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/bread-fred/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/bread-and-fred"
+        },
+        "steam": {
+          "positive_percent": 78.5,
+          "review_count": 4290,
+          "positive_count": 3369,
+          "negative_count": 921,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1607680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 43,
+            "review_count": 44,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1607680/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/bread-and-fred",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 119,
+        "steam_median_hours": 1.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1607680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Heave Ho",
+        "PICO PARK",
+        "Chained Together"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative physics platforming.",
+      "media": {
+        "directory": "2026-03/Bread & Fred",
+        "images": [
+          {
+            "path": "2026-03/Bread & Fred/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/header.jpg?t=1773071421",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/f5df5f261dc7c5c58bda1f1c3709fefa80d78466/capsule_231x87.jpg?t=1773071421",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/f5df5f261dc7c5c58bda1f1c3709fefa80d78466/capsule_184x69.jpg?t=1773071421",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/ss_7e1f28d600cb16d3ec858b3a76678bc9adbc1703.1920x1080.jpg?t=1773071421",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/ss_3ee71d1a5671dec4b2516e5803f44aa31798ec86.1920x1080.jpg?t=1773071421",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/ss_409f4c593c89933bce474d0697952d5d1a50f69d.1920x1080.jpg?t=1773071421",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Bread & Fred/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/ss_0d68f7d9555858d657f716d2f2933603210c6125.1920x1080.jpg?t=1773071421",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bread & Fred - Official Console Launch Trailer",
+          "video_id": "SRdxO6JyHuk",
+          "watch_url": "https://www.youtube.com/watch?v=SRdxO6JyHuk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SRdxO6JyHuk"
+        },
+        "local_media_page": "2026-03/Bread & Fred/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Super Duper Ultra Redux Mixtape Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970232/movie.293x165.jpg?t=1695053426",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1607680/608824/9c1c0c3e54f4589b0956979c1875b8adcb50b452/1750710677/hls_264_master.m3u8?t=1695053426"
+          },
+          {
+            "title": "Online Multiplayer Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955841/movie.293x165.jpg?t=1695049332",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1607680/583167/9ae103f3061b13d17237b7727ffec2337600aa8a/1750711504/hls_264_master.m3u8?t=1695049332"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948519/movie.293x165.jpg?t=1684854189",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1607680/570766/2efbfdc4039297fc457b51aab49f63af3ee5cffa/1750710659/hls_264_master.m3u8?t=1684854189"
+          },
+          {
+            "title": "Ode to Joy | Release Date Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256945084/movie.293x165.jpg?t=1683310148",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1607680/564473/07b2e777220ce08a7e2687fdf30d8a1640630e84/1750710650/hls_264_master.m3u8?t=1683310148"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256921287/movie.293x165.jpg?t=1683310153",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1607680/522393/6548ff75f5042b4ad368ffc09cf9ea05d25f2653/1750710647/hls_264_master.m3u8?t=1683310153"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1607680&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Zero Hour",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1359090,
+      "release": {
+        "pc_release_date": "Sep 9, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AttritoM7 Productions"
+        ],
+        "publishers": [
+          "AttritoM7 Productions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1359090/",
+        "steam_listing_url": "https://store.steampowered.com/app/1359090/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1359090/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Zero Hour is a tactical FPS with online team-based game play that takes place in a variety of fictional locations interpreted in Bangladesh with Real-life scale & resource management. It brings a grounded, close quarter combat experience to the game.",
+        "source": "https://store.steampowered.com/app/1359090/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tactical",
+        "Shooter",
+        "FPS",
+        "Realistic",
+        "Multiplayer",
+        "Action",
+        "Singleplayer",
+        "Co-op",
+        "Military",
+        "First-Person",
+        "Online Co-Op",
+        "Third-Person Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1359090"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Stats",
+          "Steam Leaderboards",
+          "Commentary available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 78.2,
+          "review_count": 28665,
+          "positive_count": 22408,
+          "negative_count": 6257,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1359090",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 37,
+            "review_count": 67,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1359090/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 211,
+        "steam_median_hours": 3.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1359090",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ready or Not",
+        "SWAT 4",
+        "Ground Branch"
+      ],
+      "similar_games_source": "Editorial recommendations based on tactical team shooters.",
+      "media": {
+        "directory": "2026-03/Zero Hour",
+        "images": [
+          {
+            "path": "2026-03/Zero Hour/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/header.jpg?t=1796750005",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/capsule_231x87.jpg?t=1796750005",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/capsule_184x69.jpg?t=1796750005",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/ss_03d16be9335dc4e37abf3dde411e3525d244def6.1920x1080.jpg?t=1796750005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/ss_a151bb2c5ccb1cfd8022e29285d32a19c724bde0.1920x1080.jpg?t=1796750005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/ss_abe0a2d61ddff4c9cd1b64ff23ee8cbc72ae4469.1920x1080.jpg?t=1796750005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Zero Hour/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/ss_ffe0b104b676178b29cd807f036d5c71d45d1ae5.1920x1080.jpg?t=1796750005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Zero Hour - Official 1.0 Launch Trailer",
+          "video_id": "Zx4sP467LM0",
+          "watch_url": "https://www.youtube.com/watch?v=Zx4sP467LM0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Zx4sP467LM0"
+        },
+        "local_media_page": "2026-03/Zero Hour/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Zero Hour launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257053575/movie.293x165.jpg?t=1725897669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/753078/d5d666e55a84b092438ed29240b5fbb6c541992f/1750677543/hls_264_master.m3u8?t=1725897669"
+          },
+          {
+            "title": "Zero Hour : Critical Response Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257049666/movie.293x165.jpg?t=1724696845",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/746364/2ec9d17fef4a3e232b237f04d14033b090ab6d1d/1750677539/hls_264_master.m3u8?t=1724696845"
+          },
+          {
+            "title": "Zero Hour | Three-year Anniversary Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964613/movie.293x165.jpg?t=1692433621",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/598791/a3e97a8893e5e836a1569afede5cad7f2caa492c/1750677526/hls_264_master.m3u8?t=1692433621"
+          },
+          {
+            "title": "Zero Hour | Operation Storm Harbor",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257003345/movie.293x165.jpg?t=1708876768",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/666526/70484cfe288efde826ac1ebce644df327d4bf8e2/1750677539/hls_264_master.m3u8?t=1708876768"
+          },
+          {
+            "title": "Zero Hour | Update Part 5",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256991177/movie.293x165.jpg?t=1703688466",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/644356/637b49bca870b4e0573c1c927641e266c99665db/1750678748/hls_264_master.m3u8?t=1703688466"
+          },
+          {
+            "title": "Zero Hour | Operation Thunder",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904562/movie.293x165.jpg?t=1687884930",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/494014/2077e4477dd0e774b49232db48c446525f0b989f/1750677516/hls_264_master.m3u8?t=1687884930"
+          },
+          {
+            "title": "Operation Black Dawn 101",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835100/movie.293x165.jpg?t=1687884943",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1359090/370370/7e273e282a67bbf07c117a5ba21f279bcbe58f0a/1750677499/hls_264_master.m3u8?t=1687884943"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1359090&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Smalland: Survive the Wilds",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 768200,
+      "release": {
+        "pc_release_date": "Feb 15, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Max Ent Games Ltd"
+        ],
+        "publishers": [
+          "Max Ent Games Ltd"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/768200/",
+        "steam_listing_url": "https://store.steampowered.com/app/768200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/768200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience a big adventure on a tiny scale! Enjoy multiplayer survival in a vast, hazardous world. Preparation is key when you're this small & at the bottom of the food chain. Craft weapons & armour, tame & ride creatures, build encampments & explore a strange new land.",
+        "source": "https://store.steampowered.com/app/768200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Multiplayer",
+        "Open World Survival Craft",
+        "Base-Building",
+        "Online Co-Op",
+        "Open World",
+        "Crafting",
+        "Building",
+        "Co-op",
+        "Exploration",
+        "Singleplayer",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=768200"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/smalland-survive-the-wilds"
+        },
+        "steam": {
+          "positive_percent": 82.2,
+          "review_count": 8199,
+          "positive_count": 6739,
+          "negative_count": 1460,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=768200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 71,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/768200/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 31,
+          "main_plus_extras_hours": 34.5,
+          "completionist_hours": 34.5,
+          "source": "https://www.dekudeals.com/items/smalland-survive-the-wilds",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1014,
+        "steam_median_hours": 16.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=768200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Grounded",
+        "The Forest",
+        "Valheim"
+      ],
+      "similar_games_source": "Editorial recommendations based on survival crafting at miniature scale.",
+      "media": {
+        "directory": "2026-03/Smalland- Survive the Wilds",
+        "images": [
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/67c3d2f6d897225f951655df0efc1b7bb33d9d08/header.jpg?t=1787165670",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/capsule_231x87.jpg?t=1787165670",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/capsule_184x69.jpg?t=1787165670",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/ss_a8181478ebe43df02ff321e19a7061da510a0644.1920x1080.jpg?t=1787165670",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/ss_8367f4da58a7200a4b3bc7ea8a1da92cfe5b455d.1920x1080.jpg?t=1787165670",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/ss_f0d99c1761214634ff988d58ac51fc81aa6b0d79.1920x1080.jpg?t=1787165670",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Smalland- Survive the Wilds/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/ss_a9a574425cbf492f9a56f68a6c5bf2aa7a9d63d5.1920x1080.jpg?t=1787165670",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Smalland: Survive the Wilds - Launch Trailer | PS5 Games",
+          "video_id": "zFrPNcrxM4c",
+          "watch_url": "https://www.youtube.com/watch?v=zFrPNcrxM4c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zFrPNcrxM4c"
+        },
+        "local_media_page": "2026-03/Smalland- Survive the Wilds/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Smalland: Survive the Wilds - 1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257001354/movie.293x165.jpg?t=1708008547",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768200/663011/0edab31a2591c7c3095f6ce6ada1c7d57ac15681/1750581339/hls_264_master.m3u8?t=1708008547"
+          },
+          {
+            "title": "Smalland - Wyrdweaver Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257306234/a9e0b46986eedf2399058ef804c269b9e0b003aa/movie_600x337.jpg?t=1775145726",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768200/726451005/0f33dcadec09c47944bafb661322cd3b1ee487ed/1773951582/hls_264_master.m3u8?t=1775145726"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=768200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hard West 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1282410,
+      "release": {
+        "pc_release_date": "Aug 4, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ice Code Games"
+        ],
+        "publishers": [
+          "Good Shepherd Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1282410/",
+        "steam_listing_url": "https://store.steampowered.com/app/1282410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1282410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hard West 2 is a journey to the heart of darkness in the American West. Take control of a supernatural posse and catch the mysterious Ghost Train. Outsmart, outcheat and outgun your enemies in this turn-based tactics game set in a Wild West world where nothing is as it seems.",
+        "source": "https://store.steampowered.com/app/1282410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Turn-Based Strategy",
+        "Western",
+        "Turn-Based Tactics",
+        "RPG",
+        "Strategy",
+        "Isometric",
+        "Turn-Based",
+        "Tactical RPG",
+        "Tactical",
+        "Turn-Based Combat",
+        "Story Rich",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1282410"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hard-west-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/hard-west-2"
+        },
+        "steam": {
+          "positive_percent": 81.1,
+          "review_count": 2751,
+          "positive_count": 2231,
+          "negative_count": 520,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1282410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 13,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1282410/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 22,
+          "completionist_hours": 25.5,
+          "source": "https://www.dekudeals.com/items/hard-west-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 617,
+        "steam_median_hours": 10.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1282410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hard West",
+        "XCOM 2",
+        "Wasteland 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based squad tactics.",
+      "media": {
+        "directory": "2026-03/Hard West 2",
+        "images": [
+          {
+            "path": "2026-03/Hard West 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/header.jpg?t=1750073661",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/capsule_231x87.jpg?t=1750073661",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/capsule_184x69.jpg?t=1750073661",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/ss_b63953b0326df7a63288ec5e1a6e09b0f563ab2b.1920x1080.jpg?t=1750073661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/ss_aaa90ab9d45e3125639084d4c63d30eaf41264ef.1920x1080.jpg?t=1750073661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/ss_a9c49048ab3e147d34b5eca6346d825917dcac56.1920x1080.jpg?t=1750073661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-03/Hard West 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282410/ss_3247c820d191d0ae6466d4fb45d8ecca000db4bc.1920x1080.jpg?t=1750073661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hard West 2 - Launch Trailer | PS5 Games",
+          "video_id": "3B-4_-HIMx4",
+          "watch_url": "https://www.youtube.com/watch?v=3B-4_-HIMx4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/3B-4_-HIMx4"
+        },
+        "local_media_page": "2026-03/Hard West 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hard West 2 - After Dark Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256911300/movie.293x165.jpg?t=1666028876",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/505590/ff6ced3cd1dda4abf1536300b5c41c0b3d8b7ec9/1751214578/hls_264_master.m3u8?t=1666028876"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256899480/movie.293x165.jpg?t=1659632186",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/485157/80d2073d240a2fa46e76b9ed22b702817f95e75b/1751214574/hls_264_master.m3u8?t=1659632186"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256905575/movie.293x165.jpg?t=1663018788",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/495801/438002424783bb89b24967cdf511f171854bd3cc/1751214575/hls_264_master.m3u8?t=1663018788"
+          },
+          {
+            "title": "Hard West 2 - Date Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256897450/movie.293x165.jpg?t=1658416965",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/481564/7d0da1e747e42d3e2cd177603a822ede32a567ae/1751214574/hls_264_master.m3u8?t=1658416965"
+          },
+          {
+            "title": "Hard West 2 - Demo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890841/movie.293x165.jpg?t=1659029259",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/470469/132af47a9be84df5a4870462cc3d6333e9f86a8f/1751214571/hls_264_master.m3u8?t=1659029259"
+          },
+          {
+            "title": "Hard West 2 - Closed Beta",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877973/movie.293x165.jpg?t=1647947560",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282410/447225/e2c7d760471c6578277b371f25fb115bc2e0a8ab/1751214568/hls_264_master.m3u8?t=1647947560"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/03/humble-choice-for-march-2026-has-tempest-rising-and-other-goodies/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1282410&cc=us&l=en"
+      }
+    }
+  ]
+}
