@@ -207,12 +207,13 @@ function card(g, grouped, order) {
     : [g.credits.developers.join(', '), g.year, !grouped && monthName(g.month)];
   const meta = order === 'meta';
   const open = openGameId === g.id;
+  const verified = g.deck === 'Verified';
   return `<article class="card" data-game="${g.id}">
     <div class="summary">
-      <button class="toggle" aria-expanded="${open}" aria-controls="details-${g.id}" aria-label="${esc(g.name)}${g.release.early_access ? ', Early Access' : ''}">
+      <button class="toggle" aria-expanded="${open}" aria-controls="details-${g.id}" ${verified ? 'aria-description="Steam Deck Verified"' : ''} aria-label="${esc(g.name)}${g.release.early_access ? ', Early Access' : ''}">
         <span class="cover">${g.cover ? `<img src="${esc(local(g.cover.path))}" alt="" loading="lazy">` : icon('game')}${g.release.early_access ? '<span class="early-access">Early Access</span>' : ''}</span>
         <span class="identity">
-          <span class="game-name">${esc(g.name)}</span>
+          <span class="game-name">${esc(g.name)}${verified ? `<span class="deck-verified" title="Steam Deck Verified">&nbsp;${icon('deckVerified')}</span>` : ''}</span>
           <span class="byline">${sub.filter(Boolean).map(esc).join(' <b>·</b> ')}</span>
           <span class="chips">${chips(genres)}</span>
         </span>

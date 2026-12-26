@@ -1,6 +1,7 @@
 'use strict';
 
 const iconPaths = {
+  deckVerified: '<path fill="currentColor" stroke="none" d="M10 0a12 12 0 0 1 0 24v-3a9 9 0 0 0 0-18Z"/><circle cx="10" cy="12" r="7.5" fill="currentColor" stroke="none"/><path d="m6.5 12 2.3 2.4 4.7-5" stroke="var(--card)" stroke-width="2"/>',
   search: '<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
   down: '<path d="m6 9 6 6 6-6"/>',
   prev: '<path d="m15 6-6 6 6 6"/>',
