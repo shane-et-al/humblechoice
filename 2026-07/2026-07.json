@@ -1,0 +1,1683 @@
+{
+  "schema_version": "1.0",
+  "month": "2026-07",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "All eight games redeem on Steam. Lineup cross-check https://www.kitguru.net/desktop-pc/mustafa-mahmoud/julys-humble-choice-line-up-includes-8-excellent-indies/",
+    "Prices are USD at retrieval. Announcement percentages come from the dated July Humble Bundles community overview.",
+    "Sunset Edition is a free update to Sea of Stars. The free Throes of the Watchmaker expansion is available to all owners. https://store.steampowered.com/app/3457510/",
+    "Drop Duchy Complete Edition includes The Tribe and The North. The non-game soundtrack is excluded from the DLC list and value. https://store.steampowered.com/bundle/62193/",
+    "Original years use full release, excluding early access. Missing scores or durations are unverified. Dicefolk had no recent review summary on the retrieved Steam page."
+  ],
+  "games": [
+    {
+      "name": "Sea of Stars",
+      "edition": "Sunset Edition",
+      "included_dlc": [],
+      "steam_app_id": 1244090,
+      "release": {
+        "pc_release_date": "Aug 28, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sabotage Studio"
+        ],
+        "publishers": [
+          "Sabotage Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1244090/",
+        "steam_listing_url": "https://store.steampowered.com/app/1244090/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 17.49,
+        "source": "https://store.steampowered.com/app/1244090/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Sea of Stars is a turn-based RPG inspired by the classics. It tells the story of two Children of the Solstice who will combine the powers of the sun and moon to perform Eclipse Magic, the only force capable of fending off the monstrous creations of the evil alchemist known as The Fleshmancer.",
+        "source": "https://store.steampowered.com/app/1244090/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "JRPG",
+        "Turn-Based Combat",
+        "Local Co-Op",
+        "Party-Based RPG",
+        "Story Rich",
+        "RPG",
+        "Adventure",
+        "2D",
+        "Indie",
+        "Co-op",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1244090"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/sea-of-stars?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/sea-of-stars"
+        },
+        "steam": {
+          "positive_percent": 87.6,
+          "review_count": 12444,
+          "positive_count": 10897,
+          "negative_count": 1547,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1244090",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 85,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1244090/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 28,
+          "main_plus_extras_hours": 35.5,
+          "completionist_hours": 44,
+          "source": "https://www.dekudeals.com/items/sea-of-stars",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 1051,
+        "steam_median_hours": 17.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1244090",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Chained Echoes",
+        "Super Mario RPG",
+        "Chrono Trigger"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Turn-based RPGs with timed attacks.",
+      "media": {
+        "directory": "2026-07/Sea of Stars",
+        "images": [
+          {
+            "path": "2026-07/Sea of Stars/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1796951944",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_231x87.jpg?t=1796951944",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/07c31553c860220fcdae733c9a42b2c20eb23fda/capsule_184x69.jpg?t=1796951944",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_f756ff477590284c7192ffcef99237de056e4aeb.1920x1080.jpg?t=1796951944",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_c250a7fd789b3cbab5ca8e99e3530cf933656ad1.1920x1080.jpg?t=1796951944",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_889d4ddea7d0884d9d370dd280878570824e68fe.1920x1080.jpg?t=1796951944",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sea of Stars/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_cb9259d083c9d42db9b1f1197e030f8f85d42198.1920x1080.jpg?t=1796951944",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sea of Stars | Launch Trailer",
+          "video_id": "8jkeh6O1Rzs",
+          "watch_url": "https://www.youtube.com/watch?v=8jkeh6O1Rzs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8jkeh6O1Rzs"
+        },
+        "local_media_page": "2026-07/Sea of Stars/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Sea of Stars - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256995688/movie.293x165.jpg?t=1713369240",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1244090/653097/1c9f814a652a3de4a222d665bb6fd42aa06f41da/1750649021/hls_264_master.m3u8?t=1713369240"
+          },
+          {
+            "title": "Sea of Stars - Dawn of Equinox",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257071675/395fdfe6a861bc5dbf4116f9434884d00d1445e7/movie_600x337.jpg?t=1731423723",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1244090/782766/f4333bf152e3406247516b59d5d5b286a4d157af/1750649024/hls_264_master.m3u8?t=1731423723"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1244090&cc=us&l=en"
+      }
+    },
+    {
+      "name": "TUNIC",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 553420,
+      "release": {
+        "pc_release_date": "Mar 16, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "TUNIC Team"
+        ],
+        "publishers": [
+          "Finji"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/553420/",
+        "steam_listing_url": "https://store.steampowered.com/app/553420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/553420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore a land filled with lost legends, ancient powers, and ferocious monsters in TUNIC, an isometric action game about a small fox on a big adventure.",
+        "source": "https://store.steampowered.com/app/553420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Exploration",
+        "Puzzle",
+        "Souls-like",
+        "Metroidvania",
+        "Cute",
+        "Isometric",
+        "Action-Adventure",
+        "Difficult",
+        "RPG",
+        "3D",
+        "Action RPG",
+        "Top-Down"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=553420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/tunic?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/tunic"
+        },
+        "steam": {
+          "positive_percent": 91.1,
+          "review_count": 17197,
+          "positive_count": 15659,
+          "negative_count": 1538,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=553420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 133,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/553420/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 21.5,
+          "source": "https://www.dekudeals.com/items/tunic",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 417,
+        "steam_median_hours": 6.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=553420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Death’s Door",
+        "FEZ",
+        "The Legend of Zelda: Link’s Awakening"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Exploration and environmental puzzles.",
+      "media": {
+        "directory": "2026-07/TUNIC",
+        "images": [
+          {
+            "path": "2026-07/TUNIC/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg?t=1783359656",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/capsule_231x87.jpg?t=1783359656",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/capsule_184x69.jpg?t=1783359656",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg?t=1783359656",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_5fc49d3c5fa34b0d0e6b6a5621f9062bec7ac4d7.1920x1080.jpg?t=1783359656",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_04ac7db623d3e88751134eb87f5c465c392fa108.1920x1080.jpg?t=1783359656",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/TUNIC/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_cce46eba03270e47fab2f955ec148c43f71fdb49.1920x1080.jpg?t=1783359656",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "TUNIC Launch Trailer",
+          "video_id": "Q5XpgTO7YN0",
+          "watch_url": "https://www.youtube.com/watch?v=Q5XpgTO7YN0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q5XpgTO7YN0"
+        },
+        "local_media_page": "2026-07/TUNIC/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Tunic Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256863992/9da6fdee3cc23768c42ed81aa4b0add373e0267e/movie_600x337.jpg?t=1781190729",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/553420/1799901029/e20fb5fc701a9f120e06959a878badca28cc96c4/1781189643/hls_264_master.m3u8?t=1781190729"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=553420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Neon White",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1533420,
+      "release": {
+        "pc_release_date": "Jun 16, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Angel Matrix"
+        ],
+        "publishers": [
+          "Annapurna Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1533420/",
+        "steam_listing_url": "https://store.steampowered.com/app/1533420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1533420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Neon White is a single-player speedrunning FPS where you can sacrifice your guns for godlike parkour moves.",
+        "source": "https://store.steampowered.com/app/1533420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "3D Platformer",
+        "Fast-Paced",
+        "Parkour",
+        "Platformer",
+        "Action",
+        "Shooter",
+        "Anime",
+        "Indie",
+        "Singleplayer",
+        "Precision Platformer",
+        "Stylized"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1533420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/neon-white?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/neon-white"
+        },
+        "steam": {
+          "positive_percent": 98.0,
+          "review_count": 17580,
+          "positive_count": 17228,
+          "negative_count": 352,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1533420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 118,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1533420/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 18.5,
+          "completionist_hours": 25,
+          "source": "https://www.dekudeals.com/items/neon-white",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 609,
+        "steam_median_hours": 10.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1533420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ghostrunner",
+        "Mirror’s Edge",
+        "SEUM: Speedrunners from Hell"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. First-person movement and time trials.",
+      "media": {
+        "directory": "2026-07/Neon White",
+        "images": [
+          {
+            "path": "2026-07/Neon White/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg?t=1785424399",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/capsule_231x87.jpg?t=1785424399",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/capsule_184x69.jpg?t=1785424399",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/ss_d8c2c0eb97bc25344f24da92e55b6420ca94c607.1920x1080.jpg?t=1785424399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/ss_27ea65326988eeeaa504bb8c0d2c892aae894b57.1920x1080.jpg?t=1785424399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/ss_38fc87620e7706535193143404488e5c10863813.1920x1080.jpg?t=1785424399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Neon White/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/ss_7ebe34f5d96739a0901619b31b8f5a2a1c43bc50.1920x1080.jpg?t=1785424399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "NEON WHITE | Launch Trailer",
+          "video_id": "X0b-qZTF0Mc",
+          "watch_url": "https://www.youtube.com/watch?v=X0b-qZTF0Mc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/X0b-qZTF0Mc"
+        },
+        "local_media_page": "2026-07/Neon White/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Neon White | Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819933/movie.293x165.jpg?t=1613600863",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1533420/343694/9a4030fb68b8b50737b5c80f298dfd559aff9ce0/1750699667/hls_264_master.m3u8?t=1613600863"
+          },
+          {
+            "title": "Neon White | Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890857/movie.293x165.jpg?t=1655351457",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1533420/470489/b4f36e5c5144407085358a885b0d4d45e22781a0/1750698270/hls_264_master.m3u8?t=1655351457"
+          },
+          {
+            "title": "Neon White | Available Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892175/movie.293x165.jpg?t=1655410316",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1533420/472487/40490dd2da30db0949511a46a7f9fcb1c7c0eff3/1750698276/hls_264_master.m3u8?t=1655410316"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1533420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Police Simulator: Patrol Officers",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 997010,
+      "release": {
+        "pc_release_date": "Nov 10, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aesir Interactive"
+        ],
+        "publishers": [
+          "astragon Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/997010/",
+        "steam_listing_url": "https://store.steampowered.com/app/997010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/997010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to Brighton! Join the police force of this fictitious American city and experience the day to day life of a police officer.",
+        "source": "https://store.steampowered.com/app/997010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Crime",
+        "Multiplayer",
+        "Open World",
+        "Realistic",
+        "Online Co-Op",
+        "Investigation",
+        "Co-op",
+        "Singleplayer",
+        "Immersive Sim",
+        "Third Person",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=997010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 57,
+          "source": "https://www.dekudeals.com/items/police-simulator-patrol-officers"
+        },
+        "steam": {
+          "positive_percent": 75.2,
+          "review_count": 19380,
+          "positive_count": 14566,
+          "negative_count": 4814,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=997010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 54,
+            "review_count": 281,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/997010/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 23,
+          "completionist_hours": 23,
+          "source": "https://www.dekudeals.com/items/police-simulator-patrol-officers",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 428,
+        "steam_median_hours": 7.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=997010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Police Stories",
+        "Firefighting Simulator - The Squad",
+        "Autobahn Police Simulator 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Public service simulations.",
+      "media": {
+        "directory": "2026-07/Police Simulator- Patrol Officers",
+        "images": [
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/91aefad15cb27e4c8f03e519a5b3d3a9daa4d31d/header.jpg?t=1797520979",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/c4fae841f9d6551766104dacdb661f1e17801f1d/capsule_231x87.jpg?t=1797520979",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/c4fae841f9d6551766104dacdb661f1e17801f1d/capsule_184x69.jpg?t=1797520979",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/ss_b2234d37c3db17c4612570d30e16432a0a366713.1920x1080.jpg?t=1797520979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/ss_cd4ae3859e6776c222c131cd83604c7e6de596d5.1920x1080.jpg?t=1797520979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/ss_b3ec094a2238e0757a072cd3bb2dfaaf557066ca.1920x1080.jpg?t=1797520979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Police Simulator- Patrol Officers/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/ss_816caba858665d074321afa6b757583482346718.1920x1080.jpg?t=1797520979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Police Simulator: Patrol Officers – Release Trailer",
+          "video_id": "2Ymjk-BfWcY",
+          "watch_url": "https://www.youtube.com/watch?v=2Ymjk-BfWcY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2Ymjk-BfWcY"
+        },
+        "local_media_page": "2026-07/Police Simulator- Patrol Officers/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gold Edition Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257077642/0753b700146e9e0dd62fa6d89d57bd8a52ae6985/movie_600x337.jpg?t=1732875031",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/792835/69bdea2c30ce944b17766910edeebd290edd4891/1750605333/hls_264_master.m3u8?t=1732875031"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839234/movie.293x165.jpg?t=1683202379",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/377741/7a5da55f15a344d68d102b235cb99a84cd4c9ad0/1750605246/hls_264_master.m3u8?t=1683202379"
+          },
+          {
+            "title": "The Tackling Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256986856/movie.293x165.jpg?t=1701783403",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/636986/94891afbf6e55202ab002a06dd50d972203636f2/1750605329/hls_264_master.m3u8?t=1701783403"
+          },
+          {
+            "title": "The Crime Scene Investigation Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976923/movie.293x165.jpg?t=1698684461",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/620454/17dbbebd8329abe9f2c92021c7a46a996b97937a/1750605329/hls_264_master.m3u8?t=1698684461"
+          },
+          {
+            "title": "The Traffic Management Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256896313/movie.293x165.jpg?t=1697731870",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/479692/33757cfc192789b4471b5e47bb47a79f0017355d/1750605303/hls_264_master.m3u8?t=1697731870"
+          },
+          {
+            "title": "The Holding Cells Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256881664/movie.293x165.jpg?t=1683202340",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/454282/fb9a92a2da47b2c34e18b99eda28dde1159fca83/1750605294/hls_264_master.m3u8?t=1683202340"
+          },
+          {
+            "title": "The Keys-to-the-City Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256870442/movie.293x165.jpg?t=1683202346",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/434125/876d71f05e48eda7b42156576440c9d555181941/1750605341/hls_264_master.m3u8?t=1683202346"
+          },
+          {
+            "title": "The Operation Anti-Drug Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857504/movie.293x165.jpg?t=1683202353",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/412041/6ecca8be55ffab03ba34c68e4577a836444f8db7/1750605275/hls_264_master.m3u8?t=1683202353"
+          },
+          {
+            "title": "The Nightshift With Friends Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256848972/movie.293x165.jpg?t=1683202360",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/396384/8cf9011492a719948f761ec8d6c547370b32a52e/1750605268/hls_264_master.m3u8?t=1683202360"
+          },
+          {
+            "title": "The Background Check Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256842570/movie.293x165.jpg?t=1683202366",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/384015/bd1f1b502ebccdc5b91b9f64c8bb4e1189da4d42/1750605254/hls_264_master.m3u8?t=1683202366"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256821824/movie.293x165.jpg?t=1683202372",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/997010/346803/8bdb6004fe88ce5f391df56d11c81b42ad0625a4/1750605226/hls_264_master.m3u8?t=1683202372"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=997010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Drop Duchy",
+      "edition": "Complete Edition",
+      "included_dlc": [
+        {
+          "name": "Drop Duchy - The Tribe",
+          "storefront_url": "https://store.steampowered.com/app/3839960/",
+          "regular_price_usd": 3.99
+        },
+        {
+          "name": "Drop Duchy - The North",
+          "storefront_url": "https://store.steampowered.com/app/4091080/",
+          "regular_price_usd": 3.99
+        }
+      ],
+      "steam_app_id": 2525310,
+      "release": {
+        "pc_release_date": "May 5, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sleepy Mill Studio"
+        ],
+        "publishers": [
+          "The Arcade Crew",
+          "Dotemu"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2525310/",
+        "steam_listing_url": "https://store.steampowered.com/app/2525310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/2525310/",
+        "included_content_regular_price": 7.98
+      },
+      "description": {
+        "short": "Build your duchy piece by piece in this refreshing hybrid rogue-lite game. Use block-dropping mechanics to collect resources, recruit troops to fight against belligerent armies, and let every block shape your realm, leading your path to victory!",
+        "source": "https://store.steampowered.com/app/2525310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Strategy",
+        "Rogue-like",
+        "Singleplayer",
+        "Indie",
+        "Rogue-lite",
+        "Card Battler",
+        "Medieval",
+        "Board Game",
+        "Historical",
+        "Real Time Tactics",
+        "Tabletop"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2525310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/drop-duchy?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/drop-duchy?platform=all"
+        },
+        "steam": {
+          "positive_percent": 89.7,
+          "review_count": 1366,
+          "positive_count": 1225,
+          "negative_count": 141,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2525310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 32,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2525310/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 16.5,
+          "completionist_hours": 37.5,
+          "source": "https://www.dekudeals.com/items/drop-duchy?platform=all",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 201,
+        "steam_median_hours": 3.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2525310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dorfromantik",
+        "ISLANDERS",
+        "Tetris Effect: Connected"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Tile placement and strategy.",
+      "media": {
+        "directory": "2026-07/Drop Duchy",
+        "images": [
+          {
+            "path": "2026-07/Drop Duchy/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/31d94b7861f47e10afdba4be98abc58f42f9c12e/header.jpg?t=1796902068",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/0ad912f50d8c485ef74ee3a7c4a12a385975cbcb/capsule_231x87.jpg?t=1796902068",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/0ad912f50d8c485ef74ee3a7c4a12a385975cbcb/capsule_184x69.jpg?t=1796902068",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_f81d694396f3a8c2050d275444dbcb010e2ff693.1920x1080.jpg?t=1796902068",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_722734d2f3d8bab87c53a28f32ec5d2cb9a3fd7b.1920x1080.jpg?t=1796902068",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_6e39cf7c22bcc6e7cba0f156d669fc46e54a882e.1920x1080.jpg?t=1796902068",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Drop Duchy/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2525310/ss_4eb0f2807c7f89b56b854ba39424a76c71cbe88a.1920x1080.jpg?t=1796902068",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Drop Duchy - Launch Trailer",
+          "video_id": "75RalDte2sE",
+          "watch_url": "https://www.youtube.com/watch?v=75RalDte2sE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/75RalDte2sE"
+        },
+        "local_media_page": "2026-07/Drop Duchy/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.2 Update + The North DLC",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257244121/98c9062b785167559c795034bc82227b81d864db/movie_600x337.jpg?t=1764956187",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2525310/520519276/a517b8998c28245932d7a55a434fcfca9b8123a9/1764952649/hls_264_master.m3u8?t=1764956187"
+          },
+          {
+            "title": "Accolade Trailer - ENG",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257142820/04f9e2d6458d5849cc1cb00bc75d213f9ee7a1c7/movie_600x337.jpg?t=1748268252",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2525310/1916173350/bbc4fec679c790705b34761119951a61655977d7/1750816360/hls_264_master.m3u8?t=1748268252"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257088876/09035d7b63babb513a9eb5b69da1ef2ce34719a6/movie_600x337.jpg?t=1736955287",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2525310/812484/eeb9c25b9d4100a5a6641a6ae4f3b8fa78c1e31c/1750816324/hls_264_master.m3u8?t=1736955287"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257126330/c8e77f34091f41a402d29a9172f2c800d158be55/movie_600x337.jpg?t=1746456790",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2525310/870651/47d1791f86148c3611ce8d40e5d24a6582237a77/1750816348/hls_264_master.m3u8?t=1746456790"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2525310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Sledders",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2486740,
+      "release": {
+        "pc_release_date": "Mar 20, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hanki Games"
+        ],
+        "publishers": [
+          "Bonus Stage Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2486740/",
+        "steam_listing_url": "https://store.steampowered.com/app/2486740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 19.49,
+        "source": "https://store.steampowered.com/app/2486740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Deep snow snowmobiling with real physics. Ride licensed sleds from Lynx, Polaris, Ski-Doo, and Arctic Cat across massive open backcountry maps. Find your own lines, climb steep mountains, ride with friends online, and chase the perfect run in untouched powder.",
+        "source": "https://store.steampowered.com/app/2486740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Motocross",
+        "Simulation",
+        "Motorbike",
+        "Snow",
+        "Offroad",
+        "Racing",
+        "Sports",
+        "Moddable",
+        "Exploration",
+        "Physics",
+        "Driving",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2486740"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.3,
+          "review_count": 3615,
+          "positive_count": 3446,
+          "negative_count": 169,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2486740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 84,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2486740/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/sledders",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 1263,
+        "steam_median_hours": 21.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2486740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SnowRunner",
+        "Steep",
+        "Riders Republic"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Off-road and winter sports.",
+      "media": {
+        "directory": "2026-07/Sledders",
+        "images": [
+          {
+            "path": "2026-07/Sledders/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/65dc6f79b88321c903fb7398ea4aa89849ce0cae/header.jpg?t=1796033628",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/d29916c611f3815e93e9dbcf248fc14b42f9b50d/capsule_231x87.jpg?t=1796033628",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/d29916c611f3815e93e9dbcf248fc14b42f9b50d/capsule_184x69.jpg?t=1796033628",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/825def9699ca6b2e54ef09d300dde48e9787c34c/ss_825def9699ca6b2e54ef09d300dde48e9787c34c.1920x1080.jpg?t=1796033628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/823b9eeb230ee03621b82a7a87bd74c981baa58e/ss_823b9eeb230ee03621b82a7a87bd74c981baa58e.1920x1080.jpg?t=1796033628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/c6def8ab89d8bcf8a9d68e6b6207690cfb8a84d9/ss_c6def8ab89d8bcf8a9d68e6b6207690cfb8a84d9.1920x1080.jpg?t=1796033628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Sledders/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486740/67b7a480492b859606da61a8b39f101652a3ec1b/ss_67b7a480492b859606da61a8b39f101652a3ec1b.1920x1080.jpg?t=1796033628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sledders | Official Release Trailer",
+          "video_id": "7vhrUIuw35o",
+          "watch_url": "https://www.youtube.com/watch?v=7vhrUIuw35o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7vhrUIuw35o"
+        },
+        "local_media_page": "2026-07/Sledders/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Sledders The Race Is On Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257483822/513f632f984c3dd9978b974ef7712f0708815dbf/movie_600x337.jpg?t=1793275297",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2486740/257651095/1666c6d124c2c51913027ac41e6eed0a95840882/1793259649/hls_264_master.m3u8?t=1793275297"
+          },
+          {
+            "title": "Sledders Official Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257117359/1c6820ab8e8b3a230a19699ddc6bd2d15776834a/movie_600x337.jpg?t=1742594947",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2486740/855764/8750bd728a5bc1d911550e90672e6a1e8281dfd3/1750815706/hls_264_master.m3u8?t=1742594947"
+          },
+          {
+            "title": "Dev Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257072966/3bdebc8aff2f04df2665bb129a6a35d3973e9ead/movie_600x337.jpg?t=1742595045",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2486740/785118/c991dd55b5375efa27b4d17ac9eab2d7a95e8008/1750815698/hls_264_master.m3u8?t=1742595045"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2486740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dicefolk",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1996430,
+      "release": {
+        "pc_release_date": "Feb 27, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "LEAP Game Studios",
+          "Tiny Ghoul"
+        ],
+        "publishers": [
+          "Good Shepherd Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1996430/",
+        "steam_listing_url": "https://store.steampowered.com/app/1996430/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1996430/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Wield magical dice and build a team of powerful Chimeras to stop a mysterious evil in this tactical roguelite adventure. As a Chimera Summoner, recruit and create your perfect team of mythical beasts and command them to victory using unique dice mechanics.",
+        "source": "https://store.steampowered.com/app/1996430/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Turn-Based Combat",
+        "Rogue-like",
+        "Turn-Based Strategy",
+        "Rogue-lite",
+        "Strategy",
+        "Creature Collector",
+        "Strategy RPG",
+        "Singleplayer",
+        "Casual",
+        "2D",
+        "Deckbuilding"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1996430"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dicefolk/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/dicefolk"
+        },
+        "steam": {
+          "positive_percent": 89.8,
+          "review_count": 893,
+          "positive_count": 802,
+          "negative_count": 91,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1996430",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 38,
+          "source": "https://www.dekudeals.com/items/dicefolk",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 483,
+        "steam_median_hours": 8.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1996430",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dicey Dungeons",
+        "Slice & Dice",
+        "Astrea: Six-Sided Oracles"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Dice-driven roguelike combat.",
+      "media": {
+        "directory": "2026-07/Dicefolk",
+        "images": [
+          {
+            "path": "2026-07/Dicefolk/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/header.jpg?t=1790095298",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/capsule_231x87.jpg?t=1790095298",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/capsule_184x69.jpg?t=1790095298",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/ss_1bf7742e9fb794ef5313604833d9610caee5adfc.1920x1080.jpg?t=1790095298",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/ss_7043093070ee9bfff96f03d951875b0446518280.1920x1080.jpg?t=1790095298",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/ss_9c8a3c1dd7bc42959fa8fb73959edb9e8ae858ea.1920x1080.jpg?t=1790095298",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Dicefolk/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1996430/ss_2d289fa9203b94522d8b9954dd2153184833151d.1920x1080.jpg?t=1790095298",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dicefolk - Official Launch Trailer",
+          "video_id": "MgJdOTlua0Q",
+          "watch_url": "https://www.youtube.com/watch?v=MgJdOTlua0Q",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MgJdOTlua0Q"
+        },
+        "local_media_page": "2026-07/Dicefolk/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Dicefolk - Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999462/movie.293x165.jpg?t=1707239953",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1996430/659632/e962d99ae62b56016cd272fe89620f58780de00c/1750744047/hls_264_master.m3u8?t=1707239953"
+          },
+          {
+            "title": "Dicefolk - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948227/movie.293x165.jpg?t=1684849618",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1996430/570217/48faf755df8a8e9a5cfdc7018675ed50243965fa/1750744045/hls_264_master.m3u8?t=1684849618"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1996430&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Our Adventurer Guild",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2026000,
+      "release": {
+        "pc_release_date": "Apr 12, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "GreenGuy"
+        ],
+        "publishers": [
+          "GreenGuy"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2026000/",
+        "steam_listing_url": "https://store.steampowered.com/app/2026000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/2026000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become the new Guild Master of the Adventurer Guild and lead your adventurers in explorations and turnbased tactical battles. Will the Guild thrive under your leadership? Or will it finally disband under it?",
+        "source": "https://store.steampowered.com/app/2026000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Turn-Based Tactics",
+        "Management",
+        "Party-Based RPG",
+        "Character Customization",
+        "RPG",
+        "2D",
+        "Turn-Based Strategy",
+        "Anime",
+        "Indie",
+        "Dungeon Crawler",
+        "Fantasy",
+        "Hand-drawn"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2026000"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "DualShock Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 96.3,
+          "review_count": 1791,
+          "positive_count": 1725,
+          "negative_count": 66,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2026000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 37,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2026000/",
+            "language_scope": "As displayed on Steam (US English store)"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1uq0mig/july_2026_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 61,
+          "main_plus_extras_hours": 65.5,
+          "completionist_hours": 66,
+          "source": "https://www.dekudeals.com/items/our-adventurer-guild",
+          "scope": "Base game estimates via Deku Deals"
+        },
+        "steam_median_minutes": 1073,
+        "steam_median_hours": 17.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2026000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Battle Brothers",
+        "Wartales",
+        "Darkest Dungeon"
+      ],
+      "similar_games_source": "Editorial recommendations based on gameplay. Party management and tactical combat.",
+      "media": {
+        "directory": "2026-07/Our Adventurer Guild",
+        "images": [
+          {
+            "path": "2026-07/Our Adventurer Guild/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/header.jpg?t=1760657263",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/capsule_231x87.jpg?t=1760657263",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/capsule_184x69.jpg?t=1760657263",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/ss_855b20c55417cd006272fd054bbf03f8ada647ef.1920x1080.jpg?t=1760657263",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/ss_8f32f1a5390d7fc2ba808440f7dbf2bf5f5c4de1.1920x1080.jpg?t=1760657263",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/ss_0f845d6ee21524456743048742eabaa77505a8b3.1920x1080.jpg?t=1760657263",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2026-07/Our Adventurer Guild/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026000/ss_dbf3d75cdf537f49a4a7f10bce4b6512daebbfec.1920x1080.jpg?t=1760657263",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Our Adventurer Guild | Official PlayStation 5 (PS5) Launch Trailer",
+          "video_id": "5h-v3WggoOY",
+          "watch_url": "https://www.youtube.com/watch?v=5h-v3WggoOY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5h-v3WggoOY"
+        },
+        "local_media_page": "2026-07/Our Adventurer Guild/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982594/movie.293x165.jpg?t=1711569130",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2026000/629698/03d290c9b7280477ce02df282242322c0f3f2679/1750745065/hls_264_master.m3u8?t=1711569130"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2026/07/humble-choice-has-some-essentials-for-july-2026-like-sea-of-stars-and-drop-duchy/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2026000&cc=us&l=en"
+      }
+    }
+  ]
+}
