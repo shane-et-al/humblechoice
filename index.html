@@ -6,9 +6,10 @@
   <meta name="color-scheme" content="dark">
   <title>Game Library · Humble Choice</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 10'%3E%3Cpath fill='%23ff7865' fill-rule='evenodd' d='M2 0h1v1h1v1h5V1h1V0h1v1h-1v1H9v1h2v1h1v1h1v3h-2V6h-1v3H8V8H5v1H3V6H2v2H0V5h1V4h1V3h2V2H3V1H2zm1 4v2h2V4zm5 0v2h2V4z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="viewer.css">
+  <link rel="stylesheet" href="viewer.css?v=3">
   <script src="landscape.js" defer></script>
-  <script src="viewer.js" defer></script>
+  <script src="icons.js" defer></script>
+  <script src="viewer.js?v=3" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -29,29 +30,29 @@
       <div class="toolbar" role="search" aria-label="Search and filter games">
         <label class="control search">
           <span data-icon="search"></span>
-          <input type="search" id="search" placeholder="Search games, genres, tags…" aria-label="Search games, genres, tags or developers" aria-keyshortcuts="/">
+          <input type="search" id="search" placeholder="Search games…" aria-label="Search games, genres, tags or developers" aria-keyshortcuts="/">
           <kbd>/</kbd>
         </label>
         <label class="control select sort">
           <span data-icon="sort"></span>
           <select id="sort" aria-label="Sort games">
-            <option value="new">⬇️ Newest bundles</option>
-            <option value="old">⬆️ Oldest bundles</option>
-            <option value="release-new">⬇️ Newest releases</option>
-            <option value="release-old">⬆️ Oldest releases</option>
-            <option value="title">⬆️ Title A–Z</option>
-            <option value="steam">⬇️ Steam rating</option>
-            <option value="meta">⬇️ Metacritic</option>
-            <option value="short">⬆️ Shortest first</option>
-            <option value="long">⬇️ Longest first</option>
-            <option value="price">⬇️ Highest price</option>
+            <option value="new">Newest bundles</option>
+            <option value="old">Oldest bundles</option>
+            <option value="release-new">Newest releases</option>
+            <option value="release-old">Oldest releases</option>
+            <option value="title">Title A–Z</option>
+            <option value="steam">Best on Steam</option>
+            <option value="meta">Best on Metacritic</option>
+            <option value="short">Shortest first</option>
+            <option value="long">Longest first</option>
+            <option value="price">Highest price</option>
           </select>
           <span data-icon="down"></span>
         </label>
       </div>
-      <div id="filter-panel">
+      <aside id="filter-panel" aria-label="Game filters">
         <div class="filter-heading">
-          <button class="control" id="saved" aria-pressed="false">
+          <button class="control" id="saved" title="Show only saved games" aria-pressed="false">
             <span data-icon="bookmark"></span>Saved<span class="badge" hidden></span>
           </button>
           <button class="text-button" id="reset-filters">Reset filters</button>
@@ -60,8 +61,8 @@
           <div class="genre-heading">
             <span id="genre-label">Genres</span>
             <div class="match-toggle" role="radiogroup" aria-label="Genre matching">
-              <label><input type="radio" name="genre-match" id="match-any" checked><span>Match Any</span></label>
-              <label><input type="radio" name="genre-match" id="match-all"><span>Match All</span></label>
+              <label><input type="radio" name="genre-match" id="match-any" checked><span>Match any</span></label>
+              <label><input type="radio" name="genre-match" id="match-all"><span>Match all</span></label>
             </div>
           </div>
           <div id="genres" role="group" aria-labelledby="genre-label"></div>
@@ -81,17 +82,27 @@
             <input type="range" id="min-steam" min="20" max="90" value="20" step="10">
           </div>
         </div>
-        <div class="slider story-filter" role="group" aria-labelledby="story-heading">
-          <span id="story-heading">HowLongToBeat</span>
+        <div class="slider" role="group" aria-labelledby="story-heading">
+          <span id="story-heading" title="HowLongToBeat main story estimate">Main story</span>
           <output for="story-from story-to" id="story-label"></output>
           <div class="rail dual" id="story-range">
             <input type="range" id="story-from" aria-label="Minimum main story hours">
             <input type="range" id="story-to" aria-label="Maximum main story hours">
           </div>
         </div>
-        <label>Steam Deck<select id="deck"><option value="">Any rating</option></select></label>
-        <label>Operating system<select id="os"><option value="">All systems</option></select></label>
-      </div>
+        <label class="platform">Steam Deck
+          <span class="select">
+            <select id="deck"><option value="">Any rating</option></select>
+            <span data-icon="down"></span>
+          </span>
+        </label>
+        <label class="platform">Operating system
+          <span class="select">
+            <select id="os"><option value="">All systems</option></select>
+            <span data-icon="down"></span>
+          </span>
+        </label>
+      </aside>
       <div id="results" hidden>
         <span role="status" id="result-count"></span>
         <button class="text-button" id="reset">Clear all</button>
