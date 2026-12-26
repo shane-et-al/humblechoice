@@ -5,7 +5,7 @@ description: Collect, backfill, or refresh one or more Humble Choice monthly gam
 
 # Humble Choice monthly collection
 
-Use the requested project root, otherwise the active checkout containing `SCHEMA.md` and `index.json`, or `~/projects/humblechoice` on Shane's machine. Read its `AGENTS.md`, `SCHEMA.md`, index and one recent complete game. Follow the current project schema. The supplied Python 3.10+ helpers expect v1.0 and use ImageMagick 7 (`magick`) for screenshots. Run from the project root, with `SKILL` set to the absolute directory containing this file.
+Use the requested project root, otherwise the active checkout containing `SCHEMA.md` and `index.json`, or the project root directory two levels up from this file on the local machine. Read its `AGENTS.md`, `SCHEMA.md`, index and one recent complete game. Follow the current project schema. The supplied Python 3.10+ helpers expect v1.0 and use ImageMagick 7 (`magick`) for screenshots. Run from the project root, with `SKILL` set to the absolute directory containing this file.
 
 Resolve the requested month or range to YYYY-MM. For “latest”, verify the most recently announced lineup. For a range, process each month independently and skip existing months unless a refresh was requested. Never extrapolate unannounced lineups. Work in a fresh temporary directory per month. Keep partial work separate from the viewer.
 
