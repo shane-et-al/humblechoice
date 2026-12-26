@@ -1,0 +1,1725 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-08",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2025/08/28/august-2025s-humble-choice-bundle-ends-soon/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Persona 5 Royal",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1687950,
+      "release": {
+        "pc_release_date": "Oct 20, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATLUS"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1687950/",
+        "steam_listing_url": "https://store.steampowered.com/app/1687950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 17.99,
+        "source": "https://store.steampowered.com/app/1687950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lead the Phantom Thieves of Hearts in this award winning, stylish turn-based RPG filled with dungeon crawling, party customization, strategic combat, and Persona fusion. Explore Tokyo, build relationships, battle Shadows, and infiltrate the minds of the corrupt to make them change their ways!",
+        "source": "https://store.steampowered.com/app/1687950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "JRPG",
+        "Story Rich",
+        "Turn-Based Combat",
+        "Anime",
+        "Singleplayer",
+        "RPG",
+        "Great Soundtrack",
+        "Multiple Endings",
+        "Party-Based RPG",
+        "Emotional",
+        "Colorful",
+        "Turn-Based Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1687950"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 95,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/persona-5-royal?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 94,
+          "source": "https://www.dekudeals.com/items/persona5-royal"
+        },
+        "steam": {
+          "positive_percent": 96.4,
+          "review_count": 95773,
+          "positive_count": 92325,
+          "negative_count": 3448,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1687950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 1287,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1687950/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 101.5,
+          "main_plus_extras_hours": 122.5,
+          "completionist_hours": 140.5,
+          "source": "https://www.dekudeals.com/items/persona5-royal",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1898,
+        "steam_median_hours": 31.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1687950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Persona 4 Golden",
+        "Metaphor: ReFantazio",
+        "Tokyo Xanadu eX+"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based combat and social bonds.",
+      "media": {
+        "directory": "2025-08/Persona 5 Royal",
+        "images": [
+          {
+            "path": "2025-08/Persona 5 Royal/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1798062976",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/capsule_231x87.jpg?t=1798062976",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/capsule_184x69.jpg?t=1798062976",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/ss_663171dc3afce8fe987e57e8659f91b69faa39bc.1920x1080.jpg?t=1798062976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/ss_a3258aba84ae2f2ff13a02a160f7495bfc152adb.1920x1080.jpg?t=1798062976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/ss_ddcc016b8e5c434ccbd1a89c0157ce73acf905ae.1920x1080.jpg?t=1798062976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Persona 5 Royal/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/ss_c665872b4c5cb3a4e4fd3a4abde97ee60fe51e33.1920x1080.jpg?t=1798062976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Persona 5 Royal | Release Date Reveal Trailer | PS4",
+          "video_id": "ngh2fE33jWI",
+          "watch_url": "https://www.youtube.com/watch?v=ngh2fE33jWI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ngh2fE33jWI"
+        },
+        "local_media_page": "2025-08/Persona 5 Royal/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer (Unrated)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256911919/movie.293x165.jpg?t=1722428147",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1687950/506609/4ee1371464ce2149f69f89c36b9f906e369db2f1/1750725763/hls_264_master.m3u8?t=1722428147"
+          },
+          {
+            "title": "Pre-Purchase Trailer (Unrated)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901688/movie.293x165.jpg?t=1663167631",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1687950/489147/4fcaa04edfbb3489dcda45a463851fe76e216736/1750725734/hls_264_master.m3u8?t=1663167631"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1687950&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Banishers: Ghosts of New Eden",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1493640,
+      "release": {
+        "pc_release_date": "Feb 12, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DON'T NOD"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1493640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1493640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/1493640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hunt ghosts as two memorable characters in a story-driven Action-RPG where your decisions carry dramatic consequences. Torn between honoring your oath to the living and saving your departed partner, how far will you go for love?",
+        "source": "https://store.steampowered.com/app/1493640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Third Person",
+        "Lore-Rich",
+        "Emotional",
+        "Atmospheric",
+        "Action RPG",
+        "Exploration",
+        "Choices Matter",
+        "RPG",
+        "Action-Adventure",
+        "Story Rich",
+        "Horror",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1493640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://gg.deals/game/banishers-ghosts-of-new-eden/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/banishers-ghosts-of-new-eden"
+        },
+        "steam": {
+          "positive_percent": 84.1,
+          "review_count": 6667,
+          "positive_count": 5609,
+          "negative_count": 1058,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1493640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 112,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1493640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23,
+          "main_plus_extras_hours": 45.5,
+          "completionist_hours": 62.5,
+          "source": "https://www.dekudeals.com/items/banishers-ghosts-of-new-eden",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 543,
+        "steam_median_hours": 9.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1493640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampyr",
+        "The Witcher 3",
+        "GreedFall"
+      ],
+      "similar_games_source": "Editorial recommendations based on supernatural investigations and moral choices.",
+      "media": {
+        "directory": "2025-08/Banishers- Ghosts of New Eden",
+        "images": [
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/header.jpg?t=1763044792",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/capsule_231x87.jpg?t=1763044792",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/capsule_184x69.jpg?t=1763044792",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/ss_cf7aff3c7f9eb5f5d3e811b4bb04e3eba6773ded.1920x1080.jpg?t=1763044792",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/ss_daceff6544b8c053e6336e11f2febfde61ca4cfe.1920x1080.jpg?t=1763044792",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/ss_c309ec41b66ba62ab7c7c54a257f58f7a5d2a4ee.1920x1080.jpg?t=1763044792",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Banishers- Ghosts of New Eden/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493640/ss_7b846007db4ef32f2e7a112235b2032743f37567.1920x1080.jpg?t=1763044792",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Banishers: Ghosts of New Eden - Launch Trailer",
+          "video_id": "IaB0MyubRg0",
+          "watch_url": "https://www.youtube.com/watch?v=IaB0MyubRg0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IaB0MyubRg0"
+        },
+        "local_media_page": "2025-08/Banishers- Ghosts of New Eden/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Banishers: Ghosts of New Eden - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257001539/movie.293x165.jpg?t=1708080808",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1493640/663336/72c9eb4bf50c6f1388bce04def5e644308072769/1750995063/hls_264_master.m3u8?t=1708080808"
+          },
+          {
+            "title": "Banishers: Ghosts of New Eden - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257000110/movie.293x165.jpg?t=1707818924",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1493640/660835/de82b88c2e34340121de0889ebb2680a180d25e3/1750995060/hls_264_master.m3u8?t=1707818924"
+          },
+          {
+            "title": "Banishers: Ghosts of New Eden - Gameplay Breakdown Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256998212/movie.293x165.jpg?t=1706881428",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1493640/657716/b21a51ad1c2e08299627f31218a1280af8153b69/1750995060/hls_264_master.m3u8?t=1706881428"
+          },
+          {
+            "title": "Banishers: Ghosts of New Eden - Death to the Dead Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987390/movie.293x165.jpg?t=1707821714",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1493640/637898/6dc795e9fbadcd3a887b891cb8ae4c37f861a020/1750995050/hls_264_master.m3u8?t=1707821714"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1493640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "My Time at Sandrock",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1084600,
+      "release": {
+        "pc_release_date": "Nov 2, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pathea Games"
+        ],
+        "publishers": [
+          "Pathea Games",
+          "Focus Entertainment",
+          "PM Studios, Inc.",
+          "DMM Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1084600/",
+        "steam_listing_url": "https://store.steampowered.com/app/1084600/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1084600/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Travel to the desert community of Sandrock and take on the role of a fledgling Builder. Use your trusty toolset to gather resources, construct machines, and turn your run-down workshop into a well-oiled production facility to save the town from the jaws of economic ruin!",
+        "source": "https://store.steampowered.com/app/1084600/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Life Sim",
+        "Building",
+        "Farming Sim",
+        "Multiplayer",
+        "Dating Sim",
+        "Crafting",
+        "Sandbox",
+        "RPG",
+        "Open World",
+        "Character Customization",
+        "Mining",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1084600"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/my-time-at-sandrock?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/my-time-at-sandrock"
+        },
+        "steam": {
+          "positive_percent": 88.0,
+          "review_count": 24424,
+          "positive_count": 21502,
+          "negative_count": 2922,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1084600",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 122,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1084600/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 92.5,
+          "main_plus_extras_hours": 126,
+          "completionist_hours": 164.5,
+          "source": "https://www.dekudeals.com/items/my-time-at-sandrock",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 814,
+        "steam_median_hours": 13.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1084600",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "My Time at Portia",
+        "Stardew Valley",
+        "Coral Island"
+      ],
+      "similar_games_source": "Editorial recommendations based on workshop crafting and town friendships.",
+      "media": {
+        "directory": "2025-08/My Time at Sandrock",
+        "images": [
+          {
+            "path": "2025-08/My Time at Sandrock/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/capsule_231x87.jpg?t=1796035160",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/capsule_184x69.jpg?t=1796035160",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_33a5396147ff4921f8fd2eeeb74c5b17a6bf6a09.1920x1080.jpg?t=1796035160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_9f8c7034285882bf9cfb8928215e8b8959e2f04b.1920x1080.jpg?t=1796035160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_070e8400c4de493b6e98bd081958e882c69c4dc1.1920x1080.jpg?t=1796035160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/My Time at Sandrock/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_7cf0ec2cb855b1cf29280e9c5ba9009561e6ec58.1920x1080.jpg?t=1796035160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "My Time at Sandrock - Launch Trailer",
+          "video_id": "IIQZflk78BM",
+          "watch_url": "https://www.youtube.com/watch?v=IIQZflk78BM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IIQZflk78BM"
+        },
+        "local_media_page": "2025-08/My Time at Sandrock/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "My Time at Sandrock - Monster Whisperer Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257026410/movie.293x165.jpg?t=1716909203",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/706032/abe73df95494895ec018f8d5c74fc07e7018cb50/1750614068/hls_264_master.m3u8?t=1716909203"
+          },
+          {
+            "title": "My Time at Sandrock - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256990429/movie.293x165.jpg?t=1703182634",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/643106/c79899a6d411068f513eeb47049ae941584ccbb5/1750614065/hls_264_master.m3u8?t=1703182634"
+          },
+          {
+            "title": "My Time at Sandrock - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979728/movie.293x165.jpg?t=1698936407",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/625223/ccc01cdc5f011bb8c268896038bd9b89b83bcfec/1750614059/hls_264_master.m3u8?t=1698936407"
+          },
+          {
+            "title": "My Time at Sandrock - Your Life At Sandrock Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978192/movie.293x165.jpg?t=1698242881",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/622548/9bb6cb11ba1bc2679a40b1d38b91449a0264f9af/1750614047/hls_264_master.m3u8?t=1698242881"
+          },
+          {
+            "title": "My Time at Sandrock - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256974574/movie.293x165.jpg?t=1696860595",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/616336/be754cae7bf8012e0d6a89c577deb973b4ac8949/1750614042/hls_264_master.m3u8?t=1696860595"
+          },
+          {
+            "title": "My Time at Sandrock - A Builder's Life Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969781/movie.293x165.jpg?t=1694774272",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/608009/480b1ed766590855e28c427ebf4e03141206ce05/1750614035/hls_264_master.m3u8?t=1694774272"
+          },
+          {
+            "title": "My Time at Sandrock - Release Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951408/movie.293x165.jpg?t=1686150973",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/575740/9923e7f00aadfc236ec95a6ec54d7bc88097c8f0/1750614011/hls_264_master.m3u8?t=1686150973"
+          },
+          {
+            "title": "Early Access Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256888285/movie.293x165.jpg?t=1656036449",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/466004/15fa14777d509d22ca63ba80d28cdc0f9b737247/1750836156/hls_264_master.m3u8?t=1656036449"
+          },
+          {
+            "title": "Logan Strikes Back! EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903142/movie.293x165.jpg?t=1663750973",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/491604/2834d9b88d4b3993eeefdfed0767498f565aa078/1750836158/hls_264_master.m3u8?t=1663750973"
+          },
+          {
+            "title": "Early Access announce teaser EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256880906/movie.293x165.jpg?t=1653572357",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/452840/0f28a46aa25837dd384abefcc7854bd298c8d298/1750613874/hls_264_master.m3u8?t=1653572357"
+          },
+          {
+            "title": "First Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806147/movie.293x165.jpg?t=1603704985",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084600/321243/aec95f959dc57da8d92b01c8b7fcce63bbf3afac/1750613852/hls_264_master.m3u8?t=1603704985"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1084600&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Let's School",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1937500,
+      "release": {
+        "pc_release_date": "Jul 26, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pathea Games"
+        ],
+        "publishers": [
+          "Pathea Games",
+          "PM Studios, inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1937500/",
+        "steam_listing_url": "https://store.steampowered.com/app/1937500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1937500/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Dive into the exhilarating role of a headmaster entrusted to revive your alma mater! Beyond just bricks and mortar, train teachers, recruit students. Sculpt your school into a unique educational haven! Let's School!",
+        "source": "https://store.steampowered.com/app/1937500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Management",
+        "City Builder",
+        "Strategy",
+        "Simulation",
+        "Sandbox",
+        "Building",
+        "Education",
+        "Medical Sim",
+        "Funny",
+        "Relaxing",
+        "Nature",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1937500"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/lets-school?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/lets-school"
+        },
+        "steam": {
+          "positive_percent": 93.0,
+          "review_count": 6293,
+          "positive_count": 5853,
+          "negative_count": 440,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1937500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 28,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1937500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 24,
+          "main_plus_extras_hours": 53,
+          "completionist_hours": 92,
+          "source": "https://www.dekudeals.com/items/lets-school",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 740,
+        "steam_median_hours": 12.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1937500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Two Point Campus",
+        "Academia: School Simulator",
+        "Two Point Hospital"
+      ],
+      "similar_games_source": "Editorial recommendations based on school building and staff management.",
+      "media": {
+        "directory": "2025-08/Let's School",
+        "images": [
+          {
+            "path": "2025-08/Let's School/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/header.jpg?t=1796978833",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/capsule_231x87.jpg?t=1796978833",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/capsule_184x69.jpg?t=1796978833",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/ss_a439663c5766878f06e044c519a1876664cf696b.1920x1080.jpg?t=1796978833",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/ss_179fb779fcda0bf9bbca0a63d6941d4cc4125436.1920x1080.jpg?t=1796978833",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/ss_6a0a76d8ccf442c3bb1e4c910196efa38423a02c.1920x1080.jpg?t=1796978833",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Let's School/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1937500/ss_820807e3aef0b93bd43371408bbd9eeb0bc99c70.1920x1080.jpg?t=1796978833",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Let's School - Official Launch Trailer",
+          "video_id": "jJfddNbiGsw",
+          "watch_url": "https://www.youtube.com/watch?v=jJfddNbiGsw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jJfddNbiGsw"
+        },
+        "local_media_page": "2025-08/Let's School/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "MagicCastle - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257034207/movie.293x165.jpg?t=1719481895",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1937500/719291/85345e5377d2e6a5d671e19bc485f477ef9ff3b6/1751050733/hls_264_master.m3u8?t=1719481895"
+          },
+          {
+            "title": "2024Trailer-EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256963093/movie.293x165.jpg?t=1707278132",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1937500/596199/bdc3810be5c5c3e04e9e40a2f4d8943a51a1620d/1751051956/hls_264_master.m3u8?t=1707278132"
+          },
+          {
+            "title": "2024Gameplay-EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999558/movie.293x165.jpg?t=1719481900",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1937500/659806/a021708524fff731919382af987ba5ce8a271a8b/1751050729/hls_264_master.m3u8?t=1719481900"
+          },
+          {
+            "title": "Launch Trailer - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256960265/movie.293x165.jpg?t=1707278128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1937500/591176/b982c75b16170c45a95739f253cfea6301339bc1/1751050722/hls_264_master.m3u8?t=1707278128"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1937500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lil Gator Game",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1586800,
+      "release": {
+        "pc_release_date": "Dec 14, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "MegaWobble"
+        ],
+        "publishers": [
+          "Playtonic Friends"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1586800/",
+        "steam_listing_url": "https://store.steampowered.com/app/1586800/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1586800/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on an adorable adventure, discover new friends and uncover everything the island has to offer. Climb, Swim, Glide and slide your way into the hearts of the many different characters you meet on your travels!",
+        "source": "https://store.steampowered.com/app/1586800/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Casual",
+        "Cozy",
+        "Relaxing",
+        "Cute",
+        "Wholesome",
+        "Family Friendly",
+        "Funny",
+        "Short",
+        "Colorful",
+        "Indie",
+        "LGBTQ+",
+        "3D Platformer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1586800"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/lil-gator-game"
+        },
+        "steam": {
+          "positive_percent": 98.9,
+          "review_count": 4576,
+          "positive_count": 4527,
+          "negative_count": 49,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1586800",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1586800/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/lil-gator-game",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 143,
+        "steam_median_hours": 2.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1586800",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Short Hike",
+        "Here Comes Niko!",
+        "Alba: A Wildlife Adventure"
+      ],
+      "similar_games_source": "Editorial recommendations based on playful exploration and climbing.",
+      "media": {
+        "directory": "2025-08/Lil Gator Game",
+        "images": [
+          {
+            "path": "2025-08/Lil Gator Game/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/36b3e069a7a154328ff852dc3fff76cdc4f9ed6c/header.jpg?t=1772459218",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/8edc61fc0d72593f6c059e6880a0aab62fafe4d8/capsule_231x87.jpg?t=1772459218",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/8edc61fc0d72593f6c059e6880a0aab62fafe4d8/capsule_184x69.jpg?t=1772459218",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/ss_d3ee72455db9006d13b564f3811f21c03bc99cc2.1920x1080.jpg?t=1772459218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/ss_1d59c0b307971f6d839c6659784b799d0264910c.1920x1080.jpg?t=1772459218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/ss_8511e680642260895622b386b02ce8979c04af2d.1920x1080.jpg?t=1772459218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Lil Gator Game/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586800/ss_f08de3f83f02e4eb0bc0c6d716d3cbe90df85498.1920x1080.jpg?t=1772459218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lil Gator Game - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "lsu7wQZI-8s",
+          "watch_url": "https://www.youtube.com/watch?v=lsu7wQZI-8s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lsu7wQZI-8s"
+        },
+        "local_media_page": "2025-08/Lil Gator Game/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Lil Gator Game: In The Dark - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257277877/646c9609d4eab1bac02a4a7e7751a788c5c7bc6c/movie_600x337.jpg?t=1770904126",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/1637963714/ba41a2ac5d33986dcc7bb55545d54a72d332835e/1770050770/hls_264_master.m3u8?t=1770904126"
+          },
+          {
+            "title": "Lil Gator Game: In The Dark | Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257242871/7cefd329200466312ababc6a12f9a34fdf99e400/movie_600x337.jpg?t=1770119129",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/1764069714/1c87b03f030231a503ed9a98ca8dd4c39aae3e0f/1764767925/hls_264_master.m3u8?t=1770119129"
+          },
+          {
+            "title": "Lil Gator Game: In The Dark - Release Window Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257278408/bb1aee27cdbad3ef707bab0f39a45d93b10880b0/movie_600x337.jpg?t=1770119130",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/229238542/8fe3ed71e1b6a15a29efd3e56336138c99ca9c9e/1770118118/hls_264_master.m3u8?t=1770119130"
+          },
+          {
+            "title": "Lil Gator Game - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256975273/movie.293x165.jpg?t=1697013623",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/617375/12aab033f7759d6e7d29d8270a8118daf31c42f2/1750707347/hls_264_master.m3u8?t=1697013623"
+          },
+          {
+            "title": "Lil Gator Game: In The Dark - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257086944/405462598bde88baa35dad5716d2858f55bfc3b1/movie_600x337.jpg?t=1736949270",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/808803/b59c35dd457b712bfebe6ca735ff560446098bbd/1750707351/hls_264_master.m3u8?t=1736949270"
+          },
+          {
+            "title": "Lil Gator Game - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256926194/movie.293x165.jpg?t=1696942061",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1586800/531315/84c09e99497fa0d34a6ae87db5f8283917a85d2a/1750707339/hls_264_master.m3u8?t=1696942061"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1586800&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Tiny Terry's Turbo Trip",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2238040,
+      "release": {
+        "pc_release_date": "May 30, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "snekflat"
+        ],
+        "publishers": [
+          "Super Rare Originals"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2238040/",
+        "steam_listing_url": "https://store.steampowered.com/app/2238040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/2238040/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Terry wants to launch himself into space using his new car. Doing something this cool and reckless will surely make him the talk of the town. Run, drive and glide through this small journey of big discoveries as Terry works towards achieving this goal.",
+        "source": "https://store.steampowered.com/app/2238040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Exploration",
+        "Adventure",
+        "Relaxing",
+        "Cute",
+        "Indie",
+        "Collectathon",
+        "Funny",
+        "Open World",
+        "Wholesome",
+        "Casual",
+        "Singleplayer",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2238040"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/tiny-terrys-turbo-trip?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/tiny-terrys-turbo-trip"
+        },
+        "steam": {
+          "positive_percent": 96.0,
+          "review_count": 1240,
+          "positive_count": 1190,
+          "negative_count": 50,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2238040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 33,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2238040/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/tiny-terrys-turbo-trip",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 155,
+        "steam_median_hours": 2.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2238040",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Lil Gator Game",
+        "The Simpsons: Hit & Run",
+        "Untitled Goose Game"
+      ],
+      "similar_games_source": "Editorial recommendations based on comic open-world errands.",
+      "media": {
+        "directory": "2025-08/Tiny Terry's Turbo Trip",
+        "images": [
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/header.jpg?t=1793640085",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/capsule_231x87.jpg?t=1793640085",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/capsule_184x69.jpg?t=1793640085",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/ss_c3d64de4d9338539fbeb67a249cb6ee5251f7c93.1920x1080.jpg?t=1793640085",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/ss_e1633e72b1804e0fdbc1ddf18e4d409485745fcf.1920x1080.jpg?t=1793640085",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/ss_e463a50c397b3e206d3c85080e2dbba16bef2ae3.1920x1080.jpg?t=1793640085",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Tiny Terry's Turbo Trip/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238040/ss_17b1d9754690e67ed1526dc2afd5d303c15a6b4c.1920x1080.jpg?t=1793640085",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tiny Terry's Turbo Trip – Launch Trailer – Nintendo Switch",
+          "video_id": "17W3zJfvQ5E",
+          "watch_url": "https://www.youtube.com/watch?v=17W3zJfvQ5E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/17W3zJfvQ5E"
+        },
+        "local_media_page": "2025-08/Tiny Terry's Turbo Trip/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257026940/movie.293x165.jpg?t=1717080868",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2238040/706942/0f6af302ea63eb159e58a80458aef51f62b0fb4c/1750809573/hls_264_master.m3u8?t=1717080868"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949842/movie.293x165.jpg?t=1686684749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2238040/573059/b10973d425515efaf5741e93f63defc3fa391d97/1750809572/hls_264_master.m3u8?t=1686684749"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257022837/movie.293x165.jpg?t=1715698811",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2238040/699509/6fc683cbd3a9f8346c71cd1db30bc208ed17b2dd/1750809572/hls_264_master.m3u8?t=1715698811"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2238040&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Wildmender",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1599330,
+      "release": {
+        "pc_release_date": "Sep 28, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Muse Games"
+        ],
+        "publishers": [
+          "Kwalee"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1599330/",
+        "steam_listing_url": "https://store.steampowered.com/app/1599330/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 8.49,
+        "source": "https://store.steampowered.com/app/1599330/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A desert gardening survival game. Start from a tiny spring and cultivate a blooming garden. Explore a vast world amid the sands and uncover its mysteries. Can you defend against the relentless forces of nature and mysterious wraith corruption, to bring life to a dying world?",
+        "source": "https://store.steampowered.com/app/1599330/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "3D",
+        "Third Person",
+        "RPG",
+        "Simulation",
+        "Farming Sim",
+        "Strategy",
+        "Multiplayer",
+        "Singleplayer",
+        "Open World Survival Craft",
+        "Base-Building",
+        "Exploration",
+        "Survival"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1599330"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wildmender?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/wildmender?platform=all"
+        },
+        "steam": {
+          "positive_percent": 85.2,
+          "review_count": 1828,
+          "positive_count": 1558,
+          "negative_count": 270,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1599330",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1599330/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 36,
+          "completionist_hours": 45,
+          "source": "https://www.dekudeals.com/items/wildmender?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1072,
+        "steam_median_hours": 17.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1599330",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Terra Nil",
+        "The Planet Crafter",
+        "Grow: Song of the Evertree"
+      ],
+      "similar_games_source": "Editorial recommendations based on ecological restoration and crafting.",
+      "media": {
+        "directory": "2025-08/Wildmender",
+        "images": [
+          {
+            "path": "2025-08/Wildmender/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/header.jpg?t=1786028677",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/639ed642e5b66b3787e57696d7ce66f42a11eb4a/capsule_231x87.jpg?t=1786028677",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/639ed642e5b66b3787e57696d7ce66f42a11eb4a/capsule_184x69.jpg?t=1786028677",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/ss_e34b636ccd68f9403de22e2e6e7e582bcde5edba.1920x1080.jpg?t=1786028677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/ss_a2e853795b6fb5e2c51a293aeee719103c504f3f.1920x1080.jpg?t=1786028677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/ss_eb65c31ccb695302fda3aa7d797cf5f4b1b84a9c.1920x1080.jpg?t=1786028677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Wildmender/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599330/ss_88c88762e01a788f44a5b94e0eb84f1da70e3ef8.1920x1080.jpg?t=1786028677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wildmender - Official Launch Trailer",
+          "video_id": "eOVYolnZWFo",
+          "watch_url": "https://www.youtube.com/watch?v=eOVYolnZWFo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/eOVYolnZWFo"
+        },
+        "local_media_page": "2025-08/Wildmender/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979586/movie.293x165.jpg?t=1699891424",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1599330/624934/7101b3d532efdef6ee19b225c302c9babce1d1c7/1750708736/hls_264_master.m3u8?t=1699891424"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256972041/movie.293x165.jpg?t=1695915016",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1599330/612021/cb9660400213a3284e7ff29d5e08bea6edf36524/1750708711/hls_264_master.m3u8?t=1695915016"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256963764/movie.293x165.jpg?t=1692194414",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1599330/597429/a6ea1fa3e51fa7066cc315bc03825cb6b16d971d/1750708678/hls_264_master.m3u8?t=1692194414"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256946714/movie.293x165.jpg?t=1692196587",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1599330/567443/b35efcd322ff02cc851bb939fb337cf00e83ea50/1750708674/hls_264_master.m3u8?t=1692196587"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1599330&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Warpips",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1291010,
+      "release": {
+        "pc_release_date": "Apr 21, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Skirmish Mode Games"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1291010/",
+        "steam_listing_url": "https://store.steampowered.com/app/1291010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 2.54,
+        "source": "https://store.steampowered.com/app/1291010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Warpips is the ultimate quick to learn but amazingly deep tug-of-war strategy game. Deploy the right composition of soldiers, tanks, helicopters and planes in this tight, streamlined strategy-focused war game. Compose the best army, research the right tech; overwhelm your enemy!",
+        "source": "https://store.steampowered.com/app/1291010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Tower Defense",
+        "RTS",
+        "Auto Battler",
+        "War",
+        "Resource Management",
+        "Tactical",
+        "Singleplayer",
+        "Pixel Graphics",
+        "Indie",
+        "2.5D",
+        "Base-Building"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1291010"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 87.8,
+          "review_count": 4409,
+          "positive_count": 3871,
+          "negative_count": 538,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1291010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 37,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1291010/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1midzb6/august_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/warpips",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 148,
+        "steam_median_hours": 2.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1291010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Kingdom Two Crowns",
+        "Age of War",
+        "Bad North"
+      ],
+      "similar_games_source": "Editorial recommendations based on side-view army deployment.",
+      "media": {
+        "directory": "2025-08/Warpips",
+        "images": [
+          {
+            "path": "2025-08/Warpips/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/header.jpg?t=1793983066",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/capsule_231x87.jpg?t=1793983066",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/capsule_184x69.jpg?t=1793983066",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/ss_13187e23d7cb5dcc63d436bb9ec4f99b530f613b.1920x1080.jpg?t=1793983066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/ss_3daf711e3acd3556440eeb35c62e38a8667f6b0f.1920x1080.jpg?t=1793983066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/ss_8c212de4d7d33a38707053eb8df8207f0b48bccf.1920x1080.jpg?t=1793983066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-08/Warpips/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291010/ss_6919f974dd0733bf80592308994e8291127fcd28.1920x1080.jpg?t=1793983066",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warpips - Official Consoles Launch Trailer",
+          "video_id": "Su6u4XgXNiw",
+          "watch_url": "https://www.youtube.com/watch?v=Su6u4XgXNiw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Su6u4XgXNiw"
+        },
+        "local_media_page": "2025-08/Warpips/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0Releasetrailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883305/movie.293x165.jpg?t=1650555717",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1291010/457183/1397d94e1aed7bf9987a2a2e6403a58b906395fd/1751215849/hls_264_master.m3u8?t=1650555717"
+          },
+          {
+            "title": "Reactions Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839896/movie.293x165.jpg?t=1624294765",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1291010/378864/262f3d1383f2322dfc28cc40d676961b3f7f88fb/1751215488/hls_264_master.m3u8?t=1624294765"
+          },
+          {
+            "title": "SoundtrackTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883504/movie.293x165.jpg?t=1650635993",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1291010/457501/696afbdc5d2e4cabb69c6fa55cd4dda8b37c1ace/1751215862/hls_264_master.m3u8?t=1650635993"
+          },
+          {
+            "title": "RDATrailer_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256879436/movie.293x165.jpg?t=1648220162",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1291010/449964/aa8805eebffe93bf30a6e47b7afaaa39ccf8925f/1751215826/hls_264_master.m3u8?t=1648220162"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/08/persona-5-royal-my-time-at-sandrock-and-more-feature-in-humble-choice-for-august-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1291010&cc=us&l=en"
+      }
+    }
+  ]
+}

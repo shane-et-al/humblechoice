@@ -1,0 +1,1672 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-09",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2025/09/05/september-2025s-humble-choice-bundle-is-here/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Destiny 2 launched on PC before Steam. https://www.bungie.net/7/en/News/article/46427",
+    "September included the Legacy Collection (2025) for the free Destiny 2 base game. The DLC total uses the seven individual regular prices. Review and playtime data refer to the base game. https://www.bungie.net/7/en/News/Article/twid_09_04_2025"
+  ],
+  "games": [
+    {
+      "name": "WWE 2K25",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2878960,
+      "release": {
+        "pc_release_date": "Mar 13, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Visual Concepts"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2878960/",
+        "steam_listing_url": "https://store.steampowered.com/app/2878960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 59.99,
+        "source": "https://store.steampowered.com/app/2878960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Celebrate The Bloodline in Showcase. Compete online in MyGM. Expanded gameplay includes intergender wrestling, chain wrestling, barricade diving, the return of Promos + much more!",
+        "source": "https://store.steampowered.com/app/2878960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Sports",
+        "Wrestling",
+        "Character Customization",
+        "Realistic",
+        "Sandbox",
+        "Co-op",
+        "PvP",
+        "3D Fighter",
+        "Controller",
+        "3D",
+        "Local Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2878960"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "In-App Purchases",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/wwe-2k25"
+        },
+        "steam": {
+          "positive_percent": 65.8,
+          "review_count": 2365,
+          "positive_count": 1556,
+          "negative_count": 809,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2878960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2878960/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 67,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 39.5,
+          "completionist_hours": 155.5,
+          "source": "https://www.dekudeals.com/items/wwe-2k25",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1193,
+        "steam_median_hours": 19.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2878960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "WWE 2K24",
+        "AEW: Fight Forever",
+        "Fire Pro Wrestling World"
+      ],
+      "similar_games_source": "Editorial recommendations based on wrestling simulation.",
+      "media": {
+        "directory": "2025-09/WWE 2K25",
+        "images": [
+          {
+            "path": "2025-09/WWE 2K25/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/header.jpg?t=1797613245",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/e982af853388882a4a7c527d79a96c0f2e8b19cb/capsule_231x87.jpg?t=1797613245",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/e982af853388882a4a7c527d79a96c0f2e8b19cb/capsule_184x69.jpg?t=1797613245",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/5ef1ba4047e35f6c45e841fa41ac5db1088d515a/ss_5ef1ba4047e35f6c45e841fa41ac5db1088d515a.1920x1080.jpg?t=1797613245",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/7e6459ddf860a66d527860c600679edfed9b8c8e/ss_7e6459ddf860a66d527860c600679edfed9b8c8e.1920x1080.jpg?t=1797613245",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/9ccfcac05c783e593807fad182b88f789611d22a/ss_9ccfcac05c783e593807fad182b88f789611d22a.1920x1080.jpg?t=1797613245",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/WWE 2K25/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/ss_3f1b547e1a81ffed600e8f2bb1b8cb0c2e4f9377.1920x1080.jpg?t=1797613245",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "WWE 2K25 - Official Launch Trailer",
+          "video_id": "vvx8Vj2hk0k",
+          "watch_url": "https://www.youtube.com/watch?v=vvx8Vj2hk0k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vvx8Vj2hk0k"
+        },
+        "local_media_page": "2025-09/WWE 2K25/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257113691/400231a5408ea9fcc56a06d0d649202581b9eb98/movie_600x337.jpg?t=1741906820",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2878960/850079/f42cf61966b35cab40630f7e4d2ec7de239e922e/1750821020/hls_264_master.m3u8?t=1741906820"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2878960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Destiny 2",
+      "edition": "Legacy Collection (2025)",
+      "included_dlc": [
+        {
+          "name": "Destiny 2: The Final Shape",
+          "storefront_url": "https://store.steampowered.com/app/2336880/",
+          "regular_price_usd": 19.99
+        },
+        {
+          "name": "Destiny 2: Lightfall",
+          "storefront_url": "https://store.steampowered.com/app/1945340/",
+          "regular_price_usd": 19.99
+        },
+        {
+          "name": "Destiny 2: The Witch Queen",
+          "storefront_url": "https://store.steampowered.com/app/1656330/",
+          "regular_price_usd": 19.99
+        },
+        {
+          "name": "Destiny 2: Beyond Light Pack",
+          "storefront_url": "https://store.steampowered.com/app/1314563/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Destiny 2: Shadowkeep Pack",
+          "storefront_url": "https://store.steampowered.com/app/1090200/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Destiny 2: Forsaken Pack",
+          "storefront_url": "https://store.steampowered.com/app/1090150/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Destiny 2: Bungie 30th Anniversary Pack",
+          "storefront_url": "https://store.steampowered.com/app/1656370/",
+          "regular_price_usd": 14.99
+        }
+      ],
+      "steam_app_id": 1085660,
+      "release": {
+        "pc_release_date": "Oct 24, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bungie"
+        ],
+        "publishers": [
+          "Bungie"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1085660/",
+        "steam_listing_url": "https://store.steampowered.com/app/1085660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 0,
+        "current_base_game_price": 0,
+        "source": "https://store.steampowered.com/app/1085660/",
+        "included_content_regular_price": 104.93
+      },
+      "description": {
+        "short": "Explore the mysteries of Sol and experience exhilirating first-person shooter combat in Destiny 2. Unlock powerful abilities and collect unique gear across story missions, co-op, and PvP modes.",
+        "source": "https://store.steampowered.com/app/1085660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Free To Play"
+      ],
+      "steam_tags": [
+        "Free to Play",
+        "Open World",
+        "Looter Shooter",
+        "Multiplayer",
+        "MMORPG",
+        "FPS",
+        "Co-op",
+        "PvE",
+        "PvP",
+        "Shooter",
+        "Loot",
+        "Massively Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1085660"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "In-App Purchases",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/destiny-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/destiny-2"
+        },
+        "steam": {
+          "positive_percent": 78.8,
+          "review_count": 665956,
+          "positive_count": 524670,
+          "negative_count": 141286,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1085660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 1268,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1085660/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12,
+          "main_plus_extras_hours": 46,
+          "completionist_hours": 200,
+          "source": "https://www.dekudeals.com/items/destiny-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 552,
+        "steam_median_hours": 9.2,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1085660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warframe",
+        "Borderlands 3",
+        "The First Descendant"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative sci-fi loot shooters.",
+      "media": {
+        "directory": "2025-09/Destiny 2",
+        "images": [
+          {
+            "path": "2025-09/Destiny 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_231x87.jpg?t=1781815889",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/953a00adc58cc0758102a5026dda6f2a76a5a6a1/capsule_184x69.jpg?t=1781815889",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.1920x1080.jpg?t=1781815889",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/766aedcb8d2eb8fcb08002919ee10f5ac6c02d79/ss_766aedcb8d2eb8fcb08002919ee10f5ac6c02d79.1920x1080.jpg?t=1781815889",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4/ss_d3a51ac12ac9b30af96b7e7a5bcef8f56abf5ca4.1920x1080.jpg?t=1781815889",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Destiny 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/2349f3a573a24b1b655c6572cac875dc5b2a614b/ss_2349f3a573a24b1b655c6572cac875dc5b2a614b.1920x1080.jpg?t=1781815889",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Destiny 2 – Official PC Launch Trailer",
+          "video_id": "awh2XU3WrWI",
+          "watch_url": "https://www.youtube.com/watch?v=awh2XU3WrWI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/awh2XU3WrWI",
+          "note": "Original PC trailer for the base game."
+        },
+        "local_media_page": "2025-09/Destiny 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "D2Collection - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257354715/67f3add5bf331cc2b95c7b8d72eb37ee329aca05/movie_600x337.jpg?t=1781045584",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1085660/974599080/c5aa553f848055fbdd6320508535ffdc329f57d8/1781044140/hls_264_master.m3u8?t=1781045584"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1085660&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Plucky Squire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1627570,
+      "release": {
+        "pc_release_date": "Sep 17, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "All Possible Futures"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1627570/",
+        "steam_listing_url": "https://store.steampowered.com/app/1627570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1627570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Storybook characters discover a three-dimensional world outside the pages of their book and must jump between 2D & 3D realms to save their friends in this charming action-adventure.",
+        "source": "https://store.steampowered.com/app/1627570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "3D Platformer",
+        "Action-Adventure",
+        "2D Platformer",
+        "Puzzle-Platformer",
+        "2D",
+        "Cute",
+        "3D",
+        "Cartoony",
+        "Family Friendly",
+        "Singleplayer",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1627570"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-plucky-squire?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/the-plucky-squire"
+        },
+        "steam": {
+          "positive_percent": 84.7,
+          "review_count": 2855,
+          "positive_count": 2419,
+          "negative_count": 436,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1627570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 34,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1627570/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/the-plucky-squire",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 423,
+        "steam_median_hours": 7.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1627570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tearaway Unfolded",
+        "It Takes Two",
+        "Super Paper Mario"
+      ],
+      "similar_games_source": "Editorial recommendations based on storybook puzzles and changing perspectives.",
+      "media": {
+        "directory": "2025-09/The Plucky Squire",
+        "images": [
+          {
+            "path": "2025-09/The Plucky Squire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/header.jpg?t=1757545827",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/eee6343d7a26cea6e2bd2c241300f971a526ba31/capsule_231x87.jpg?t=1757545827",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/eee6343d7a26cea6e2bd2c241300f971a526ba31/capsule_184x69.jpg?t=1757545827",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/ss_7e133ae64cd9ca07f813d18d6a90d03add8dc44b.1920x1080.jpg?t=1757545827",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/ss_f7471b779abf4af1f67792e625bccf3891b9e62e.1920x1080.jpg?t=1757545827",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/ss_32752877cbedc3fc6a9c75ed95afff17aa9f7b7f.1920x1080.jpg?t=1757545827",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/The Plucky Squire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627570/ss_98e6a435fdf09b74d3bbe00d6919284d13ba3cca.1920x1080.jpg?t=1757545827",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Plucky Squire | Launch Trailer | Out Now!",
+          "video_id": "xREgLxEzZE4",
+          "watch_url": "https://www.youtube.com/watch?v=xREgLxEzZE4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/xREgLxEzZE4"
+        },
+        "local_media_page": "2025-09/The Plucky Squire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948780/movie.293x165.jpg?t=1684959760",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627570/571242/624ea352618ff259f9929d2a343c8c499f3be40e/1750713273/hls_264_master.m3u8?t=1684959760"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257055852/movie.293x165.jpg?t=1726589754",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627570/757037/e5704931db686d5b17096d5a6689758c4a0bc57f/1750713293/hls_264_master.m3u8?t=1726589754"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257046522/movie.293x165.jpg?t=1723801544",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627570/740943/d6a68dba6439adca075f8bf484a4f99d99444f04/1750713286/hls_264_master.m3u8?t=1723801544"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890083/movie.293x165.jpg?t=1684959764",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627570/469262/7eedd24ac5bfc027fe043a186eff210fb02073c2/1750713260/hls_264_master.m3u8?t=1684959764"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1627570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SpellForce: Conquest of Eo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1581770,
+      "release": {
+        "pc_release_date": "Feb 3, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Owned by Gravity"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1581770/",
+        "steam_listing_url": "https://store.steampowered.com/app/1581770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1581770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "On a journey to great magical might, explore and control the lands of Eo in this ever-changing turn-based strategy role-playing game. Field armies and heroes in tactical combat, finish hundreds of quests, and gather spells and artefacts to become the most powerful mage of all. ",
+        "source": "https://store.steampowered.com/app/1581770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "RPG",
+        "Turn-Based Strategy",
+        "Tactical RPG",
+        "Grand Strategy",
+        "Strategy RPG",
+        "3D",
+        "Fantasy",
+        "Top-Down",
+        "Crafting",
+        "Dark Fantasy",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1581770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/spellforce-conquest-of-eo?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/spellforce-conquest-of-eo"
+        },
+        "steam": {
+          "positive_percent": 81.0,
+          "review_count": 2176,
+          "positive_count": 1762,
+          "negative_count": 414,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1581770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 56.5,
+          "completionist_hours": 238.5,
+          "source": "https://www.dekudeals.com/items/spellforce-conquest-of-eo",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 2391,
+        "steam_median_hours": 39.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1581770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Age of Wonders 4",
+        "Master of Magic",
+        "Fallen Enchantress"
+      ],
+      "similar_games_source": "Editorial recommendations based on fantasy empire management and tactical battles.",
+      "media": {
+        "directory": "2025-09/SpellForce- Conquest of Eo",
+        "images": [
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/header.jpg?t=1747227579",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/capsule_231x87.jpg?t=1747227579",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/capsule_184x69.jpg?t=1747227579",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/ss_ba2a7182b6277158c4e5f6d07051557f159e4171.1920x1080.jpg?t=1747227579",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/ss_52505dcb4a46bdc02c41251f54159dc0bbf42dda.1920x1080.jpg?t=1747227579",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/ss_0433847ad93963fbf1ab98f529f6cfa4419dfaf5.1920x1080.jpg?t=1747227579",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/SpellForce- Conquest of Eo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1581770/ss_615b6bf6f93ed21aa16f754b5711d1b4ae2a9eae.1920x1080.jpg?t=1747227579",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SpellForce: Conquest of Eo - Official Launch Trailer",
+          "video_id": "LvpfbGUrDSE",
+          "watch_url": "https://www.youtube.com/watch?v=LvpfbGUrDSE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LvpfbGUrDSE"
+        },
+        "local_media_page": "2025-09/SpellForce- Conquest of Eo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256928345/movie.293x165.jpg?t=1675432635",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1581770/535256/bf2f1e6e343237c7530011790203b9452a886a9a/1750706609/hls_264_master.m3u8?t=1675432635"
+          },
+          {
+            "title": "release date announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256927899/movie.293x165.jpg?t=1675171408",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1581770/534527/b95de8facd93620277cda2c9095adc69f81218a6/1750706605/hls_264_master.m3u8?t=1675171408"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256889449/movie.293x165.jpg?t=1655060663",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1581770/468140/6993d45aebdf0b54f0293a33b4930b5509be69f7/1750706578/hls_264_master.m3u8?t=1655060663"
+          },
+          {
+            "title": "GamesCom Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903720/movie.293x165.jpg?t=1662037417",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1581770/492633/a2c4a0cdff0479490da6f43075eb8a5e1f63df1f/1750706596/hls_264_master.m3u8?t=1662037417"
+          },
+          {
+            "title": "Necromancer Spotlight",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256923220/movie.293x165.jpg?t=1672325700",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1581770/525760/0d4a267d17d77472f89a27544d73f4863ea38cf7/1750706600/hls_264_master.m3u8?t=1672325700"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1581770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Return to Monkey Island",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2060130,
+      "release": {
+        "pc_release_date": "Sep 19, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Terrible Toybox"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2060130/",
+        "steam_listing_url": "https://store.steampowered.com/app/2060130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/2060130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Return to Monkey Island is an unexpected, thrilling return of series creator Ron Gilbert that continues the story of the legendary adventure games.",
+        "source": "https://store.steampowered.com/app/2060130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual"
+      ],
+      "steam_tags": [
+        "Point & Click",
+        "Adventure",
+        "Comedy",
+        "Puzzle",
+        "Funny",
+        "Singleplayer",
+        "Story Rich",
+        "2D",
+        "Hand-drawn",
+        "Pirates",
+        "Nostalgia",
+        "Cartoon"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2060130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/return-to-monkey-island?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/return-to-monkey-island"
+        },
+        "steam": {
+          "positive_percent": 91.6,
+          "review_count": 8518,
+          "positive_count": 7805,
+          "negative_count": 713,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2060130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 16,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2060130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 17,
+          "source": "https://www.dekudeals.com/items/return-to-monkey-island",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 394,
+        "steam_median_hours": 6.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2060130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Secret of Monkey Island",
+        "Monkey Island 2",
+        "Thimbleweed Park"
+      ],
+      "similar_games_source": "Editorial recommendations based on point-and-click pirate comedy.",
+      "media": {
+        "directory": "2025-09/Return to Monkey Island",
+        "images": [
+          {
+            "path": "2025-09/Return to Monkey Island/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/header.jpg?t=1711536318",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/capsule_231x87.jpg?t=1711536318",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/capsule_184x69.jpg?t=1711536318",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_bd989f1025e559eec8d6993666323c9d06181a04.1920x1080.jpg?t=1711536318",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_2f7e407b460e4053d142dd1dbae050407d84fe4d.1920x1080.jpg?t=1711536318",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_df2537e4ebf236fb9782baea0ab5f782ca344327.1920x1080.jpg?t=1711536318",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Return to Monkey Island/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060130/ss_2d2ec4d82af7ef0df626b7867adca9cdd7cb698d.1920x1080.jpg?t=1711536318",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Return to Monkey Island - Official Launch Trailer",
+          "video_id": "ZBvaAkxihU8",
+          "watch_url": "https://www.youtube.com/watch?v=ZBvaAkxihU8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ZBvaAkxihU8"
+        },
+        "local_media_page": "2025-09/Return to Monkey Island/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256906546/movie.293x165.jpg?t=1663602971",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2060130/497409/636cc67fcc3b7b40082b06a2ab6c920fbf324efc/1750745650/hls_264_master.m3u8?t=1663602971"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256902298/movie.293x165.jpg?t=1661283296",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2060130/490170/8d15fa2bdfd39394b10c59d89f3c7dcc5a4bb21d/1750745647/hls_264_master.m3u8?t=1661283296"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256893802/movie.293x165.jpg?t=1656421220",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2060130/475270/85469697ac57cc576d051c4702064b11560d0c53/1750745645/hls_264_master.m3u8?t=1656421220"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2060130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Eastern Exorcist",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1120810,
+      "release": {
+        "pc_release_date": "Jul 7, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Wildfire Game（无锡野火数字科技有限公司）"
+        ],
+        "publishers": [
+          "Wildfire Game（无锡野火数字科技有限公司）"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1120810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1120810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 10.79,
+        "source": "https://store.steampowered.com/app/1120810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Eastern Exorcist is a stunning 2D side-scrolling action RPG set in a fantasy eastern world with the vicious spirits and monsters. Play as a skilled exorcist against chaotic evil to fight your way through the brutal world, and experience different stories of joy and sorrow.",
+        "source": "https://store.steampowered.com/app/1120810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "RPG",
+        "Side Scroller",
+        "Adventure",
+        "2D",
+        "Hack and Slash",
+        "Souls-like",
+        "Action RPG",
+        "Platformer",
+        "Strategy",
+        "Hand-drawn",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1120810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/eastern-exorcist"
+        },
+        "steam": {
+          "positive_percent": 84.6,
+          "review_count": 6102,
+          "positive_count": 5161,
+          "negative_count": 941,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1120810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 8.5,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/eastern-exorcist",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 188,
+        "steam_median_hours": 3.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1120810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Blasphemous",
+        "Salt and Sanctuary",
+        "Nine Sols"
+      ],
+      "similar_games_source": "Editorial recommendations based on side-scrolling sword combat.",
+      "media": {
+        "directory": "2025-09/Eastern Exorcist",
+        "images": [
+          {
+            "path": "2025-09/Eastern Exorcist/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/header.jpg?t=1735635525",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/capsule_231x87.jpg?t=1735635525",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/capsule_184x69.jpg?t=1735635525",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_37c5fabf835c615a84ba7d5682cb8a8786e6c7c1.1920x1080.jpg?t=1735635525",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_02b79614f1cfa5c1cf13980d2d3866f11f6316ee.1920x1080.jpg?t=1735635525",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_9916a75659f166e0d44e7f50ff90dcde93a5c68d.1920x1080.jpg?t=1735635525",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Eastern Exorcist/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1120810/ss_439fd52dc45b9e77f229681320e09d0d4735b0e5.1920x1080.jpg?t=1735635525",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Eastern Exorcist - Announcement Trailer",
+          "video_id": "ibQK4EdVo-w",
+          "watch_url": "https://www.youtube.com/watch?v=ibQK4EdVo-w",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ibQK4EdVo-w"
+        },
+        "local_media_page": "2025-09/Eastern Exorcist/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "男女主pv",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257045782/movie.293x165.jpg?t=1723543906",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1120810/739688/ffaf1859ae380b2414f408b9c81e151dacdd016d/1751191259/hls_264_master.m3u8?t=1723543906"
+          },
+          {
+            "title": "男主pv",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257045784/movie.293x165.jpg?t=1723543912",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1120810/739691/27f68227d96246d19fff6af25080c55e5be6f3ff/1751191264/hls_264_master.m3u8?t=1723543912"
+          },
+          {
+            "title": "女主pv",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257045783/movie.293x165.jpg?t=1723543920",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1120810/739689/901a5d875c0e1c30a75e8909322274feba0563a2/1751191263/hls_264_master.m3u8?t=1723543920"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1120810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Warhammer 40,000: Speed Freeks",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2078450,
+      "release": {
+        "pc_release_date": "May 22, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Caged Element"
+        ],
+        "publishers": [
+          "Wired Productions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2078450/",
+        "steam_listing_url": "https://store.steampowered.com/app/2078450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/2078450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "High-orktane combat racing in the Warhammer 40,000 universe! Drive buggies, tanks and helicopters, mastering advanced movement and explosive weaponry online or against bots. Unlock gear, customize your rides and use the NEW Creation Workshop to create, share, and play custom maps from the community!",
+        "source": "https://store.steampowered.com/app/2078450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Racing"
+      ],
+      "steam_tags": [
+        "Vehicular Combat",
+        "Games Workshop",
+        "Warhammer 40K",
+        "Combat Racing",
+        "Driving",
+        "PvP",
+        "Multiplayer",
+        "Racing",
+        "Shooter",
+        "Third-Person Shooter",
+        "Arcade",
+        "Class-Based"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2078450"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 66,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/warhammer-40-000-speed-freeks"
+        },
+        "steam": {
+          "positive_percent": 79.9,
+          "review_count": 3790,
+          "positive_count": 3027,
+          "negative_count": 763,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2078450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 23,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2078450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 62,
+        "steam_median_hours": 1.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2078450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Crossout",
+        "Twisted Metal",
+        "Mad Max"
+      ],
+      "similar_games_source": "Editorial recommendations based on vehicular combat.",
+      "media": {
+        "directory": "2025-09/Warhammer 40,000- Speed Freeks",
+        "images": [
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/37ada2abd8ef0ea5954aa44a7af8125781e7d939/header.jpg?t=1797403489",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/f36dcee7fb975e54176ba9d013e7cc29a2de97eb/capsule_231x87.jpg?t=1797403489",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/f36dcee7fb975e54176ba9d013e7cc29a2de97eb/capsule_184x69.jpg?t=1797403489",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/226ae99ac09e4003ef8877b7b0bf1e8bf9d4553e/ss_226ae99ac09e4003ef8877b7b0bf1e8bf9d4553e.1920x1080.jpg?t=1797403489",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/94aef6f7af19440fd44cc22f92dbee27c66413b8/ss_94aef6f7af19440fd44cc22f92dbee27c66413b8.1920x1080.jpg?t=1797403489",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/398ff498b54f6c4d3377ffa398a6eedfeaa5b450/ss_398ff498b54f6c4d3377ffa398a6eedfeaa5b450.1920x1080.jpg?t=1797403489",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Warhammer 40,000- Speed Freeks/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2078450/50b79a21f7372001617319ee2dd730cb531bf646/ss_50b79a21f7372001617319ee2dd730cb531bf646.1920x1080.jpg?t=1797403489",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer 40,000 : Speed Freeks - Launch Trailer | PS5 Games",
+          "video_id": "wnk6lffV2o8",
+          "watch_url": "https://www.youtube.com/watch?v=wnk6lffV2o8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/wnk6lffV2o8"
+        },
+        "local_media_page": "2025-09/Warhammer 40,000- Speed Freeks/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Creation Workshop Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257162016/354bb1e5b1656072898a89b5185a4b4b08ed00d9/movie_600x337.jpg?t=1764455346",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2078450/1051415662/2fb08f1faef510b996cb302d3d395c42415ad027/1764363015/hls_264_master.m3u8?t=1764455346"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257143643/978f9878b7740e31deb153aef581c3f6251756f6/movie_600x337.jpg?t=1748958730",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2078450/1312228990/b8175750fa01f7ac2f0d4ee204a0b6d12f79c1d7/1750746196/hls_264_master.m3u8?t=1748958730"
+          },
+          {
+            "title": "Deffkopta Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257221781/16e22e0298a6530e9e13118589dc2e0c66cf9f94/movie_600x337.jpg?t=1764455347",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2078450/973356518/154c2b1bb4519de0db1faddd5b85085ffe753386/1761244148/hls_264_master.m3u8?t=1764455347"
+          },
+          {
+            "title": "Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257143288/922ca6721204aaee488fc97d4697b100c46ba015/movie_600x337.jpg?t=1748105998",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2078450/1846458630/88a9a76a929647d9272bdb52709285a4263538db/1750746196/hls_264_master.m3u8?t=1748105998"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2078450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Grapple Dog",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1345860,
+      "release": {
+        "pc_release_date": "Feb 10, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Medallion Games"
+        ],
+        "publishers": [
+          "Super Rare Originals"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1345860/",
+        "steam_listing_url": "https://store.steampowered.com/app/1345860/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1345860/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Jump, Swing and Zip your way through colourful worlds and exciting challenges in this unique 2D action-platformer! Master the power of the Grapple on your adventure to save the world!",
+        "source": "https://store.steampowered.com/app/1345860/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "2D Platformer",
+        "Platformer",
+        "Action",
+        "2D",
+        "Cute",
+        "Funny",
+        "Pixel Graphics",
+        "Dogs",
+        "Adventure",
+        "Cartoony",
+        "Colorful",
+        "Relaxing"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1345860"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 88,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/grapple-dog?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/grapple-dog"
+        },
+        "steam": {
+          "positive_percent": 88.4,
+          "review_count": 725,
+          "positive_count": 641,
+          "negative_count": 84,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1345860",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1n6onm1/september_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/grapple-dog",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 309,
+        "steam_median_hours": 5.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1345860",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Grapple Dogs: Cosmic Canines",
+        "Bionic Commando Rearmed",
+        "Yoku’s Island Express"
+      ],
+      "similar_games_source": "Editorial recommendations based on momentum-based platforming.",
+      "media": {
+        "directory": "2025-09/Grapple Dog",
+        "images": [
+          {
+            "path": "2025-09/Grapple Dog/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/header.jpg?t=1785153186",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/capsule_231x87.jpg?t=1785153186",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/capsule_184x69.jpg?t=1785153186",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/ss_df1ac5e02d8db6a02a66a4bea9e2e0ff083d8a01.1920x1080.jpg?t=1785153186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/ss_955817273e7cc1dbf6d73ace3be2ac7f6d18d2b8.1920x1080.jpg?t=1785153186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/ss_4d9bd8d16f4306bb64fa3d68df7928372d3dde91.1920x1080.jpg?t=1785153186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-09/Grapple Dog/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1345860/ss_0c511936d8d734bf49108f979231702e8eefe186.1920x1080.jpg?t=1785153186",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Grapple Dog Trailer 🐶 Release Date Announcement trailer ✨",
+          "video_id": "i7k6avbJnUw",
+          "watch_url": "https://www.youtube.com/watch?v=i7k6avbJnUw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/i7k6avbJnUw"
+        },
+        "local_media_page": "2025-09/Grapple Dog/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256874543/movie.293x165.jpg?t=1645215985",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1345860/441276/ca27eb8ebe1f888829abd47d1e38df28026d8b61/1751224694/hls_264_master.m3u8?t=1645215985"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818132/movie.293x165.jpg?t=1610643603",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1345860/340390/db749f66031b91be3d957e870b64f6c87a634620/1751224691/hls_264_master.m3u8?t=1610643603"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/09/you-can-get-the-plucky-squire-return-to-monkey-island-and-more-in-humble-choice/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1345860&cc=us&l=en"
+      }
+    }
+  ]
+}

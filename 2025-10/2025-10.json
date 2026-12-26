@@ -1,0 +1,1722 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-10",
+  "retrieved_on": "2026-12-25",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://web.phenixxgaming.com/2025/10/08/october-2025s-humble-choice-bundle-live-now/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Atomic Heart",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 668580,
+      "release": {
+        "pc_release_date": "Feb 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mundfish"
+        ],
+        "publishers": [
+          "Focus Entertainment",
+          "4Divinity",
+          "Mundfish"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/668580/",
+        "steam_listing_url": "https://store.steampowered.com/app/668580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/668580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a mad and sublime utopian world, take part in explosive encounters. Adapt your fighting style to each opponent, use your environment and upgrade your equipment to fulfill your mission. If you want to reach the truth, you'll have to pay in blood.",
+        "source": "https://store.steampowered.com/app/668580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Sexual Content",
+        "FPS",
+        "Action",
+        "Open World",
+        "Singleplayer",
+        "Action-Adventure",
+        "Horror",
+        "Shooter",
+        "Sci-fi",
+        "Puzzle",
+        "First-Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=668580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/atomic-heart?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/atomic-heart"
+        },
+        "steam": {
+          "positive_percent": 82.2,
+          "review_count": 48747,
+          "positive_count": 40084,
+          "negative_count": 8663,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=668580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 1852,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/668580/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 25,
+          "completionist_hours": 38.5,
+          "source": "https://www.dekudeals.com/items/atomic-heart",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 707,
+        "steam_median_hours": 11.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=668580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "BioShock",
+        "Prey",
+        "Wolfenstein: The New Order"
+      ],
+      "similar_games_source": "Editorial recommendations based on alternate-history first-person combat.",
+      "media": {
+        "directory": "2025-10/Atomic Heart",
+        "images": [
+          {
+            "path": "2025-10/Atomic Heart/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/capsule_231x87.jpg?t=1786632138",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/capsule_184x69.jpg?t=1786632138",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/ss_1dc8661cde295efc2d1ff8612e079f5c74803748.1920x1080.jpg?t=1786632138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/ss_9dedae959672ac7d7f2db16638a5b65f80bfe125.1920x1080.jpg?t=1786632138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/ss_2fce9ef441a18361b9ab8f1b1ac70160c8226577.1920x1080.jpg?t=1786632138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Atomic Heart/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/ss_19b14ddac88c1f0d24c8061c1f38bebabfbbdff3.1920x1080.jpg?t=1786632138",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Atomic Heart - Launch Trailer",
+          "video_id": "gJ0dLjSa9Vc",
+          "watch_url": "https://www.youtube.com/watch?v=gJ0dLjSa9Vc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gJ0dLjSa9Vc"
+        },
+        "local_media_page": "2025-10/Atomic Heart/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Atomic Heart - Blood On Crystal Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257320698/6272f91196675318ed8467cfd11e7e40c94c56c4/movie_600x337.jpg?t=1776351728",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/1388381949/c965a6562c5e54c31f615e2986651af413fb141d/1776333615/hls_264_master.m3u8?t=1776351728"
+          },
+          {
+            "title": "Atomic Heart - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256931819/movie.293x165.jpg?t=1676995611",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/541192/35712b7cc8365e35585e97171689c0602179e9f6/1750568063/hls_264_master.m3u8?t=1676995611"
+          },
+          {
+            "title": "Atomic Heart - Combat Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929320/movie.293x165.jpg?t=1733495704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/536893/07ccaf3dcf143895389e6cfc8925870d710cb067/1750568048/hls_264_master.m3u8?t=1733495704"
+          },
+          {
+            "title": "Atomic Heart - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929286/movie.293x165.jpg?t=1676995625",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/536828/9a376a81e3dd82604ef80be46218c237d44f8894/1750568045/hls_264_master.m3u8?t=1676995625"
+          },
+          {
+            "title": "Atomic Heart - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256927896/movie.293x165.jpg?t=1676995616",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/534521/03acab46e91efedbb3e6f89b34b69a43d65edc58/1750568034/hls_264_master.m3u8?t=1676995616"
+          },
+          {
+            "title": "Atomic Heart - Annihilation Instinct Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256961478/movie.293x165.jpg?t=1733495708",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/593350/3ac6cad961f850c826c09994e2ce7fbb436b014a/1750568069/hls_264_master.m3u8?t=1733495708"
+          },
+          {
+            "title": "Atomic Heart - Trapped In Limbo Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999357/movie.293x165.jpg?t=1733495712",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/659460/ec4bbc7a6b58140e844feea6b110d3a6c07f12ef/1750568070/hls_264_master.m3u8?t=1733495712"
+          },
+          {
+            "title": "Atomic Heart - Enchantment Under the Sea Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257092802/c256f6ad46b694e8af7ca7545b5c42c978631183/movie_600x337.jpg?t=1738079452",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668580/819591/6ccec391c3c69af1607a2dc0c4f7b9cfe48aa6a3/1750568081/hls_264_master.m3u8?t=1738079452"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=668580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "V Rising",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1604030,
+      "release": {
+        "pc_release_date": "May 8, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Stunlock Studios"
+        ],
+        "publishers": [
+          "Stunlock Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1604030/",
+        "steam_listing_url": "https://store.steampowered.com/app/1604030/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/1604030/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing, open world full of mystery. Gain allies online and conquer the land of the living.",
+        "source": "https://store.steampowered.com/app/1604030/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Open World",
+        "Base-Building",
+        "Vampires",
+        "Multiplayer",
+        "Crafting",
+        "Online Co-Op",
+        "PvE",
+        "Sandbox",
+        "Building",
+        "Character Customization",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1604030"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "LAN PvP",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Steam Achievements",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/v-rising"
+        },
+        "steam": {
+          "positive_percent": 89.3,
+          "review_count": 111547,
+          "positive_count": 99665,
+          "negative_count": 11882,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1604030",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 306,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1604030/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 50.5,
+          "main_plus_extras_hours": 67.5,
+          "completionist_hours": 84.5,
+          "source": "https://www.dekudeals.com/items/v-rising",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1467,
+        "steam_median_hours": 24.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1604030",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Valheim",
+        "Conan Exiles",
+        "Core Keeper"
+      ],
+      "similar_games_source": "Editorial recommendations based on base building and boss hunting.",
+      "media": {
+        "directory": "2025-10/V Rising",
+        "images": [
+          {
+            "path": "2025-10/V Rising/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/be49834ab147ad22ba17005fb847c93917d18b97/header.jpg?t=1793181016",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/9b1b1d0c19ed80e9446c6a3ce37e9fdacf7f14c1/capsule_231x87.jpg?t=1793181016",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/9b1b1d0c19ed80e9446c6a3ce37e9fdacf7f14c1/capsule_184x69.jpg?t=1793181016",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/ss_19d6b903fd65c410af902a8c5f62c820cfe09292.1920x1080.jpg?t=1793181016",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/ss_4a88ba3b0353f3d43f045e5230c9d600e19daae8.1920x1080.jpg?t=1793181016",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/ss_262496a8c3ed1335d63398fe06f8dd4d43d311cf.1920x1080.jpg?t=1793181016",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/V Rising/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604030/3101acbd497584ac6f8ecb91c05cbb66378d62a1/ss_3101acbd497584ac6f8ecb91c05cbb66378d62a1.1920x1080.jpg?t=1793181016",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "V Rising - Launch Trailer",
+          "video_id": "aB_2ZRn9F_k",
+          "watch_url": "https://www.youtube.com/watch?v=aB_2ZRn9F_k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aB_2ZRn9F_k"
+        },
+        "local_media_page": "2025-10/V Rising/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "V Rising Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257020634/movie.293x165.jpg?t=1714748047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/695563/ec1d7936ac8aac583439039a89a421f9ab70fb0b/1750710266/hls_264_master.m3u8?t=1714748047"
+          },
+          {
+            "title": "1.1 Update: Invaders of Oakveil",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257131970/0085f62bfef6fe95d790ce79cf7abf025a5efdb8/movie_600x337.jpg?t=1745841690",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/879671/084ff9a12c9ff8366d00195cc0857ebc6e69619f/1750710268/hls_264_master.m3u8?t=1745841690"
+          },
+          {
+            "title": "V Rising Date Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257010443/movie.293x165.jpg?t=1715001644",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/678307/88987be56f16cfe98fa5a64841112e5cf56fb0f4/1750710249/hls_264_master.m3u8?t=1715001644"
+          },
+          {
+            "title": "V Rising Full Gloomrot Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256947251/movie.293x165.jpg?t=1684255462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/568481/ffdb0568594592ab649b6788ace73f6a8aa7cf0b/1750710247/hls_264_master.m3u8?t=1684255462"
+          },
+          {
+            "title": "V Rising Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256886955/movie.293x165.jpg?t=1683289356",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/463671/237d42ef15ba24979b63633f40ca7111a8899c57/1750710223/hls_264_master.m3u8?t=1683289356"
+          },
+          {
+            "title": "Secrets of Gloomrot Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941633/movie.293x165.jpg?t=1683289364",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/558707/6c01237369e33998cf131557ce8fe422bce9302a/1750710226/hls_264_master.m3u8?t=1683289364"
+          },
+          {
+            "title": "Enter Gloomrot Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256944789/movie.293x165.jpg?t=1683289360",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/563899/ee0b61e542bbc4d035687ea1fc9698fd537e9807/1750710227/hls_264_master.m3u8?t=1683289360"
+          },
+          {
+            "title": "V Rising Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832650/movie.293x165.jpg?t=1683289385",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1604030/365855/d161bf64810b7de0a3b9ea6a84d961a35c441084/1750710206/hls_264_master.m3u8?t=1683289385"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1604030&cc=us&l=en"
+      }
+    },
+    {
+      "name": "System Shock",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 482400,
+      "release": {
+        "pc_release_date": "May 30, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nightdive Studios"
+        ],
+        "publishers": [
+          "Atari",
+          "Nightdive Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/482400/",
+        "steam_listing_url": "https://store.steampowered.com/app/482400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/482400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A first-person fight to the death in the depths of space!",
+        "source": "https://store.steampowered.com/app/482400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Immersive Sim",
+        "Cyberpunk",
+        "Sci-fi",
+        "Adventure",
+        "Horror",
+        "Remake",
+        "FPS",
+        "First-Person",
+        "Singleplayer",
+        "Atmospheric",
+        "Survival Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=482400"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://gg.deals/ca/game/system-shock/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://gg.deals/ca/game/system-shock/"
+        },
+        "steam": {
+          "positive_percent": 90.5,
+          "review_count": 9960,
+          "positive_count": 9017,
+          "negative_count": 943,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=482400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 79,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/482400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 25.5,
+          "completionist_hours": 34.5,
+          "source": "https://www.dekudeals.com/items/system-shock?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 313,
+        "steam_median_hours": 5.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=482400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Prey",
+        "System Shock 2",
+        "Deus Ex"
+      ],
+      "similar_games_source": "Editorial recommendations based on immersive sci-fi exploration.",
+      "media": {
+        "directory": "2025-10/System Shock",
+        "images": [
+          {
+            "path": "2025-10/System Shock/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/header.jpg?t=1769786947",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/capsule_231x87.jpg?t=1769786947",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/capsule_184x69.jpg?t=1769786947",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/ss_f4a9713413a54cd9ffea88c84c3197d87012b0eb.1920x1080.jpg?t=1769786947",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/ss_d8f11b2d84bb30139af1ebbb239e0bc84863a36d.1920x1080.jpg?t=1769786947",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/ss_cc77d3592195c09de0585a5149ed1021304c2989.1920x1080.jpg?t=1769786947",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/System Shock/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/482400/ss_fde31c4a5b63a1776e240640aa22f536e6a5b579.1920x1080.jpg?t=1769786947",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "System Shock - Official 'Blessings of AI' Launch Trailer",
+          "video_id": "iWY4X1uaYhA",
+          "watch_url": "https://www.youtube.com/watch?v=iWY4X1uaYhA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iWY4X1uaYhA"
+        },
+        "local_media_page": "2025-10/System Shock/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "System Shock Reviews Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953804/movie.293x165.jpg?t=1687179431",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/482400/579685/2dc19cd73a4e87a38a6f5e9e209d57e771df2cc1/1750536469/hls_264_master.m3u8?t=1687179431"
+          },
+          {
+            "title": "System Shock Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949247/movie.293x165.jpg?t=1687177492",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/482400/572004/e70ebd0385baa0a990eba6c59da535cf9acecd74/1750536441/hls_264_master.m3u8?t=1687177492"
+          },
+          {
+            "title": "System Shock Alpha Demo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822622/movie.293x165.jpg?t=1655123474",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/482400/348211/51e82424099eeebc7002faa53d8d4b5859f3e090/1750536382/hls_264_master.m3u8?t=1655123474"
+          },
+          {
+            "title": "System Shock Summer Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891494/movie.293x165.jpg?t=1655123232",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/482400/471459/77fd77fe5b9d4db23192fcfa2fbd0caf1ffc8910/1750536401/hls_264_master.m3u8?t=1655123232"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=482400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Story of Seasons: Pioneers of Olive Town",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1392960,
+      "release": {
+        "pc_release_date": "Sep 15, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Marvelous Inc."
+        ],
+        "publishers": [
+          "XSEED Games",
+          "Marvelous USA, Inc.",
+          "Marvelous Europe"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1392960/",
+        "steam_listing_url": "https://store.steampowered.com/app/1392960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/1392960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to Olive Town, a peaceful community established by your trailblazing grandfather and his friends. Now that you've taken over his farm, it's your job to carry on his legacy. Plant crops, raise animals, build relationships, and get to know the residents of your new home!",
+        "source": "https://store.steampowered.com/app/1392960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Farming Sim",
+        "Casual",
+        "RPG",
+        "Simulation",
+        "Life Sim",
+        "Romance",
+        "Anime",
+        "Agriculture",
+        "Cartoon",
+        "Cute",
+        "3D",
+        "Building"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1392960"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/story-of-seasons-pioneers-of-olive-town?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/story-of-seasons-pioneers-of-olive-town"
+        },
+        "steam": {
+          "positive_percent": 82.6,
+          "review_count": 1370,
+          "positive_count": 1132,
+          "negative_count": 238,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1392960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 45,
+          "main_plus_extras_hours": 80.5,
+          "completionist_hours": 148,
+          "source": "https://www.dekudeals.com/items/story-of-seasons-pioneers-of-olive-town",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 6631,
+        "steam_median_hours": 110.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1392960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stardew Valley",
+        "Story of Seasons: Friends of Mineral Town",
+        "Coral Island"
+      ],
+      "similar_games_source": "Editorial recommendations based on farming and village life.",
+      "media": {
+        "directory": "2025-10/Story of Seasons- Pioneers of Olive Town",
+        "images": [
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/header.jpg?t=1743092367",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/capsule_231x87.jpg?t=1743092367",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/capsule_184x69.jpg?t=1743092367",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/ss_2f4235399f9b09f648e5cb4e617c12c0a445a550.1920x1080.jpg?t=1743092367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/ss_444b300288436ec1276c0afebbe3ba0166edc52d.1920x1080.jpg?t=1743092367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/ss_ee1ccb62083c6b90f115640e450f5d46a32c86d7.1920x1080.jpg?t=1743092367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Story of Seasons- Pioneers of Olive Town/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392960/ss_7bbbfdac759ab21c20dbbff4f46e84d396e06664.1920x1080.jpg?t=1743092367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "STORY OF SEASONS: Pioneers of Olive Town - Launch Trailer - Nintendo Switch",
+          "video_id": "XsoJi2fXOdI",
+          "watch_url": "https://www.youtube.com/watch?v=XsoJi2fXOdI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XsoJi2fXOdI"
+        },
+        "local_media_page": "2025-10/Story of Seasons- Pioneers of Olive Town/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851736/movie.293x165.jpg?t=1683329432",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1392960/401608/569bf25b88b2cc6495661264582ce8789413fdfd/1750683493/hls_264_master.m3u8?t=1683329432"
+          },
+          {
+            "title": "Launch Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849607/movie.293x165.jpg?t=1683329436",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1392960/397476/811afadeb060125635ad44985e990a38c3a67b9b/1750683488/hls_264_master.m3u8?t=1683329436"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844897/movie.293x165.jpg?t=1683329440",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1392960/389190/4c1415ff0ea7402aeaaed0cb0947c75b57585b72/1750683447/hls_264_master.m3u8?t=1683329440"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1392960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cryptmaster",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1885110,
+      "release": {
+        "pc_release_date": "May 9, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Paul Hart",
+          "Lee Williams",
+          "Akupara Games"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1885110/",
+        "steam_listing_url": "https://store.steampowered.com/app/1885110/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 16.24,
+        "source": "https://store.steampowered.com/app/1885110/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "SAY ANYTHING in this bizarre dungeon adventure where words control everything. Fill in the blanks with text or voice to uncover lost abilities, embark on strange quests, and solve mindbending riddles. Can you conquer the crypt and uncover the mystery at the heart of CRYPTMASTER?",
+        "source": "https://store.steampowered.com/app/1885110/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Typing",
+        "Dungeon Crawler",
+        "Word Game",
+        "Party-Based RPG",
+        "Fishing",
+        "Action-Adventure",
+        "Action RPG",
+        "3D",
+        "RPG",
+        "First-Person",
+        "Funny",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1885110"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/cryptmaster/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/cryptmaster"
+        },
+        "steam": {
+          "positive_percent": 95.1,
+          "review_count": 1839,
+          "positive_count": 1749,
+          "negative_count": 90,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1885110",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/cryptmaster",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 197,
+        "steam_median_hours": 3.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1885110",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Textorcist",
+        "Epistory",
+        "Legend of Grimrock"
+      ],
+      "similar_games_source": "Editorial recommendations based on word puzzles and dungeon exploration.",
+      "media": {
+        "directory": "2025-10/Cryptmaster",
+        "images": [
+          {
+            "path": "2025-10/Cryptmaster/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ee4f8622877cb04edd961064db9f85630ef37ec0/header.jpg?t=1791218140",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ebb21e04430f470f10b122326f1bcbc637ab9793/capsule_231x87.jpg?t=1791218140",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ebb21e04430f470f10b122326f1bcbc637ab9793/capsule_184x69.jpg?t=1791218140",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ss_89523b1b24301aaf8a886f2fa57db399f4b98c12.1920x1080.jpg?t=1791218140",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ss_01b173293f80b7eab18f5254eed3e7d7a54a8f52.1920x1080.jpg?t=1791218140",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ss_61c499d619b40d63e70eebf1a9eb25245c8fdc1b.1920x1080.jpg?t=1791218140",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Cryptmaster/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885110/ss_70aff26595463a6b7f5039e0fc6d53ce2dafc685.1920x1080.jpg?t=1791218140",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cryptmaster - Official Launch Trailer",
+          "video_id": "-b-rd3UpFfQ",
+          "watch_url": "https://www.youtube.com/watch?v=-b-rd3UpFfQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-b-rd3UpFfQ"
+        },
+        "local_media_page": "2025-10/Cryptmaster/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Glorified GIF",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999138/movie.293x165.jpg?t=1707157438",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1885110/659114/4d5dc9e9dfbb89369688aa758a5a93874d4d7c65/1750740536/hls_264_master.m3u8?t=1707157438"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257022002/movie.293x165.jpg?t=1715272812",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1885110/698065/7763a31bdd542194b318d82f100f055ee2898f74/1750739802/hls_264_master.m3u8?t=1715272812"
+          },
+          {
+            "title": "Anniversary Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257147336/2e2d3a92e159b1f94aa8b2014743a69c77e8cddd/movie_600x337.jpg?t=1748532933",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1885110/76706491/f62e1c6d34dbfd013640f49e168360b4c8f9a431/1750739802/hls_264_master.m3u8?t=1748532933"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256898713/movie.293x165.jpg?t=1707157478",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1885110/483696/766782852d19afe5b068c1ef91701a3f8a80642a/1750739802/hls_264_master.m3u8?t=1707157478"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1885110&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shogun Showdown",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2084000,
+      "release": {
+        "pc_release_date": "Sep 5, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Roboatino"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Gamirror Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2084000/",
+        "steam_listing_url": "https://store.steampowered.com/app/2084000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2084000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Shogun Showdown is a turn-based combat game with rogue-like and deck-building elements. Position yourself and attack at the right time, upgrade your tiles and combo them to get ready to face the Shogun!",
+        "source": "https://store.steampowered.com/app/2084000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Replay Value",
+        "Strategy RPG",
+        "Turn-Based",
+        "Rogue-like",
+        "Pixel Graphics",
+        "Turn-Based Strategy",
+        "Strategy",
+        "Roguelike Deckbuilder",
+        "Turn-Based Combat",
+        "Turn-Based Tactics",
+        "Deckbuilding",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2084000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 88,
+          "platform": "PC",
+          "source": "https://gg.deals/game/shogun-showdown/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/shogun-showdown"
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 4904,
+          "positive_count": 4700,
+          "negative_count": 204,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2084000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 46,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2084000/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 69,
+          "source": "https://www.dekudeals.com/items/shogun-showdown",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 238,
+        "steam_median_hours": 3.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2084000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Into the Breach",
+        "Fights in Tight Spaces",
+        "Wildfrost"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based positioning and roguelike tactics.",
+      "media": {
+        "directory": "2025-10/Shogun Showdown",
+        "images": [
+          {
+            "path": "2025-10/Shogun Showdown/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/header.jpg?t=1763395118",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/capsule_231x87.jpg?t=1763395118",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/capsule_184x69.jpg?t=1763395118",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/ss_ec4eeff34e8af1a067e7fa2ab93c8977d1bb349e.1920x1080.jpg?t=1763395118",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/ss_f0052eab3b377e81a34a2748ec00a4a6dae22d39.1920x1080.jpg?t=1763395118",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/ss_d20d060b0ebff406783f494446d3fff2f406f3c8.1920x1080.jpg?t=1763395118",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Shogun Showdown/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2084000/ss_2134f8b15dbfa792360cbe34f56ca80952b7b504.1920x1080.jpg?t=1763395118",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shogun Showdown - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "SmqdoTo3rbg",
+          "watch_url": "https://www.youtube.com/watch?v=SmqdoTo3rbg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SmqdoTo3rbg"
+        },
+        "local_media_page": "2025-10/Shogun Showdown/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257052703/movie.293x165.jpg?t=1725547930",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2084000/751579/ea53ffe4d059fda869c2533c82a925011cb3cc3d/1750746223/hls_264_master.m3u8?t=1725547930"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2084000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hotel Renovator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1214470,
+      "release": {
+        "pc_release_date": "Mar 7, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Two Horizons"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1214470/",
+        "steam_listing_url": "https://store.steampowered.com/app/1214470/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1214470/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Unleash your inner designer and renovate the hotel of your dreams! Embark on a makeover journey to turn this worn-out place into a successful getaway. Play with thousands of furniture pieces and accessories, and manage the hotel to get 5-star reviews!",
+        "source": "https://store.steampowered.com/app/1214470/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Adventure",
+        "Design & Illustration",
+        "Casual",
+        "Building",
+        "Immersive Sim",
+        "Destruction",
+        "Family Friendly",
+        "Economy",
+        "Management",
+        "Funny",
+        "Education"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1214470"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": null,
+          "source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/",
+          "retrieved_via": "Humble Bundles community overview"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/hotel-renovator"
+        },
+        "steam": {
+          "positive_percent": 77.7,
+          "review_count": 2262,
+          "positive_count": 1758,
+          "negative_count": 504,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1214470",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 16,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1214470/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12,
+          "main_plus_extras_hours": 16.5,
+          "completionist_hours": 20.5,
+          "source": "https://www.dekudeals.com/items/hotel-renovator",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 64,
+        "steam_median_hours": 1.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1214470",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "House Flipper",
+        "House Flipper 2",
+        "Builder Simulator"
+      ],
+      "similar_games_source": "Editorial recommendations based on interior design and restoration.",
+      "media": {
+        "directory": "2025-10/Hotel Renovator",
+        "images": [
+          {
+            "path": "2025-10/Hotel Renovator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/header.jpg?t=1757947192",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/capsule_231x87.jpg?t=1757947192",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/capsule_184x69.jpg?t=1757947192",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/ss_52054bd5ed353a6e1e87eb87741452db8dd625c0.1920x1080.jpg?t=1757947192",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/ss_3c2f825663d735c4e7000943d2f7265208e01b89.1920x1080.jpg?t=1757947192",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/ss_74c0b8090f23491f6c1d70603b9787c77e088fd0.1920x1080.jpg?t=1757947192",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Hotel Renovator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1214470/ss_aff52d10fabdf2dd6a1be5d88ba191b7d85e759f.1920x1080.jpg?t=1757947192",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hotel Renovator - PC Launch Trailer",
+          "video_id": "fScdjAj4ePY",
+          "watch_url": "https://www.youtube.com/watch?v=fScdjAj4ePY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/fScdjAj4ePY"
+        },
+        "local_media_page": "2025-10/Hotel Renovator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hotel Renovator - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256934323/movie.293x165.jpg?t=1678213545",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1214470/545702/d281bebd529ef257c9bafd24407970d8e6bde5cd/1750643820/hls_264_master.m3u8?t=1678213545"
+          },
+          {
+            "title": "Hotel Renovator - Release Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256926986/movie.293x165.jpg?t=1674733871",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1214470/532913/2cdfffb3114237dc5b020c66eb39e0b7565d6f88/1750643816/hls_264_master.m3u8?t=1674733871"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1214470&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Caravan SandWitch",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1582650,
+      "release": {
+        "pc_release_date": "Sep 12, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Studio Plane Toast"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1582650/",
+        "steam_listing_url": "https://store.steampowered.com/app/1582650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1582650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a journey across vast landscapes in Caravan SandWitch, a captivating narrative-driven exploration adventure.",
+        "source": "https://store.steampowered.com/app/1582650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Exploration",
+        "Singleplayer",
+        "Adventure",
+        "Driving",
+        "Interactive Fiction",
+        "Mystery",
+        "Post-apocalyptic",
+        "3D Platformer",
+        "Colorful",
+        "Third Person",
+        "Casual",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1582650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/caravan-sandwitch?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/caravan-sandwitch"
+        },
+        "steam": {
+          "positive_percent": 88.2,
+          "review_count": 2903,
+          "positive_count": 2559,
+          "negative_count": 344,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1582650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 45,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1582650/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/1o0jly9/october_2025_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/caravan-sandwitch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 201,
+        "steam_median_hours": 3.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1582650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sable",
+        "A Short Hike",
+        "Eastshade"
+      ],
+      "similar_games_source": "Editorial recommendations based on relaxed vehicle exploration.",
+      "media": {
+        "directory": "2025-10/Caravan SandWitch",
+        "images": [
+          {
+            "path": "2025-10/Caravan SandWitch/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/header.jpg?t=1797869875",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/9f7f02e3648ee21491711c2da09aca89d1d41f9e/capsule_231x87.jpg?t=1797869875",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/9f7f02e3648ee21491711c2da09aca89d1d41f9e/capsule_184x69.jpg?t=1797869875",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/ss_26066e029dfb7634a5a75427a89bb8778b17f9c2.1920x1080.jpg?t=1797869875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/ss_0dea73b5e2d32986df966d917b47857e8d3db14b.1920x1080.jpg?t=1797869875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/ss_1bb0ab3aaa47391557168d90e7dfafd2153ae651.1920x1080.jpg?t=1797869875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-10/Caravan SandWitch/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/ss_6d13c5ce0cc54de12281ade31a5000bf1dd65a1e.1920x1080.jpg?t=1797869875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Caravan SandWitch - Launch Trailer | PS5 Games",
+          "video_id": "b4_HKS5q4MM",
+          "watch_url": "https://www.youtube.com/watch?v=b4_HKS5q4MM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/b4_HKS5q4MM"
+        },
+        "local_media_page": "2025-10/Caravan SandWitch/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257054475/movie.293x165.jpg?t=1726153183",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1582650/754658/b0e3ea3915acaaeb82d37d8df77e01d125877a65/1750706689/hls_264_master.m3u8?t=1726153183"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257029489/movie.293x165.jpg?t=1718022159",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1582650/711159/5964319911196fee8677ae7d4ce68e0a8a4d5394/1750706655/hls_264_master.m3u8?t=1718022159"
+          },
+          {
+            "title": "Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257026053/movie.293x165.jpg?t=1717003424",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1582650/705436/a14a90eadf2e084f236f1f3e003fd85f3d49253e/1750704153/hls_264_master.m3u8?t=1717003424"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/10/humble-choice-for-oct-25-has-atomic-heart-v-rising-system-shock-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1582650&cc=us&l=en"
+      }
+    }
+  ]
+}
