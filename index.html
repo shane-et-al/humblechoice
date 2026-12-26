@@ -6,10 +6,10 @@
   <meta name="color-scheme" content="dark">
   <title>Game Library · Humble Choice</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 10'%3E%3Cpath fill='%23ff7865' fill-rule='evenodd' d='M2 0h1v1h1v1h5V1h1V0h1v1h-1v1H9v1h2v1h1v1h1v3h-2V6h-1v3H8V8H5v1H3V6H2v2H0V5h1V4h1V3h2V2H3V1H2zm1 4v2h2V4zm5 0v2h2V4z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="viewer.css?v=3">
+  <link rel="stylesheet" href="viewer.css?v=4">
   <script src="landscape.js" defer></script>
   <script src="icons.js" defer></script>
-  <script src="viewer.js?v=3" defer></script>
+  <script src="viewer.js?v=4" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -66,6 +66,14 @@
             </div>
           </div>
           <div id="genres" role="group" aria-labelledby="genre-label"></div>
+        </div>
+        <div class="slider" role="group" aria-labelledby="month-heading">
+          <span id="month-heading">Choice month</span>
+          <output for="month-from month-to" id="month-label"></output>
+          <div class="rail dual" id="month-range">
+            <input type="range" id="month-from" aria-label="Earliest Humble Choice month">
+            <input type="range" id="month-to" aria-label="Latest Humble Choice month">
+          </div>
         </div>
         <div class="slider" role="group" aria-labelledby="year-heading">
           <span id="year-heading">PC release year</span>

@@ -330,12 +330,12 @@ dialog::backdrop { background: #06060de6 }
   .actions .action { flex: 1 1 auto }
 }
 
-/* On tablets, keep the three ranges together alongside the other filters. */
+/* On tablets, keep the ranges together alongside the other filters. */
 @media (min-width: 650px) and (max-width: 899px) {
   #filter-panel { grid-template-columns: repeat(2,minmax(0,1fr)) minmax(0,2fr); gap: 10px 14px }
-  .genre-filter { grid-area: 2 / 1 / 4 / 3 }
+  .genre-filter { grid-area: 2 / 1 / 5 / 3; align-self: center }
   .slider { grid-column: 3; margin-left: 8px; align-self: center }
-  .platform { grid-row: 4 }
+  .platform { grid-row: 5 }
 }
 @media (max-width: 899px) {
   .masthead .wrap { padding-block: 32px }

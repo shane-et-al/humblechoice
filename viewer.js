@@ -11,7 +11,9 @@ const hours = n => n == null ? '—' : n + 'h';
 const percent = n => n == null ? '—' : n + '%';
 const money = (n, currency = 'USD') => n == null ? '—' :
   n.toLocaleString('en-US', {style:'currency', currency});
-const monthName = m => new Date(m + '-01T00:00:00').toLocaleDateString('en-US', {month:'long',year:'numeric'});
+const monthDate = m => new Date(m + '-01T00:00:00');
+const monthFormat = new Intl.DateTimeFormat('en-US', {month: 'short', year: 'numeric'});
+const monthName = m => monthDate(m).toLocaleDateString('en-US', {month:'long',year:'numeric'});
 const osNames = {mac:'macOS', linux:'Linux', windows:'Windows'};
 // Lowest good and mixed scores, following each site's own bands.
 const scoreBands = {
@@ -86,7 +88,7 @@ async function load() {
     games.forEach((g, i) => { g.id = i; });
     const months = unique(games.map(g => g.month));
     $('stats').innerHTML = `<span>${icon('game')}${count(games.length,'game')}</span><i></i><span>${icon('stack')}${count(months.length,'bundle')}</span>`;
-    initFilters();
+    initFilters(months.sort());
     options('deck', games.map(g => g.deck));
     options('os', games.flatMap(g => g.operating_systems), s => osNames[s] || s);
     $('tools').hidden = !games.length;
@@ -101,12 +103,17 @@ async function load() {
 
 // Filter controls
 const minimum = $('min-steam');
+let bundleMonths;
 const years = dualRange('year-range');
 // Main story stops in hours. The last one means no maximum.
 const storyStops = [0, 5, 15, 30, Infinity];
 const story = dualRange('story-range', {stops: storyStops, gap: 1});
 
-function initFilters() {
+function initFilters(months) {
+  // ISO month strings sort chronologically, even when the archive has gaps.
+  bundleMonths = dualRange('month-range', {stops: months});
+  bundleMonths.configure(0, Math.max(0, months.length - 1));
+  $('month-range').closest('.slider').hidden = months.length < 2;
   const dates = games.map(g => g.year).filter(Number.isInteger);
   years.configure(dates.length ? Math.min(...dates) : 0, dates.length ? Math.max(...dates) : 0);
   $('year-range').closest('.slider').hidden = !dates.length;
@@ -128,6 +135,12 @@ function readFilters() {
   const os = $('os').value;
   const genres = [...$('genres').querySelectorAll(':checked')].map(el => el.value);
   const matchAll = $('match-all').checked;
+  const month = bundleMonths.read();
+  if (month.low) {
+    $('month-label').value = monthFormat.formatRange(monthDate(month.low), monthDate(month.high));
+    $('month-from').setAttribute('aria-valuetext', monthName(month.low));
+    $('month-to').setAttribute('aria-valuetext', monthName(month.high));
+  }
   const year = years.read();
   const duration = story.read();
   // The slider's lowest stop, one step below 30%, means no minimum.
@@ -140,16 +153,17 @@ function readFilters() {
   $('steam-range').style.setProperty('--end', percent(100 * (minimum.value - minimum.min) / (minimum.max - minimum.min)));
   $('steam-label').value = threshold ? percent(threshold) : 'Any';
   minimum.setAttribute('aria-valuetext', $('steam-label').value);
-  const active = Boolean(terms.length || deck || os || genres.length || year.active || duration.active || threshold || savedOnly);
-  return {terms, deck, os, genres, matchAll, year, duration, threshold, savedOnly, active};
+  const active = Boolean(terms.length || deck || os || genres.length || month.active || year.active || duration.active || threshold || savedOnly);
+  return {terms, deck, os, genres, matchAll, month, year, duration, threshold, savedOnly, active};
 }
 
 function matches(game, filters) {
-  const {terms, deck, os, genres, matchAll, year, duration, threshold, savedOnly} = filters;
+  const {terms, deck, os, genres, matchAll, month, year, duration, threshold, savedOnly} = filters;
   const hasGenre = genre => game.genres.includes(genre);
   return terms.every(term => game.searchText.includes(term))
     && (!savedOnly || saved.has(game.key))
     && (!genres.length || (matchAll ? genres.every(hasGenre) : genres.some(hasGenre)))
+    && month.includes(game.month)
     && year.includes(game.year)
     && (!threshold || (game.steam != null && game.steam >= threshold))
     && (!deck || game.deck === deck)
@@ -618,6 +632,7 @@ function reset(all = true) {
   $('os').value = '';
   $('genres').querySelectorAll('input').forEach(input => input.checked = false);
   $('match-any').checked = true;
+  bundleMonths.reset();
   years.reset();
   story.reset();
   minimum.value = minimum.min;
