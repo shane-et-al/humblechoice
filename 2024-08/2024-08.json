@@ -1,0 +1,1720 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-08",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1i1f/humble_choice_august_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Sifu launched on PC before Steam. https://www.youtube.com/watch?v=l_uMj8Yq10Q"
+  ],
+  "games": [
+    {
+      "name": "Sifu",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2138710,
+      "release": {
+        "pc_release_date": "Feb 8, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sloclap"
+        ],
+        "publishers": [
+          "Sloclap",
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2138710/",
+        "steam_listing_url": "https://store.steampowered.com/app/2138710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/2138710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Sifu is a realistic third-person brawler with tight Kung Fu combat mechanics and cinematic martial arts action embarking you on a path for revenge.",
+        "source": "https://store.steampowered.com/app/2138710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Martial Arts",
+        "Action",
+        "Beat 'em up",
+        "Difficult",
+        "Third Person",
+        "Singleplayer",
+        "Souls-like",
+        "Crime",
+        "Indie",
+        "Fighting",
+        "Gore",
+        "Swordplay"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2138710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/sifu?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/sifu"
+        },
+        "steam": {
+          "positive_percent": 91.9,
+          "review_count": 23053,
+          "positive_count": 21194,
+          "negative_count": 1859,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2138710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 419,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2138710/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 22.5,
+          "source": "https://www.dekudeals.com/items/sifu",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 193,
+        "steam_median_hours": 3.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2138710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Absolver",
+        "Sekiro",
+        "Sleeping Dogs"
+      ],
+      "similar_games_source": "Editorial recommendations based on martial arts counters and mastery through repetition.",
+      "media": {
+        "directory": "2024-08/Sifu",
+        "images": [
+          {
+            "path": "2024-08/Sifu/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg?t=1782742326",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/capsule_231x87.jpg?t=1782742326",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/capsule_184x69.jpg?t=1782742326",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/ss_9be1654f96e9fd6517fbe9107d76da245cbfaeb9.1920x1080.jpg?t=1782742326",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/ss_7f7fd03f973d0a1e5e9d481a2235402c19c0f0e5.1920x1080.jpg?t=1782742326",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/ss_fcbdfe30cb361fdc6971878306a5179d175240c9.1920x1080.jpg?t=1782742326",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Sifu/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/ss_c917c981f912e8331b40a2638a32b3021458d4b8.1920x1080.jpg?t=1782742326",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sifu | Official Launch Trailer | PS4, PS5 & PC",
+          "video_id": "SK89ZRPJXOE",
+          "watch_url": "https://www.youtube.com/watch?v=SK89ZRPJXOE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SK89ZRPJXOE"
+        },
+        "local_media_page": "2024-08/Sifu/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Sifu Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922296/movie.293x165.jpg?t=1678288832",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2138710/524145/a30b31ec75a620d35da820e9ef3101ffbf42aedd/1750837290/hls_264_master.m3u8?t=1678288832"
+          },
+          {
+            "title": "Sifu Final Title Update Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919883/movie.293x165.jpg?t=1694090699",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2138710/520102/f79be4a67e26e18bc9758b394b9377c19640dfc0/1750837281/hls_264_master.m3u8?t=1694090699"
+          },
+          {
+            "title": "Sifu Arenas Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256938678/movie.293x165.jpg?t=1680191333",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2138710/553472/c9c4a842e9d589d95586a7eaa923d857ec382c00/1750837291/hls_264_master.m3u8?t=1680191333"
+          },
+          {
+            "title": "Sifu Gameplay Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919885/movie.293x165.jpg?t=1688647939",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2138710/520104/27382fd432cfff6c7ad0420a572111f36b876cf0/1750837287/hls_264_master.m3u8?t=1688647939"
+          },
+          {
+            "title": "Sifu 2nd Anniversary Outfits",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257002232/movie.293x165.jpg?t=1708437286",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2138710/664592/1e8379758c37f2a9abc3faf69c72524ceff1ac05/1750747691/hls_264_master.m3u8?t=1708437286"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2138710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "High On Life",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1583230,
+      "release": {
+        "pc_release_date": "Dec 13, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Squanch Games, Inc."
+        ],
+        "publishers": [
+          "Squanch Games, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1583230/",
+        "steam_listing_url": "https://store.steampowered.com/app/1583230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1583230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "HIGH ON KNIFE DLC OUT NOW!! - Humanity is being threatened by an alien cartel who wants to use them as drugs. It’s up to you to rescue and partner with charismatic, talking guns, take down Garmantuous and his gang, and save the world!",
+        "source": "https://store.steampowered.com/app/1583230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Comedy",
+        "FPS",
+        "Singleplayer",
+        "Dark Humor",
+        "Adventure",
+        "Action-Adventure",
+        "Sci-fi",
+        "Shooter",
+        "First-Person",
+        "Action",
+        "Story Rich",
+        "Sexual Content"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1583230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/high-on-life/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/high-on-life"
+        },
+        "steam": {
+          "positive_percent": 89.8,
+          "review_count": 20967,
+          "positive_count": 18837,
+          "negative_count": 2130,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1583230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 158,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1583230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 21.5,
+          "source": "https://www.dekudeals.com/items/high-on-life",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 326,
+        "steam_median_hours": 5.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1583230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Journey to the Savage Planet",
+        "Borderlands 3",
+        "Trover Saves the Universe"
+      ],
+      "similar_games_source": "Editorial recommendations based on comedic first-person shooting.",
+      "media": {
+        "directory": "2024-08/High On Life",
+        "images": [
+          {
+            "path": "2024-08/High On Life/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/header.jpg?t=1792678709",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/capsule_231x87.jpg?t=1792678709",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/capsule_184x69.jpg?t=1792678709",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/ss_669dcc1c0928edf635e9f451c6a7eca7c044df15.1920x1080.jpg?t=1792678709",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/ss_094fc7d30b4b85c5da298c749830367855269477.1920x1080.jpg?t=1792678709",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/ss_d26e141c2588f12ba2631c7271729ed30eef3573.1920x1080.jpg?t=1792678709",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/High On Life/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/ss_868c482764b691cfdeb9cd5409ee865b39d7c601.1920x1080.jpg?t=1792678709",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "HIGH ON LIFE Official Launch Trailer",
+          "video_id": "lxn5XQlzssg",
+          "watch_url": "https://www.youtube.com/watch?v=lxn5XQlzssg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lxn5XQlzssg"
+        },
+        "local_media_page": "2024-08/High On Life/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "HIGH ON LIFE Official Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920833/movie.293x165.jpg?t=1729043297",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1583230/521550/571ff4a040a02b592e4efae5eb10ca393e7defcd/1750706722/hls_264_master.m3u8?t=1729043297"
+          },
+          {
+            "title": "HIGH ON LIFE Official Game Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901180/movie.293x165.jpg?t=1729043301",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1583230/488334/1d3610486a7e2223e0d601e7ebf8061af90ddc29/1750706716/hls_264_master.m3u8?t=1729043301"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1583230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Gotham Knights",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1496790,
+      "release": {
+        "pc_release_date": "Oct 21, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Warner Bros. Games Montréal",
+          "QLOC"
+        ],
+        "publishers": [
+          "Warner Bros. Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1496790/",
+        "steam_listing_url": "https://store.steampowered.com/app/1496790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1496790/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Batman is dead. It is now up to the Batman Family - Batgirl, Nightwing, Red Hood, and Robin - to protect Gotham City.",
+        "source": "https://store.steampowered.com/app/1496790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Action",
+        "Superhero",
+        "Online Co-Op",
+        "Singleplayer",
+        "Action RPG",
+        "Multiplayer",
+        "Stealth",
+        "Adventure",
+        "RPG",
+        "Third Person",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1496790"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 66,
+          "platform": "PC",
+          "source": "https://gg.deals/game/gotham-knights/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/gotham-knights"
+        },
+        "steam": {
+          "positive_percent": 69.0,
+          "review_count": 15923,
+          "positive_count": 10985,
+          "negative_count": 4938,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1496790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 65,
+            "review_count": 93,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1496790/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 68,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 50,
+          "source": "https://www.dekudeals.com/items/gotham-knights",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 486,
+        "steam_median_hours": 8.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1496790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Batman: Arkham Knight",
+        "Marvel's Spider-Man",
+        "Marvel's Avengers"
+      ],
+      "similar_games_source": "Editorial recommendations based on open-world superhero crime fighting.",
+      "media": {
+        "directory": "2024-08/Gotham Knights",
+        "images": [
+          {
+            "path": "2024-08/Gotham Knights/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/header.jpg?t=1793898273",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/capsule_231x87.jpg?t=1793898273",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/capsule_184x69.jpg?t=1793898273",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/ss_e1f659f60ca72876efc5fc65d51a85adf1a94d82.1920x1080.jpg?t=1793898273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/ss_6a31dc8e453dcedb0dd9a32590331c32638c0212.1920x1080.jpg?t=1793898273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/ss_996d4fa00226f51d973261ac1d4b85a809ba653b.1920x1080.jpg?t=1793898273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Gotham Knights/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496790/ss_f5567a2180f934c64cc67c485b233893dc303c5e.1920x1080.jpg?t=1793898273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Gotham Knights - Official Gameplay Launch Trailer",
+          "video_id": "CUHgz7_lpVA",
+          "watch_url": "https://www.youtube.com/watch?v=CUHgz7_lpVA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CUHgz7_lpVA"
+        },
+        "local_media_page": "2024-08/Gotham Knights/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gotham Knights Heroic Assault Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918733/movie.293x165.jpg?t=1669857292",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/518218/1b78abbc094f2aa8feaf3b2ad4a4fa16acb8349a/1750695497/hls_264_master.m3u8?t=1669857292"
+          },
+          {
+            "title": "Gotham Knights Launch Cinematic Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256910404/movie.293x165.jpg?t=1665527564",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/503982/faa12e573e564d3d0699776bdc67c40557207381/1750695423/hls_264_master.m3u8?t=1665527564"
+          },
+          {
+            "title": "Gotham Knights Launch Gameplay Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256910396/movie.293x165.jpg?t=1665527574",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/503972/09650ab880eaf74490fa222c924564d02658c77d/1750695412/hls_264_master.m3u8?t=1665527574"
+          },
+          {
+            "title": "Gotham Knights Villains Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904048/movie.293x165.jpg?t=1662155028",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/493176/aed4fca7204816e58f9990487606bcaf2222ce8b/1750695394/hls_264_master.m3u8?t=1662155028"
+          },
+          {
+            "title": "Gotham Knights Red Hood Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900340/movie.293x165.jpg?t=1660167705",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/486794/e56d1b28e8c430d4fd0ad7288e1228464514c871/1750695389/hls_264_master.m3u8?t=1660167705"
+          },
+          {
+            "title": "Gotham Knights Batgirl Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256897350/movie.293x165.jpg?t=1658444416",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/481398/5ff59e81d99cc84b1ddfb7c1f8faadcf7176a291/1750695383/hls_264_master.m3u8?t=1658444416"
+          },
+          {
+            "title": "Gotham Knights Robin Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894414/movie.293x165.jpg?t=1656700665",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/476383/30cf37491f8285b46e85de8147e012f7110e0d6b/1750695382/hls_264_master.m3u8?t=1656700665"
+          },
+          {
+            "title": "Gotham Knights Nightwing Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892454/movie.293x165.jpg?t=1655493356",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/472952/bd5685e211fcd53f72690f37e5725386d26942eb/1750695370/hls_264_master.m3u8?t=1655493356"
+          },
+          {
+            "title": "Gotham Knights Batcycle Pre-Order ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256884979/movie.293x165.jpg?t=1652202113",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/460011/fd2111233a48a5033e4f0b02ba3f9daaa78ff1c0/1750695342/hls_264_master.m3u8?t=1652202113"
+          },
+          {
+            "title": "Gotham Knights World Premier Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878192/movie.293x165.jpg?t=1647475761",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/447594/be15bd54eaa5573cecab78ccde5f0c3f15dc7fa5/1750695335/hls_264_master.m3u8?t=1647475761"
+          },
+          {
+            "title": "Gotham Knights Story Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878186/movie.293x165.jpg?t=1647475771",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1496790/447585/417aebc62d622c0d59a259b6367f80db4cfa386d/1750695325/hls_264_master.m3u8?t=1647475771"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1496790&cc=us&l=en"
+      }
+    },
+    {
+      "name": "BLACKTAIL",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1532690,
+      "release": {
+        "pc_release_date": "Dec 15, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "THE PARASIGHT"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1532690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1532690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1532690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Forge the legend of Baba Yaga, a girl accused of witchcraft and expelled from her home. Live out the origins of the Slavic myth in this one-of-a-kind blend of intense archery combat and dark storytelling set in a vibrant fairy tale world.",
+        "source": "https://store.steampowered.com/app/1532690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Archery",
+        "Mythology",
+        "Action-Adventure",
+        "Open World",
+        "Dark Fantasy",
+        "Atmospheric",
+        "First-Person",
+        "Exploration",
+        "Female Protagonist",
+        "Choices Matter",
+        "Dark Humor"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1532690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/blacktail?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/blacktail"
+        },
+        "steam": {
+          "positive_percent": 83.5,
+          "review_count": 1996,
+          "positive_count": 1666,
+          "negative_count": 330,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1532690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 10,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1532690/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 22,
+          "source": "https://www.dekudeals.com/items/blacktail",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 146,
+        "steam_median_hours": 2.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1532690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Pathless",
+        "Kena: Bridge of Spirits",
+        "Far Cry Primal"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person archery and folklore.",
+      "media": {
+        "directory": "2024-08/BLACKTAIL",
+        "images": [
+          {
+            "path": "2024-08/BLACKTAIL/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/header.jpg?t=1761836902",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/capsule_231x87.jpg?t=1761836902",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/capsule_184x69.jpg?t=1761836902",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/ss_17aff20a4010243e39f1aaf7d2963cd992ba5973.1920x1080.jpg?t=1761836902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/ss_0f777443e264d67d321456e5d74f92d29e04f491.1920x1080.jpg?t=1761836902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/ss_35085649cebb63a266d1be6a42e9caa7a8447011.1920x1080.jpg?t=1761836902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/BLACKTAIL/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1532690/ss_5fa9fcda2ad8200773a7c8e26345c5fe64bd7570.1920x1080.jpg?t=1761836902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "BLACKTAIL - Launch Trailer",
+          "video_id": "Lf_OXeO7YAk",
+          "watch_url": "https://www.youtube.com/watch?v=Lf_OXeO7YAk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Lf_OXeO7YAk"
+        },
+        "local_media_page": "2024-08/BLACKTAIL/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "BLACKTAIL - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256921360/movie.293x165.jpg?t=1671100619",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1532690/522517/990135b1a89a25f4b2312646b297970bc6fe49de/1750999772/hls_264_master.m3u8?t=1671100619"
+          },
+          {
+            "title": "BLACKTAIL - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915011/movie.293x165.jpg?t=1667827051",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1532690/511731/33e795c97f7032d7c206e73751e44aedec40afa3/1750999772/hls_264_master.m3u8?t=1667827051"
+          },
+          {
+            "title": "BLACKTAIL - A Witch'sFate Gamescom Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256902305/movie.293x165.jpg?t=1661285359",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1532690/490179/ef8d3c557232d2fa788291353710f4ca398429c5/1750999769/hls_264_master.m3u8?t=1661285359"
+          },
+          {
+            "title": "BLACKTAIL Gameplay Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256863995/movie.293x165.jpg?t=1638982616",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1532690/423161/029609079a37bd01a94bcebe872de9a90e067424/1751000686/hls_264_master.m3u8?t=1638982616"
+          },
+          {
+            "title": "BLACKTAIL Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838543/movie.293x165.jpg?t=1638982623",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1532690/376555/8d86f787fb1983dbc106aaffaa740c9a3bf0219e/1750999764/hls_264_master.m3u8?t=1638982623"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1532690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Astral Ascent",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1280930,
+      "release": {
+        "pc_release_date": "Nov 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hibernian Workshop"
+        ],
+        "publishers": [
+          "Hibernian Workshop",
+          "MP2 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1280930/",
+        "steam_listing_url": "https://store.steampowered.com/app/1280930/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1280930/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Choose one of four heroes and explore the Garden, an astral prison guarded by 12 powerful mystical bosses: the Zodiacs. Challenge them with dozens of unique spells and faithful friends by your side to unfold the story of this platform roguelite with lightning fast combat.",
+        "source": "https://store.steampowered.com/app/1280930/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Rogue-lite",
+        "Hack and Slash",
+        "Indie",
+        "Atmospheric",
+        "Replay Value",
+        "Difficult",
+        "Story Rich",
+        "Anime",
+        "Hand-drawn",
+        "Rogue-like",
+        "Magic"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1280930"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/astral-ascent?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/astral-ascent"
+        },
+        "steam": {
+          "positive_percent": 94.4,
+          "review_count": 5566,
+          "positive_count": 5257,
+          "negative_count": 309,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1280930",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 39,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1280930/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 23.5,
+          "completionist_hours": 50,
+          "source": "https://www.dekudeals.com/items/astral-ascent",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 367,
+        "steam_median_hours": 6.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1280930",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dead Cells",
+        "Rogue Legacy 2",
+        "Skul: The Hero Slayer"
+      ],
+      "similar_games_source": "Editorial recommendations based on roguelite platforming and spell combinations.",
+      "media": {
+        "directory": "2024-08/Astral Ascent",
+        "images": [
+          {
+            "path": "2024-08/Astral Ascent/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/eb8e8de59f6bf274924d290ff321c4206cfce875/header.jpg?t=1797523093",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/8326b5c061ca3c8eb24ee9a45d4b5a93f379067c/capsule_231x87.jpg?t=1797523093",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/8326b5c061ca3c8eb24ee9a45d4b5a93f379067c/capsule_184x69.jpg?t=1797523093",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/ss_6be80c92570afd159805a081e967128874578fa7.1920x1080.jpg?t=1797523093",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/ss_bfbe3e2fd6fe34645602c4f30e27ed4eb9841a8a.1920x1080.jpg?t=1797523093",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/ss_cc1531e6464155973419b878a6f0069807f84ef3.1920x1080.jpg?t=1797523093",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Astral Ascent/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280930/ss_d43692d7f25b408a6ab74a21d21d8821fe24eea8.1920x1080.jpg?t=1797523093",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Astral Ascent - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "2DO18MtmePs",
+          "watch_url": "https://www.youtube.com/watch?v=2DO18MtmePs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2DO18MtmePs"
+        },
+        "local_media_page": "2024-08/Astral Ascent/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Astral Ascent - For those who come after - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257452633/adf1a2477bc78bb98c04c3393cc79ca65155bd91/movie_600x337.jpg?t=1791479355",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/825904286/4cd06ed28bf8434495b50966fb7a23be7475d692/1791477153/hls_264_master.m3u8?t=1791479355"
+          },
+          {
+            "title": "Astral Ascent - The Outer Reaches - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257133277/075555ad0b0cd66d52c63616402b3d809f2d360c/movie_600x337.jpg?t=1788164579",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/881638/c0700f46e15d48cb5c2c4b0337c2720ec23454c3/1750662056/hls_264_master.m3u8?t=1788164579"
+          },
+          {
+            "title": "Astral Ascent - Launch Trailer - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982483/movie.293x165.jpg?t=1699985882",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/629533/2b626dedc116fbca6dc6717d717f16b8e1c2f220/1750663464/hls_264_master.m3u8?t=1699985882"
+          },
+          {
+            "title": "Astral Ascent - Yamat Update - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257039212/movie.293x165.jpg?t=1722265159",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/728487/7803c558b2c0495b9d4b6267911cd498226c8796/1750661971/hls_264_master.m3u8?t=1722265159"
+          },
+          {
+            "title": "Astral Ascent - Celestial Haven",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257237039/aaa75b0e4d5e2de5f643e564d4145e1446ddfcdc/movie_600x337.jpg?t=1764000746",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/1070751096/ca4d53fe1ba38325949ce17a2fc9303d2a451a58/1763995247/hls_264_master.m3u8?t=1764000746"
+          },
+          {
+            "title": "Astral Ascent - The Dead Cells Rendezvous",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257077200/5b54318da035f0c71191ba74c151fd19ede6ed43/movie_600x337.jpg?t=1732745703",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/792052/e332a12c5dd9252352c6401fdbcc26a576332ff8/1750662003/hls_264_master.m3u8?t=1732745703"
+          },
+          {
+            "title": "Astral Ascent - Arsenal Update - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257014360/movie.293x165.jpg?t=1712613767",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1280930/684885/82c0cb08a642a7bd6c092e1ed5fc0306aba9b897/1750661970/hls_264_master.m3u8?t=1712613767"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1280930&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Diluvian Ultra",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1306970,
+      "release": {
+        "pc_release_date": "Sep 28, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cresthelm Studios"
+        ],
+        "publishers": [
+          "Fulqrum Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1306970/",
+        "steam_listing_url": "https://store.steampowered.com/app/1306970/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1306970/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Diluvian Ultra is a single-player, first-person shooter focusing on a retro aesthetic and fast-paced, strategic combat. The game is set in its own expansive fictive universe. Rather than gritty or dark, Diluvian Ultra is colorful and fantastical, like the cover of pulp sci-fi novels of the past.",
+        "source": "https://store.steampowered.com/app/1306970/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Boomer Shooter",
+        "Exploration",
+        "Shooter",
+        "Tutorial",
+        "First-Person",
+        "2.5D",
+        "3D",
+        "Lore-Rich",
+        "Mars",
+        "Action",
+        "Linear"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1306970"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 70.9,
+          "review_count": 158,
+          "positive_count": 112,
+          "negative_count": 46,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1306970",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/diluvian-ultra",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 6,
+        "steam_median_hours": 0.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1306970",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Prodeus",
+        "DUSK",
+        "Scorn"
+      ],
+      "similar_games_source": "Editorial recommendations based on retro shooters with organic weapons.",
+      "media": {
+        "directory": "2024-08/Diluvian Ultra",
+        "images": [
+          {
+            "path": "2024-08/Diluvian Ultra/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/header.jpg?t=1791812708",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/capsule_231x87.jpg?t=1791812708",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/capsule_184x69.jpg?t=1791812708",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/ss_ca606590fadb6ab225086bcd870497a9ccfecfb0.1920x1080.jpg?t=1791812708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/ss_e97bf5734596a5374b4df178ede1782b04c6e7cd.1920x1080.jpg?t=1791812708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/ss_f65abdc5afb8e02bbb6208821a803e29acd8f3f2.1920x1080.jpg?t=1791812708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Diluvian Ultra/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1306970/ss_eea0dab457d674dacaa35ae664e9b38bc396af68.1920x1080.jpg?t=1791812708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Diluvian Ultra: Chapter One - Official Launch Trailer",
+          "video_id": "mKuczWmsDQA",
+          "watch_url": "https://www.youtube.com/watch?v=mKuczWmsDQA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mKuczWmsDQA"
+        },
+        "local_media_page": "2024-08/Diluvian Ultra/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Diluvian Ultra Chapter 1 Launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256972231/movie.293x165.jpg?t=1695920297",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1306970/612342/ff05ffeb2ebe0ff7c041f8e093c6779dea3de255/1751218956/hls_264_master.m3u8?t=1695920297"
+          },
+          {
+            "title": "Diluvian Ultra Chapter 1 Release Date Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970668/movie.293x165.jpg?t=1695218800",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1306970/609559/0e340a5e26a8ee25f6325a9331726072486ecf17/1751218955/hls_264_master.m3u8?t=1695218800"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1306970&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Universe For Sale",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1627840,
+      "release": {
+        "pc_release_date": "Nov 16, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tmesis Studio"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1627840/",
+        "steam_listing_url": "https://store.steampowered.com/app/1627840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 11.24,
+        "source": "https://store.steampowered.com/app/1627840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A space station nestled in the clouds of Jupiter. A bizarre bazaar where a young, worried woman crafts entire universes in the palm of her hand. A mysterious cultist who's stripped the flesh from his bones in order to reach enlightenment. Here, there's a universe for sale. You buying?",
+        "source": "https://store.steampowered.com/app/1627840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Atmospheric",
+        "Point & Click",
+        "Visual Novel",
+        "Hand-drawn",
+        "Exploration",
+        "Sci-fi",
+        "Adventure",
+        "2D",
+        "Cute",
+        "Comic Book",
+        "Time Travel",
+        "Crafting"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1627840"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/universe-for-sale?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.8,
+          "review_count": 110,
+          "positive_count": 101,
+          "negative_count": 9,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1627840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/universe-for-sale",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 57,
+        "steam_median_hours": 0.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1627840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Machinarium",
+        "Mutazione",
+        "The Longest Journey"
+      ],
+      "similar_games_source": "Editorial recommendations based on hand-drawn science-fiction narrative puzzles.",
+      "media": {
+        "directory": "2024-08/Universe For Sale",
+        "images": [
+          {
+            "path": "2024-08/Universe For Sale/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/header.jpg?t=1787756600",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/capsule_231x87.jpg?t=1787756600",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/capsule_184x69.jpg?t=1787756600",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/ss_5c60cca1e40c5a07a055acca4b30c6522cb445d9.1920x1080.jpg?t=1787756600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/ss_444a116b68dd2072c0939172cfb325b6b05fee22.1920x1080.jpg?t=1787756600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/ss_3c95008f548e8edd6a9660c29b86d6a984636f93.1920x1080.jpg?t=1787756600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/Universe For Sale/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627840/ss_1df1adda5d2c498a6ff43a6027e951f1ad0619d2.1920x1080.jpg?t=1787756600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Universe For Sale - Official Launch Trailer",
+          "video_id": "uedHddGEOjM",
+          "watch_url": "https://www.youtube.com/watch?v=uedHddGEOjM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uedHddGEOjM"
+        },
+        "local_media_page": "2024-08/Universe For Sale/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982903/movie.293x165.jpg?t=1700153483",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627840/630244/dceb8427d8a84415aafd7b4c92dbcf2e4ba1e8ce/1750713737/hls_264_master.m3u8?t=1700153483"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978548/movie.293x165.jpg?t=1698355132",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627840/623144/23f8837e63ba9c4da8bc89d4634d81491c7c3814/1750713729/hls_264_master.m3u8?t=1698355132"
+          },
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256959499/movie.293x165.jpg?t=1689956976",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1627840/589837/822e2760bb9e3f3fa2cd9d44293c7c561d727bf0/1750713735/hls_264_master.m3u8?t=1689956976"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1627840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "This Means Warp",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1269300,
+      "release": {
+        "pc_release_date": "May 4, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Outlier"
+        ],
+        "publishers": [
+          "Jagex Ltd"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1269300/",
+        "steam_listing_url": "https://store.steampowered.com/app/1269300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1269300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "It’s co-op space survival fun, Jim, but not as we know it. This Means Warp is an intense spaceship management roguelite experience for 1-4 players. Explore a procedurally generated universe, upgrade your ship, battle dangerous enemies and adapt your strategies to survive in a hostile galaxy.",
+        "source": "https://store.steampowered.com/app/1269300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Online Co-Op",
+        "Space",
+        "Co-op",
+        "Multiplayer",
+        "Top-Down",
+        "Local Multiplayer",
+        "Sci-fi",
+        "Rogue-lite",
+        "Co-op Campaign",
+        "Singleplayer",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1269300"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 71.6,
+          "review_count": 440,
+          "positive_count": 315,
+          "negative_count": 125,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1269300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://tildes.net/~games/1i1f/humble_choice_august_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/this-means-warp",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 113,
+        "steam_median_hours": 1.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1269300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "FTL",
+        "Lovers in a Dangerous Spacetime",
+        "We Need to Go Deeper"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative spaceship management.",
+      "media": {
+        "directory": "2024-08/This Means Warp",
+        "images": [
+          {
+            "path": "2024-08/This Means Warp/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/header.jpg?t=1725373913",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/capsule_231x87.jpg?t=1725373913",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/capsule_184x69.jpg?t=1725373913",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/ss_ee494f4deae34c477ca8fc072fbf05a85e710059.1920x1080.jpg?t=1725373913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/ss_c74bf4d7c5547c871b617e7411f865e8d904615a.1920x1080.jpg?t=1725373913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/ss_97ec4cc449d5d9bc2631861c7aaa193bb337263f.1920x1080.jpg?t=1725373913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-08/This Means Warp/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269300/ss_021eabfcce2dee0e571c50e1a9948365cf5cc73c.1920x1080.jpg?t=1725373913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "This Means Warp - Out Now -  Gameplay Trailer",
+          "video_id": "uFqEI5orb50",
+          "watch_url": "https://www.youtube.com/watch?v=uFqEI5orb50",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uFqEI5orb50"
+        },
+        "local_media_page": "2024-08/This Means Warp/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839848/movie.293x165.jpg?t=1683211706",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1269300/378761/2c04a832484607d255395862f53546b16eb6ac44/1750658336/hls_264_master.m3u8?t=1683211706"
+          },
+          {
+            "title": "PC Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877898/movie.293x165.jpg?t=1683211713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1269300/447091/8d48a439670b1fcca586c49de9192cedb5f021a5/1750658356/hls_264_master.m3u8?t=1683211713"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/08/humble-choice-for-august-2024-has-sifu-high-on-life-blacktail/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1269300&cc=us&l=en"
+      }
+    }
+  ]
+}

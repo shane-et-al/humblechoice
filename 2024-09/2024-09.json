@@ -1,0 +1,1679 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-09",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1ilk/humble_choice_september_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "The InfraSpace trailer shows the early access version.",
+    "You Suck at Parking includes past seasonal content in the Complete Edition. https://store.steampowered.com/app/837880/"
+  ],
+  "games": [
+    {
+      "name": "Marvel's Guardians of the Galaxy",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1088850,
+      "release": {
+        "pc_release_date": "Oct 26, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eidos-Montréal"
+        ],
+        "publishers": [
+          "Eidos Interactive Corp."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1088850/",
+        "steam_listing_url": "https://store.steampowered.com/app/1088850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1088850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Fire up a wild ride across the cosmos with a fresh take on Marvel’s Guardians of the Galaxy. In this action-adventure game, you are Star-Lord leading the unpredictable Guardians from one explosion of chaos to the next. You got this. Probably.",
+        "source": "https://store.steampowered.com/app/1088850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Story Rich",
+        "Superhero",
+        "Action-Adventure",
+        "Action",
+        "Third-Person Shooter",
+        "Choices Matter",
+        "Comedy",
+        "Sci-fi",
+        "Adventure",
+        "Space",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1088850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/marvels-guardians-of-the-galaxy?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/marvels-guardians-of-the-galaxy"
+        },
+        "steam": {
+          "positive_percent": 93.6,
+          "review_count": 35988,
+          "positive_count": 33679,
+          "negative_count": 2309,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1088850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 210,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1088850/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 26,
+          "source": "https://www.dekudeals.com/items/marvels-guardians-of-the-galaxy",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 644,
+        "steam_median_hours": 10.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1088850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mass Effect 2",
+        "Star Wars Jedi: Fallen Order",
+        "Marvel's Avengers"
+      ],
+      "similar_games_source": "Editorial recommendations based on narrative action with squad abilities.",
+      "media": {
+        "directory": "2024-09/Marvel's Guardians of the Galaxy",
+        "images": [
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg?t=1780588517",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/53f3b01bda1af49ddb58543bfd8a2f46c99b92fe/capsule_231x87.jpg?t=1780588517",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/53f3b01bda1af49ddb58543bfd8a2f46c99b92fe/capsule_184x69.jpg?t=1780588517",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_762e9aa91609ac1ef1f20c7dd1a2de2b32060234.1920x1080.jpg?t=1780588517",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_815ef8c726e21a388d8ca331c2609c2d46ceeb32.1920x1080.jpg?t=1780588517",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_d8190bc069fb9c182068811af9914fc333184657.1920x1080.jpg?t=1780588517",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Marvel's Guardians of the Galaxy/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_31f2ca046af6f0c5ee896b421394b415f21ce3d6.1920x1080.jpg?t=1780588517",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Official Launch Trailer | Marvel’s Guardians of the Galaxy | Marvel Games",
+          "video_id": "Q0fdMDwhVzk",
+          "watch_url": "https://www.youtube.com/watch?v=Q0fdMDwhVzk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q0fdMDwhVzk"
+        },
+        "local_media_page": "2024-09/Marvel's Guardians of the Galaxy/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB EN Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256861513/movie.293x165.jpg?t=1637678502",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1088850/418871/4c18c1c3cd623276c39cb5e6fc3dcfe20fe98b14/1750615951/hls_264_master.m3u8?t=1637678502"
+          },
+          {
+            "title": "ESRB EN - Launch trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857564/movie.293x165.jpg?t=1635522367",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1088850/412149/a11799787980916ef634dfc3d14d1cf17bbc9ef6/1750615534/hls_264_master.m3u8?t=1635522367"
+          },
+          {
+            "title": "ESRB EN- PC Tech Trailer Guardians",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853948/movie.293x165.jpg?t=1633019235",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1088850/405599/1a2ffc6b47e930ddadb5213f1ee06a40ca12685a/1750615286/hls_264_master.m3u8?t=1633019235"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1088850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Stranded: Alien Dawn",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1324130,
+      "release": {
+        "pc_release_date": "Apr 25, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Haemimont Games"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1324130/",
+        "steam_listing_url": "https://store.steampowered.com/app/1324130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 12.24,
+        "source": "https://store.steampowered.com/app/1324130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Brave a new world in Stranded: Alien Dawn, a planet survival sim placing the fate of a small marooned group in your hands. Forge your story through compelling and immersive strategic gameplay as you make vital decisions to protect your survivors.",
+        "source": "https://store.steampowered.com/app/1324130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Base-Building",
+        "Survival",
+        "Simulation",
+        "Strategy",
+        "Crafting",
+        "Colony Sim",
+        "3D",
+        "Combat",
+        "Management",
+        "Hunting",
+        "Destruction",
+        "Cooking"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1324130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/stranded-alien-dawn?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/stranded-alien-dawn?platform=all"
+        },
+        "steam": {
+          "positive_percent": 84.2,
+          "review_count": 9867,
+          "positive_count": 8305,
+          "negative_count": 1562,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1324130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 64,
+            "review_count": 92,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1324130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21.5,
+          "main_plus_extras_hours": 35.5,
+          "completionist_hours": 79.5,
+          "source": "https://www.dekudeals.com/items/stranded-alien-dawn?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 643,
+        "steam_median_hours": 10.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1324130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "RimWorld",
+        "Going Medieval",
+        "Surviving Mars"
+      ],
+      "similar_games_source": "Editorial recommendations based on colony survival on a hostile planet.",
+      "media": {
+        "directory": "2024-09/Stranded- Alien Dawn",
+        "images": [
+          {
+            "path": "2024-09/Stranded- Alien Dawn/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/header.jpg?t=1759746262",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/capsule_231x87.jpg?t=1759746262",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/capsule_184x69.jpg?t=1759746262",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/ss_5470a6be5e662ccfe2a9146cb1a80d1d8927983b.1920x1080.jpg?t=1759746262",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/ss_a829ed20bd1654bc1d241c6ab984177925adff67.1920x1080.jpg?t=1759746262",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/ss_2829ce01ec92768b08d18e7bbde6d2614dcb0ba4.1920x1080.jpg?t=1759746262",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Stranded- Alien Dawn/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324130/ss_b50e39e21469555160a709edd81c4cea6a346f5b.1920x1080.jpg?t=1759746262",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Stranded: Alien Dawn - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "QIItQpf2U_4",
+          "watch_url": "https://www.youtube.com/watch?v=QIItQpf2U_4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QIItQpf2U_4"
+        },
+        "local_media_page": "2024-09/Stranded- Alien Dawn/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Stranded Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942941/movie.293x165.jpg?t=1688115607",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324130/561061/31e78829fed406fc0b4d1af025a99f8ec85a9d0c/1750672289/hls_264_master.m3u8?t=1688115607"
+          },
+          {
+            "title": "Stranded Jungle Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955735/movie.293x165.jpg?t=1688115611",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324130/582992/ed08483959baef21e36cfe437fcd9c4f3e0f4716/1750672298/hls_264_master.m3u8?t=1688115611"
+          },
+          {
+            "title": "Stranded_Military Update_Unrated",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941045/movie.293x165.jpg?t=1684745523",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324130/557728/d15b21532dd6c0862b2d4bb75d3e657daaea1dae/1750672279/hls_264_master.m3u8?t=1684745523"
+          },
+          {
+            "title": "Stranded_Gameplay_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256910484/movie.293x165.jpg?t=1684745531",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324130/504127/2bb7c1e1a30882a0b83f8e1ad8b20bd6ce423c58/1750672218/hls_264_master.m3u8?t=1684745531"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1324130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Coral Island",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1158160,
+      "release": {
+        "pc_release_date": "Nov 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Stairway Games"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1158160/",
+        "steam_listing_url": "https://store.steampowered.com/app/1158160/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 17.99,
+        "source": "https://store.steampowered.com/app/1158160/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Coral Island is a vibrant, laid-back farm sim reimagined with multiplayer! Experience enchanting island life at your own pace: farm with friends, nurture animals, build relationships, hang out with a diverse cast of characters, and dive into the magical Merfolk Kingdom.",
+        "source": "https://store.steampowered.com/app/1158160/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Farming Sim",
+        "Life Sim",
+        "Dating Sim",
+        "Relaxing",
+        "Simulation",
+        "Agriculture",
+        "RPG",
+        "Character Customization",
+        "Crafting",
+        "Singleplayer",
+        "Open World",
+        "Building"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1158160"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://gg.deals/game/coral-island/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/coral-island"
+        },
+        "steam": {
+          "positive_percent": 89.4,
+          "review_count": 22607,
+          "positive_count": 20204,
+          "negative_count": 2403,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1158160",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 301,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1158160/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 56.5,
+          "main_plus_extras_hours": 120.5,
+          "completionist_hours": 186,
+          "source": "https://www.dekudeals.com/items/coral-island",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 2062,
+        "steam_median_hours": 34.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1158160",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stardew Valley",
+        "Sun Haven",
+        "Story of Seasons"
+      ],
+      "similar_games_source": "Editorial recommendations based on farming and community relationships.",
+      "media": {
+        "directory": "2024-09/Coral Island",
+        "images": [
+          {
+            "path": "2024-09/Coral Island/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/header.jpg?t=1796663532",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/153ddc8eb755eaa1b94b592b5316a972acb715e5/capsule_231x87.jpg?t=1796663532",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/153ddc8eb755eaa1b94b592b5316a972acb715e5/capsule_184x69.jpg?t=1796663532",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/05227142ef1e3ed7cc4074b23680de1d7764f19f/ss_05227142ef1e3ed7cc4074b23680de1d7764f19f.1920x1080.jpg?t=1796663532",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/a70179f83228e3e05896f74416a316ad2325062b/ss_a70179f83228e3e05896f74416a316ad2325062b.1920x1080.jpg?t=1796663532",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/bd7687968d68a443554b8ddd275ed8655a5150f4/ss_bd7687968d68a443554b8ddd275ed8655a5150f4.1920x1080.jpg?t=1796663532",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Coral Island/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/ba87da8f617edfa051f59b4a3cae051cc16b22db/ss_ba87da8f617edfa051f59b4a3cae051cc16b22db.1920x1080.jpg?t=1796663532",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Coral Island - Official Launch Trailer",
+          "video_id": "uAAmpD925LM",
+          "watch_url": "https://www.youtube.com/watch?v=uAAmpD925LM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uAAmpD925LM"
+        },
+        "local_media_page": "2024-09/Coral Island/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": " Coral Island 1.4 “Kids Grow Up” Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257536414/2d572fc18b47d200f57e7a3be029c9b561985d3f/movie_600x337.jpg?t=1796662753",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158160/161311300/f344b1d213ebee251ec9f9ed42a1d82194862af0/1796331079/hls_264_master.m3u8?t=1796662753"
+          },
+          {
+            "title": " Coral Island 1.3 “Ocean & Kisses” Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257361602/035442ad5ce65ddc786c1b180bd7d7f8e9e02463/movie_600x337.jpg?t=1781768007",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158160/1760110759/9c02567e3c4357b368b778e249c4e7fe9f57dd15/1781760344/hls_264_master.m3u8?t=1781768007"
+          },
+          {
+            "title": "Multiplayer 1.2 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257140404/6dac3e138f52447eb14c07829cf2a8563899685b/movie_600x337.jpg?t=1755190913",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158160/2028373031/291c07eb57fcf33831413210c2743a432852be6e/1750630188/hls_264_master.m3u8?t=1755190913"
+          },
+          {
+            "title": "Coral Island 1.1 Update - Story Finale: Land and Sea",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257039631/movie.293x165.jpg?t=1755190916",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158160/729254/247ad26550787b5a476ac37d213a49ddcc7e6a83/1750630173/hls_264_master.m3u8?t=1755190916"
+          },
+          {
+            "title": "Coral Island Launch Trailer Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976341/movie.293x165.jpg?t=1755190918",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158160/619404/a509f4829081fed3d97667cc6d043e6d415f627b/1750630164/hls_264_master.m3u8?t=1755190918"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1158160&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SpongeBob SquarePants: The Cosmic Shake",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1282150,
+      "release": {
+        "pc_release_date": "Jan 31, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Purple Lamp"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1282150/",
+        "steam_listing_url": "https://store.steampowered.com/app/1282150/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1282150/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Wish-granting Mermaid’s Tears in the hands of SpongeBob and Patrick… What could go wrong? Sure, the very fabric holding the universe together could come undone, opening portals into wild Wishworlds. But that’s nothing our favorite sponge can’t handle- with the right cosmic costume!",
+        "source": "https://store.steampowered.com/app/1282150/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Family Friendly",
+        "Platformer",
+        "Action",
+        "Comedy",
+        "Singleplayer",
+        "Action-Adventure",
+        "Colorful",
+        "Controller",
+        "Third Person",
+        "Funny",
+        "Cartoon"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1282150"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://gg.deals/game/spongebob-squarepants-the-cosmic-shake/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/spongebob-squarepants-cosmic-shake"
+        },
+        "steam": {
+          "positive_percent": 92.4,
+          "review_count": 3215,
+          "positive_count": 2971,
+          "negative_count": 244,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1282150",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 32,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1282150/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/spongebob-squarepants-cosmic-shake",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 249,
+        "steam_median_hours": 4.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1282150",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SpongeBob SquarePants: Battle for Bikini Bottom",
+        "A Hat in Time",
+        "Yooka-Laylee"
+      ],
+      "similar_games_source": "Editorial recommendations based on cartoon platforming and collectibles.",
+      "media": {
+        "directory": "2024-09/SpongeBob SquarePants- The Cosmic Shake",
+        "images": [
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/header.jpg?t=1786972018",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/capsule_231x87.jpg?t=1786972018",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/capsule_184x69.jpg?t=1786972018",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/ss_d8382f8973eb59ed06e1ca3d7351e9825356718f.1920x1080.jpg?t=1786972018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/ss_6177f22ec4031c229ad0bfeffd0136ef197f27d2.1920x1080.jpg?t=1786972018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/ss_b8046362a67f77d0c39b33938f2b0eeecf1cf1fb.1920x1080.jpg?t=1786972018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/SpongeBob SquarePants- The Cosmic Shake/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282150/ss_790ab8f3e2765b6e31ed0f8aba6dea651c4ec4cd.1920x1080.jpg?t=1786972018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SpongeBob SquarePants: The Cosmic Shake - Launch Trailer | PS5 Games",
+          "video_id": "YrO3qSpNwvE",
+          "watch_url": "https://www.youtube.com/watch?v=YrO3qSpNwvE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/YrO3qSpNwvE"
+        },
+        "local_media_page": "2024-09/SpongeBob SquarePants- The Cosmic Shake/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256927687/movie.293x165.jpg?t=1675187827",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282150/534193/7b0861f1d6f8752353fb9bd4343a906c7a485797/1750662324/hls_264_master.m3u8?t=1675187827"
+          },
+          {
+            "title": "Bikini Bottomites Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256924463/movie.293x165.jpg?t=1673360107",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282150/528106/a07b4cdd3f3a9765847dbac930c8b20f4dd82245/1750662294/hls_264_master.m3u8?t=1673360107"
+          },
+          {
+            "title": "Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849965/movie.293x165.jpg?t=1631905784",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282150/398135/93658bc111a39d71c96f5562ee9dc0ac880e295a/1750662271/hls_264_master.m3u8?t=1631905784"
+          },
+          {
+            "title": "Preorder Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919423/movie.293x165.jpg?t=1670335759",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282150/519354/588d825575e9db1c176c308dbf89cfe5d95b3977/1750662283/hls_264_master.m3u8?t=1670335759"
+          },
+          {
+            "title": "Showcase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900443/movie.293x165.jpg?t=1660330462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282150/486970/66b91f9a9abd8536d1f2e201eb98357c4b029024/1750662271/hls_264_master.m3u8?t=1660330462"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1282150&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lost Eidolons",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1580520,
+      "release": {
+        "pc_release_date": "Oct 13, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ocean Drive Studio, Inc."
+        ],
+        "publishers": [
+          "Ocean Drive Studio, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1580520/",
+        "steam_listing_url": "https://store.steampowered.com/app/1580520/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/1580520/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lost Eidolons is a turn-based tactical RPG with a gripping cinematic narrative, set in a waning empire riven by civil war. Take on the role of a charming mercenary captain, Eden, and lead his band of allies through epic encounters on a classic turn-based battlefield.",
+        "source": "https://store.steampowered.com/app/1580520/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "JRPG",
+        "War",
+        "Perma Death",
+        "Story Rich",
+        "RPG",
+        "Turn-Based Strategy",
+        "Tactical",
+        "Strategy",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Singleplayer",
+        "Tactical RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1580520"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/lost-eidolons?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/lost-eidolons"
+        },
+        "steam": {
+          "positive_percent": 69.7,
+          "review_count": 1770,
+          "positive_count": 1233,
+          "negative_count": 537,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1580520",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 50,
+            "review_count": 10,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1580520/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 35.5,
+          "main_plus_extras_hours": 55.5,
+          "completionist_hours": 82,
+          "source": "https://www.dekudeals.com/items/lost-eidolons",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 629,
+        "steam_median_hours": 10.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1580520",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fire Emblem: Three Houses",
+        "Triangle Strategy",
+        "The Banner Saga"
+      ],
+      "similar_games_source": "Editorial recommendations based on tactical fantasy battles and party development.",
+      "media": {
+        "directory": "2024-09/Lost Eidolons",
+        "images": [
+          {
+            "path": "2024-09/Lost Eidolons/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/header.jpg?t=1792803018",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/capsule_231x87.jpg?t=1792803018",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/capsule_184x69.jpg?t=1792803018",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/ss_58c8d071c68d5a0ccddb75241fcf9dc2c3e0053a.1920x1080.jpg?t=1792803018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/ss_23d0f8deb1a433af282a36f33797c2f36a64bc99.1920x1080.jpg?t=1792803018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/ss_992eda69b3c324624867684a75354eb53afda647.1920x1080.jpg?t=1792803018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Lost Eidolons/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580520/ss_0c90d3f0f64be106324bee83a5d9e3d3cb91c996.1920x1080.jpg?t=1792803018",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lost Eidolons - Launch Trailer | PS5 Games",
+          "video_id": "dVmZnfFVWqA",
+          "watch_url": "https://www.youtube.com/watch?v=dVmZnfFVWqA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dVmZnfFVWqA"
+        },
+        "local_media_page": "2024-09/Lost Eidolons/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Lost Eidolons | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256910559/movie.293x165.jpg?t=1665676775",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/504246/2afea2ca5fda821f3f7738b6feb9a48862c3b7d6/1751005912/hls_264_master.m3u8?t=1665676775"
+          },
+          {
+            "title": "Lost Eidolons | Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917007/movie.293x165.jpg?t=1670869429",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/515158/8d17fb5912fb9a587e9e73eb5ed1a145d152c4cb/1751005914/hls_264_master.m3u8?t=1670869429"
+          },
+          {
+            "title": "Lost Eidolons | Pre-Launch Ad 1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908661/movie.293x165.jpg?t=1664588009",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/501103/9a3a056769295e6750e1c440416ad19e2df78800/1751005909/hls_264_master.m3u8?t=1664588009"
+          },
+          {
+            "title": "Lost Eidolons | Pre-Launch Ad 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908662/movie.293x165.jpg?t=1664588004",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/501104/78077d7269a03293dd121eba778527284ae2724d/1751005910/hls_264_master.m3u8?t=1664588004"
+          },
+          {
+            "title": "Lost Eidolons | Official Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903237/movie.293x165.jpg?t=1662045474",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/491787/a24a74354d235ff9e7c6d247df4057c8fa213a65/1751005905/hls_264_master.m3u8?t=1662045474"
+          },
+          {
+            "title": "Lost Eidolons | New Game+ Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922191/movie.293x165.jpg?t=1683073545",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1580520/523948/a1dceb4f62e4b4b43cf7021b7e9893857712f12f/1751005915/hls_264_master.m3u8?t=1683073545"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1580520&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Astrea: Six-Sided Oracles",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1755830,
+      "release": {
+        "pc_release_date": "Sep 21, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Little Leo Games"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1755830/",
+        "steam_listing_url": "https://store.steampowered.com/app/1755830/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1755830/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Astrea is a DICE-deck-building roguelike that flips the script on deckbuilders by using dice instead of cards and a unique dual “damage” system: Purification vs Corruption. Build a dice pool strong enough to purify Astrea's out-of-control corruption and save the Star System.",
+        "source": "https://store.steampowered.com/app/1755830/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Dice",
+        "Roguelike Deckbuilder",
+        "Card Battler",
+        "Card Game",
+        "Rogue-like",
+        "Strategy",
+        "Turn-Based",
+        "Deckbuilding",
+        "Turn-Based Combat",
+        "Rogue-lite",
+        "Turn-Based Strategy",
+        "Procedural Generation"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1755830"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/astrea-six-sided-oracles?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/astrea-six-sided-oracles"
+        },
+        "steam": {
+          "positive_percent": 92.4,
+          "review_count": 3055,
+          "positive_count": 2822,
+          "negative_count": 233,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1755830",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 52.5,
+          "source": "https://www.dekudeals.com/items/astrea-six-sided-oracles",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 384,
+        "steam_median_hours": 6.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1755830",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dicey Dungeons",
+        "Slice & Dice",
+        "Slay the Spire"
+      ],
+      "similar_games_source": "Editorial recommendations based on dice drafting and roguelike combat.",
+      "media": {
+        "directory": "2024-09/Astrea- Six-Sided Oracles",
+        "images": [
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/0a034d750802c570aabef6af262c154ae46fedfa/header.jpg?t=1791216369",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/fc958bd8adf647ae6dd4dada442cf181cdc52833/capsule_231x87.jpg?t=1791216369",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/fc958bd8adf647ae6dd4dada442cf181cdc52833/capsule_184x69.jpg?t=1791216369",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/ss_e8fbb9e4419623b9cb30804da44781b668b09d6b.1920x1080.jpg?t=1791216369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/ss_461aac10b4f898c2584c7a8acf0c7a6986bc6cb2.1920x1080.jpg?t=1791216369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/ss_d7fd4964e16597a1f0b810da4ec3c2a290150680.1920x1080.jpg?t=1791216369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/Astrea- Six-Sided Oracles/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/ss_96ce15efce741c9b058edc34fa224b42e4a73d00.1920x1080.jpg?t=1791216369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Astrea: Six-Sided Oracles - Official Launch Trailer",
+          "video_id": "6k_o7xwnZCU",
+          "watch_url": "https://www.youtube.com/watch?v=6k_o7xwnZCU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6k_o7xwnZCU"
+        },
+        "local_media_page": "2024-09/Astrea- Six-Sided Oracles/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Store Refresh - Sept 2023",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256971882/movie.293x165.jpg?t=1695759775",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1755830/611686/698490098db0f87ed255e599fb317770d58c5c28/1750732618/hls_264_master.m3u8?t=1695759775"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970965/movie.293x165.jpg?t=1695338553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1755830/610071/dd08b0bc175d99f27547a2c0dea75a953c3dcd17/1750732614/hls_264_master.m3u8?t=1695338553"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1755830&cc=us&l=en"
+      }
+    },
+    {
+      "name": "InfraSpace",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1511460,
+      "release": {
+        "pc_release_date": "Sep 22, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dionic Software"
+        ],
+        "publishers": [
+          "Dionic Software"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1511460/",
+        "steam_listing_url": "https://store.steampowered.com/app/1511460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/1511460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Create an extrasolar efficiency utopia from scratch! In this sci-fi city builder you need to start mining operations, plan production, and lay down transportation routes to ensure a smooth supply chain.",
+        "source": "https://store.steampowered.com/app/1511460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Automation",
+        "Transportation",
+        "Space",
+        "Resource Management",
+        "Sandbox",
+        "Building",
+        "Economy",
+        "Management",
+        "Sci-fi",
+        "Simulation",
+        "Science"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1511460"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Captions available",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 82.4,
+          "review_count": 1669,
+          "positive_count": 1375,
+          "negative_count": 294,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1511460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 39,
+          "main_plus_extras_hours": 47.5,
+          "completionist_hours": 49,
+          "source": "https://www.dekudeals.com/items/infraspace",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 136,
+        "steam_median_hours": 2.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1511460",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Factorio",
+        "Cities: Skylines",
+        "Transport Fever 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on production chains and urban logistics.",
+      "media": {
+        "directory": "2024-09/InfraSpace",
+        "images": [
+          {
+            "path": "2024-09/InfraSpace/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/header.jpg?t=1773847551",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/capsule_231x87.jpg?t=1773847551",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/capsule_184x69.jpg?t=1773847551",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/ss_912360f707eb6de32ede01b984542d38304f7f50.1920x1080.jpg?t=1773847551",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/ss_c9aee3cfc347829bfb91f9f6dc1dab438655199a.1920x1080.jpg?t=1773847551",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/ss_abded718d409256c506b6c0703dc92034cd3a8dd.1920x1080.jpg?t=1773847551",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/InfraSpace/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/ss_fc5ee46406bbf7ff4a265ef5d55b0d804b6ca261.1920x1080.jpg?t=1773847551",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "InfraSpace - Early Access Launch Trailer",
+          "video_id": "Kdtj8IRogcI",
+          "watch_url": "https://www.youtube.com/watch?v=Kdtj8IRogcI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Kdtj8IRogcI"
+        },
+        "local_media_page": "2024-09/InfraSpace/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "FullRelease",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970981/movie.293x165.jpg?t=1695393585",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1511460/610106/ad10d09da0c10042c779e31db187df38130e9520/1750697048/hls_264_master.m3u8?t=1695393585"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1511460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "You Suck at Parking",
+      "edition": "Complete Edition",
+      "included_dlc": [],
+      "steam_app_id": 837880,
+      "release": {
+        "pc_release_date": "Sep 14, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Happy Volcano"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/837880/",
+        "steam_listing_url": "https://store.steampowered.com/app/837880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/837880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You Suck at Parking® is the only racing game where your goal is to stop and parking your ride is more important than your driving skills. It’s a hot race against the clock as you drift, cruise, and go airborne over 250 frustratingly fun, wild levels.",
+        "source": "https://store.steampowered.com/app/837880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Racing",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Driving",
+        "Arcade",
+        "Parkour",
+        "Character Customization",
+        "Cute",
+        "3D",
+        "Isometric",
+        "Colorful",
+        "Controller",
+        "Cartoony",
+        "Stylized"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=837880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/you-suck-at-parking"
+        },
+        "steam": {
+          "positive_percent": 88.4,
+          "review_count": 519,
+          "positive_count": 459,
+          "negative_count": 60,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=837880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/837880/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1ilk/humble_choice_september_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 15.5,
+          "completionist_hours": 21,
+          "source": "https://www.dekudeals.com/items/you-suck-at-parking",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 185,
+        "steam_median_hours": 3.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=837880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Trackmania",
+        "art of rally",
+        "Absolute Drift"
+      ],
+      "similar_games_source": "Editorial recommendations based on precision driving and obstacle courses.",
+      "media": {
+        "directory": "2024-09/You Suck at Parking",
+        "images": [
+          {
+            "path": "2024-09/You Suck at Parking/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/header.jpg?t=1753707913",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/capsule_231x87.jpg?t=1753707913",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/capsule_184x69.jpg?t=1753707913",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/ss_05b2948d1523309d629bb29f2594ae074fee1cfb.1920x1080.jpg?t=1753707913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/ss_e3ae87bd1430178c9efafe95d7101501a3649af4.1920x1080.jpg?t=1753707913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/ss_4c9f0e8b6371470662d43061f88bd5ec42a8f2c3.1920x1080.jpg?t=1753707913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-09/You Suck at Parking/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837880/ss_6fc0d16bc69c902f1c43b8a41dd1188d28abcd1a.1920x1080.jpg?t=1753707913",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "You Suck At Parking - Official Trailer | gamescom 2021",
+          "video_id": "rZcxkE-LW1w",
+          "watch_url": "https://www.youtube.com/watch?v=rZcxkE-LW1w",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rZcxkE-LW1w"
+        },
+        "local_media_page": "2024-09/You Suck at Parking/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "You Suck at Parking - Complete Edition",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256997488/movie.293x165.jpg?t=1707403542",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/837880/656431/70f9becfa08841150fcbca50dc15c03e9e19f743/1750589089/hls_264_master.m3u8?t=1707403542"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-september-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=837880&cc=us&l=en"
+      }
+    }
+  ]
+}

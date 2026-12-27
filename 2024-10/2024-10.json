@@ -1,0 +1,1679 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-10",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1j6y/humble_choice_october_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Remnant II",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1282100,
+      "release": {
+        "pc_release_date": "Jul 25, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gunfire Games"
+        ],
+        "publishers": [
+          "Arc Games",
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1282100/",
+        "steam_listing_url": "https://store.steampowered.com/app/1282100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1282100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "REMNANT II® pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
+        "source": "https://store.steampowered.com/app/1282100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Co-op",
+        "Action",
+        "Third-Person Shooter",
+        "Adventure",
+        "RPG",
+        "Shooter",
+        "Multiplayer",
+        "Online Co-Op",
+        "Dark",
+        "Action-Adventure",
+        "Post-apocalyptic"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1282100"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/remnant-2/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/remnant-2"
+        },
+        "steam": {
+          "positive_percent": 82.3,
+          "review_count": 48039,
+          "positive_count": 39532,
+          "negative_count": 8507,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1282100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 61,
+            "review_count": 846,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1282100/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.5,
+          "main_plus_extras_hours": 29.5,
+          "completionist_hours": 81.5,
+          "source": "https://www.dekudeals.com/items/remnant-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1068,
+        "steam_median_hours": 17.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1282100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Remnant: From the Ashes",
+        "Returnal",
+        "Outriders"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative shooting and challenging bosses.",
+      "media": {
+        "directory": "2024-10/Remnant II",
+        "images": [
+          {
+            "path": "2024-10/Remnant II/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_231x87.jpg?t=1764659459",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_00d09f2e2cc5eee5e3af45c6f158120deb0fcef3.1920x1080.jpg?t=1764659459",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_8091da48416dad9dee09ca57a912c62b20f4d171.1920x1080.jpg?t=1764659459",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_99a1020923f500c3f8668b67a2b5e04fa6eb7558.1920x1080.jpg?t=1764659459",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant II/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_04516c2d149e9089a1950bf84a51a9f92f30559d.1920x1080.jpg?t=1764659459",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "REMNANT II | Official Launch Trailer",
+          "video_id": "7zGYmkMROwc",
+          "watch_url": "https://www.youtube.com/watch?v=7zGYmkMROwc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7zGYmkMROwc"
+        },
+        "local_media_page": "2024-10/Remnant II/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256960118/movie.293x165.jpg?t=1690308562",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1282100/590928/c579ac21a04cc375dcf830e461c657d16dee339f/1750662256/hls_264_master.m3u8?t=1690308562"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Persona 5 Strikers",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1382330,
+      "release": {
+        "pc_release_date": "Feb 22, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATLUS"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1382330/",
+        "steam_listing_url": "https://store.steampowered.com/app/1382330/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 17.99,
+        "source": "https://store.steampowered.com/app/1382330/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Join the Phantom Thieves and strike back against the corruption overtaking cities across Japan. A summer vacation with close friends takes a sudden turn as a distorted reality emerges; reveal the truth and redeem the hearts of those imprisoned at the center of the crisis!",
+        "source": "https://store.steampowered.com/app/1382330/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Anime",
+        "Hack and Slash",
+        "JRPG",
+        "Great Soundtrack",
+        "Adventure",
+        "Story Rich",
+        "Singleplayer",
+        "RPG",
+        "Action",
+        "Musou",
+        "Action-Adventure",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1382330"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/persona-5-strikers?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/persona-5-strikers"
+        },
+        "steam": {
+          "positive_percent": 88.2,
+          "review_count": 13060,
+          "positive_count": 11513,
+          "negative_count": 1547,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1382330",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 62,
+            "review_count": 75,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1382330/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 35,
+          "main_plus_extras_hours": 46,
+          "completionist_hours": 71,
+          "source": "https://www.dekudeals.com/items/persona-5-strikers",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 297,
+        "steam_median_hours": 4.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1382330",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Persona 5 Royal",
+        "Tokyo Xanadu eX+",
+        "Hyrule Warriors"
+      ],
+      "similar_games_source": "Editorial recommendations based on party-based action combat and social storytelling.",
+      "media": {
+        "directory": "2024-10/Persona 5 Strikers",
+        "images": [
+          {
+            "path": "2024-10/Persona 5 Strikers/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/header.jpg?t=1798073559",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_231x87.jpg?t=1798073559",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/capsule_184x69.jpg?t=1798073559",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/ss_dcf8139ee8becf74ebbcda5d818ea4d9f16dc64f.1920x1080.jpg?t=1798073559",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/ss_d58c1094e7b442571abaf60bd114c1f3c370bbc3.1920x1080.jpg?t=1798073559",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/ss_71b63fbbd55221007aabf84fd4c150a6125329da.1920x1080.jpg?t=1798073559",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Persona 5 Strikers/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/ss_8ab45ed170a4f44838dbd3fa4a8978c3a2313e62.1920x1080.jpg?t=1798073559",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Persona 5 Strikers - Launch Trailer | PS4",
+          "video_id": "KH0-THtNjTE",
+          "watch_url": "https://www.youtube.com/watch?v=KH0-THtNjTE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/KH0-THtNjTE"
+        },
+        "local_media_page": "2024-10/Persona 5 Strikers/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "P5S_PhantomThievesStrikeBack",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820087/movie.293x165.jpg?t=1661159830",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1382330/343959/5c1eaddd1466a1460d2106878cfd539a220a7d6d/1750681955/hls_264_master.m3u8?t=1661159830"
+          },
+          {
+            "title": "P5S_AllOutAction_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818341/movie.293x165.jpg?t=1612547096",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1382330/340788/ab418d9c7bd5c37cc74dc81f85cfe973662b585a/1750681954/hls_264_master.m3u8?t=1612547096"
+          },
+          {
+            "title": "P5S_ANNOUNCE_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812329/movie.293x165.jpg?t=1607645078",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1382330/331471/5840d718d91877c0e7d43e2f6f4c098c3b00b228/1750681904/hls_264_master.m3u8?t=1607645078"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1382330&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Jusant",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1977170,
+      "release": {
+        "pc_release_date": "Oct 31, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DON'T NOD"
+        ],
+        "publishers": [
+          "DON'T NOD"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1977170/",
+        "steam_listing_url": "https://store.steampowered.com/app/1977170/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1977170/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Enjoy meditative vibes in Jusant, an action-puzzle climbing game. Scale an immeasurably tall tower and ascend to new heights alongside your watery companion. Master your climbing tools, find your way up through diverse biomes, and piece together the tower’s past.",
+        "source": "https://store.steampowered.com/app/1977170/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Atmospheric",
+        "Parkour",
+        "Action-Adventure",
+        "Puzzle",
+        "Action",
+        "Soundtrack",
+        "Exploration",
+        "Adventure",
+        "Nature",
+        "3D Platformer",
+        "Cute",
+        "Platformer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1977170"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/jusant?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/jusant"
+        },
+        "steam": {
+          "positive_percent": 93.1,
+          "review_count": 4995,
+          "positive_count": 4649,
+          "negative_count": 346,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1977170",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 22,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1977170/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/jusant",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 154,
+        "steam_median_hours": 2.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1977170",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Grow Home",
+        "A Short Hike",
+        "Journey"
+      ],
+      "similar_games_source": "Editorial recommendations based on climbing and environmental storytelling.",
+      "media": {
+        "directory": "2024-10/Jusant",
+        "images": [
+          {
+            "path": "2024-10/Jusant/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/header.jpg?t=1771331092",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/capsule_231x87.jpg?t=1771331092",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/capsule_184x69.jpg?t=1771331092",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/ss_a0afced7958efd91d0bc584ff1d5d4cf85d870ff.1920x1080.jpg?t=1771331092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/ss_7232c8d9a147a80fa31cb6811099ee8510adf6a2.1920x1080.jpg?t=1771331092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/ss_6f917526327053f0eed0f0f9cad418f63df909be.1920x1080.jpg?t=1771331092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jusant/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977170/ss_9f131f1e9e4925625753fccf68ef3490b2e71f72.1920x1080.jpg?t=1771331092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Jusant - Launch Trailer | PS5 Games",
+          "video_id": "uVd9PdhUsR4",
+          "watch_url": "https://www.youtube.com/watch?v=uVd9PdhUsR4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uVd9PdhUsR4"
+        },
+        "local_media_page": "2024-10/Jusant/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256983888/movie.293x165.jpg?t=1700582401",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1977170/632013/54a46ce1883c6ddd1f3a17bb32c05b7620d143c3/1750743403/hls_264_master.m3u8?t=1700582401"
+          },
+          {
+            "title": "Launch Trailer - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979096/movie.293x165.jpg?t=1711028087",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1977170/624044/d5cf9bd97b6ffb8982cc5674529d3b8a614b3414/1750743391/hls_264_master.m3u8?t=1711028087"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256965783/movie.293x165.jpg?t=1711028092",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1977170/600781/ef437ee897e8ac6699ba2f17a9dd83c4dc60f41a/1750743390/hls_264_master.m3u8?t=1711028092"
+          },
+          {
+            "title": "Reveal Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952197/movie.293x165.jpg?t=1686510184",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1977170/577031/f8d3e22f46493acd6f957b64374823b2d6e13849/1750743388/hls_264_master.m3u8?t=1686510184"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1977170&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dome Keeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1637320,
+      "release": {
+        "pc_release_date": "Sep 27, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bippinbits"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1637320/",
+        "steam_listing_url": "https://store.steampowered.com/app/1637320/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 1.79,
+        "source": "https://store.steampowered.com/app/1637320/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Defend against waves of alien monsters in this unique roguelike action miner. Dig for resources, collect useful gadgets, and upgrade equipment to increase odds of survival – just hurry back before your dome is destroyed!",
+        "source": "https://store.steampowered.com/app/1637320/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Post-apocalyptic",
+        "Rogue-like",
+        "Action",
+        "Sci-fi",
+        "Combat",
+        "Resource Management",
+        "Tower Defense",
+        "Pixel Graphics",
+        "Atmospheric",
+        "Procedural Generation",
+        "Replay Value"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1637320"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "LAN PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dome-romantik/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/dome-keeper"
+        },
+        "steam": {
+          "positive_percent": 92.4,
+          "review_count": 20033,
+          "positive_count": 18513,
+          "negative_count": 1520,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1637320",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 640,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1637320/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 33.5,
+          "source": "https://www.dekudeals.com/items/dome-keeper",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 347,
+        "steam_median_hours": 5.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1637320",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wall World",
+        "Dig or Die",
+        "SteamWorld Dig 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on mining and wave defense.",
+      "media": {
+        "directory": "2024-10/Dome Keeper",
+        "images": [
+          {
+            "path": "2024-10/Dome Keeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/334439c379674a719de3f12028f76977aeb176c6/header.jpg?t=1793963388",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/a5c61ad9d7ce869e67256043cf9ca0874f1f3388/capsule_231x87.jpg?t=1793963388",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/a5c61ad9d7ce869e67256043cf9ca0874f1f3388/capsule_184x69.jpg?t=1793963388",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_f2a52537a6dc3458eadd0cfc40b3916b4eb70bae.1920x1080.jpg?t=1793963388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_b3718daa8a5e9bc8deddf5057a4723f36d73c83f.1920x1080.jpg?t=1793963388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_cc245dc6bc04cce2d3f2b3bd757eb32e84a894f0.1920x1080.jpg?t=1793963388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Dome Keeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/ss_d3d7194b248504bf0c1698752d2f6335900e777e.1920x1080.jpg?t=1793963388",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dome Keeper – Launch Trailer – Nintendo Switch",
+          "video_id": "bLT7F8bw6us",
+          "watch_url": "https://www.youtube.com/watch?v=bLT7F8bw6us",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bLT7F8bw6us"
+        },
+        "local_media_page": "2024-10/Dome Keeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "MP_Available",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257317585/1201ef1e8edcba29d4c9034822d14093f3b37bb1/movie_600x337.jpg?t=1776084996",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1637320/213525232/6b9e09d757bab4981feb34127e603ba774f43fe9/1775830135/hls_264_master.m3u8?t=1776084996"
+          },
+          {
+            "title": "Lost Keepers",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257317457/f7833536deee1c59427f68b4777edbc7e37b015a/movie_600x337.jpg?t=1775811753",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1637320/674501930/9d05ffbfe5b0a12b55fd07f6845534fd5d5bd156/1775811565/hls_264_master.m3u8?t=1775811753"
+          },
+          {
+            "title": "Dome Keeper - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970593/movie.293x165.jpg?t=1696531643",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1637320/609453/47a3a8788d3dda730aa556d2c46942c584f7af73/1750715024/hls_264_master.m3u8?t=1696531643"
+          },
+          {
+            "title": "Dome Keeper Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907984/movie.293x165.jpg?t=1730988396",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1637320/499950/7fdb174d08023c2699049eaf648d3f610c409679/1750714201/hls_264_master.m3u8?t=1730988396"
+          },
+          {
+            "title": "DK date announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904944/movie.293x165.jpg?t=1730988391",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1637320/494711/19d4163dff479bc23f7b43d8b84a1df8df4f88f5/1750714195/hls_264_master.m3u8?t=1730988391"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1637320&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Jack Move",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1099640,
+      "release": {
+        "pc_release_date": "Sep 8, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "So Romantic"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1099640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1099640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1099640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Jack Move is a JRPG that features a unique blend of gritty cyberpunk story telling, turn based battles and beautiful modern pixel art. Take on the role of Noa, a vigilante hacker who is thrust into a world of murder, kidnapping and dark research after her father goes missing.",
+        "source": "https://store.steampowered.com/app/1099640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Turn-Based",
+        "JRPG",
+        "Cyberpunk",
+        "Pixel Graphics",
+        "Female Protagonist",
+        "Story Rich",
+        "Turn-Based Combat",
+        "Character Customization",
+        "RPG",
+        "Controller",
+        "Anime",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1099640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/jack-move?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/jack-move-switch"
+        },
+        "steam": {
+          "positive_percent": 80.4,
+          "review_count": 833,
+          "positive_count": 670,
+          "negative_count": 163,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1099640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 50,
+            "review_count": 10,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1099640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/jack-move-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 263,
+        "steam_median_hours": 4.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1099640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cosmic Star Heroine",
+        "Transistor",
+        "Chained Echoes"
+      ],
+      "similar_games_source": "Editorial recommendations based on cyberpunk turn-based role-playing.",
+      "media": {
+        "directory": "2024-10/Jack Move",
+        "images": [
+          {
+            "path": "2024-10/Jack Move/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/header.jpg?t=1780363884",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/capsule_231x87.jpg?t=1780363884",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/capsule_184x69.jpg?t=1780363884",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/ss_26956e148781cf7a4cdc231a9769d41bd5206ba7.1920x1080.jpg?t=1780363884",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/ss_4efd1df63d4367a47da2a09615b108428966d1f2.1920x1080.jpg?t=1780363884",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/ss_30b55f0dece1221bce2d5f510dc5f15e482afde7.1920x1080.jpg?t=1780363884",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Jack Move/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099640/ss_06386748378f86b11acc6de3f8d35b26de47d569.1920x1080.jpg?t=1780363884",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Jack Move - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "L7LiE4_pMlM",
+          "watch_url": "https://www.youtube.com/watch?v=L7LiE4_pMlM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/L7LiE4_pMlM"
+        },
+        "local_media_page": "2024-10/Jack Move/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Jack Move – Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789062/movie.293x165.jpg?t=1683271781",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1099640/292112/8044f67f6c8e2bf974cb2d9e575b3649430687bf/1750619315/hls_264_master.m3u8?t=1683271781"
+          },
+          {
+            "title": "Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256902026/movie.293x165.jpg?t=1683165245",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1099640/489722/3ed827167a5fdd6b16e731e0f05fddbc23f092b1/1750619316/hls_264_master.m3u8?t=1683165245"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1099640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Station to Station",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2272400,
+      "release": {
+        "pc_release_date": "Oct 3, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Galaxy Grove"
+        ],
+        "publishers": [
+          "Prismatika"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2272400/",
+        "steam_listing_url": "https://store.steampowered.com/app/2272400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 7.19,
+        "source": "https://store.steampowered.com/app/2272400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "‘Station to Station’ is a minimalist & relaxing game about building railway connections. Grab your conductor’s hat and bring the voxel-art world to life through the magic of trains!",
+        "source": "https://store.steampowered.com/app/2272400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Puzzle",
+        "Relaxing",
+        "Cozy",
+        "Voxel",
+        "Trains",
+        "Nature",
+        "Wholesome",
+        "Atmospheric",
+        "Management",
+        "Procedural Generation",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2272400"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://gg.deals/game/station-to-station/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/station-to-station"
+        },
+        "steam": {
+          "positive_percent": 89.7,
+          "review_count": 1596,
+          "positive_count": 1432,
+          "negative_count": 164,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2272400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 13,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2272400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 19.5,
+          "source": "https://www.dekudeals.com/items/station-to-station",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 67,
+        "steam_median_hours": 1.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2272400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mini Metro",
+        "Train Valley 2",
+        "Railbound"
+      ],
+      "similar_games_source": "Editorial recommendations based on railway construction puzzles.",
+      "media": {
+        "directory": "2024-10/Station to Station",
+        "images": [
+          {
+            "path": "2024-10/Station to Station/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/85f64d6c43191948745c20d37105d8edef289b9d/header.jpg?t=1779879894",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/6b6b1915b4aec70315e7e1833675802e16fb779a/capsule_231x87.jpg?t=1779879894",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/6b6b1915b4aec70315e7e1833675802e16fb779a/capsule_184x69.jpg?t=1779879894",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/f8bfceb180408ea2b9d47ac2bc7fd11f4cd7565c/ss_f8bfceb180408ea2b9d47ac2bc7fd11f4cd7565c.1920x1080.jpg?t=1779879894",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/29e74a4b18cb3e22ada28187100f6a185c4615ea/ss_29e74a4b18cb3e22ada28187100f6a185c4615ea.1920x1080.jpg?t=1779879894",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/65f269be4d3560a21f40b1cf7555b1719b609f77/ss_65f269be4d3560a21f40b1cf7555b1719b609f77.1920x1080.jpg?t=1779879894",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Station to Station/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/ad4685022b03bdecf3432dd156e703f5a5228145/ss_ad4685022b03bdecf3432dd156e703f5a5228145.1920x1080.jpg?t=1779879894",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Station to Station - Official Launch Trailer",
+          "video_id": "VuGvjuRPu24",
+          "watch_url": "https://www.youtube.com/watch?v=VuGvjuRPu24",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VuGvjuRPu24"
+        },
+        "local_media_page": "2024-10/Station to Station/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Station to Station - Short Announcement Trailer - Out Now!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257195096/9d4bf712d688a9ae13a8cf66b50bbeade674573e/movie_600x337.jpg?t=1757933407",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/778986394/7a247d7ee89711c6cb19a8be37cd962e3a8dad37/1757428780/hls_264_master.m3u8?t=1757933407"
+          },
+          {
+            "title": "Station to Station - Launch Trailer - Out Now! Choo-choo!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256973125/movie.293x165.jpg?t=1696419741",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/613889/85c9ea00e2069f79f121abe0b48058521e74ae09/1750810052/hls_264_master.m3u8?t=1696419741"
+          },
+          {
+            "title": "Station to Station - CREATIVE MODE Update - Out Now! Choo-choo!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257027663/movie.293x165.jpg?t=1717516989",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/708195/9d1c0990c2bc2292361b70ee5aacde1a8620325c/1750810059/hls_264_master.m3u8?t=1717516989"
+          },
+          {
+            "title": "Station to Station - Japan + Dreamlands GIGANTIC Update - Out Now! Choo-choo!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257007090/movie.293x165.jpg?t=1710433806",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/673396/bb4981d14db09a1baace3b26f29d73be6d577c58/1750810059/hls_264_master.m3u8?t=1710433806"
+          },
+          {
+            "title": "Station to Station - Photo Mode Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988437/movie.293x165.jpg?t=1702389674",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/639620/1ca9529e92a3af9ec49934873f637e7025303cd7/1750810058/hls_264_master.m3u8?t=1702389674"
+          },
+          {
+            "title": "Station to Station - Gold Rush Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982520/movie.293x165.jpg?t=1699970323",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/629581/e646201b8ad42828b86dbc8dcd237a8b2bb12580/1750810057/hls_264_master.m3u8?t=1699970323"
+          },
+          {
+            "title": "Station to Station - Launch Date Announcement Trailer - Long",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964177/movie.293x165.jpg?t=1695208882",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/598127/30db6f4c4921c2ba4d34f49c5a70dba95f9e8539/1750810471/hls_264_master.m3u8?t=1695208882"
+          },
+          {
+            "title": "Station to Station - Gameplay & Demo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952014/movie.293x165.jpg?t=1695208886",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/576738/6f22bda9e091af22348bd1b98ba71d54fd66735a/1750810047/hls_264_master.m3u8?t=1695208886"
+          },
+          {
+            "title": "Station to Station - Announcement Trailer - Full",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256947412/movie.293x165.jpg?t=1695208894",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2272400/568746/565684e454fa5dea507ded4b0bd409727bda67ce/1750810045/hls_264_master.m3u8?t=1695208894"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2272400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Remnant Records",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1916310,
+      "release": {
+        "pc_release_date": "Jan 23, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Noctiluca Studio"
+        ],
+        "publishers": [
+          "Noctiluca Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1916310/",
+        "steam_listing_url": "https://store.steampowered.com/app/1916310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 15.99,
+        "current_base_game_price": 3.19,
+        "source": "https://store.steampowered.com/app/1916310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Remnant Records is a horror investigation game for 1 to 4 players. Explore places haunted by the dead, survive elaborate and unique ghosts and find out what happened to them through thousands of generated stories.",
+        "source": "https://store.steampowered.com/app/1916310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "3D",
+        "Horror",
+        "Demons",
+        "Online Co-Op",
+        "Multiplayer",
+        "Investigation",
+        "Psychological Horror",
+        "Detective",
+        "Atmospheric",
+        "Procedural Generation",
+        "First-Person",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1916310"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 77.7,
+          "review_count": 624,
+          "positive_count": 485,
+          "negative_count": 139,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1916310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 22,
+          "source": "https://isthereanydeal.com/game/remnant-records/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 816,
+        "steam_median_hours": 13.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1916310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Phasmophobia",
+        "Demonologist",
+        "Ghost Watchers"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative paranormal investigation.",
+      "media": {
+        "directory": "2024-10/Remnant Records",
+        "images": [
+          {
+            "path": "2024-10/Remnant Records/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/c844ebc8a05aef7a68724e9bbbb56cbf41df7d79/header.jpg?t=1749813160",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/97e1c978518695076f6cec1f894ebe38f5c9a6a8/capsule_231x87.jpg?t=1749813160",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/97e1c978518695076f6cec1f894ebe38f5c9a6a8/capsule_184x69.jpg?t=1749813160",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/ss_6741cfedfb6b650d6af2bb75e7f99a4067687370.1920x1080.jpg?t=1749813160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/ss_66fc6d465ba5b23f5e66e196d2948107e68cc0e9.1920x1080.jpg?t=1749813160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/ss_a31c2127245f64f60b039f7f9427221ce661b917.1920x1080.jpg?t=1749813160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/Remnant Records/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1916310/ss_c4b018cee1087e44cf55a02412ab8ca0773a6531.1920x1080.jpg?t=1749813160",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Remnant Records - Official Release Date Trailer | Dames 4 Games Halloween Showcase 2025",
+          "video_id": "8DJQ4PWV8Z4",
+          "watch_url": "https://www.youtube.com/watch?v=8DJQ4PWV8Z4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8DJQ4PWV8Z4"
+        },
+        "local_media_page": "2024-10/Remnant Records/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256992338/movie.293x165.jpg?t=1704460687",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1916310/646834/8184e35a116e1c11404e3f9bcac6e1c2c46af60d/1750741030/hls_264_master.m3u8?t=1704460687"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890087/movie.293x165.jpg?t=1654532860",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1916310/469266/9706adc90352fd8619901ba385ceea56c7fa446d/1750741025/hls_264_master.m3u8?t=1654532860"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1916310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "McPixel 3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1338580,
+      "release": {
+        "pc_release_date": "Nov 14, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sos Sosowski"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1338580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1338580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1338580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "McPixel 3 is a mind-blowing save-the-day adventure that sees the titular wanna-be hero avert one disaster after another at every turn using unconventional yet entertaining methods of mayhem.",
+        "source": "https://store.steampowered.com/app/1338580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Pixel Graphics",
+        "Point & Click",
+        "Funny",
+        "2D",
+        "Casual",
+        "Puzzle",
+        "Comedy",
+        "Indie",
+        "Singleplayer",
+        "Minigames",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1338580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/game/mcpixel-3/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/mcpixel-3-switch"
+        },
+        "steam": {
+          "positive_percent": 96.1,
+          "review_count": 1224,
+          "positive_count": 1176,
+          "negative_count": 48,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1338580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1338580/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1j6y/humble_choice_october_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/mcpixel-3-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 376,
+        "steam_median_hours": 6.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1338580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "McPixel",
+        "WarioWare",
+        "There Is No Game"
+      ],
+      "similar_games_source": "Editorial recommendations based on rapid-fire absurdist puzzles.",
+      "media": {
+        "directory": "2024-10/McPixel 3",
+        "images": [
+          {
+            "path": "2024-10/McPixel 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/header.jpg?t=1688543116",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/capsule_231x87.jpg?t=1688543116",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/capsule_184x69.jpg?t=1688543116",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/ss_271d35c39b68dec7ecf98feb3842b4c8b79b5fb4.1920x1080.jpg?t=1688543116",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/ss_19f180aa108fb74a52e222aeb4a6c71eeb352041.1920x1080.jpg?t=1688543116",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/ss_33bea455d69c89f3fabc05ceaea291ff042f45de.1920x1080.jpg?t=1688543116",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-10/McPixel 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1338580/ss_df5855503bfd50cb1023f4dcb71835b5dfe668d2.1920x1080.jpg?t=1688543116",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "McPixel 3 | Launch Trailer",
+          "video_id": "cdZ60bfxbZ4",
+          "watch_url": "https://www.youtube.com/watch?v=cdZ60bfxbZ4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cdZ60bfxbZ4"
+        },
+        "local_media_page": "2024-10/McPixel 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915688/movie.293x165.jpg?t=1668441870",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1338580/512883/7af88b0937105dfa05a607b0283a7f6e83064ce2/1751223478/hls_264_master.m3u8?t=1668441870"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256912918/movie.293x165.jpg?t=1666796558",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1338580/508269/f938dafcbf612fbd3abd8deeb14651e88baafe7f/1751223478/hls_264_master.m3u8?t=1666796558"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256874027/movie.293x165.jpg?t=1645120516",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1338580/440329/f323afb895b56ac5aac50d89f282eabc1deea064/1751223475/hls_264_master.m3u8?t=1645120516"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/octobers-humble-choice-line-up-is-now-live/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1338580&cc=us&l=en"
+      }
+    }
+  ]
+}

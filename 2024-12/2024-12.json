@@ -1,0 +1,1984 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-12",
+  "retrieved_on": "2026-12-26",
+  "game_count": 9,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1kgd/humble_choice_december_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Old World launched on PC before Steam. https://mohawkgames.com/2021/06/02/old-world-launches-july-1-2021-featuring-grammy-winner-christopher-tin/",
+    "Crime Boss: Rockay City launched on PC before Steam. https://505games.com/games/crime-boss/",
+    "The First Month Edition included four add-ons. https://steamdb.info/sub/1078857/apps/",
+    "December included nine games. https://www.reddit.com/r/humblebundles/comments/1h5tcb5/december_2024_humble_choice_overview_discussion/"
+  ],
+  "games": [
+    {
+      "name": "Bomb Rush Cyberfunk",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1353230,
+      "release": {
+        "pc_release_date": "Aug 18, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Team Reptile"
+        ],
+        "publishers": [
+          "Team Reptile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1353230/",
+        "steam_listing_url": "https://store.steampowered.com/app/1353230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1353230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bomb Rush Cyberfunk is 1 second per second of advanced funkstyle. Battle rival crews and dispatch militarized police to conquer the five boroughs of New Amsterdam. Become All City.",
+        "source": "https://store.steampowered.com/app/1353230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Action",
+        "Stylized",
+        "Adventure",
+        "Parkour",
+        "Colorful",
+        "Great Soundtrack",
+        "Cyberpunk",
+        "3D",
+        "Futuristic",
+        "Cartoon",
+        "Anime"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1353230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/game/bomb-rush-cyberfunk/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/bomb-rush-cyberfunk"
+        },
+        "steam": {
+          "positive_percent": 98.2,
+          "review_count": 12775,
+          "positive_count": 12551,
+          "negative_count": 224,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1353230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 50,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1353230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 23.5,
+          "source": "https://www.dekudeals.com/items/bomb-rush-cyberfunk",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 367,
+        "steam_median_hours": 6.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1353230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Jet Set Radio",
+        "OlliOlli World",
+        "Tony Hawk's Pro Skater 1 + 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on urban skating and graffiti combos.",
+      "media": {
+        "directory": "2024-12/Bomb Rush Cyberfunk",
+        "images": [
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/header.jpg?t=1785851738",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/capsule_231x87.jpg?t=1785851738",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/capsule_184x69.jpg?t=1785851738",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_88eb0d62109e0994e6b7efc23d4d8f3b6ad7d08e.1920x1080.jpg?t=1785851738",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_df565f3d006ab2b42435b70cc4c4feea0fe00bc4.1920x1080.jpg?t=1785851738",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_044bea0014a39e31e6c3893dc6a4e80ad52896cd.1920x1080.jpg?t=1785851738",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Bomb Rush Cyberfunk/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_843772514e648d1c38da29433e1ac1b9bbe487fb.1920x1080.jpg?t=1785851738",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bomb Rush Cyberfunk - Launch Trailer - Nintendo Switch",
+          "video_id": "-BItCsttp_o",
+          "watch_url": "https://www.youtube.com/watch?v=-BItCsttp_o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-BItCsttp_o"
+        },
+        "local_media_page": "2024-12/Bomb Rush Cyberfunk/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Bomb Rush Cyberfunk Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964529/movie.293x165.jpg?t=1692382441",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1353230/598686/8ed98fcc928ff5712bc273ed11725da2f04326d8/1750677281/hls_264_master.m3u8?t=1692382441"
+          },
+          {
+            "title": "Bomb Rush Cyberfunk Special Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256867719/movie.293x165.jpg?t=1692023054",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1353230/429296/ed04da3b999535962d2d03fcefacc8b6a30a6292/1750677277/hls_264_master.m3u8?t=1692023054"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1353230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Old World",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 597180,
+      "release": {
+        "pc_release_date": "Jul 1, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mohawk Games"
+        ],
+        "publishers": [
+          "Hooded Horse"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/597180/",
+        "steam_listing_url": "https://store.steampowered.com/app/597180/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.19,
+        "source": "https://store.steampowered.com/app/597180/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Old World is a revolutionary new historical strategy game where you lead your dynasty over generations of rule against rival kings and queens. Wage massive wars, manage your court, and build a dynasty — or watch your empire crumble to dust. What legacy will you leave behind?",
+        "source": "https://store.steampowered.com/app/597180/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Grand Strategy",
+        "4X",
+        "Historical",
+        "Turn-Based Strategy",
+        "Multiplayer",
+        "War",
+        "Tactical",
+        "Management",
+        "Turn-Based",
+        "Economy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=597180"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Includes level editor",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/old-world?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/old-world"
+        },
+        "steam": {
+          "positive_percent": 82.7,
+          "review_count": 6151,
+          "positive_count": 5088,
+          "negative_count": 1063,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=597180",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 123,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/597180/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23,
+          "main_plus_extras_hours": 47,
+          "completionist_hours": 86.5,
+          "source": "https://www.dekudeals.com/items/old-world",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 382,
+        "steam_median_hours": 6.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=597180",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Civilization VI",
+        "Crusader Kings III",
+        "HUMANKIND"
+      ],
+      "similar_games_source": "Editorial recommendations based on dynastic decisions and historical empire building.",
+      "media": {
+        "directory": "2024-12/Old World",
+        "images": [
+          {
+            "path": "2024-12/Old World/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/header.jpg?t=1797516336",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/283817ee3881aaf6af93ee7c08b0bc5412e3b4fa/capsule_231x87.jpg?t=1797516336",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/283817ee3881aaf6af93ee7c08b0bc5412e3b4fa/capsule_184x69.jpg?t=1797516336",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/ss_ce4d028d09bb38a9cd25601ce80ebb0d19a7f227.1920x1080.jpg?t=1797516336",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/ss_beac7b76f069fa349b4c0821923467fe7b7af04c.1920x1080.jpg?t=1797516336",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/ss_d61c3e34afd086cecf43c7d2bccdd5fde6c2fcf1.1920x1080.jpg?t=1797516336",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Old World/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597180/ss_45cb19bd1be697323a63678662493ed546ccc5a5.1920x1080.jpg?t=1797516336",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Old World - Official Release Trailer",
+          "video_id": "4ONKy-CK0zg",
+          "watch_url": "https://www.youtube.com/watch?v=4ONKy-CK0zg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/4ONKy-CK0zg"
+        },
+        "local_media_page": "2024-12/Old World/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256854813/9929b1b188dba42079a7a0cd6593d3d008cf61b9/movie_600x337.jpg?t=1743006909",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/597180/407258/81b2c01ef88390b11b473784796c5bbb0df3805d/1750559270/hls_264_master.m3u8?t=1743006909"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=597180&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Atlas Fallen: Reign of Sand",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1230530,
+      "release": {
+        "pc_release_date": "Aug 9, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Deck13"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1230530/",
+        "steam_listing_url": "https://store.steampowered.com/app/1230530/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/1230530/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In solo or co-op, experience Reign of Sand, the ultimate version of Atlas Fallen. Ride the sands of a timeless land and defeat legendary monsters in spectacular Action-RPG combat using devastating powers.",
+        "source": "https://store.steampowered.com/app/1230530/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Action RPG",
+        "Action-Adventure",
+        "Exploration",
+        "Online Co-Op",
+        "3D",
+        "Fantasy",
+        "Cinematic",
+        "Demons",
+        "Loot",
+        "Magic"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1230530"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://gg.deals/game/atlas-fallen/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://gg.deals/game/atlas-fallen/"
+        },
+        "steam": {
+          "positive_percent": 73.9,
+          "review_count": 2860,
+          "positive_count": 2114,
+          "negative_count": 746,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1230530",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 23,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1230530/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 28,
+          "source": "https://isthereanydeal.com/game/atlas-fallen-reign-of-sand/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 379,
+        "steam_median_hours": 6.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1230530",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darksiders II",
+        "Forspoken",
+        "Kingdoms of Amalur"
+      ],
+      "similar_games_source": "Editorial recommendations based on open-world traversal and fantasy action.",
+      "media": {
+        "directory": "2024-12/Atlas Fallen- Reign of Sand",
+        "images": [
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/header.jpg?t=1755090572",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/capsule_231x87.jpg?t=1755090572",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/capsule_184x69.jpg?t=1755090572",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/ss_a2f4840d254d7a73539c28287e33ad42e9efc44d.1920x1080.jpg?t=1755090572",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/ss_1ada088b59cfaf5eafd453511d500bdb6785c05c.1920x1080.jpg?t=1755090572",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/ss_3a58b6bf896aadfa7597e09edc1d0c7388bd1e76.1920x1080.jpg?t=1755090572",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Atlas Fallen- Reign of Sand/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230530/ss_12185075a9a358421de1e97161b9f3f18ac403eb.1920x1080.jpg?t=1755090572",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Atlas Fallen Reign of Sand - Launch Trailer",
+          "video_id": "0DFm6TolJY4",
+          "watch_url": "https://www.youtube.com/watch?v=0DFm6TolJY4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/0DFm6TolJY4"
+        },
+        "local_media_page": "2024-12/Atlas Fallen- Reign of Sand/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Atlas Fallen: Reign Of Sand - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257043657/movie.293x165.jpg?t=1722959959",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1230530/735996/52a17ce3070cd6fe11471235808c2a89a80013e2/1750646081/hls_264_master.m3u8?t=1722959959"
+          },
+          {
+            "title": "Atlas Fallen - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256962902/movie.293x165.jpg?t=1691659568",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1230530/595844/acbfcfe47b159e232b0d47b8c492af0c730c25d1/1750646077/hls_264_master.m3u8?t=1691659568"
+          },
+          {
+            "title": "Atlas Fallen - Combat Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256959216/movie.293x165.jpg?t=1689854929",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1230530/589341/3104e096b5e13325be63e4e41b5314afe96fcf4c/1750646039/hls_264_master.m3u8?t=1689854929"
+          },
+          {
+            "title": "Atlas Fallen - Gameplay Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256935793/movie.293x165.jpg?t=1680523886",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1230530/548362/22b0a9293d27fb4c7c2b3fd8dfad01448ab2068b/1750646021/hls_264_master.m3u8?t=1680523886"
+          },
+          {
+            "title": "Atlas Fallen - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953043/movie.293x165.jpg?t=1686832148",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1230530/578477/98275e145553c1646255f27c9672eb662286d442/1750646022/hls_264_master.m3u8?t=1686832148"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1230530&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Crime Boss: Rockay City",
+      "edition": "First Month Edition",
+      "included_dlc": [
+        {
+          "name": "Tactical Weapon Pack",
+          "storefront_url": "https://store.steampowered.com/app/2934440/",
+          "regular_price_usd": 3.99
+        },
+        {
+          "name": "Dragon's Gold Cup",
+          "storefront_url": "https://store.steampowered.com/app/2934450/",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "Heavy Hitters Pack",
+          "storefront_url": "https://store.steampowered.com/app/2934460/",
+          "regular_price_usd": 3.99
+        },
+        {
+          "name": "Cagnali's Order",
+          "storefront_url": "https://store.steampowered.com/app/2939860/",
+          "regular_price_usd": 7.99
+        }
+      ],
+      "steam_app_id": 2933080,
+      "release": {
+        "pc_release_date": "Mar 28, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "INGAME STUDIOS"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2933080/",
+        "steam_listing_url": "https://store.steampowered.com/app/2933080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/2933080/",
+        "included_content_regular_price": 23.96
+      },
+      "description": {
+        "short": "Crime Boss: Rockay City is a 1-4 player co-op FPS heist game with enjoyable stealth and epic killing spree combat. Featuring a solo roguelike campaign that combines FPS and strategy elements with the most hilariously cheesy voice acting that make you laugh.",
+        "source": "https://store.steampowered.com/app/2933080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "Shooter",
+        "FPS",
+        "Multiplayer",
+        "Co-op",
+        "Heist",
+        "Action Roguelike",
+        "Crime",
+        "Realistic",
+        "Looter Shooter",
+        "Singleplayer",
+        "Online Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2933080"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Input API Support",
+          "Stereo Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 52,
+          "platform": "PC",
+          "source": "https://gg.deals/game/crime-boss-rockay-city/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 54,
+          "source": "https://www.dekudeals.com/items/crime-boss-rockay-city"
+        },
+        "steam": {
+          "positive_percent": 56.6,
+          "review_count": 9557,
+          "positive_count": 5413,
+          "negative_count": 4144,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2933080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 79,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2933080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 18,
+          "completionist_hours": 47,
+          "source": "https://www.dekudeals.com/items/crime-boss-rockay-city",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 197,
+        "steam_median_hours": 3.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2933080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "PAYDAY 2",
+        "PAYDAY: The Heist",
+        "Grand Theft Auto Online"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative heists and gang management.",
+      "media": {
+        "directory": "2024-12/Crime Boss- Rockay City",
+        "images": [
+          {
+            "path": "2024-12/Crime Boss- Rockay City/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/header.jpg?t=1793290090",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/cd738ecfb5e5250a9abd76c2789e7017546d2b41/capsule_231x87.jpg?t=1793290090",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/cd738ecfb5e5250a9abd76c2789e7017546d2b41/capsule_184x69.jpg?t=1793290090",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/ss_5311c13fd33d4d8e3872bb4f93596cc9af3ab716.1920x1080.jpg?t=1793290090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/ss_23740135016488229e3966534cccd1b719d0e04c.1920x1080.jpg?t=1793290090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/ss_246a3254ac1134f81ac07931bcfb7e5920728277.1920x1080.jpg?t=1793290090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Crime Boss- Rockay City/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2933080/ss_b20f683d328909cf2e11541c149dbb304ccd4d4b.1920x1080.jpg?t=1793290090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Crime Boss: Rockay City - Launch Trailer | PS5 Games",
+          "video_id": "F0e4uzVirhk",
+          "watch_url": "https://www.youtube.com/watch?v=F0e4uzVirhk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/F0e4uzVirhk"
+        },
+        "local_media_page": "2024-12/Crime Boss- Rockay City/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Crime Boss: Rockay City - Steam Trailer 2025 ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257227169/086626ee25c4cd87d26dde1cbc9d7bc247dac44f/movie_600x337.jpg?t=1762359077",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/317352688/fc06e288426dd5b5d2f1deaf6c1568d8980edae9/1762354801/hls_264_master.m3u8?t=1762359077"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 21 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257354426/6373ec27f8590f0fe1a09de9d37a18880825f47d/movie_600x337.jpg?t=1781794191",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/1931721315/e28ce359d0a399fb0f61d5ed8a90ca6e6dfa259f/1781018459/hls_264_master.m3u8?t=1781794191"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 19 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257245099/39cecb1975687dfb98ce4325f7dec40420ed1540/movie_600x337.jpg?t=1765378615",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/1063114016/9652b495ca193396e21efa0a78227577ede696da/1765192257/hls_264_master.m3u8?t=1765378615"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 18 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257220378/1887e7224b6786314666b24a5f73b1bffcff85fb/movie_600x337.jpg?t=1761665674",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/471000444/1474b3a0aaf0dc5e921b75112a181023594f0086/1761033149/hls_264_master.m3u8?t=1761665674"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 17 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257179803/417151e4fd7e685bd1d6632a2f4624a315cad663/movie_600x337.jpg?t=1757607065",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/107361391/2180b98e0b905217b27e23619dfc2e7991bace2d/1754576905/hls_264_master.m3u8?t=1757607065"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 16 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257158964/0b5c7fa219d4c4a20f0cb4f570dad79dcfc5bc54/movie_600x337.jpg?t=1750848277",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/323408912/669990d096e61b2e1bcac88a7d86883f42e0a703/1750844767/hls_264_master.m3u8?t=1750848277"
+          },
+          {
+            "title": "Crime Boss: Rockay City - Anniversary Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257158220/dbb61b994c0e1ac41980333af500c1658c940581/movie_600x337.jpg?t=1750262432",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/1809110985/fd6c7656034027abdc85018efe7571a7fe3c5fd5/1750821704/hls_264_master.m3u8?t=1750262432"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 15 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257127691/a1c4ac3d5b2eca94f47214d2937dad524381b882/movie_600x337.jpg?t=1745512800",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/872897/0edc4b05c4e6430f89137f62b84c1a49f740711c/1750821697/hls_264_master.m3u8?t=1745512800"
+          },
+          {
+            "title": "Crime Boss: Rockay City - Update 14 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257110316/9b6197dc1ff60d090353726ae3815a81e922a319/movie_600x337.jpg?t=1750262459",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/845088/fd7efb82c0e1cfd00d8a458837787616611823a9/1750821691/hls_264_master.m3u8?t=1750262459"
+          },
+          {
+            "title": "Crime Boss: Rockay City Update 13 Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257080931/c7e6eb4e75e1f326fae93502df73fe7b20c0fc8a/movie_600x337.jpg?t=1734015644",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/798286/f9953027929fd0d1134d14b89716935048a620b5/1750821685/hls_264_master.m3u8?t=1734015644"
+          },
+          {
+            "title": "CB-Update-12_1080p-30fps_noRating_EN_Steam",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257067683/6e277bc9771dc5b44aee2495516d067e34bb65d7/movie_600x337.jpg?t=1730214034",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2933080/775990/c790828c397823eedb6b11736f7e1c02269f6440/1750821679/hls_264_master.m3u8?t=1730214034"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2933080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Invincible",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 731040,
+      "release": {
+        "pc_release_date": "Nov 6, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Starward Industries"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/731040/",
+        "steam_listing_url": "https://store.steampowered.com/app/731040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/731040/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Rethink human’s dominion in The Invincible: a story-driven adventure set in a hard sci-fi world by Stanisław Lem. Discover planet Regis III as scientist Yasna, use atompunk tools looking for a missing crew and face unforeseen threats. Make choices in a philosophical story that’s driven by science.",
+        "source": "https://store.steampowered.com/app/731040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Walking Simulator",
+        "Robots",
+        "Futuristic",
+        "Dialogue Heavy",
+        "Sci-fi",
+        "Choices Matter",
+        "Female Protagonist",
+        "Space",
+        "Multiple Endings",
+        "Mystery",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=731040"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-invincible/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/the-invincible"
+        },
+        "steam": {
+          "positive_percent": 86.9,
+          "review_count": 10730,
+          "positive_count": 9326,
+          "negative_count": 1404,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=731040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 206,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/731040/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 12.5,
+          "source": "https://www.dekudeals.com/items/the-invincible",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 170,
+        "steam_median_hours": 2.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=731040",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Deliver Us the Moon",
+        "Observation",
+        "Firewatch"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person science-fiction mysteries.",
+      "media": {
+        "directory": "2024-12/The Invincible",
+        "images": [
+          {
+            "path": "2024-12/The Invincible/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/header.jpg?t=1796731268",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/a6fe005bbd6281ff4f0947c54ba6153694c88b39/capsule_231x87.jpg?t=1796731268",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/a6fe005bbd6281ff4f0947c54ba6153694c88b39/capsule_184x69.jpg?t=1796731268",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/ss_409daae6d5bdf72530c91c928ac5064b52fabe80.1920x1080.jpg?t=1796731268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/ss_d76fbbbfba71a6c38e5ee20ffd618614131490c2.1920x1080.jpg?t=1796731268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/ss_3de9dfea502490e46aa0bfb0d2b9d531280437ea.1920x1080.jpg?t=1796731268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/The Invincible/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/ss_5410991c2944829fa70198bcefb5b1e4602fa0b4.1920x1080.jpg?t=1796731268",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Invincible - Launch Trailer | PS5 Games",
+          "video_id": "RSHeDcHilIk",
+          "watch_url": "https://www.youtube.com/watch?v=RSHeDcHilIk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RSHeDcHilIk"
+        },
+        "local_media_page": "2024-12/The Invincible/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256974850/movie.293x165.jpg?t=1696939231",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/616770/855d5157fa63ca46fb8daa5d5b39e9a5c6d16323/1750576366/hls_264_master.m3u8?t=1696939231"
+          },
+          {
+            "title": "11 Facts Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256992938/movie.293x165.jpg?t=1704818635",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/647998/e8a3fa7e3875f0f1cf05bd43e7f30ad825e80277/1750576369/hls_264_master.m3u8?t=1704818635"
+          },
+          {
+            "title": "Voyager Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021133/movie.293x165.jpg?t=1715000472",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/696496/30bfec26fded0883cb23b4d38f954983685fca8a/1750576379/hls_264_master.m3u8?t=1715000472"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979917/movie.293x165.jpg?t=1700494993",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/625563/6d3a1f953161582b9795eb46c919a5caed074f44/1750576368/hls_264_master.m3u8?t=1700494993"
+          },
+          {
+            "title": "Yasna Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953339/movie.293x165.jpg?t=1686916875",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/578930/8a4000ac7abb3f013b2cd7447990add364f2be3b/1750576352/hls_264_master.m3u8?t=1686916875"
+          },
+          {
+            "title": "The Invincible - First Gameplay Showcase",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891400/movie.293x165.jpg?t=1685019322",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/471313/0185a8b573982dc8195bfa123cb0dd9fbfaff9c4/1750836156/hls_264_master.m3u8?t=1685019322"
+          },
+          {
+            "title": "Not everything everywhere is for us",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256931622/movie.293x165.jpg?t=1685025128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/540887/a82d9d3c9a9291c5b1432fa3d231b21d286b1cff/1750576321/hls_264_master.m3u8?t=1685025128"
+          },
+          {
+            "title": "Life on Regis III | The Invincible Documentary",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917614/movie.293x165.jpg?t=1685025133",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/731040/516202/c921eea6272e39d40f3399abb13527d7adcf360e/1750576289/hls_264_master.m3u8?t=1685025133"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=731040&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Moonstone Island",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1658150,
+      "release": {
+        "pc_release_date": "Sep 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Studio Supersoft"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1658150/",
+        "steam_listing_url": "https://store.steampowered.com/app/1658150/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1658150/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Moonstone Island is a creature-collecting life-sim set in an open world with 100 islands to explore. Make friends, brew potions, collect Spirits, and test your strength in card-based encounters to complete your Alchemy training!",
+        "source": "https://store.steampowered.com/app/1658150/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Creature Collector",
+        "Deckbuilding",
+        "2D",
+        "Pixel Graphics",
+        "Cute",
+        "Sandbox",
+        "Building",
+        "Farming Sim",
+        "Life Sim",
+        "Card Battler",
+        "RPG",
+        "Agriculture"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1658150"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/moonstone-island?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/moonstone-island"
+        },
+        "steam": {
+          "positive_percent": 84.3,
+          "review_count": 4162,
+          "positive_count": 3508,
+          "negative_count": 654,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1658150",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 39,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1658150/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 31,
+          "main_plus_extras_hours": 51.5,
+          "completionist_hours": 68,
+          "source": "https://www.dekudeals.com/items/moonstone-island",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 280,
+        "steam_median_hours": 4.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1658150",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ooblets",
+        "Stardew Valley",
+        "Cassette Beasts"
+      ],
+      "similar_games_source": "Editorial recommendations based on creature collecting and island farming.",
+      "media": {
+        "directory": "2024-12/Moonstone Island",
+        "images": [
+          {
+            "path": "2024-12/Moonstone Island/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/36266fbf5c1a8e6a3f0071c10252dcc76ddd7276/header.jpg?t=1793351031",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/5ad7661a73f9e63e26e936786a58b621e6bf6ad7/capsule_231x87.jpg?t=1793351031",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/5ad7661a73f9e63e26e936786a58b621e6bf6ad7/capsule_184x69.jpg?t=1793351031",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/2dd20a651bef6558535314a0e85d2f600d5abe7f/ss_2dd20a651bef6558535314a0e85d2f600d5abe7f.1920x1080.jpg?t=1793351031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/4ce4b478ca7098ba36961ef610b689fcda622301/ss_4ce4b478ca7098ba36961ef610b689fcda622301.1920x1080.jpg?t=1793351031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/51c787af5f85c88759d98470c615cd318eb19fee/ss_51c787af5f85c88759d98470c615cd318eb19fee.1920x1080.jpg?t=1793351031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Moonstone Island/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658150/35ebd1b24e58df1f6ea244e2fa4ded36dafed0f3/ss_35ebd1b24e58df1f6ea244e2fa4ded36dafed0f3.1920x1080.jpg?t=1793351031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Moonstone Island - Official Launch Trailer",
+          "video_id": "rJXBJonbop8",
+          "watch_url": "https://www.youtube.com/watch?v=rJXBJonbop8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rJXBJonbop8"
+        },
+        "local_media_page": "2024-12/Moonstone Island/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Moonstone Island Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256973261/movie.293x165.jpg?t=1710698874",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658150/614102/0c43e24dbddd64a4550ab9e86b20c02b5a7fc3bf/1750718546/hls_264_master.m3u8?t=1710698874"
+          },
+          {
+            "title": "Your Year on Moonstone Island Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951739/movie.293x165.jpg?t=1697737918",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658150/576286/92346b2e6a723b6cda3afe743e7e7b20a72b6029/1750718515/hls_264_master.m3u8?t=1697737918"
+          },
+          {
+            "title": "Launch Date Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256967018/movie.293x165.jpg?t=1693506448",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658150/603043/926dfd7caf7185738dafe050c428c38d8bf2fc3d/1750718517/hls_264_master.m3u8?t=1693506448"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970698/movie.293x165.jpg?t=1695230540",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658150/609624/262118d0fd91afdd7aa179503cb424b4e294e86b/1750718541/hls_264_master.m3u8?t=1695230540"
+          },
+          {
+            "title": "Romance Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256930340/movie.293x165.jpg?t=1686341100",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658150/538757/69e31b2d35fb289036cc343cef6d08523d2ee629/1750718510/hls_264_master.m3u8?t=1686341100"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1658150&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Inkulinati",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 957960,
+      "release": {
+        "pc_release_date": "Feb 22, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Yaza Games"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/957960/",
+        "steam_listing_url": "https://store.steampowered.com/app/957960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/957960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Inkulinati is a turn-based strategy game straight from medieval manuscripts, where a rabbit’s bum can be deadlier than a dog's sword. Become a master of the Living Ink, build your own bestiary, defeat medieval superstars and collect perks to unleash hidden powers.",
+        "source": "https://store.steampowered.com/app/957960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Medieval",
+        "Turn-Based Strategy",
+        "Turn-Based Tactics",
+        "Rogue-lite",
+        "Turn-Based",
+        "Funny",
+        "Deckbuilding",
+        "Dark Humor",
+        "Hand-drawn",
+        "2D",
+        "Stylized",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=957960"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/inkulinati?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/inkulinati?platform=all"
+        },
+        "steam": {
+          "positive_percent": 86.8,
+          "review_count": 741,
+          "positive_count": 643,
+          "negative_count": 98,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=957960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/inkulinati?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 155,
+        "steam_median_hours": 2.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=957960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Worms Armageddon",
+        "The Banner Saga",
+        "Wargroove"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based battles and illustrated humor.",
+      "media": {
+        "directory": "2024-12/Inkulinati",
+        "images": [
+          {
+            "path": "2024-12/Inkulinati/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/header.jpg?t=1793973322",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/capsule_231x87.jpg?t=1793973322",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/capsule_184x69.jpg?t=1793973322",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_cc5a4634d9528e4b9506bba58c05ea25897884c5.1920x1080.jpg?t=1793973322",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_81ef01a3da0a1e3926da437ddf9d54eb2c315606.1920x1080.jpg?t=1793973322",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_eb73e0ff13f30575e6e7070a9ca398d184e344f2.1920x1080.jpg?t=1793973322",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Inkulinati/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_2faf30ac106370476938d2b752012f145026693e.1920x1080.jpg?t=1793973322",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Inkulinati | Launch Trailer",
+          "video_id": "n_uFrD5_0FQ",
+          "watch_url": "https://www.youtube.com/watch?v=n_uFrD5_0FQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/n_uFrD5_0FQ"
+        },
+        "local_media_page": "2024-12/Inkulinati/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 RELEASE EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257002509/movie.293x165.jpg?t=1708622893",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/957960/665107/0ce7b4ffe609fdeeb8f52fed271536202ff05c3e/1750601003/hls_264_master.m3u8?t=1708622893"
+          },
+          {
+            "title": "Pamphlet_Trailer_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901482/movie.293x165.jpg?t=1693241206",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/957960/488854/4b0fbaa14ca9fda8c2dfc585644c966ab4c7efa3/1750600798/hls_264_master.m3u8?t=1693241206"
+          },
+          {
+            "title": "1.0 Release Date Announcement_CHs",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999920/movie.293x165.jpg?t=1707400932",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/957960/660488/7f4e2f1ea4170b58283ca35c8eafaf3c54dbbbbe/1750600984/hls_264_master.m3u8?t=1707400932"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=957960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Venba",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1491670,
+      "release": {
+        "pc_release_date": "Jul 31, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Visai Games"
+        ],
+        "publishers": [
+          "Visai Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1491670/",
+        "steam_listing_url": "https://store.steampowered.com/app/1491670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1491670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Venba is a short narrative cooking game, where you play as an Indian mom who immigrates to Canada with her family in the 1980s. Cook various dishes and restore lost recipes, hold branching conversations, and explore South Indian food in this story about family, love, and loss.",
+        "source": "https://store.steampowered.com/app/1491670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [],
+      "steam_tags": [
+        "Cooking",
+        "Casual",
+        "Narrative",
+        "Puzzle",
+        "Female Protagonist",
+        "Stylized",
+        "1980s",
+        "Emotional",
+        "Dialogue Heavy",
+        "Visual Novel",
+        "Cinematic",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1491670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://gg.deals/game/venba/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/venba-switch"
+        },
+        "steam": {
+          "positive_percent": 93.6,
+          "review_count": 2566,
+          "positive_count": 2402,
+          "negative_count": 164,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1491670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 80,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1491670/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 1.5,
+          "completionist_hours": 2,
+          "source": "https://www.dekudeals.com/items/venba-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 111,
+        "steam_median_hours": 1.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1491670",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Memoir Blue",
+        "Florence",
+        "Cooking Mama"
+      ],
+      "similar_games_source": "Editorial recommendations based on family storytelling through food.",
+      "media": {
+        "directory": "2024-12/Venba",
+        "images": [
+          {
+            "path": "2024-12/Venba/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/header.jpg?t=1781791155",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/capsule_231x87.jpg?t=1781791155",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/capsule_184x69.jpg?t=1781791155",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/ss_9ffa3886551c1d8958313356df322bc5e3f406a0.1920x1080.jpg?t=1781791155",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/ss_3b77b7fd1d5faf56979bd1cc02e89d41ffb0ac83.1920x1080.jpg?t=1781791155",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/ss_b19d7e848a61ed07ae1171150e25af17bd58d166.1920x1080.jpg?t=1781791155",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Venba/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/ss_c9eaa2d3043e5484fcfb9f8af595aa2b8df58978.1920x1080.jpg?t=1781791155",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Venba - Launch Trailer | PS5 Games",
+          "video_id": "HRVt3213z6s",
+          "watch_url": "https://www.youtube.com/watch?v=HRVt3213z6s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HRVt3213z6s"
+        },
+        "local_media_page": "2024-12/Venba/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Venba New Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915333/movie.293x165.jpg?t=1750860826",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1491670/512294/29ce299cbb324cf5963326efb93c1e89b03adfcf/1750694433/hls_264_master.m3u8?t=1750860826"
+          },
+          {
+            "title": "Venba Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256811937/50c50b56634e80fffb9c21807969ba89a9d2dac1/movie_600x337.jpg?t=1750860829",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1491670/1587599624/b69b0db3c0ffde990c9e192dfa02ca7be41f12da/1750859245/hls_264_master.m3u8?t=1750860829"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1491670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Monster Prom 3: Monster Roadtrip",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1665190,
+      "release": {
+        "pc_release_date": "Oct 21, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Beautiful Glitch"
+        ],
+        "publishers": [
+          "Beautiful Glitch"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1665190/",
+        "steam_listing_url": "https://store.steampowered.com/app/1665190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 3.71,
+        "source": "https://store.steampowered.com/app/1665190/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a road trip like no other in this co-op narrative survival adventure. Visit fun locations, meet wacky characters, and manage your resources wisely. And yes: you still can date some hot monsters ;)",
+        "source": "https://store.steampowered.com/app/1665190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "LGBTQ+",
+        "Dating Sim",
+        "Multiplayer",
+        "Comedy",
+        "Choices Matter",
+        "Story Rich",
+        "Funny",
+        "Dark Humor",
+        "Multiple Endings",
+        "Choose Your Own Adventure",
+        "Memes"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1665190"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Narrated Game Menus",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Subtitle Options",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 98.2,
+          "review_count": 2838,
+          "positive_count": 2788,
+          "negative_count": 50,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1665190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://tildes.net/~games/1kgd/humble_choice_december_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/monster-prom-3-monster-roadtrip",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 395,
+        "steam_median_hours": 6.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1665190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Monster Prom",
+        "Monster Camp",
+        "The Yawhg"
+      ],
+      "similar_games_source": "Editorial recommendations based on multiplayer narrative choices and dating comedy.",
+      "media": {
+        "directory": "2024-12/Monster Prom 3- Monster Roadtrip",
+        "images": [
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/header.jpg?t=1793609325",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/capsule_231x87.jpg?t=1793609325",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/capsule_184x69.jpg?t=1793609325",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/ss_44989c2c67437ed2208da5ea00775bbb33e6a48a.1920x1080.jpg?t=1793609325",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/ss_b1cedc79610fa63dff8021c608d631517465ec68.1920x1080.jpg?t=1793609325",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/ss_c274564e92f63a28c28e7600c7997c04ade8b285.1920x1080.jpg?t=1793609325",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-12/Monster Prom 3- Monster Roadtrip/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665190/ss_dfc61e6a1a046093bd46e058c8dbd16a51b7c94f.1920x1080.jpg?t=1793609325",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Monster Prom 3: Monster Roadtrip - Release Trailer (OUT NOW ON STEAM)",
+          "video_id": "RWmddudktsw",
+          "watch_url": "https://www.youtube.com/watch?v=RWmddudktsw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RWmddudktsw"
+        },
+        "local_media_page": "2024-12/Monster Prom 3- Monster Roadtrip/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256912121/movie.293x165.jpg?t=1685235273",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1665190/506940/86b3fee1f351322733bdca95537cbdb8534054bb/1750721769/hls_264_master.m3u8?t=1685235273"
+          },
+          {
+            "title": "Cult of the Lamb Crossover",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978521/movie.293x165.jpg?t=1725494470",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1665190/623106/18ab9a2c9c183816bc15f7b4e6adcbf25113b6ca/1750721785/hls_264_master.m3u8?t=1725494470"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883348/movie.293x165.jpg?t=1685235277",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1665190/457236/0f6b2b8923bcf0f2a83c075abf5115a81cd6d4ee/1750721769/hls_264_master.m3u8?t=1685235277"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-december-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1665190&cc=us&l=en"
+      }
+    }
+  ]
+}

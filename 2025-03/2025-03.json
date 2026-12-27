@@ -1,0 +1,1701 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-03",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1mfg/humble_choice_march_2025",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "WILD HEARTS redeems through the EA app. Pricing, description and promotional art are from EA. Features and reviews describe Steam.",
+    "Tales of Kenzera: ZAU redeems through the EA app. Pricing, description and promotional art are from EA. Features and reviews describe Steam."
+  ],
+  "games": [
+    {
+      "name": "Pacific Drive",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1458140,
+      "release": {
+        "pc_release_date": "Feb 21, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ironwood Studios"
+        ],
+        "publishers": [
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1458140/",
+        "steam_listing_url": "https://store.steampowered.com/app/1458140/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/1458140/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Face the supernatural dangers of the Olympic Exclusion Zone with a car as your only lifeline in this driving survival adventure! Scavenge resources, load up your trusty station wagon, and drive like hell to make it through alive.",
+        "source": "https://store.steampowered.com/app/1458140/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Racing",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Driving",
+        "Survival",
+        "Exploration",
+        "Story Rich",
+        "Survival Horror",
+        "Crafting",
+        "Atmospheric",
+        "Sci-fi",
+        "Adventure",
+        "First-Person",
+        "Post-apocalyptic",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1458140"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://gg.deals/game/pacific-drive-1/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/pacific-drive"
+        },
+        "steam": {
+          "positive_percent": 83.2,
+          "review_count": 22171,
+          "positive_count": 18442,
+          "negative_count": 3729,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1458140",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 196,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1458140/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21.5,
+          "main_plus_extras_hours": 32,
+          "completionist_hours": 48,
+          "source": "https://www.dekudeals.com/items/pacific-drive",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 470,
+        "steam_median_hours": 7.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1458140",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Jalopy",
+        "The Long Drive",
+        "The Flame in the Flood"
+      ],
+      "similar_games_source": "Editorial recommendations based on vehicle maintenance and hazardous exploration.",
+      "media": {
+        "directory": "2025-03/Pacific Drive",
+        "images": [
+          {
+            "path": "2025-03/Pacific Drive/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/3a5fa1e845c13b48f9e2ed042f4538ac62bd16ed/header.jpg?t=1792430302",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/7c7238c946abefe1c7bc08e69f84af015e7c39ed/capsule_231x87.jpg?t=1792430302",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/7c7238c946abefe1c7bc08e69f84af015e7c39ed/capsule_184x69.jpg?t=1792430302",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_a753a13813556eb20e02763e82877485dac848ab.1920x1080.jpg?t=1792430302",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_7dfb1b9087a859b49debadb941269f971b212277.1920x1080.jpg?t=1792430302",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_930c6e45bb3ea4510af967f94650007ea9b73383.1920x1080.jpg?t=1792430302",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Pacific Drive/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_d3a7abac1b8cc4a09aff0ff023998c6aa0404c3c.1920x1080.jpg?t=1792430302",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pacific Drive | Launch Trailer",
+          "video_id": "BGk2u9-GRTA",
+          "watch_url": "https://www.youtube.com/watch?v=BGk2u9-GRTA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BGk2u9-GRTA"
+        },
+        "local_media_page": "2025-03/Pacific Drive/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Pacific Drive - 2023 Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929444/movie.293x165.jpg?t=1683140284",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/537096/6175980df1ad0a369f0150579ed0ef146d53c373/1750691469/hls_264_master.m3u8?t=1683140284"
+          },
+          {
+            "title": "Content Update 4 (Expeditions) Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257120987/24d949d9fc69eaccb776457f95ddd9f6ee17319b/movie_600x337.jpg?t=1744042721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/861730/7aaeb4b94f189afb848a7da9542fb31ace969c02/1750691535/hls_264_master.m3u8?t=1744042721"
+          },
+          {
+            "title": "Release Trailer (available now)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257002017/movie.293x165.jpg?t=1708606331",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/664208/9654db96eedb0e414f9b55a382b1c343e5ddf6a5/1750691513/hls_264_master.m3u8?t=1708606331"
+          },
+          {
+            "title": "Content Update 3 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257074579/227d7cc274c189fbb1431039f1b1f172ee816d12/movie_600x337.jpg?t=1731949345",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/787531/3937b45dd3806d11a2f8c10d7e43c0bd594ef30c/1750691516/hls_264_master.m3u8?t=1731949345"
+          },
+          {
+            "title": "Release Date 2024 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256985453/movie.293x165.jpg?t=1708348869",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/634825/5e6bfd16bc45b4e246626a9289b87a23e0732446/1750691509/hls_264_master.m3u8?t=1708348869"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964963/movie.293x165.jpg?t=1692879998",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/599420/810c5f20b65a4d278d6f6ec0de027e79c947a402/1750691501/hls_264_master.m3u8?t=1692879998"
+          },
+          {
+            "title": "Pacific Drive | 2022 Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929446/movie.293x165.jpg?t=1708606337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1458140/537098/792e404284d95c0ac531ccff3afec2e5f093db32/1750691493/hls_264_master.m3u8?t=1708606337"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1458140&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Homeworld 3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1840080,
+      "release": {
+        "pc_release_date": "May 13, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Blackbird Interactive"
+        ],
+        "publishers": [
+          "Gearbox Publishing",
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1840080/",
+        "steam_listing_url": "https://store.steampowered.com/app/1840080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 19.79,
+        "source": "https://store.steampowered.com/app/1840080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Tactical, beautiful, and wholly unique, the GOTY-winning sci-fi RTS returns with Homeworld 3. Assume control and battle through fleet combat in dazzling, fully 3D space while the award-winning story unfolds on a galactic scale.",
+        "source": "https://store.steampowered.com/app/1840080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Space",
+        "RTS",
+        "Strategy",
+        "Sci-fi",
+        "Story Rich",
+        "Singleplayer",
+        "Multiplayer",
+        "Tactical",
+        "Co-op",
+        "Rogue-like",
+        "Atmospheric",
+        "Combat"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1840080"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Save Anytime",
+          "Subtitle Options",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/ca/game/homeworld-3/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/homeworld-3"
+        },
+        "steam": {
+          "positive_percent": 38.5,
+          "review_count": 5495,
+          "positive_count": 2115,
+          "negative_count": 3380,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1840080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 28,
+            "review_count": 21,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1840080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 38,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/homeworld-3",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1359,
+        "steam_median_hours": 22.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1840080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Homeworld Remastered Collection",
+        "Nexus: The Jupiter Incident",
+        "Battlestar Galactica Deadlock"
+      ],
+      "similar_games_source": "Editorial recommendations based on fleet tactics in three-dimensional space.",
+      "media": {
+        "directory": "2025-03/Homeworld 3",
+        "images": [
+          {
+            "path": "2025-03/Homeworld 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/header.jpg?t=1781819110",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/capsule_231x87.jpg?t=1781819110",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/capsule_184x69.jpg?t=1781819110",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/ss_238dea5401a5a195dc36c87bb26f435ec4faa67e.1920x1080.jpg?t=1781819110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/ss_7503e27e878fef4f562361ea1c3a165bff8f66aa.1920x1080.jpg?t=1781819110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/ss_6c76d1c9317ef6e7c6e13dde8a8b299094c0891b.1920x1080.jpg?t=1781819110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Homeworld 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1840080/ss_f5affdf60373c6ed82c6fed348a9ad0d6b63d1db.1920x1080.jpg?t=1781819110",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Homeworld 3 | Launch Trailer",
+          "video_id": "6ojRQyBqtOg",
+          "watch_url": "https://www.youtube.com/watch?v=6ojRQyBqtOg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6ojRQyBqtOg"
+        },
+        "local_media_page": "2025-03/Homeworld 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257022538/movie.293x165.jpg?t=1715622566",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1840080/698956/d16d179edde38ad5fdf6a4cc8625512abfff75be/1750738112/hls_264_master.m3u8?t=1715622566"
+          },
+          {
+            "title": "Homeworld 3 Overview Trailer_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021759/movie.293x165.jpg?t=1715363836",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1840080/697625/a15c13141d21d4feb843f37ba965a60427f79461/1750838554/hls_264_master.m3u8?t=1715363836"
+          },
+          {
+            "title": "Story Trailer Homeworld 3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964031/movie.293x165.jpg?t=1713390165",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1840080/597838/8030c900b9f7a6c00d3a6c03579b73f2af916f47/1750738111/hls_264_master.m3u8?t=1713390165"
+          },
+          {
+            "title": "WarGames Trailer HW3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256965324/movie.293x165.jpg?t=1707343819",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1840080/600003/e270274b390625ade7d4f8cdeb956e610c4269b5/1750738111/hls_264_master.m3u8?t=1707343819"
+          },
+          {
+            "title": "HW3_Kasura_ESRB_EN_4k",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901151/movie.293x165.jpg?t=1707343823",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1840080/488271/636d64c4be7f3b4682e4e200debd498d751585c9/1750738111/hls_264_master.m3u8?t=1707343823"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1840080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "WILD HEARTS",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1938010,
+      "release": {
+        "pc_release_date": "Feb 16, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KOEI TECMO GAMES CO., LTD."
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "EA app",
+        "listing_url": "https://www.ea.com/games/wild-hearts/wild-hearts",
+        "steam_listing_url": "https://store.steampowered.com/app/1938010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 69.99,
+        "current_base_game_price": 6.99,
+        "source": "https://www.ea.com/games/wild-hearts/wild-hearts",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "WILD HEARTS is a unique twist on the hunting genre, where technology gives you a fighting chance against fearsome beasts infused with the ferocious power of nature itself. Take on these creatures alone or hunt with friends in seamless co-op.",
+        "source": "https://www.ea.com/games/wild-hearts/wild-hearts",
+        "source_storefront": "EA app",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "RPG",
+        "Hunting",
+        "Adventure",
+        "Multiplayer",
+        "Co-op",
+        "Action-Adventure",
+        "Singleplayer",
+        "Fantasy",
+        "Exploration",
+        "Hack and Slash",
+        "Creature Collector"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1938010"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Chat Speech-to-text",
+          "Chat Text-to-speech",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "Narrated Game Menus",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/game/wild-hearts/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/wild-hearts"
+        },
+        "steam": {
+          "positive_percent": 46.8,
+          "review_count": 12190,
+          "positive_count": 5709,
+          "negative_count": 6481,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1938010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 54,
+            "review_count": 44,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1938010/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 48,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 39.5,
+          "main_plus_extras_hours": 53.5,
+          "completionist_hours": 120.5,
+          "source": "https://www.dekudeals.com/items/wild-hearts",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 864,
+        "steam_median_hours": 14.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1938010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Monster Hunter: World",
+        "God Eater 3",
+        "Toukiden 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative monster hunts and equipment crafting.",
+      "media": {
+        "directory": "2025-03/WILD HEARTS",
+        "images": [
+          {
+            "type": "header_image",
+            "path": "2025-03/WILD HEARTS/header_image.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/7JUWUI7d9xQJ0IzTSoTFJt/770ca62782f7a713c37abc10d4ea49d2/Wild-Hearts_Featured-Image_16x9.jpg"
+          },
+          {
+            "type": "capsule_image",
+            "path": "2025-03/WILD HEARTS/capsule_image.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/6z3BgNLeCUEWludy9LGyVC/06cf0683bfcafa7c44d57444168d1f17/WH_Keyart_1x1.jpg"
+          },
+          {
+            "type": "capsule_imagev5",
+            "path": "2025-03/WILD HEARTS/capsule_imagev5.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/wSBcCZp2p2Gi4nWD4APWk/feb577638412e3164679ee390f82c93a/WH_Keyart_Desktop_4x3.jpg"
+          },
+          {
+            "type": "gameplay_screenshot",
+            "path": "2025-03/WILD HEARTS/screenshot_01.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/6jJAz6B0Qt6ZwTNkk0zkDG/b95c8ef391a5cbfc34bc0904fc72ee54/wild-hearts-reveal-gameplay-screenshot-01-rat.jpg"
+          },
+          {
+            "type": "gameplay_screenshot",
+            "path": "2025-03/WILD HEARTS/screenshot_02.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/1NVHvkHBXuE6mdFLqp9Ame/7fd7e0e46ac6671cbe4adeaddcdea1d4/wild-hearts-reveal-gameplay-screenshot-02-ape.jpg"
+          },
+          {
+            "type": "gameplay_screenshot",
+            "path": "2025-03/WILD HEARTS/screenshot_03.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/2dEIWQEn2Rxqqbak46pfbF/29e13af7fbd64bf0970456d1f9745a9e/wild-hearts-reveal-gameplay-screenshot-05-wolf.jpg"
+          },
+          {
+            "type": "gameplay_screenshot",
+            "path": "2025-03/WILD HEARTS/screenshot_04.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/2mnvZ2jBZ5TC4IsekvvfM5/787e35bd980e95f7719298f0fc3f06ba/wild-hearts-reveal-gameplay-screenshot-08-vista01.jpg"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "WILD HEARTS Official Reveal Trailer",
+          "video_id": "hxcnwH8TPEg",
+          "watch_url": "https://www.youtube.com/watch?v=hxcnwH8TPEg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hxcnwH8TPEg"
+        },
+        "local_media_page": "2025-03/WILD HEARTS/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "WILD HEARTS | OFFICIAL UPDATE TRAILER: LETHAL BLOSSOMS",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256939512/movie.293x165.jpg?t=1680639509",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/555035/27c6eba7c5a47b8e31824d9943992f8c74a8f194/1750741495/hls_264_master.m3u8?t=1680639509"
+          },
+          {
+            "title": "WILD HEARTS | Official Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256935593/movie.293x165.jpg?t=1678806211",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/548033/9fc293674c46b5bce2f01eeeb92ec5bc08c4e3b6/1750741495/hls_264_master.m3u8?t=1678806211"
+          },
+          {
+            "title": "Minato trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256930276/movie.293x165.jpg?t=1676304425",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/538641/6c3723bddf3f03142191f294e231b734b5ed4f03/1750741495/hls_264_master.m3u8?t=1676304425"
+          },
+          {
+            "title": "WILD HEARTS | Game Awards Trailer: The Mighty Kemono",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920240/movie.293x165.jpg?t=1670849984",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/520655/7a4777cf448d997e18bb108a0b772773df954917/1750741495/hls_264_master.m3u8?t=1670849984"
+          },
+          {
+            "title": "WILD HEARTS Power of Karakuri",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920780/movie.293x165.jpg?t=1670865382",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/521456/6aa13e9356891e0177f7e7b413f43f9d8256973f/1750741495/hls_264_master.m3u8?t=1670865382"
+          },
+          {
+            "title": "CG Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256930729/movie.293x165.jpg?t=1676559682",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1938010/539409/ab49619071b181b23ba8dcbb9c5d3069b33a320f/1750741495/hls_264_master.m3u8?t=1676559682"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1938010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Tales of Kenzera: ZAU",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2316580,
+      "release": {
+        "pc_release_date": "Apr 23, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Surgent Studios"
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "EA app",
+        "listing_url": "https://www.ea.com/games/tales-of-kenzera/zau/buy",
+        "steam_listing_url": "https://store.steampowered.com/app/2316580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://www.ea.com/games/tales-of-kenzera/zau/buy",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Wield the dance of the shaman. Reclaim your father’s spirit.",
+        "source": "https://www.ea.com/games/tales-of-kenzera/zau/buy",
+        "source_storefront": "EA app",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Adventure",
+        "Action-Adventure",
+        "Colorful",
+        "Atmospheric",
+        "Platformer",
+        "Exploration",
+        "Fantasy",
+        "Mythology",
+        "Side Scroller",
+        "Lore-Rich",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2316580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Color Alternatives",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/tales-of-kenzera-zau?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all"
+        },
+        "steam": {
+          "positive_percent": 83.2,
+          "review_count": 780,
+          "positive_count": 649,
+          "negative_count": 131,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2316580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 313,
+        "steam_median_hours": 5.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2316580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ori and the Will of the Wisps",
+        "Guacamelee!",
+        "Prince of Persia: The Lost Crown"
+      ],
+      "similar_games_source": "Editorial recommendations based on ability-based platforming and exploration.",
+      "media": {
+        "directory": "2025-03/Tales of Kenzera- ZAU",
+        "images": [
+          {
+            "type": "header_image",
+            "path": "2025-03/Tales of Kenzera- ZAU/header_image.png",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/5lppGz2MzkpeISBFNOXeQh/41cc2092ad44905c08f44cf2723f4ecc/olorun-fpo-feat-img.png"
+          },
+          {
+            "type": "capsule_image",
+            "path": "2025-03/Tales of Kenzera- ZAU/capsule_image.jpg",
+            "source_storefront": "EA app",
+            "source_url": "https://drop-assets.ea.com/images/1okqRm0DoRMcZDeXl9pLNt/1108b29f4065515834cadb30553d607f/talesofkenzera-hero-md-franchisehub-tophero-7x2-xl-newest.jpg"
+          },
+          {
+            "path": "2025-03/Tales of Kenzera- ZAU/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316580/capsule_184x69.jpg?t=1777412130",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam",
+            "note": "Steam alternative for the same game. EA screenshot and alternate cover downloads were unavailable."
+          },
+          {
+            "path": "2025-03/Tales of Kenzera- ZAU/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316580/ss_061a528527e35a3714276a50c1e898cb19d17d72.1920x1080.jpg?t=1777412130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Steam alternative for the same game. EA screenshot and alternate cover downloads were unavailable."
+          },
+          {
+            "path": "2025-03/Tales of Kenzera- ZAU/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316580/ss_a9c210cdb2e163044b470c79927c42ea98b0b3c5.1920x1080.jpg?t=1777412130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Steam alternative for the same game. EA screenshot and alternate cover downloads were unavailable."
+          },
+          {
+            "path": "2025-03/Tales of Kenzera- ZAU/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316580/ss_d20cd3294865d1e81c821fbb0f635398366832a5.1920x1080.jpg?t=1777412130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Steam alternative for the same game. EA screenshot and alternate cover downloads were unavailable."
+          },
+          {
+            "path": "2025-03/Tales of Kenzera- ZAU/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2316580/ss_185a0c147cad7fcafb759a0ab1de8cf93ebfcac4.1920x1080.jpg?t=1777412130",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam",
+            "note": "Steam alternative for the same game. EA screenshot and alternate cover downloads were unavailable."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tales of Kenzera: ZAU Official Launch Trailer",
+          "video_id": "mYYYJ5w0O_I",
+          "watch_url": "https://www.youtube.com/watch?v=mYYYJ5w0O_I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mYYYJ5w0O_I"
+        },
+        "local_media_page": "2025-03/Tales of Kenzera- ZAU/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257044967/movie.293x165.jpg?t=1723642884",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2316580/738235/98e16788ef5b3bca48ff46e41857b86a14d25d2a/1750811588/hls_264_master.m3u8?t=1723642884"
+          },
+          {
+            "title": "Tales of Kenzera™: ZAU - Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256985152/movie.293x165.jpg?t=1723642889",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2316580/634310/fbe5cfd55188812d59cca51b91156e5ec281d557/1750811588/hls_264_master.m3u8?t=1723642889"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257005597/movie.293x165.jpg?t=1709751823",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2316580/670618/b00c9fea243587b3286086bc72bbd3891202bcda/1750811588/hls_264_master.m3u8?t=1709751823"
+          },
+          {
+            "title": "Next Fest Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256998328/movie.293x165.jpg?t=1707270535",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2316580/657917/20cf8959c4bc7e064be9b7912dfc8a4203e20a9f/1750811588/hls_264_master.m3u8?t=1707270535"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2316580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Gravity Circuit",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 858710,
+      "release": {
+        "pc_release_date": "Jul 13, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Domesticated Ant Games"
+        ],
+        "publishers": [
+          "PID Games",
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/858710/",
+        "steam_listing_url": "https://store.steampowered.com/app/858710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 5.09,
+        "source": "https://store.steampowered.com/app/858710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gravity Circuit is a flashy action packed 2D platformer in the spirit of console classics. Follow Kai, a lone operative war hero who harnesses the mysterious powers of the Gravity Circuit, on an adventure in a futuristic world inhabited by sentient robots.",
+        "source": "https://store.steampowered.com/app/858710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Platformer",
+        "Indie",
+        "Pixel Graphics",
+        "2D",
+        "Singleplayer",
+        "2D Platformer",
+        "Robots",
+        "Fast-Paced",
+        "Controller",
+        "Retro",
+        "Side Scroller"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=858710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/gravity-circuit?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/gravity-circuit"
+        },
+        "steam": {
+          "positive_percent": 95.1,
+          "review_count": 3073,
+          "positive_count": 2923,
+          "negative_count": 150,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=858710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 22,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/858710/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/gravity-circuit",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 52,
+        "steam_median_hours": 0.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=858710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mega Man X",
+        "Shovel Knight",
+        "Cyber Shadow"
+      ],
+      "similar_games_source": "Editorial recommendations based on retro action platforming and robotic bosses.",
+      "media": {
+        "directory": "2025-03/Gravity Circuit",
+        "images": [
+          {
+            "path": "2025-03/Gravity Circuit/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/header.jpg?t=1780932500",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/capsule_231x87.jpg?t=1780932500",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/capsule_184x69.jpg?t=1780932500",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/ss_7f29c50dff35a2aab45ab4f0fb40598964284bf6.1920x1080.jpg?t=1780932500",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/ss_b47ae308e3cd4db7a96562a27d92c1f170cbcf4c.1920x1080.jpg?t=1780932500",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/ss_e39abb826fde7ce3b36d8e379f12a9ec93f90e9f.1920x1080.jpg?t=1780932500",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Gravity Circuit/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/ss_9c4ae2b5814a02fb8457fe1afdb2ddf1690c4329.1920x1080.jpg?t=1780932500",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Gravity Circuit - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "hnwIQ3hpDTk",
+          "watch_url": "https://www.youtube.com/watch?v=hnwIQ3hpDTk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hnwIQ3hpDTk"
+        },
+        "local_media_page": "2025-03/Gravity Circuit/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955599/movie.293x165.jpg?t=1687965340",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858710/582759/64a1e57ce2195e279a3eb6642c0964ef9e5500c5/1751154332/hls_264_master.m3u8?t=1687965340"
+          },
+          {
+            "title": "Steam Reveal Trailer En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256902532/movie.293x165.jpg?t=1671636499",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858710/490491/b23853b121027a689c90d0c06a34a1b2be12b72f/1751154314/hls_264_master.m3u8?t=1671636499"
+          },
+          {
+            "title": "Steam Gameplay Trailer En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920088/movie.293x165.jpg?t=1671789104",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858710/520409/3174eed7d47b04a3b50c48bbf0dc866dbe9dcee5/1751154317/hls_264_master.m3u8?t=1671789104"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=858710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Sir Whoopass: Immortal Death",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1240590,
+      "release": {
+        "pc_release_date": "Aug 18, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Atomic Elbow"
+        ],
+        "publishers": [
+          "Atomic Elbow"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1240590/",
+        "steam_listing_url": "https://store.steampowered.com/app/1240590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 8.49,
+        "source": "https://store.steampowered.com/app/1240590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "WARNING: This game contains puns, dad jokes, flappy-bird-like-arcade-minigames, breaking of the 4th wall and jabs directed at tryhard-overly-serious-RPGS. Do not play if you hate FUN or would not like to strap in for a Hilarious quest for The Legendary Villain-Beating Artifact™.",
+        "source": "https://store.steampowered.com/app/1240590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action RPG",
+        "Rogue-lite",
+        "Hack and Slash",
+        "RPG",
+        "Action-Adventure",
+        "Action",
+        "Memes",
+        "Funny",
+        "Open World",
+        "Satire",
+        "Co-op Campaign",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1240590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 82.9,
+          "review_count": 1349,
+          "positive_count": 1118,
+          "negative_count": 231,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1240590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/sir-whoopass-immortal-death",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 233,
+        "steam_median_hours": 3.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1240590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Bard's Tale",
+        "DeathSpank",
+        "Overlord"
+      ],
+      "similar_games_source": "Editorial recommendations based on comedic fantasy adventures and melee combat.",
+      "media": {
+        "directory": "2025-03/Sir Whoopass- Immortal Death",
+        "images": [
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/68503db48e5cba45c3d881e14f3fa63de79f3d96/header_alt_assets_5.jpg?t=1797580289",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/c7a8e38eef89566eab2f2f5dc0cf534c28877fca/capsule_231x87_alt_assets_5.jpg?t=1797580289",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/c7a8e38eef89566eab2f2f5dc0cf534c28877fca/capsule_184x69_alt_assets_5.jpg?t=1797580289",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/ss_0820fabd793a5cf2f30cf78592ca6abde63de3dd.1920x1080.jpg?t=1797580289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/ss_5b34e834bcf82a1283505c9fc517fc46f56d0cb9.1920x1080.jpg?t=1797580289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/ss_0249d018be04e4c8e9195f888cf115d042ae50c1.1920x1080.jpg?t=1797580289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Sir Whoopass- Immortal Death/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240590/ss_c03ba32807768f8ebaeebd0146c90b326e99eafb.1920x1080.jpg?t=1797580289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sir Whoopass: Immortal Death - Official Trailer | PC 2021",
+          "video_id": "00cSbAuklB4",
+          "watch_url": "https://www.youtube.com/watch?v=00cSbAuklB4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/00cSbAuklB4"
+        },
+        "local_media_page": "2025-03/Sir Whoopass- Immortal Death/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Co-Whoop!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257059574/5415a41ff3e9861e15cdd0feab80d1084d59949e/movie_600x337.jpg?t=1727447290",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1240590/762842/a17d59652a12374d5725848263cbf768a27133c5/1750648594/hls_264_master.m3u8?t=1727447290"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256975828/movie.293x165.jpg?t=1697454030",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1240590/618430/93cd731647e4c676f8f626db5af3f9ee428b48c2/1750648591/hls_264_master.m3u8?t=1697454030"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1240590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Racine",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1793170,
+      "release": {
+        "pc_release_date": "Nov 6, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dark Root Gardeners",
+          "Goblinz Studio"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Maple Whispering Limited"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1793170/",
+        "steam_listing_url": "https://store.steampowered.com/app/1793170/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1793170/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Racine is an Autobattler Strategy Roguelike. Use your cards to increase your heroes stats or cast powerful spells. Find some artifacts and new cards to develop your own play style.",
+        "source": "https://store.steampowered.com/app/1793170/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Real Time Tactics",
+        "Strategy RPG",
+        "Singleplayer",
+        "Management",
+        "Pixel Graphics",
+        "Atmospheric",
+        "Fantasy",
+        "Auto Battler",
+        "Deckbuilding",
+        "PvE",
+        "Dungeon Crawler",
+        "Rogue-lite"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1793170"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 69.5,
+          "review_count": 213,
+          "positive_count": 148,
+          "negative_count": 65,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1793170",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 69,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/racine",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": null,
+        "steam_median_hours": null,
+        "steam_median_source": null,
+        "steam_median_scope": null
+      },
+      "similar_games": [
+        "One Step From Eden",
+        "Loop Hero",
+        "SNKRX"
+      ],
+      "similar_games_source": "Editorial recommendations based on real-time card play and automated combat.",
+      "media": {
+        "directory": "2025-03/Racine",
+        "images": [
+          {
+            "path": "2025-03/Racine/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/header.jpg?t=1727786294",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/capsule_231x87.jpg?t=1727786294",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/capsule_184x69.jpg?t=1727786294",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/ss_8a007f5b275396c56bb10bdbc39dac74692761e3.1920x1080.jpg?t=1727786294",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/ss_7c514c6e7af9915c7eebd8d4dab8acb4e3a7f57a.1920x1080.jpg?t=1727786294",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/ss_b892f862e08123f9ac002d25e1fed10197200e97.1920x1080.jpg?t=1727786294",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Racine/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1793170/ss_afe4aa8e9e2db661c4d4cd27bd80907fbf302202.1920x1080.jpg?t=1727786294",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "RACINE - Release Trailer",
+          "video_id": "8PHUTkmEd2A",
+          "watch_url": "https://www.youtube.com/watch?v=8PHUTkmEd2A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8PHUTkmEd2A"
+        },
+        "local_media_page": "2025-03/Racine/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256977971/movie.293x165.jpg?t=1698219201",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1793170/622215/e161f19faa51bbdfd5aeff9354678f963f1d5a65/1751031562/hls_264_master.m3u8?t=1698219201"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1793170&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cavern of Dreams",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2059660,
+      "release": {
+        "pc_release_date": "Oct 19, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bynine Studio"
+        ],
+        "publishers": [
+          "Super Rare Originals"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2059660/",
+        "steam_listing_url": "https://store.steampowered.com/app/2059660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 3.89,
+        "source": "https://store.steampowered.com/app/2059660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a magical quest as Fynn the dragon to rescue your unhatched siblings from the mysterious Cavern of Dreams in this N64-style 3D platformer. Gain new abilities, meet unique characters, solve puzzles, and beware of the mysterious villain.",
+        "source": "https://store.steampowered.com/app/2059660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Old School",
+        "3D Platformer",
+        "Cute",
+        "Collectathon",
+        "Action-Adventure",
+        "Exploration",
+        "Nonlinear",
+        "Indie",
+        "Magic",
+        "Surreal",
+        "Adventure",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2059660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/cavern-of-dreams/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/cavern-of-dreams?platform=all"
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 1163,
+          "positive_count": 1087,
+          "negative_count": 76,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2059660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 16,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2059660/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1mfg/humble_choice_march_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/cavern-of-dreams?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 29,
+        "steam_median_hours": 0.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2059660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Banjo-Kazooie",
+        "Yooka-Laylee",
+        "A Hat in Time"
+      ],
+      "similar_games_source": "Editorial recommendations based on collectible hunting and retro 3d platforming.",
+      "media": {
+        "directory": "2025-03/Cavern of Dreams",
+        "images": [
+          {
+            "path": "2025-03/Cavern of Dreams/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/header.jpg?t=1775129995",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/capsule_231x87.jpg?t=1775129995",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/capsule_184x69.jpg?t=1775129995",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/ss_8848f6c6ec7678f3b5b0981c8c50f5e4a7f3fc6c.1920x1080.jpg?t=1775129995",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/ss_f1e6bf000723fd2bc7c6128b2d655038e5f5ef24.1920x1080.jpg?t=1775129995",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/ss_7dabaa0c3520c534875be69105f7e39326c06d42.1920x1080.jpg?t=1775129995",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-03/Cavern of Dreams/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059660/ss_145e26d5289f589bef38a877e79a8d4b7e9fdffc.1920x1080.jpg?t=1775129995",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cavern of Dreams - Launch Trailer 🐉",
+          "video_id": "I94_retocKw",
+          "watch_url": "https://www.youtube.com/watch?v=I94_retocKw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/I94_retocKw"
+        },
+        "local_media_page": "2025-03/Cavern of Dreams/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976628/movie.293x165.jpg?t=1697727298",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2059660/619929/2e0c6aa009f4c509dcb34d5c17e0f48728e784b1/1751070015/hls_264_master.m3u8?t=1697727298"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952045/movie.293x165.jpg?t=1686412381",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2059660/576782/9cc8588caab4e9171d89c2399b2c9e3f382e405f/1751070013/hls_264_master.m3u8?t=1686412381"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/03/humble-choice-for-march-2025-has-pacific-drive/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2059660&cc=us&l=en"
+      }
+    }
+  ]
+}

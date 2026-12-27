@@ -1,0 +1,1724 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-11",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1jwc/humble_choice_november_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Warhammer 40,000: Darktide",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1361210,
+      "release": {
+        "pc_release_date": "Nov 30, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fatshark"
+        ],
+        "publishers": [
+          "Fatshark"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1361210/",
+        "steam_listing_url": "https://store.steampowered.com/app/1361210/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1361210/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Take back the city of Tertium from hordes of bloodthirsty foes in this intense and brutal action shooter. Warhammer 40,000: Darktide is the new co-op focused experience from the award-winning team behind the Vermintide series. As Tertium falls, Rejects Will Rise.",
+        "source": "https://store.steampowered.com/app/1361210/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "PvE",
+        "FPS",
+        "Class-Based",
+        "Combat",
+        "Gore",
+        "Violent",
+        "Action RPG",
+        "Atmospheric",
+        "Horror",
+        "Realistic",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1361210"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Captions available",
+          "In-App Purchases",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/warhammer-40000-darktide"
+        },
+        "steam": {
+          "positive_percent": 72.8,
+          "review_count": 111884,
+          "positive_count": 81466,
+          "negative_count": 30418,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1361210",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 1483,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1361210/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 69,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 27,
+          "main_plus_extras_hours": 69,
+          "completionist_hours": 198,
+          "source": "https://isthereanydeal.com/game/warhammer-40000-darktide/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1218,
+        "steam_median_hours": 20.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1361210",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warhammer: Vermintide 2",
+        "Left 4 Dead 2",
+        "Deep Rock Galactic"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative melee and horde shooting.",
+      "media": {
+        "directory": "2024-11/Warhammer 40,000- Darktide",
+        "images": [
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1797940682",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/1e259fa569483fd9b39fc72ca09d6a141a390aeb/capsule_231x87_alt_assets_22.jpg?t=1797940682",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/1e259fa569483fd9b39fc72ca09d6a141a390aeb/capsule_184x69_alt_assets_22.jpg?t=1797940682",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_e5bfe858d549cb4c488f9f755587496deca96082.1920x1080.jpg?t=1797940682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_623eb17524442b7a908511fb46fef3366609dbd3.1920x1080.jpg?t=1797940682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_bb7caeef3cb174a55f6ba87b2fbeb9eb53db2dc9.1920x1080.jpg?t=1797940682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Warhammer 40,000- Darktide/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_d932c7e464f32ab6d1380091d1752ab6b3c4b45b.1920x1080.jpg?t=1797940682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer 40,000: Darktide - Launch Trailer",
+          "video_id": "w_o5oOJs_v0",
+          "watch_url": "https://www.youtube.com/watch?v=w_o5oOJs_v0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/w_o5oOJs_v0"
+        },
+        "local_media_page": "2024-11/Warhammer 40,000- Darktide/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Sisters Novitiate - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257542516/ddec3ff8954e264005f711a53dc4168c93c4275f/movie_600x337.jpg?t=1796664877",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/338966449/fa4f9be4169049d30fc52e30c9106d76717bfa44/1796663486/hls_264_master.m3u8?t=1796664877"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918592/movie.293x165.jpg?t=1796063510",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/518016/7ef596ad69cc26907f4f275d6a26a651db223d15/1750677715/hls_264_master.m3u8?t=1796063510"
+          },
+          {
+            "title": "Sister Novitiate Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257503974/babf0c4329b5dbdaf8700ea762904699eacad6a2/movie_600x337.jpg?t=1794511807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/1697474829/0efa1c2192552b7de1ac60df99936158942acc72/1794510917/hls_264_master.m3u8?t=1794511807"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - No Man's Land | Free Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257242463/453e3bbf64bd76ba3f2f0cc6cadcbad5430afefd/movie_600x337.jpg?t=1764694238",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/1107804834/999b0fd5f56f5ec6904b9a377ad6169d2477a734/1764689888/hls_264_master.m3u8?t=1764694238"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - This is Darktide",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918275/movie.293x165.jpg?t=1669661963",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/517431/5e0e842752137691ba2d01c11f03e238adabd8b8/1750677713/hls_264_master.m3u8?t=1669661963"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Hive Scum Class | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257242456/43598e3bf9f832ece0210da5eea45ffcace9f73d/movie_600x337.jpg?t=1764694239",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/884252393/c0248556fbe9d93f580e576c108e13e75c6d3f2c/1764688062/hls_264_master.m3u8?t=1764694239"
+          },
+          {
+            "title": "Skitarii Class Reveal ",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257340898/24f17461956c49be254463506264ff810a323bba/movie_600x337.jpg?t=1779381547",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/567937892/148328fee2d70180c9b243aafa62f76024b4e0bc/1779381209/hls_264_master.m3u8?t=1779381547"
+          },
+          {
+            "title": "Beyond the Hive Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257304899/9134acaa6563ffc25f66774c5df81eea35cab43b/movie_600x337.jpg?t=1773747527",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/1717642001/bd8b796e3ac55372c75d69eeb8071d80d8724a00/1773745107/hls_264_master.m3u8?t=1773747527"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Bound by Duty | Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257204528/efbc7d78bb3678c0b0b6c1c0fcf5073079acf95f/movie_600x337.jpg?t=1764694240",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/431797109/7bab3f4900bc41749e9daf856f452b9a68377ea9/1758621236/hls_264_master.m3u8?t=1764694240"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Arbites Class | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257160354/3252eafc63bf49b85353869f55696c2590c69d1e/movie_600x337.jpg?t=1750693436",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/306781427/9aef655acea0e6854e027a5e5827215291073ba4/1750689623/hls_264_master.m3u8?t=1750693436"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Battle For Tertium | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257160248/402b6c03610a9c540dd78f5c5d3e9a379cdf3145/movie_600x337.jpg?t=1751355003",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/663083107/da78bbb066df0ce98f4ad517faa85888ace3b579/1750939283/hls_264_master.m3u8?t=1751355003"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Nightmares & Visions | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257118295/24df8211ab597e07c83b78e9393e8ac1d1716237/movie_600x337.jpg?t=1750671565",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/857354/2d614237616172ff1adb38b3e23e9b3f5b6d5815/1750677895/hls_264_master.m3u8?t=1750671565"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Grim Protocols | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257078421/2e2acf060b04522e816dbb4743298f4d21d79da6/movie_600x337.jpg?t=1733221323",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/794202/b1a04d734c5cd962438882195fe0f4172b81290b/1750677889/hls_264_master.m3u8?t=1733221323"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Unlocked & Loaded | Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058319/movie.293x165.jpg?t=1727264304",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/761073/f0abe42dbc6f837cef27f0f88366cd77ce3750f7/1750677864/hls_264_master.m3u8?t=1727264304"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Secrets of the Machine God | Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257033690/movie.293x165.jpg?t=1719325607",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/718421/e2b57e036b25fd49e6c8076bd4acf00244977fc8/1750677847/hls_264_master.m3u8?t=1719325607"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Path of Redemption | Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257025285/movie.293x165.jpg?t=1716477128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/704005/41b7a3cb57b18d0ebdca0233739b9f6778caa7e1/1750677835/hls_264_master.m3u8?t=1716477128"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - The Traitor Curse Part II Breakdown",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256986232/movie.293x165.jpg?t=1719325612",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/635997/8d83e31e41302d8a486a2f6d5f994255950c5775/1750677825/hls_264_master.m3u8?t=1719325612"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - The Traitor Curse Anniversary Update | Part 1 Breakdown",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256981917/movie.293x165.jpg?t=1726750962",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/628683/237ab41ddd4ec747e2659e0e297c98a3921d687e/1750677821/hls_264_master.m3u8?t=1726750962"
+          },
+          {
+            "title": "Warhammer 40,000: Darktide - Class Overhaul Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256973249/movie.293x165.jpg?t=1726987839",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1361210/614079/34ec1569e73ed771067667ea456a40eee58a8f77/1750677816/hls_264_master.m3u8?t=1726987839"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1361210&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Persona 4 Golden",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1113000,
+      "release": {
+        "pc_release_date": "Jun 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2012,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATLUS"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1113000/",
+        "steam_listing_url": "https://store.steampowered.com/app/1113000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1113000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A coming of age story that sets the protagonist and his friends on a journey kickstarted by a chain of serial murders.",
+        "source": "https://store.steampowered.com/app/1113000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "JRPG",
+        "Great Soundtrack",
+        "Story Rich",
+        "Anime",
+        "Turn-Based Combat",
+        "RPG",
+        "Singleplayer",
+        "Party-Based RPG",
+        "Mystery",
+        "Multiple Endings",
+        "Emotional",
+        "Turn-Based Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1113000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/persona-4-golden?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 88,
+          "source": "https://www.dekudeals.com/items/persona-4-golden"
+        },
+        "steam": {
+          "positive_percent": 97.1,
+          "review_count": 72368,
+          "positive_count": 70283,
+          "negative_count": 2085,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1113000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 358,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1113000/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 67,
+          "main_plus_extras_hours": 84.5,
+          "completionist_hours": 132.5,
+          "source": "https://www.dekudeals.com/items/persona-4-golden",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 2231,
+        "steam_median_hours": 37.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1113000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Persona 3 Reload",
+        "Persona 5 Royal",
+        "Tokyo Mirage Sessions"
+      ],
+      "similar_games_source": "Editorial recommendations based on school relationships and turn-based dungeon crawling.",
+      "media": {
+        "directory": "2024-11/Persona 4 Golden",
+        "images": [
+          {
+            "path": "2024-11/Persona 4 Golden/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1798069870",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_231x87.jpg?t=1798069870",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_184x69.jpg?t=1798069870",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/ss_eaa97afeaed3e89d3032e8bb60cb8d6f331f241d.1920x1080.jpg?t=1798069870",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/ss_c92cef1e572183055dab3d8bcdcbc5fe55deb0cc.1920x1080.jpg?t=1798069870",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/ss_949196116c67aa963863a94def5a810a6d12979c.1920x1080.jpg?t=1798069870",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Persona 4 Golden/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/ss_e772d1ad98a07b52e4434ef0fe1e8251e5908629.1920x1080.jpg?t=1798069870",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Persona 4 Golden - Official Launch Trailer",
+          "video_id": "g_tT2Zshf3A",
+          "watch_url": "https://www.youtube.com/watch?v=g_tT2Zshf3A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/g_tT2Zshf3A"
+        },
+        "local_media_page": "2024-11/Persona 4 Golden/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ReLaunch Trailer Jan 2023 (Unrated)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256923856/movie.293x165.jpg?t=1674106968",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1113000/526989/beba10c5133a33f0eef776483b1d49f2a4909f28/1750620594/hls_264_master.m3u8?t=1674106968"
+          },
+          {
+            "title": "P4G_LaunchTrailer_Accolades_ESRB_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787610/movie.293x165.jpg?t=1592070814",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1113000/289875/6bc23041f1299bbc4ccd7827abea47c373972430/1750620539/hls_264_master.m3u8?t=1592070814"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1113000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Lamplighters League",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1167750,
+      "release": {
+        "pc_release_date": "Oct 3, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Harebrained Schemes"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1167750/",
+        "steam_listing_url": "https://store.steampowered.com/app/1167750/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/1167750/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Recruit a team of misfits with unique abilities and unforgettable personalities, and chase the Banished Court to the ends of the earth in a mix of real-time infiltration, turn-based tactical combat, and a character-driven story of adventure and intrigue.",
+        "source": "https://store.steampowered.com/app/1167750/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Adventure",
+        "Turn-Based Combat",
+        "RPG",
+        "Strategy",
+        "Choices Matter",
+        "Turn-Based Strategy",
+        "Tactical RPG",
+        "Multiple Endings",
+        "Tactical",
+        "Cinematic",
+        "Stylized"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1167750"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-lamplighters-league/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/the-lamplighters-league"
+        },
+        "steam": {
+          "positive_percent": 71.0,
+          "review_count": 765,
+          "positive_count": 543,
+          "negative_count": 222,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1167750",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 15,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1167750/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 34.5,
+          "main_plus_extras_hours": 38.5,
+          "completionist_hours": 52,
+          "source": "https://www.dekudeals.com/items/the-lamplighters-league",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 709,
+        "steam_median_hours": 11.82,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1167750",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM 2",
+        "Invisible, Inc.",
+        "Mutant Year Zero"
+      ],
+      "similar_games_source": "Editorial recommendations based on pulp adventure and turn-based squad tactics.",
+      "media": {
+        "directory": "2024-11/The Lamplighters League",
+        "images": [
+          {
+            "path": "2024-11/The Lamplighters League/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/header.jpg?t=1707725146",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/capsule_231x87.jpg?t=1707725146",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/capsule_184x69.jpg?t=1707725146",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/ss_3847af7730e1e2deca2295e867a58867d8751527.1920x1080.jpg?t=1707725146",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/ss_203dd43e1c0535f07fe49a34bc0a132840ebe9b6.1920x1080.jpg?t=1707725146",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/ss_a5ff5622c62103560f6a9250acd92e8667628d7d.1920x1080.jpg?t=1707725146",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Lamplighters League/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167750/ss_adacdf927d62d14e6f19995b31aad1bc3555b2bc.1920x1080.jpg?t=1707725146",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Lamplighters League - Official Launch Trailer",
+          "video_id": "HHbsd24r8qE",
+          "watch_url": "https://www.youtube.com/watch?v=HHbsd24r8qE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HHbsd24r8qE"
+        },
+        "local_media_page": "2024-11/The Lamplighters League/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolade trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256972942/movie.293x165.jpg?t=1696348710",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167750/613556/97805788b7c1eb412582c4df85990f7d64b3d907/1750631571/hls_264_master.m3u8?t=1696348710"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1167750&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cassette Beasts",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1321440,
+      "release": {
+        "pc_release_date": "Apr 26, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bytten Studio"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1321440/",
+        "steam_listing_url": "https://store.steampowered.com/app/1321440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1321440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Collect awesome monsters to use during turn-based battles in this open-world RPG, now with online multiplayer mode. Combine any two monster forms using Cassette Beasts’ Fusion System to create unique and powerful new ones!",
+        "source": "https://store.steampowered.com/app/1321440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Creature Collector",
+        "Turn-Based Combat",
+        "Party-Based RPG",
+        "JRPG",
+        "Adventure",
+        "Exploration",
+        "RPG",
+        "3D",
+        "Story Rich",
+        "Comedy",
+        "Lore-Rich",
+        "Pixel Graphics"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1321440"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://gg.deals/game/cassette-beasts/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/cassette-beasts"
+        },
+        "steam": {
+          "positive_percent": 94.5,
+          "review_count": 9152,
+          "positive_count": 8653,
+          "negative_count": 499,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1321440",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 62,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1321440/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 54,
+          "source": "https://www.dekudeals.com/items/cassette-beasts",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 219,
+        "steam_median_hours": 3.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1321440",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Coromon",
+        "Monster Sanctuary",
+        "Temtem"
+      ],
+      "similar_games_source": "Editorial recommendations based on monster collection and fusion.",
+      "media": {
+        "directory": "2024-11/Cassette Beasts",
+        "images": [
+          {
+            "path": "2024-11/Cassette Beasts/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/header.jpg?t=1789482081",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/capsule_231x87.jpg?t=1789482081",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/capsule_184x69.jpg?t=1789482081",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_8c6d904950b675f8cb2e0255a1f5b06d7898bc5b.1920x1080.jpg?t=1789482081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_580f8e3d83ab9357cface16e0272eb541f51984e.1920x1080.jpg?t=1789482081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_aaa30fb9959b16d8026ac1e83a3bb0e8c591ed8b.1920x1080.jpg?t=1789482081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Cassette Beasts/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_4b4231e199091054d443b319f97811646fbab9d4.1920x1080.jpg?t=1789482081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cassette Beasts - Official Console Launch Trailer",
+          "video_id": "nWSONwfEajY",
+          "watch_url": "https://www.youtube.com/watch?v=nWSONwfEajY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nWSONwfEajY"
+        },
+        "local_media_page": "2024-11/Cassette Beasts/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.8 The Sunshine Update - Now Available",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257123015/797b0dad0db3889735899f159b03479f63fa1c79/movie_600x337.jpg?t=1744030730",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/865040/21766e903f81fbf21aecbe44f60fd4d53b2703ee/1750672163/hls_264_master.m3u8?t=1744030730"
+          },
+          {
+            "title": "The Gauntlet Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257067401/9af176fd5578f2c9ef26e320224090a09ceba3d6/movie_600x337.jpg?t=1730990527",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/775529/9d523b768b81880dba085745e06e96e6b2435f4b/1750672139/hls_264_master.m3u8?t=1730990527"
+          },
+          {
+            "title": "Multiplayer Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257023235/movie.293x165.jpg?t=1716210606",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/700199/bc8e45337fb28bdf972edf18424af3d82976f72f/1750672133/hls_264_master.m3u8?t=1716210606"
+          },
+          {
+            "title": "Cassette Beasts | Launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256943017/movie.293x165.jpg?t=1682521206",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/561173/4b143f1d5abe76632d87f1b02030aa3d02f5f684/1750671962/hls_264_master.m3u8?t=1682521206"
+          },
+          {
+            "title": "Cassette Beasts | How to record",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256938364/movie.293x165.jpg?t=1682521213",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/552904/e9ae9419d3961d1d84cdc962ecfbe1d324a5c71c/1750671955/hls_264_master.m3u8?t=1682521213"
+          },
+          {
+            "title": "Cassette Beasts | Fusion System Highlight",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891006/movie.293x165.jpg?t=1682521220",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1321440/470727/9ed7de961da99bc9386515bea8204c234bafcef4/1750671951/hls_264_master.m3u8?t=1682521220"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Bookwalker: Thief of Tales",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1432100,
+      "release": {
+        "pc_release_date": "Jun 22, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DO MY BEST"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1432100/",
+        "steam_listing_url": "https://store.steampowered.com/app/1432100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1432100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Bookwalker is a narrative adventure in which you play as Etienne Quist, a writer-turned-thief with the ability to dive into books. Use your powers to journey between reality and book worlds, and steal legendary items like Thor's Hammer and Excalibur to restore your ability to write.",
+        "source": "https://store.steampowered.com/app/1432100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Singleplayer",
+        "Isometric",
+        "Atmospheric",
+        "Story Rich",
+        "Funny",
+        "Point & Click",
+        "Mystery",
+        "Lore-Rich",
+        "Exploration",
+        "Dystopian ",
+        "Noir"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1432100"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-bookwalker/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/the-bookwalker-thief-of-tales"
+        },
+        "steam": {
+          "positive_percent": 91.9,
+          "review_count": 2004,
+          "positive_count": 1842,
+          "negative_count": 162,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1432100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1432100/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 12.5,
+          "source": "https://www.dekudeals.com/items/the-bookwalker-thief-of-tales",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 186,
+        "steam_median_hours": 3.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1432100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Disco Elysium",
+        "The Last Campfire",
+        "The Book of Unwritten Tales"
+      ],
+      "similar_games_source": "Editorial recommendations based on literary mysteries and isometric exploration.",
+      "media": {
+        "directory": "2024-11/The Bookwalker- Thief of Tales",
+        "images": [
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/header.jpg?t=1796635315",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/capsule_231x87.jpg?t=1796635315",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/capsule_184x69.jpg?t=1796635315",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/ss_e3bba43a287682e168decbf84ea32965ac1e152f.1920x1080.jpg?t=1796635315",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/ss_18e4afab3b1856a413d949e1dc5ae623a668994c.1920x1080.jpg?t=1796635315",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/ss_00917705bd4fe59cd66fe9203abdabd9d54ebf34.1920x1080.jpg?t=1796635315",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/The Bookwalker- Thief of Tales/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432100/ss_da2579408de575abfb59577335e7145b3fbdb6f5.1920x1080.jpg?t=1796635315",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Bookwalker: Thief of Tales - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "tVdvMLjfGgM",
+          "watch_url": "https://www.youtube.com/watch?v=tVdvMLjfGgM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/tVdvMLjfGgM"
+        },
+        "local_media_page": "2024-11/The Bookwalker- Thief of Tales/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Bookwalker - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256954522/movie.293x165.jpg?t=1687449337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1432100/580855/b269565f790f05f00768f74099c064f4b987c1c7/1750988147/hls_264_master.m3u8?t=1687449337"
+          },
+          {
+            "title": "The Bookwalker: Thief of Tales - Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951665/movie.293x165.jpg?t=1686419749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1432100/576157/ffe0910b58858acd0c481a643fb84d1ebc85a4a3/1750988147/hls_264_master.m3u8?t=1686419749"
+          },
+          {
+            "title": "The Bookwalker: Thief of Tales - the MIX Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951493/movie.293x165.jpg?t=1686419753",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1432100/575863/21f464710a5cdf6d5b5d168efe1abe236b9fd9d4/1750988147/hls_264_master.m3u8?t=1686419753"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1432100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "KarmaZoo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1661630,
+      "release": {
+        "pc_release_date": "Nov 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pastagames"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1661630/",
+        "steam_listing_url": "https://store.steampowered.com/app/1661630/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1661630/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Share the love and die trying! KarmaZoo is a joyful, altruistic, cooperative platformer where up to 10 random players help each other with the unique abilities of 50 different characters - all for the sake of good Karma.",
+        "source": "https://store.steampowered.com/app/1661630/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual"
+      ],
+      "steam_tags": [
+        "Action",
+        "Casual",
+        "Platformer",
+        "Puzzle",
+        "2D Platformer",
+        "Puzzle-Platformer",
+        "2D",
+        "Cartoony",
+        "Multiplayer",
+        "Colorful",
+        "Cute",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1661630"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://gg.deals/game/karmazoo/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/karmazoo"
+        },
+        "steam": {
+          "positive_percent": 88.6,
+          "review_count": 960,
+          "positive_count": 851,
+          "negative_count": 109,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1661630",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 32,
+          "source": "https://isthereanydeal.com/game/karmazoo/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 105,
+        "steam_median_hours": 1.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1661630",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "PICO PARK",
+        "Heave Ho",
+        "ibb & obb"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative platforming and puzzles.",
+      "media": {
+        "directory": "2024-11/KarmaZoo",
+        "images": [
+          {
+            "path": "2024-11/KarmaZoo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/header.jpg?t=1728951152",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/capsule_231x87.jpg?t=1728951152",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/capsule_184x69.jpg?t=1728951152",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/ss_0f3913f3b7927952ba49e0fe9fe3b64acbd0d245.1920x1080.jpg?t=1728951152",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/ss_6f6792721a68f097419b06efb7bb9c2b073c6e46.1920x1080.jpg?t=1728951152",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/ss_6192fca063a663ae099dbfe95a469c6476c6813b.1920x1080.jpg?t=1728951152",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/KarmaZoo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/ss_764cf485fb64666299ba703e769b1724a9cbf72a.1920x1080.jpg?t=1728951152",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "KarmaZoo - Launch Trailer | Out Now",
+          "video_id": "nEJJgcrtJR4",
+          "watch_url": "https://www.youtube.com/watch?v=nEJJgcrtJR4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nEJJgcrtJR4"
+        },
+        "local_media_page": "2024-11/KarmaZoo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982533/movie.293x165.jpg?t=1699980498",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1661630/629600/694952ea4f92501ebcc6c37bac8aea234f7b20b0/1751017338/hls_264_master.m3u8?t=1699980498"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940806/movie.293x165.jpg?t=1682002364",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1661630/557317/2938a0045512fa8377580098238cb63a8bedbc9a/1751016202/hls_264_master.m3u8?t=1682002364"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1661630&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hexarchy",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1356810,
+      "release": {
+        "pc_release_date": "Oct 19, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Main Tank Software"
+        ],
+        "publishers": [
+          "Yogscast Games",
+          "Gamersky Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1356810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1356810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1356810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hexarchy is an innovative, fast-paced, historical 4x strategy game where you use cards and deckbuilding to make your decisions. Single-player and online multiplayer.",
+        "source": "https://store.steampowered.com/app/1356810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "4X",
+        "Deckbuilding",
+        "Turn-Based Strategy",
+        "Turn-Based Tactics",
+        "Strategy",
+        "War",
+        "Simulation",
+        "Co-op",
+        "PvP",
+        "Multiplayer",
+        "Singleplayer",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1356810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Input API Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 83.2,
+          "review_count": 1264,
+          "positive_count": 1052,
+          "negative_count": 212,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1356810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/hexarchy",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 103,
+        "steam_median_hours": 1.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1356810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Through the Ages",
+        "Civilization VI",
+        "Terraformers"
+      ],
+      "similar_games_source": "Editorial recommendations based on card-driven strategy and civilization building.",
+      "media": {
+        "directory": "2024-11/Hexarchy",
+        "images": [
+          {
+            "path": "2024-11/Hexarchy/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/header.jpg?t=1787765052",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/capsule_231x87.jpg?t=1787765052",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/capsule_184x69.jpg?t=1787765052",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/ss_6c1ac8e115eee645ecc1f71cf6af2177cbd1192e.1920x1080.jpg?t=1787765052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/ss_7f4cc286199ab1ba60439963b95441ed06d92470.1920x1080.jpg?t=1787765052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/ss_d926de234760443108b1870315a07ca44d9b7a7c.1920x1080.jpg?t=1787765052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Hexarchy/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356810/ss_a1c917ee6e16613bef33f731e597a20d93dcaabd.1920x1080.jpg?t=1787765052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hexarchy - Official Announcement Trailer",
+          "video_id": "CU1ALjCMf1g",
+          "watch_url": "https://www.youtube.com/watch?v=CU1ALjCMf1g",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CU1ALjCMf1g"
+        },
+        "local_media_page": "2024-11/Hexarchy/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "LAUNCH TRAILER",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878154/movie.293x165.jpg?t=1785492947",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1356810/447538/060183b418fa4553244e8b03e25724133b226190/1751226432/hls_264_master.m3u8?t=1785492947"
+          },
+          {
+            "title": "Yogscast Direct Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256931646/movie.293x165.jpg?t=1785492948",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1356810/540921/27b306176528f93fa4bd5912099559c44517fa3c/1751226437/hls_264_master.m3u8?t=1785492948"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1356810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Garden Life: A Cozy Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1915380,
+      "release": {
+        "pc_release_date": "Feb 22, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "stillalive studios"
+        ],
+        "publishers": [
+          "Nacon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1915380/",
+        "steam_listing_url": "https://store.steampowered.com/app/1915380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/1915380/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Garden Life is a relaxing gardening game in which you create your dream garden in a peaceful, colourful world. Plant and add ornaments at your own pace, transforming an overgrown forgotten plot into a flourishing community garden.",
+        "source": "https://store.steampowered.com/app/1915380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Relaxing",
+        "Simulation",
+        "Cozy",
+        "Singleplayer",
+        "Casual",
+        "Indie",
+        "Farming Sim",
+        "Sandbox",
+        "Cute",
+        "Family Friendly",
+        "3D",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1915380"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/garden-life/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/garden-life"
+        },
+        "steam": {
+          "positive_percent": 76.3,
+          "review_count": 1261,
+          "positive_count": 962,
+          "negative_count": 299,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1915380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1915380/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://tildes.net/~games/1jwc/humble_choice_november_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21.5,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/garden-life",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 324,
+        "steam_median_hours": 5.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1915380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Garden Paws",
+        "Botany Manor",
+        "House Flipper"
+      ],
+      "similar_games_source": "Editorial recommendations based on relaxed plant cultivation and design.",
+      "media": {
+        "directory": "2024-11/Garden Life- A Cozy Simulator",
+        "images": [
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/header.jpg?t=1775567867",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/capsule_231x87.jpg?t=1775567867",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/capsule_184x69.jpg?t=1775567867",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/ss_8bc8e8191878d3f97c17de282116357ef6a47324.1920x1080.jpg?t=1775567867",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/ss_d35030f80cba47cdeef29e15aff755c0f18055a7.1920x1080.jpg?t=1775567867",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/ss_5ce75db4a0ff7bde8abf06bceea9f92578e37ebb.1920x1080.jpg?t=1775567867",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-11/Garden Life- A Cozy Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1915380/ss_bd0ebdad58bb406819de6db87d8de87eb2325266.1920x1080.jpg?t=1775567867",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Garden Life: A Cozy Simulator | Launch Trailer",
+          "video_id": "pqwlO7VTm7M",
+          "watch_url": "https://www.youtube.com/watch?v=pqwlO7VTm7M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pqwlO7VTm7M"
+        },
+        "local_media_page": "2024-11/Garden Life- A Cozy Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257002713/movie.293x165.jpg?t=1708592384",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1915380/665443/d49f9cc92b995b95fd8455256fc710cd943314d1/1750742051/hls_264_master.m3u8?t=1708592384"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999738/movie.293x165.jpg?t=1707382810",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1915380/660122/54386bf4161b19ef4a52ac9f99bb3d257d79dc25/1750741016/hls_264_master.m3u8?t=1707382810"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988039/movie.293x165.jpg?t=1702285341",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1915380/639002/ddbacc213ff90e27dc05b8ef3b6c9b186d9a34f3/1750741012/hls_264_master.m3u8?t=1702285341"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-november-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1915380&cc=us&l=en"
+      }
+    }
+  ]
+}

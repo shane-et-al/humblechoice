@@ -1,0 +1,1680 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-06",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1gsh/humble_choice_june_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "LEGO 2K Drive is delisted on Steam. The Year 1 Drive Pass includes seasons 1–4. Package contents are grouped by pass to avoid duplication. https://steamdb.info/sub/865424/"
+  ],
+  "games": [
+    {
+      "name": "Risk of Rain 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 632360,
+      "release": {
+        "pc_release_date": "Aug 11, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hopoo Games"
+        ],
+        "publishers": [
+          "Gearbox Publishing",
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/632360/",
+        "steam_listing_url": "https://store.steampowered.com/app/632360/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 8.24,
+        "source": "https://store.steampowered.com/app/632360/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters – with your friends, or on your own. Combine loot in surprising ways and master each character until you become the havoc you feared upon your first crash landing.",
+        "source": "https://store.steampowered.com/app/632360/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Third-Person Shooter",
+        "Action Roguelike",
+        "Multiplayer",
+        "Co-op",
+        "Rogue-like",
+        "Rogue-lite",
+        "Action",
+        "Looter Shooter",
+        "Loot",
+        "Online Co-Op",
+        "Shooter",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=632360"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/risk-of-rain-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/risk-of-rain-2"
+        },
+        "steam": {
+          "positive_percent": 93.9,
+          "review_count": 244306,
+          "positive_count": 229450,
+          "negative_count": 14856,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=632360",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 1237,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/632360/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 44.5,
+          "completionist_hours": 148.5,
+          "source": "https://www.dekudeals.com/items/risk-of-rain-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1035,
+        "steam_median_hours": 17.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=632360",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Gunfire Reborn",
+        "Roboquest",
+        "Returnal"
+      ],
+      "similar_games_source": "Editorial recommendations based on stacking upgrades and cooperative roguelike shooting.",
+      "media": {
+        "directory": "2024-06/Risk of Rain 2",
+        "images": [
+          {
+            "path": "2024-06/Risk of Rain 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/capsule_184x69.jpg?t=1791475448",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/ss_2bb49071317f7b241a527cf6e7aabd2cb6af055b.1920x1080.jpg?t=1791475448",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/ss_a3f57f281813cb51cb5d919701470acb962ff297.1920x1080.jpg?t=1791475448",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/ss_328d6fcb223f848c2a1047bb86702c4175d92317.1920x1080.jpg?t=1791475448",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Risk of Rain 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/ss_dc777b5c583794c99440b196cd1d26884fb1720b.1920x1080.jpg?t=1791475448",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Risk of Rain 2: Launch Trailer",
+          "video_id": "Qwgq_9EOCTg",
+          "watch_url": "https://www.youtube.com/watch?v=Qwgq_9EOCTg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Qwgq_9EOCTg"
+        },
+        "local_media_page": "2024-06/Risk of Rain 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "CU6 - English - No Rating",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257150713/e1151f94452c3bf926dda777a08fc01524b75612/movie_600x337.jpg?t=1751308034",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/632360/83804956/1baf9dbc3089c707258f7084315f4467e7fb3040/1750564385/hls_264_master.m3u8?t=1751308034"
+          },
+          {
+            "title": "1.0 Wide",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795993/movie.293x165.jpg?t=1597157826",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/632360/303786/52ba441656ded379407ebbbcec837747db3c3e6b/1750564383/hls_264_master.m3u8?t=1597157826"
+          },
+          {
+            "title": "1.0 Core",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795991/movie.293x165.jpg?t=1597157834",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/632360/303783/8f7c2c882acb82f5403c52dee657c0515a3cb050/1750564378/hls_264_master.m3u8?t=1597157834"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=632360&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Knights of Honor II: Sovereign",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 736820,
+      "release": {
+        "pc_release_date": "Dec 6, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Sea Games",
+          " Snapshot Games Inc."
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/736820/",
+        "steam_listing_url": "https://store.steampowered.com/app/736820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/736820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become the king and fight over Europe in this fresh take on medieval real-time grand strategy. Manage provinces, gather armies, initiate diplomacy, and dabble in espionage. The path is open: become the true Sovereign of your people and bring them to glory.",
+        "source": "https://store.steampowered.com/app/736820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Medieval",
+        "Grand Strategy",
+        "RTS",
+        "Historical",
+        "Multiplayer",
+        "Singleplayer",
+        "4X",
+        "Sandbox",
+        "City Builder",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=736820"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/knights-of-honor-ii-sovereign?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/knights-of-honor-ii-sovereign"
+        },
+        "steam": {
+          "positive_percent": 77.5,
+          "review_count": 5042,
+          "positive_count": 3907,
+          "negative_count": 1135,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=736820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 54,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/736820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 37.5,
+          "completionist_hours": 90,
+          "source": "https://www.dekudeals.com/items/knights-of-honor-ii-sovereign",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 613,
+        "steam_median_hours": 10.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=736820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Crusader Kings III",
+        "Total War: MEDIEVAL II",
+        "Stronghold Kingdoms"
+      ],
+      "similar_games_source": "Editorial recommendations based on medieval conquest and dynastic strategy.",
+      "media": {
+        "directory": "2024-06/Knights of Honor II- Sovereign",
+        "images": [
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/header.jpg?t=1790944377",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/capsule_231x87.jpg?t=1790944377",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/capsule_184x69.jpg?t=1790944377",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/ss_b316f6c8eec70385119db9a27d15c8a2b067914f.1920x1080.jpg?t=1790944377",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/ss_0f0b4724fe6b986ee5365fa271368ae0e4aa6a71.1920x1080.jpg?t=1790944377",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/ss_6ab5f575273441852dd1f2d5e58ae7cb4a949dcb.1920x1080.jpg?t=1790944377",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Knights of Honor II- Sovereign/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736820/ss_55c6521feb46a3c1da6d55611658ab181ccdeeb6.1920x1080.jpg?t=1790944377",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Knights of Honor II: Sovereign | Release Trailer",
+          "video_id": "WyY3VEgnqkQ",
+          "watch_url": "https://www.youtube.com/watch?v=WyY3VEgnqkQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WyY3VEgnqkQ"
+        },
+        "local_media_page": "2024-06/Knights of Honor II- Sovereign/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919764/movie.293x165.jpg?t=1670408029",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/736820/519906/ce7bc11a0c536f7904fc19af2399e3019475bc23/1750576771/hls_264_master.m3u8?t=1670408029"
+          },
+          {
+            "title": "teaser trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759486/movie.293x165.jpg?t=1566285696",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/736820/238969/d1588fbb02a1604c67d75b2dd9ffc17083f9b202/1750576762/hls_264_master.m3u8?t=1566285696"
+          },
+          {
+            "title": "Showcase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256899225/movie.293x165.jpg?t=1660330636",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/736820/484711/ff3bd4f7e3c0c4cda587aa4372b30eea96249e82/1750576768/hls_264_master.m3u8?t=1660330636"
+          },
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759282/movie.293x165.jpg?t=1566285707",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/736820/238627/546cd97019448a5959b000967ef371d052eae8d1/1750576756/hls_264_master.m3u8?t=1566285707"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=736820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "LEGO 2K Drive",
+      "edition": "Awesome Edition",
+      "included_dlc": [
+        {
+          "name": "Aquadirt Racer Pack",
+          "storefront_url": "https://store.steampowered.com/app/2353080/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Awesome Edition Bonus Pack",
+          "storefront_url": "https://store.steampowered.com/app/2353082/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Year 1 Drive Pass",
+          "storefront_url": "https://store.steampowered.com/app/2353083/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Awesome Pizza Vehicle",
+          "storefront_url": "https://store.steampowered.com/app/2353155/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 1451810,
+      "release": {
+        "pc_release_date": "May 18, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Visual Concepts"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1451810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1451810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to Bricklandia, home of a massive open-world LEGO® driving adventure. Race anywhere, play with anyone, build your dream rides, and defeat a cast of wild racing rivals for the coveted Sky Trophy!",
+        "source": "https://store.steampowered.com/app/1451810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Racing"
+      ],
+      "steam_tags": [
+        "Racing",
+        "LEGO",
+        "Building",
+        "Sandbox",
+        "Funny",
+        "Family Friendly",
+        "Combat Racing",
+        "Exploration",
+        "Colorful",
+        "Comedy",
+        "Driving",
+        "Offroad"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1451810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "In-App Purchases",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/legor-2k-drive/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/lego-2k-drive"
+        },
+        "steam": {
+          "positive_percent": 62.6,
+          "review_count": 1561,
+          "positive_count": 977,
+          "negative_count": 584,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1451810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 15.5,
+          "completionist_hours": 78.5,
+          "source": "https://www.dekudeals.com/items/lego-2k-drive",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 178,
+        "steam_median_hours": 2.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1451810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Forza Horizon 5",
+        "Hot Wheels Unleashed",
+        "LEGO Racers"
+      ],
+      "similar_games_source": "Editorial recommendations based on arcade racing and custom vehicles.",
+      "media": {
+        "directory": "2024-06/LEGO 2K Drive",
+        "images": [
+          {
+            "path": "2024-06/LEGO 2K Drive/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/header.jpg?t=1779216020",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/9e60dee49a2ce68f7da2c37beb715ce09d90dc0e/capsule_231x87.jpg?t=1779216020",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/9e60dee49a2ce68f7da2c37beb715ce09d90dc0e/capsule_184x69.jpg?t=1779216020",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/ss_3600efe16881770c902912d82cdd000fc01e4cde.1920x1080.jpg?t=1779216020",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/ss_4a763117d61deab279702e874556635c9449ebee.1920x1080.jpg?t=1779216020",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/ss_9dde75dfa95a84e8d598f47c18bdb2e01ec2c41b.1920x1080.jpg?t=1779216020",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/LEGO 2K Drive/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451810/ss_64f066f1f930f656b8988dd1c39b30cadfadd7b0.1920x1080.jpg?t=1779216020",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "LEGO 2K Drive - Launch Trailer",
+          "video_id": "rNiiIxjRkUc",
+          "watch_url": "https://www.youtube.com/watch?v=rNiiIxjRkUc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rNiiIxjRkUc"
+        },
+        "local_media_page": "2024-06/LEGO 2K Drive/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announce - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941749/movie.293x165.jpg?t=1683167792",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1451810/558879/81cfc04b115b82ae7c3534cf392d0e87c73f40c4/1750690517/hls_264_master.m3u8?t=1683167792"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1451810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Warhammer 40,000: Battlesector",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1295500,
+      "release": {
+        "pc_release_date": "Jul 22, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Slitherine Ltd."
+        ],
+        "publishers": [
+          "Slitherine Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1295500/",
+        "steam_listing_url": "https://store.steampowered.com/app/1295500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1295500/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Warhammer 40,000: Battlesector is a fast-paced turn-based strategy game set in the grimdark universe of the 41st Millennium. Pick your force, develop your army, field mighty heroes and fight for victory using superior strategy, awesome abilities, and devastating weaponry.",
+        "source": "https://store.steampowered.com/app/1295500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Turn-Based Strategy",
+        "3D",
+        "Tactical",
+        "Isometric",
+        "Sci-fi",
+        "Turn-Based Combat",
+        "Singleplayer",
+        "Asynchronous Multiplayer",
+        "Multiplayer",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1295500"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://gg.deals/game/warhammer-40000-battlesector/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/warhammer-40000-battlesector"
+        },
+        "steam": {
+          "positive_percent": 88.2,
+          "review_count": 5157,
+          "positive_count": 4546,
+          "negative_count": 611,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1295500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 28,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1295500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 31.5,
+          "source": "https://www.dekudeals.com/items/warhammer-40000-battlesector",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 333,
+        "steam_median_hours": 5.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1295500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warhammer 40,000: Gladius",
+        "BattleTech",
+        "Warhammer 40,000: Mechanicus"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based science-fiction wargaming.",
+      "media": {
+        "directory": "2024-06/Warhammer 40,000- Battlesector",
+        "images": [
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/c94470f9f07b0b18c64fa330fe65ac75a1864211/header.jpg?t=1796835416",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/19ab2a6234a48439ec08830df4f6471ab275fc6a/capsule_231x87.jpg?t=1796835416",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/19ab2a6234a48439ec08830df4f6471ab275fc6a/capsule_184x69.jpg?t=1796835416",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/ss_c221d5d1759ba0778bf334145e3d9cf805057657.1920x1080.jpg?t=1796835416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/ss_fd387cf6a17010d7c24a189a2187e41e5723986a.1920x1080.jpg?t=1796835416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/ss_fbd361c8f27929d2e1d6fcb3a8846e62b35f2fb8.1920x1080.jpg?t=1796835416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Warhammer 40,000- Battlesector/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295500/ss_6ec0c0480a913deadfdbdd26bae629bc931a4464.1920x1080.jpg?t=1796835416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer 40,000: Battlesector || Release Trailer",
+          "video_id": "nVsCATpZloc",
+          "watch_url": "https://www.youtube.com/watch?v=nVsCATpZloc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nVsCATpZloc"
+        },
+        "local_media_page": "2024-06/Warhammer 40,000- Battlesector/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Battlesector - Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843839/movie.293x165.jpg?t=1770209809",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/386950/cd48e30c30c7cb85ffe4c9ee6244142c0229d9a0/1750670003/hls_264_master.m3u8?t=1770209809"
+          },
+          {
+            "title": "Battlesector - 2min",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843833/movie.293x165.jpg?t=1770209811",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/386941/2130ffe14eb14bd45dc6c38dd2208bebafa92c13/1750669985/hls_264_master.m3u8?t=1770209811"
+          },
+          {
+            "title": "Warhammer 40,000: Battlesector - Skulls 2025 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257143211/3429655abd1e84cca7d150bc5b58c3559b9d09d8/movie_600x337.jpg?t=1747933159",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/1404424629/fbd31863a11ff3e07b48e26481bfd264ce352a7f/1750670022/hls_264_master.m3u8?t=1747933159"
+          },
+          {
+            "title": "Slitherine Next 2024 | Warhammer 40,000: Battlesector – Developers Talk",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257080536/f827e8ffbd152546d98f2012dcf9c35e6e29e368/movie_600x337.jpg?t=1733852553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/797653/81a3b87a29ee7f72f8a6d7b26afa44dae4253a4d/1750670021/hls_264_master.m3u8?t=1733852553"
+          },
+          {
+            "title": "Warhammer 40,000: Battlesector - Skulls 2024 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257024012/movie.293x165.jpg?t=1716482866",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/701632/82019ee0823e748a5a4906a1c98f47e8e7627958/1750670012/hls_264_master.m3u8?t=1716482866"
+          },
+          {
+            "title": "Battlesector - Tyranids",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256842068/movie.293x165.jpg?t=1625744467",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/383106/0cf9606342b14c6a881126798804e5fada987510/1750669977/hls_264_master.m3u8?t=1625744467"
+          },
+          {
+            "title": "Battlesector - Librarian Dreadnought & Aggressors",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836150/movie.293x165.jpg?t=1622033176",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/372405/c59c353fffde85fc91de4bf2c51a3855444f86d1/1750669973/hls_264_master.m3u8?t=1622033176"
+          },
+          {
+            "title": "Pre-order Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256834142/movie.293x165.jpg?t=1620664592",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/368572/9559328a1feae8c46516dc5c54be2fc36f12116f/1750670276/hls_264_master.m3u8?t=1620664592"
+          },
+          {
+            "title": "Battlesector - Assault Marines and Inceptors",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256831160/movie.293x165.jpg?t=1618821971",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/362953/fbaf0a80aa05dc4a4424e566849d15356f239fa1/1750669954/hls_264_master.m3u8?t=1618821971"
+          },
+          {
+            "title": "Battlesector - Intercessors and Hellblasters",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256828493/movie.293x165.jpg?t=1617371086",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1295500/358427/51e078d90eebac2661cda36f2434d7ac53befc5d/1750670682/hls_264_master.m3u8?t=1617371086"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1295500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Miasma Chronicles",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1649010,
+      "release": {
+        "pc_release_date": "May 23, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Bearded Ladies"
+        ],
+        "publishers": [
+          "505 Games Official"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1649010/",
+        "steam_listing_url": "https://store.steampowered.com/app/1649010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 10.49,
+        "source": "https://store.steampowered.com/app/1649010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "From the creators of Mutant Year Zero: Road to Eden comes a beautifully crafted tactical adventure you won’t forget. Embark on a quest across a post-apocalyptic wasteland torn apart by a savage force known only as the ‘Miasma’.",
+        "source": "https://store.steampowered.com/app/1649010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tactical RPG",
+        "Turn-Based Strategy",
+        "Tactical",
+        "Turn-Based Tactics",
+        "Action",
+        "Strategy",
+        "Action-Adventure",
+        "Cinematic",
+        "Third Person",
+        "Atmospheric",
+        "Dystopian ",
+        "Futuristic"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1649010"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/miasma-chronicles?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/miasma-chronicles"
+        },
+        "steam": {
+          "positive_percent": 79.1,
+          "review_count": 2086,
+          "positive_count": 1649,
+          "negative_count": 437,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1649010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 21,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1649010/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 31.5,
+          "source": "https://www.dekudeals.com/items/miasma-chronicles",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 639,
+        "steam_median_hours": 10.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1649010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mutant Year Zero",
+        "Wasteland 3",
+        "XCOM 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on post-apocalyptic tactical squads.",
+      "media": {
+        "directory": "2024-06/Miasma Chronicles",
+        "images": [
+          {
+            "path": "2024-06/Miasma Chronicles/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/header.jpg?t=1793373317",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/capsule_231x87.jpg?t=1793373317",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/capsule_184x69.jpg?t=1793373317",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/ss_f3f9a6e11bd891d5af7678912ffa2e32f6a4cc26.1920x1080.jpg?t=1793373317",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/ss_4994237609f0db6c5ce9c12861afd4f76fad303e.1920x1080.jpg?t=1793373317",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/ss_a52bcebeb6fb3331f08560428700c42d9e178e8b.1920x1080.jpg?t=1793373317",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Miasma Chronicles/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649010/ss_294f9220d55c9a38036535f0f346e8359bf39c56.1920x1080.jpg?t=1793373317",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Miasma Chronicles - Launch Trailer | PS5 Games",
+          "video_id": "VL9wrP3hUN0",
+          "watch_url": "https://www.youtube.com/watch?v=VL9wrP3hUN0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VL9wrP3hUN0"
+        },
+        "local_media_page": "2024-06/Miasma Chronicles/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Miasma Chronicles Launch Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948236/movie.293x165.jpg?t=1684853338",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1649010/570241/2f8c7b60d31e05cd93622bc48493737467d5744d/1750716128/hls_264_master.m3u8?t=1684853338"
+          },
+          {
+            "title": "Miasma Chronicles Release Date Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256937376/movie.293x165.jpg?t=1683194544",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1649010/551151/ccd0b38ad32ed96a51172369f137877bf157a543/1750716030/hls_264_master.m3u8?t=1683194544"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1649010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Stray Gods: The Roleplaying Musical",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1920780,
+      "release": {
+        "pc_release_date": "Aug 9, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Summerfall Studios"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1920780/",
+        "steam_listing_url": "https://store.steampowered.com/app/1920780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1920780/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gods. Romance. Murder. Musical Numbers?! Play as Grace in a world where Greek Gods live in hiding among us. Change your fate as you draw friends, foes & lovers into song using your powers of musical persuasion to unravel the mystery of the Last Muse's death.",
+        "source": "https://store.steampowered.com/app/1920780/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Interactive Fiction",
+        "Story Rich",
+        "Choices Matter",
+        "Female Protagonist",
+        "Music",
+        "Singleplayer",
+        "Multiple Endings",
+        "Atmospheric",
+        "Adventure",
+        "Choose Your Own Adventure",
+        "Mythology",
+        "Romance"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1920780"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/stray-gods-the-roleplaying-musical/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/stray-gods-the-roleplaying-musical"
+        },
+        "steam": {
+          "positive_percent": 92.3,
+          "review_count": 3338,
+          "positive_count": 3080,
+          "negative_count": 258,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1920780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 33,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1920780/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 17.5,
+          "source": "https://www.dekudeals.com/items/stray-gods-the-roleplaying-musical",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 259,
+        "steam_median_hours": 4.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1920780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Artful Escape",
+        "Wandersong",
+        "Life is Strange"
+      ],
+      "similar_games_source": "Editorial recommendations based on branching musical storytelling.",
+      "media": {
+        "directory": "2024-06/Stray Gods- The Roleplaying Musical",
+        "images": [
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/header.jpg?t=1773698203",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/capsule_231x87.jpg?t=1773698203",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/capsule_184x69.jpg?t=1773698203",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/ss_ca6f9d872741607bd0a4e2c25445e2a4fdced5b3.1920x1080.jpg?t=1773698203",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/ss_cf433a92efb61e824886eb6a87c5027802258491.1920x1080.jpg?t=1773698203",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/ss_0c762e8376d38175823935619489963142e6de52.1920x1080.jpg?t=1773698203",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Stray Gods- The Roleplaying Musical/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920780/ss_2f44603081102c25b4ccd9f211f5a8b4a07fbec8.1920x1080.jpg?t=1773698203",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Stray Gods: The Roleplaying Musical - Launch Trailer",
+          "video_id": "I7u6dnpEIvk",
+          "watch_url": "https://www.youtube.com/watch?v=I7u6dnpEIvk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/I7u6dnpEIvk"
+        },
+        "local_media_page": "2024-06/Stray Gods- The Roleplaying Musical/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Stray Gods Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256962741/movie.293x165.jpg?t=1691650711",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1920780/595532/8949bf2b1501d2c407eb657e3d7759d37dd58687/1750741109/hls_264_master.m3u8?t=1691650711"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940671/movie.293x165.jpg?t=1689279133",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1920780/557065/5b7b158c11e7a70dce9068d4c0b1c707555bcd2d/1750741106/hls_264_master.m3u8?t=1689279133"
+          },
+          {
+            "title": "Stray Gods Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876878/movie.293x165.jpg?t=1683176619",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1920780/445282/b5be246ea978a415dac402d170f8ddefc2a78e39/1750741100/hls_264_master.m3u8?t=1683176619"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1920780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "A Guidebook of Babel",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1467920,
+      "release": {
+        "pc_release_date": "Aug 2, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "StarryStarry"
+        ],
+        "publishers": [
+          "Thermite Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1467920/",
+        "steam_listing_url": "https://store.steampowered.com/app/1467920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.34,
+        "source": "https://store.steampowered.com/app/1467920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A narrative-driven puzzle adventure game with the butterfly effect at its core. Board the Babel, a mysterious cruise ship that takes you on a whimsical journey to the afterlife. Use a special pen to help fellow travelers fulfill their wishes by rewriting the past, changing how the future unfolds.",
+        "source": "https://store.steampowered.com/app/1467920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Story Rich",
+        "Time Manipulation",
+        "Puzzle",
+        "Investigation",
+        "Parody ",
+        "Fantasy",
+        "2D",
+        "Point & Click",
+        "Funny",
+        "Choose Your Own Adventure",
+        "Surreal"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1467920"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.9,
+          "review_count": 893,
+          "positive_count": 821,
+          "negative_count": 72,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1467920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/a-guidebook-of-babel-switch?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 360,
+        "steam_median_hours": 6.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1467920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ghost Trick",
+        "The Sexy Brutale",
+        "To the Moon"
+      ],
+      "similar_games_source": "Editorial recommendations based on changing past events to solve narrative puzzles.",
+      "media": {
+        "directory": "2024-06/A Guidebook of Babel",
+        "images": [
+          {
+            "path": "2024-06/A Guidebook of Babel/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/header.jpg?t=1727408941",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/capsule_231x87.jpg?t=1727408941",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/capsule_184x69.jpg?t=1727408941",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/ss_3f1d7b20597e608191747fd976d7087a8d791a11.1920x1080.jpg?t=1727408941",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/ss_959b248bcbd8774b5ad0097dd1e8bf70af563e0f.1920x1080.jpg?t=1727408941",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/ss_9526dcdf81461eb05938951a983c6e969a238d23.1920x1080.jpg?t=1727408941",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/A Guidebook of Babel/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467920/ss_ed6e7aa76010e68f17e792bcfd98f50f96150c3f.1920x1080.jpg?t=1727408941",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "A Guidebook of Babel Official Trailer",
+          "video_id": "nqPejnJn4a0",
+          "watch_url": "https://www.youtube.com/watch?v=nqPejnJn4a0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nqPejnJn4a0"
+        },
+        "local_media_page": "2024-06/A Guidebook of Babel/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trailer_Intro_PC_english",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256957126/movie.293x165.jpg?t=1688811081",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1467920/585570/f9e1d357557b4ef1b6c29ea0e3d72ed242a49a99/1750991777/hls_264_master.m3u8?t=1688811081"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1467920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Empyrion - Galactic Survival",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 383120,
+      "release": {
+        "pc_release_date": "Aug 5, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eleon Game Studios"
+        ],
+        "publishers": [
+          "Eleon Game Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/383120/",
+        "steam_listing_url": "https://store.steampowered.com/app/383120/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/383120/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build and explore in a true space sandbox survival adventure. Construct mighty capital vessels, sprawling planetary settlements, and vast space stations in your galactic journey to discover the mysteries of Empyrion!",
+        "source": "https://store.steampowered.com/app/383120/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Co-op",
+        "Space",
+        "Open World Survival Craft",
+        "Survival",
+        "Building",
+        "Open World",
+        "Exploration",
+        "Space Sim",
+        "Sandbox",
+        "Voxel",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=383120"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 78.7,
+          "review_count": 29315,
+          "positive_count": 23085,
+          "negative_count": 6230,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=383120",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 60,
+            "review_count": 46,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/383120/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 61,
+          "bundle_release_source": "https://tildes.net/~games/1gsh/humble_choice_june_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 60,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/empyrion-galactic-survival?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 565,
+        "steam_median_hours": 9.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=383120",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Space Engineers",
+        "No Man's Sky",
+        "Osiris: New Dawn"
+      ],
+      "similar_games_source": "Editorial recommendations based on planetary survival and spaceship construction.",
+      "media": {
+        "directory": "2024-06/Empyrion - Galactic Survival",
+        "images": [
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/header.jpg?t=1777493934",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/capsule_231x87.jpg?t=1777493934",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/capsule_184x69.jpg?t=1777493934",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/ss_a709efe21c2d29f9c872539fcde3a47c35887ea8.1920x1080.jpg?t=1777493934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/ss_a3b80f8f29ae2ad22e1a0dc2bf8c15e29f3918bb.1920x1080.jpg?t=1777493934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/ss_ee3666fdcf68905dffe1a0a2f0b669d7b4c9232e.1920x1080.jpg?t=1777493934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-06/Empyrion - Galactic Survival/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383120/ss_8906ee8a4e6eededc2392a9b5edfc6795ff34059.1920x1080.jpg?t=1777493934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Empyrion Galactic Survival - Game Trailer (updated)",
+          "video_id": "y6FRqaKciaA",
+          "watch_url": "https://www.youtube.com/watch?v=y6FRqaKciaA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/y6FRqaKciaA"
+        },
+        "local_media_page": "2024-06/Empyrion - Galactic Survival/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "V1.0 Launch (2020-08)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795385/movie.293x165.jpg?t=1596617318",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/383120/302692/b8f02244457845f65da7871bd5fe6f0769fc21c2/1750521918/hls_264_master.m3u8?t=1596617318"
+          },
+          {
+            "title": "Alpha 6.0 - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256686614/movie.293x165.jpg?t=1508412053",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/383120/106278/ab211aa3e4ed60c73a64b1b17040611bf5583989/1750521904/hls_264_master.m3u8?t=1508412053"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-june-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=383120&cc=us&l=en"
+      }
+    }
+  ]
+}

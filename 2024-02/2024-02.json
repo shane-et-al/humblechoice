@@ -1,0 +1,1641 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-02",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1e81/humble_choice_february_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Life is Strange: True Colors",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 936790,
+      "release": {
+        "pc_release_date": "Sep 9, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Deck Nine"
+        ],
+        "publishers": [
+          "Square Enix"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/936790/",
+        "steam_listing_url": "https://store.steampowered.com/app/936790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 17.99,
+        "source": "https://store.steampowered.com/app/936790/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Alex Chen hides her 'curse': the psychic power of Empathy, the ability to absorb the emotions of others. When her brother dies in a so-called accident, Alex must embrace her power to find the truth.",
+        "source": "https://store.steampowered.com/app/936790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "Story Rich",
+        "LGBTQ+",
+        "Female Protagonist",
+        "Multiple Endings",
+        "Choose Your Own Adventure",
+        "Romance",
+        "Emotional",
+        "Third Person",
+        "Atmospheric",
+        "Adventure",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=936790"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Color Alternatives",
+          "Contrast controls",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://gg.deals/game/life-is-strange-true-colors/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/life-is-strange-true-colors"
+        },
+        "steam": {
+          "positive_percent": 88.7,
+          "review_count": 12496,
+          "positive_count": 11079,
+          "negative_count": 1417,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=936790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 66,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/936790/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/life-is-strange-true-colors",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 583,
+        "steam_median_hours": 9.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=936790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tell Me Why",
+        "Oxenfree",
+        "Night in the Woods"
+      ],
+      "similar_games_source": "Editorial recommendations based on supernatural choices and small-town drama.",
+      "media": {
+        "directory": "2024-02/Life is Strange- True Colors",
+        "images": [
+          {
+            "path": "2024-02/Life is Strange- True Colors/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/header.jpg?t=1771867255",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/capsule_231x87.jpg?t=1771867255",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/capsule_184x69.jpg?t=1771867255",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/ss_93afc98cccbc51c1364fedb56548896c69ef3704.1920x1080.jpg?t=1771867255",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/ss_7bc096f1671436306b650fbacc82ce476749df1f.1920x1080.jpg?t=1771867255",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/ss_e5627051a221b6630cb3d9dacc69065fd1a4f8da.1920x1080.jpg?t=1771867255",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Life is Strange- True Colors/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/ss_5ed82644652a80b5b26310c7f7f55b68186af4ab.1920x1080.jpg?t=1771867255",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Life is Strange: True Colors -  Launch Trailer (ESRB)",
+          "video_id": "-R-UU8h-iAo",
+          "watch_url": "https://www.youtube.com/watch?v=-R-UU8h-iAo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-R-UU8h-iAo"
+        },
+        "local_media_page": "2024-02/Life is Strange- True Colors/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch - ESRB_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850739/movie.293x165.jpg?t=1631203256",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/936790/399729/a649793eba26e20cb923c9ca934de6c1fccebf7c/1750598540/hls_264_master.m3u8?t=1631203256"
+          },
+          {
+            "title": "ESRB EN Wavelengths",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256848947/movie.293x165.jpg?t=1630676816",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/936790/396346/f9a761c9f1f820910d8528b349935a67f9133edc/1750598387/hls_264_master.m3u8?t=1630676816"
+          },
+          {
+            "title": "ESRB EN Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826275/movie.293x165.jpg?t=1616086764",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/936790/354726/b88472d6c6b4f0f545e0485f72121baa43d6c50d/1750598338/hls_264_master.m3u8?t=1616086764"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=936790&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Scorn",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 698670,
+      "release": {
+        "pc_release_date": "Oct 14, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ebb Software"
+        ],
+        "publishers": [
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/698670/",
+        "steam_listing_url": "https://store.steampowered.com/app/698670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/698670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Scorn is an atmospheric first-person horror adventure game set in a nightmarish universe of odd forms and somber tapestry.",
+        "source": "https://store.steampowered.com/app/698670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Gore",
+        "Horror",
+        "Atmospheric",
+        "Sexual Content",
+        "Puzzle",
+        "First-Person",
+        "Dark",
+        "Nudity",
+        "Psychological Horror",
+        "Lovecraftian",
+        "Adventure",
+        "Violent"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=698670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://gg.deals/game/scorn-part-1-of-2-dasein",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/scorn?platform=all"
+        },
+        "steam": {
+          "positive_percent": 77.3,
+          "review_count": 15460,
+          "positive_count": 11949,
+          "negative_count": 3511,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=698670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 359,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/698670/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/scorn?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 150,
+        "steam_median_hours": 2.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=698670",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SOMA",
+        "Agony",
+        "Amnesia: The Dark Descent"
+      ],
+      "similar_games_source": "Editorial recommendations based on surreal body horror and environmental puzzles.",
+      "media": {
+        "directory": "2024-02/Scorn",
+        "images": [
+          {
+            "path": "2024-02/Scorn/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/header.jpg?t=1706178006",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/capsule_231x87.jpg?t=1706178006",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/capsule_184x69.jpg?t=1706178006",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/ss_e00b00a3ebbc59543d5cbd25daa95affcdb6855f.1920x1080.jpg?t=1706178006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/ss_f8ae33865893a005d27eb093386c207a5c143f9c.1920x1080.jpg?t=1706178006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/ss_10eac18dbd005aae238a4a8ca462ca5a75bcd1ba.1920x1080.jpg?t=1706178006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Scorn/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/ss_771c258fce7c5c61f771d072a67139ee435131e6.1920x1080.jpg?t=1706178006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Scorn - Launch Trailer",
+          "video_id": "Agkom8TA-5k",
+          "watch_url": "https://www.youtube.com/watch?v=Agkom8TA-5k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Agkom8TA-5k"
+        },
+        "local_media_page": "2024-02/Scorn/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256910565/movie.293x165.jpg?t=1665741310",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/504255/69d0f0133dc83de8c2c7e89f226500d64fb12441/1750571917/hls_264_master.m3u8?t=1665741310"
+          },
+          {
+            "title": "Gameplay and Release Date Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890976/movie.293x165.jpg?t=1655056970",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/470684/809a390cec430a87621724bc18c6cebe01f0ec05/1750571907/hls_264_master.m3u8?t=1655056970"
+          },
+          {
+            "title": "Gameplay Walkthrough (feat. Doug Bradley)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891385/movie.293x165.jpg?t=1655066807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/471297/fff34d02bf9f6a5b501333ac9be4d96468c19eaf/1750572163/hls_264_master.m3u8?t=1655066807"
+          },
+          {
+            "title": "Release Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256865585/movie.293x165.jpg?t=1655056974",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/425597/04c3fa63a055c026de19183db2c9a222273835c4/1750573203/hls_264_master.m3u8?t=1655056974"
+          },
+          {
+            "title": "Gameplay Trailer (Late 2020)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890798/movie.293x165.jpg?t=1655056979",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/470414/3755021ff82042a7e240ce86c8c0f729684c39d5/1750571903/hls_264_master.m3u8?t=1655056979"
+          },
+          {
+            "title": "Game Teaser (Mid 2020)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890797/movie.293x165.jpg?t=1655056985",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/698670/470413/b73ebe1001d81fe1baae75a55bcb14208914ea9b/1750571892/hls_264_master.m3u8?t=1655056985"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=698670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Destroy All Humans! 2 - Reprobed",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1266700,
+      "release": {
+        "pc_release_date": "Aug 30, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Forest Games"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1266700/",
+        "steam_listing_url": "https://store.steampowered.com/app/1266700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1266700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Crypto is back with a license to probe. The alien invader returns, groovier than ever. Experience the swinging ‘60s in all its chemical-induced glory and take revenge on the KGB for blowing up your mothership. You’ll have to form alliances with members of the very species you came to enslave.",
+        "source": "https://store.steampowered.com/app/1266700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Aliens",
+        "Action-Adventure",
+        "Third-Person Shooter",
+        "Co-op",
+        "Sci-fi",
+        "Comedy",
+        "Adventure",
+        "Action",
+        "Third Person",
+        "Dark Comedy",
+        "Dark Humor",
+        "Destruction"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1266700"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://gg.deals/game/destroy-all-humans-2-reprobed/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/destroy-all-humans-2-reprobed"
+        },
+        "steam": {
+          "positive_percent": 79.6,
+          "review_count": 2322,
+          "positive_count": 1849,
+          "negative_count": 473,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1266700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 50,
+            "review_count": 16,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1266700/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": 25,
+          "source": "https://www.dekudeals.com/items/destroy-all-humans-2-reprobed",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 308,
+        "steam_median_hours": 5.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1266700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Saints Row IV",
+        "Just Cause 3",
+        "Destroy All Humans!"
+      ],
+      "similar_games_source": "Editorial recommendations based on alien gadgets and open-world mayhem.",
+      "media": {
+        "directory": "2024-02/Destroy All Humans! 2 - Reprobed",
+        "images": [
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/header.jpg?t=1696424271",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/capsule_231x87.jpg?t=1696424271",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/capsule_184x69.jpg?t=1696424271",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/ss_798a5571aeba3ad3545e3e475b62996f6de9165f.1920x1080.jpg?t=1696424271",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/ss_a191b97c30c7dcc274cba2afdbd8c1e20ee9023b.1920x1080.jpg?t=1696424271",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/ss_35c0fc47cf3f12b554fd9042ba8cd79a6a15ecee.1920x1080.jpg?t=1696424271",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Destroy All Humans! 2 - Reprobed/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1266700/ss_58f78f5a8191db6659311b83cce6e2dd95854cfa.1920x1080.jpg?t=1696424271",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Destroy All Humans 2 – Reprobed – Gameplay Trailer | PS5",
+          "video_id": "bl8GYQkYr68",
+          "watch_url": "https://www.youtube.com/watch?v=bl8GYQkYr68",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bl8GYQkYr68"
+        },
+        "local_media_page": "2024-02/Destroy All Humans! 2 - Reprobed/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903183/movie.293x165.jpg?t=1661865617",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/491696/07a91f72b527c15a92ac9cba0e9a3870143aabdf/1750657848/hls_264_master.m3u8?t=1661865617"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849665/movie.293x165.jpg?t=1631905286",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/397617/bdace35b03a6de1eb9b5c50d82ad103e9b0335f5/1750657804/hls_264_master.m3u8?t=1631905286"
+          },
+          {
+            "title": "Showcase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900433/movie.293x165.jpg?t=1660330569",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/486958/cf960d137581dd8192ab955813550360409846e9/1750657817/hls_264_master.m3u8?t=1660330569"
+          },
+          {
+            "title": "Locations Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900437/movie.293x165.jpg?t=1660215124",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/486962/d0ec5e839c41a3594d7bdecced038e961e36bb08/1750657838/hls_264_master.m3u8?t=1660215124"
+          },
+          {
+            "title": "Weapons Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256895924/movie.293x165.jpg?t=1657634821",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/479031/1b498b20eff28cbd380471e43b637cf79a53cbf7/1750657816/hls_264_master.m3u8?t=1657634821"
+          },
+          {
+            "title": "Co-op Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894867/movie.293x165.jpg?t=1657634825",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1266700/477138/57e243a114741aac62008012def89ac7fcc652bc/1750657805/hls_264_master.m3u8?t=1657634825"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1266700&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Beacon Pines",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1269640,
+      "release": {
+        "pc_release_date": "Sep 22, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hiding Spot"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1269640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1269640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1269640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Beacon Pines is a cute and creepy adventure set within a mysterious book. Sneak out late, make new friends, uncover hidden truths, and collect words that will change the course of fate!",
+        "source": "https://store.steampowered.com/app/1269640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Story Rich",
+        "Emotional",
+        "Cozy",
+        "Colorful",
+        "Exploration",
+        "Singleplayer",
+        "Interactive Fiction",
+        "Horror",
+        "Casual",
+        "Cute",
+        "Relaxing"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1269640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/beacon-pines?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/beacon-pines-switch"
+        },
+        "steam": {
+          "positive_percent": 97.7,
+          "review_count": 3138,
+          "positive_count": 3065,
+          "negative_count": 73,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1269640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 28,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1269640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/beacon-pines-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 374,
+        "steam_median_hours": 6.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1269640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Night in the Woods",
+        "Oxenfree",
+        "The Stanley Parable"
+      ],
+      "similar_games_source": "Editorial recommendations based on branching storybook mysteries.",
+      "media": {
+        "directory": "2024-02/Beacon Pines",
+        "images": [
+          {
+            "path": "2024-02/Beacon Pines/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/header.jpg?t=1756348702",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/c9a9b63c2dc09be4c695dbd5527598442a9a087f/capsule_231x87.jpg?t=1756348702",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/c9a9b63c2dc09be4c695dbd5527598442a9a087f/capsule_184x69.jpg?t=1756348702",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/ss_8b0ec6abfacdf81910434ad550b04b61b3d51e01.1920x1080.jpg?t=1756348702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/ss_789a4fe168565d6312d2d549807d89469b9ea3b0.1920x1080.jpg?t=1756348702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/ss_2b05a5e495446d4ade0cbb77e6218953235863c5.1920x1080.jpg?t=1756348702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Beacon Pines/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269640/ss_9953c22855c6c2c39fcbab1cdd383a3d2376f47f.1920x1080.jpg?t=1756348702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Beacon Pines - Launch Trailer - Nintendo Switch",
+          "video_id": "NHuSK0lMtbw",
+          "watch_url": "https://www.youtube.com/watch?v=NHuSK0lMtbw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/NHuSK0lMtbw"
+        },
+        "local_media_page": "2024-02/Beacon Pines/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907141/movie.293x165.jpg?t=1683091820",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1269640/498533/d30f269ecd1f81bff9f956081f3f9c9a3768d5af/1750658390/hls_264_master.m3u8?t=1683091820"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1269640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "There Is No Light",
+      "edition": "Enhanced Edition",
+      "included_dlc": [],
+      "steam_app_id": 1132980,
+      "release": {
+        "pc_release_date": "Sep 19, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Zelart"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1132980/",
+        "steam_listing_url": "https://store.steampowered.com/app/1132980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1132980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Battle your way through the grim Underground world in this brutal action-adventure RPG. Exterminate hordes of enemies, fight dangerous bosses and explore the world the way you want!",
+        "source": "https://store.steampowered.com/app/1132980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Fantasy",
+        "Horror",
+        "Souls-like",
+        "Action",
+        "Hack and Slash",
+        "Difficult",
+        "Atmospheric",
+        "Multiple Endings",
+        "Adventure",
+        "Spectacle fighter",
+        "Action-Adventure",
+        "Pixel Graphics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1132980"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 72.5,
+          "review_count": 637,
+          "positive_count": 462,
+          "negative_count": 175,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1132980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 27.5,
+          "source": "https://www.dekudeals.com/items/there-is-no-light",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 113,
+        "steam_median_hours": 1.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1132980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hyper Light Drifter",
+        "Blasphemous",
+        "Death's Door"
+      ],
+      "similar_games_source": "Editorial recommendations based on dark pixel-art action and exploration.",
+      "media": {
+        "directory": "2024-02/There Is No Light",
+        "images": [
+          {
+            "path": "2024-02/There Is No Light/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/header.jpg?t=1735573480",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/capsule_231x87.jpg?t=1735573480",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/capsule_184x69.jpg?t=1735573480",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/ss_260867d96b31bf78ab9e4584a4092dc8b2aeb3b6.1920x1080.jpg?t=1735573480",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/ss_d953b3bbab2fc3abb68d2a42d3cd7688ce809a43.1920x1080.jpg?t=1735573480",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/ss_370a55d2a4c64bec99efaa247c3afc40d1d179c5.1920x1080.jpg?t=1735573480",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/There Is No Light/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1132980/ss_f8e628faf250e88f58ccdf31805570baaaffefca.1920x1080.jpg?t=1735573480",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "There is No Light - Launch Trailer | PS4 Games",
+          "video_id": "ifRiJ78mZPw",
+          "watch_url": "https://www.youtube.com/watch?v=ifRiJ78mZPw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ifRiJ78mZPw"
+        },
+        "local_media_page": "2024-02/There Is No Light/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915657/movie.293x165.jpg?t=1668093337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1132980/512837/1a60d1020b7da01f4aea7b3e5808dc36de0a1da2/1750625207/hls_264_master.m3u8?t=1668093337"
+          },
+          {
+            "title": "There Is No Light – Gamescom 2021 trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256888337/movie.293x165.jpg?t=1662987740",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1132980/466108/220831072eaaddb9683ff183c62e9f90da17b452/1750625155/hls_264_master.m3u8?t=1662987740"
+          },
+          {
+            "title": "Release date trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919017/movie.293x165.jpg?t=1669966481",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1132980/518660/710c6eaed077c2b838f72149a12cb6dc60b83ce3/1750625216/hls_264_master.m3u8?t=1669966481"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1132980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Children of Silentown",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1108000,
+      "release": {
+        "pc_release_date": "Jan 11, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Elf Games",
+          "Luna2 Studio"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1108000/",
+        "steam_listing_url": "https://store.steampowered.com/app/1108000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1108000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Children of Silentown is a dark adventure game that tells the story of Lucy, a girl growing up in a village deep in a forest inhabited by monsters. People disappearing is nothing uncommon here, but this time, Lucy is old enough to investigate on her own. Or so she thinks.",
+        "source": "https://store.steampowered.com/app/1108000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Atmospheric",
+        "Point & Click",
+        "Adventure",
+        "Story Rich",
+        "Puzzle",
+        "Female Protagonist",
+        "Horror",
+        "Mystery",
+        "Dark",
+        "Hand-drawn",
+        "2D",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1108000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/children-of-silentown/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/children-of-silentown"
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 1040,
+          "positive_count": 901,
+          "negative_count": 139,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1108000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1108000/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/children-of-silentown",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 115,
+        "steam_median_hours": 1.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1108000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fran Bow",
+        "Little Misfortune",
+        "Sally Face"
+      ],
+      "similar_games_source": "Editorial recommendations based on hand-drawn point-and-click mysteries.",
+      "media": {
+        "directory": "2024-02/Children of Silentown",
+        "images": [
+          {
+            "path": "2024-02/Children of Silentown/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/638dfed0d12112007155ae7168aef0bdfe6f658a/header.jpg?t=1793296614",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/859b8a12873c77c4b77da35c2cb7f61c0beb1de3/capsule_231x87.jpg?t=1793296614",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/859b8a12873c77c4b77da35c2cb7f61c0beb1de3/capsule_184x69.jpg?t=1793296614",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/ss_5e15f8adae11243c0e3a90b437fff5527fa58725.1920x1080.jpg?t=1793296614",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/ss_56d0f1bc501d59035fd6a796669f43bd4687b6d8.1920x1080.jpg?t=1793296614",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/ss_4be761352ab2d432db2b196904ce8c1820c19749.1920x1080.jpg?t=1793296614",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Children of Silentown/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108000/ss_9e45444ae259d54042129a70b21358105dd8b868.1920x1080.jpg?t=1793296614",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Children of Silentown - Official Launch Trailer",
+          "video_id": "TJWpkvT-g5s",
+          "watch_url": "https://www.youtube.com/watch?v=TJWpkvT-g5s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/TJWpkvT-g5s"
+        },
+        "local_media_page": "2024-02/Children of Silentown/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "OUTNOW_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256924766/movie.293x165.jpg?t=1673451942",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108000/528696/1c9b4ff77f5136bedaa8df478aa1426a1e4390cf/1751189588/hls_264_master.m3u8?t=1673451942"
+          },
+          {
+            "title": "Children of Silentown [2019] - Announcement - Wishlist Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256755366/movie.293x165.jpg?t=1632933532",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108000/231592/1cd8eecfcdd3eecde72f53a1ebd3875ead6599a1/1751189577/hls_264_master.m3u8?t=1632933532"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1108000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Oaken",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1348690,
+      "release": {
+        "pc_release_date": "Jul 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Laki Studios"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Surefire.Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1348690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1348690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1348690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Oaken, a turn-based tactical roguelike set in the spirit inhabited world. Explore the Great Oak, gather allies and trinkets, learn to use the positioning for your advantage, choose how to upgrade your cards. Wake the spirits and save the Oak!",
+        "source": "https://store.steampowered.com/app/1348690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Turn-Based Tactics",
+        "Card Battler",
+        "Singleplayer",
+        "Rogue-lite",
+        "Fantasy",
+        "Hex Grid",
+        "Turn-Based Strategy",
+        "Board Game",
+        "Turn-Based",
+        "Creature Collector",
+        "Colorful",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1348690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/oaken"
+        },
+        "steam": {
+          "positive_percent": 78.8,
+          "review_count": 241,
+          "positive_count": 190,
+          "negative_count": 51,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1348690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 30,
+          "completionist_hours": 70,
+          "source": "https://www.dekudeals.com/items/oaken",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 143,
+        "steam_median_hours": 2.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1348690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Faeria",
+        "Wildfrost",
+        "Gordian Quest"
+      ],
+      "similar_games_source": "Editorial recommendations based on hex-grid tactical deck building.",
+      "media": {
+        "directory": "2024-02/Oaken",
+        "images": [
+          {
+            "path": "2024-02/Oaken/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/header.jpg?t=1727780922",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/capsule_231x87.jpg?t=1727780922",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/capsule_184x69.jpg?t=1727780922",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/ss_0b7add57729f169f6e6c47163dfedd032bafbb27.1920x1080.jpg?t=1727780922",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/ss_ef660993da60606d5f092a2a824964a6be17ff88.1920x1080.jpg?t=1727780922",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/ss_931285f69f5036c3595c0fec3c9ac167753fe8ed.1920x1080.jpg?t=1727780922",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Oaken/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348690/ss_e870e8d545fddbeac53ad67325b5c097b7e56fae.1920x1080.jpg?t=1727780922",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Oaken - Official Launch Trailer",
+          "video_id": "mEVu5hF4v04",
+          "watch_url": "https://www.youtube.com/watch?v=mEVu5hF4v04",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mEVu5hF4v04"
+        },
+        "local_media_page": "2024-02/Oaken/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256959245/movie.293x165.jpg?t=1689855841",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1348690/589386/77e80576aa79b79a635fdd98952c1ba848a328fd/1751225235/hls_264_master.m3u8?t=1689855841"
+          },
+          {
+            "title": "EA Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256885091/movie.293x165.jpg?t=1689855845",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1348690/460195/b7f51238d9eb32a3cb31afc8ffcf1f9c9705a862/1751225234/hls_264_master.m3u8?t=1689855845"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1348690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Snowtopia: Ski Resort Builder",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1124260,
+      "release": {
+        "pc_release_date": "Dec 14, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "TeaForTwo"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Maple Whispering Limited"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1124260/",
+        "steam_listing_url": "https://store.steampowered.com/app/1124260/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1124260/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build your ideal ski resort. Keep skiers smiling with fresh pistes and fine facilities. Ski, build and chill in the wintry world of Snowtopia where everyone is welcome!",
+        "source": "https://store.steampowered.com/app/1124260/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Building",
+        "Management",
+        "Base-Building",
+        "Sandbox",
+        "City Builder",
+        "Relaxing",
+        "Nature",
+        "Resource Management",
+        "Singleplayer",
+        "Skiing",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1124260"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 66.0,
+          "review_count": 833,
+          "positive_count": 550,
+          "negative_count": 283,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1124260",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 65,
+          "bundle_release_source": "https://tildes.net/~games/1e81/humble_choice_february_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 18,
+          "source": "https://www.dekudeals.com/items/snowtopia-ski-resort-builder",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 926,
+        "steam_median_hours": 15.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1124260",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Parkitect",
+        "Planet Coaster",
+        "Snowcat Simulator"
+      ],
+      "similar_games_source": "Editorial recommendations based on winter resort construction and transport planning.",
+      "media": {
+        "directory": "2024-02/Snowtopia- Ski Resort Builder",
+        "images": [
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/header.jpg?t=1727781021",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/capsule_231x87.jpg?t=1727781021",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/capsule_184x69.jpg?t=1727781021",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/ss_ad4c90faa2ac5f383933875c21cca61e13d3d1c4.1920x1080.jpg?t=1727781021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/ss_b018e7b413520eb4f3c61cb811e7110d203043db.1920x1080.jpg?t=1727781021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/ss_3c9191beef128c393d1ebef812d254d5a7ad05be.1920x1080.jpg?t=1727781021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-02/Snowtopia- Ski Resort Builder/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124260/ss_c199788805803e0b0a777ab5163e51517b0ca159.1920x1080.jpg?t=1727781021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Snowtopia - Full Launch Trailer",
+          "video_id": "G1PkUZ5qrTY",
+          "watch_url": "https://www.youtube.com/watch?v=G1PkUZ5qrTY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/G1PkUZ5qrTY"
+        },
+        "local_media_page": "2024-02/Snowtopia- Ski Resort Builder/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Early Access Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819738/movie.293x165.jpg?t=1611669679",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1124260/343348/ea3d7ced1ccd43ce7144a0aa192e9d9c266f264b/1751191870/hls_264_master.m3u8?t=1611669679"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-february-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1124260&cc=us&l=en"
+      }
+    }
+  ]
+}

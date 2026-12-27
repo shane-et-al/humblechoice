@@ -1,0 +1,1735 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-04",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1n39/humble_choice_april_2025",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Tomb Raider I-III Remastered",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2478970,
+      "release": {
+        "pc_release_date": "Feb 13, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aspyr",
+          "Crystal Dynamics"
+        ],
+        "publishers": [
+          "Aspyr"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2478970/",
+        "steam_listing_url": "https://store.steampowered.com/app/2478970/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/2478970/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Discover Lara Croft’s Original Adventures, Lovingly Restored – Now with New Challenge Mode",
+        "source": "https://store.steampowered.com/app/2478970/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Female Protagonist",
+        "Action-Adventure",
+        "Action",
+        "Exploration",
+        "Old School",
+        "3D",
+        "Singleplayer",
+        "Adventure",
+        "Puzzle",
+        "Classic",
+        "Controller",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2478970"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/tomb-raider-i-iii-remastered/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/tomb-raider-i-iii-remastered-starring-lara-croft"
+        },
+        "steam": {
+          "positive_percent": 89.5,
+          "review_count": 6849,
+          "positive_count": 6128,
+          "negative_count": 721,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2478970",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 104,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2478970/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 39,
+          "main_plus_extras_hours": 70,
+          "completionist_hours": 94,
+          "source": "https://isthereanydeal.com/game/tomb-raider-i-iii-remastered/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 255,
+        "steam_median_hours": 4.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2478970",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tomb Raider: Anniversary",
+        "Indiana Jones and the Infernal Machine",
+        "Prince of Persia: The Sands of Time"
+      ],
+      "similar_games_source": "Editorial recommendations based on acrobatic exploration and ancient puzzles.",
+      "media": {
+        "directory": "2025-04/Tomb Raider I-III Remastered",
+        "images": [
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/a94ccfdb7582dc5564cdf736b0f239531b66bf1d/header.jpg?t=1788752575",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/f927574d6540b84ccb18922e46d85865bb8d6799/capsule_231x87.jpg?t=1788752575",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/f927574d6540b84ccb18922e46d85865bb8d6799/capsule_184x69.jpg?t=1788752575",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/a7415858b1cfe52d8b5393ef222d54ae2ca710ca/ss_a7415858b1cfe52d8b5393ef222d54ae2ca710ca.1920x1080.jpg?t=1788752575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/c5ac8cd6dc13fc199e767df2e56dd4d5cf5b7f68/ss_c5ac8cd6dc13fc199e767df2e56dd4d5cf5b7f68.1920x1080.jpg?t=1788752575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/e940ad0eeec4958bdd20f0490529426acf1e5027/ss_e940ad0eeec4958bdd20f0490529426acf1e5027.1920x1080.jpg?t=1788752575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Tomb Raider I-III Remastered/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_473d64db7b83d6eaf8d47cadec83dd55bc1e9b5e.1920x1080.jpg?t=1788752575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tomb Raider I-III Remastered | Official Launch Trailer",
+          "video_id": "Q_vH_0gpVlk",
+          "watch_url": "https://www.youtube.com/watch?v=Q_vH_0gpVlk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q_vH_0gpVlk"
+        },
+        "local_media_page": "2025-04/Tomb Raider I-III Remastered/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Tomb Raider I-III Remastered Challenge Mode Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257298686/ee6a959da891bcaae6ab7b4905c0dc0e0c15d23b/movie_600x337.jpg?t=1773331350",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2478970/619401979/91fad9fea22b8fc06a635da0a0bb7479d0110485/1772768667/hls_264_master.m3u8?t=1773331350"
+          },
+          {
+            "title": "Tomb Raider I-III Remastered Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257000645/movie.293x165.jpg?t=1707889124",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2478970/661828/5dac2e40c0cfbbe7093ebff12e9211698e24d269/1750815598/hls_264_master.m3u8?t=1707889124"
+          },
+          {
+            "title": "Tomb Raider I-III Remastered Starring Lara Croft Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988264/movie.293x165.jpg?t=1707889129",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2478970/639323/2c77af8d9e491647f45222619cabf2cbbe556b6d/1750815597/hls_264_master.m3u8?t=1707889129"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2478970&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DREDGE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1562430,
+      "release": {
+        "pc_release_date": "Mar 30, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Salt Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1562430/",
+        "steam_listing_url": "https://store.steampowered.com/app/1562430/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1562430/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DREDGE is a single-player fishing adventure with a sinister undercurrent. Sell your catch, upgrade your boat, and dredge the depths for long-buried secrets. Explore a mysterious archipelago and discover why some things are best left forgotten.",
+        "source": "https://store.steampowered.com/app/1562430/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Exploration",
+        "Fishing",
+        "Lovecraftian",
+        "Open World",
+        "Adventure",
+        "Inventory Management",
+        "Mystery",
+        "Atmospheric",
+        "Psychological Horror",
+        "Singleplayer",
+        "Horror",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1562430"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dredge",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/dredge"
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 49309,
+          "positive_count": 47259,
+          "negative_count": 2050,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1562430",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 593,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1562430/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 21,
+          "source": "https://www.dekudeals.com/items/dredge",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 399,
+        "steam_median_hours": 6.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1562430",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sunless Sea",
+        "Dave the Diver",
+        "Moonglow Bay"
+      ],
+      "similar_games_source": "Editorial recommendations based on fishing and exploration with unsettling mysteries.",
+      "media": {
+        "directory": "2025-04/DREDGE",
+        "images": [
+          {
+            "path": "2025-04/DREDGE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/d6c28e6402e85395421ac06ac86cdb0e28b48e27/capsule_231x87.jpg?t=1793158823",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/d6c28e6402e85395421ac06ac86cdb0e28b48e27/capsule_184x69.jpg?t=1793158823",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_70f88014423ed93eaa111c0d0daca2c500f76908.1920x1080.jpg?t=1793158823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_d4d4b14c5cd071307e27b4e9737f23f28b096248.1920x1080.jpg?t=1793158823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_9529104cde1af2ffbb715cab42bbb3012fb9b7d8.1920x1080.jpg?t=1793158823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/DREDGE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/ss_b60f2ff50997c5da29fcd783770053263aac26c0.1920x1080.jpg?t=1793158823",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DREDGE | Launch Trailer",
+          "video_id": "BrRWb7tFxR8",
+          "watch_url": "https://www.youtube.com/watch?v=BrRWb7tFxR8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BrRWb7tFxR8"
+        },
+        "local_media_page": "2025-04/DREDGE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "DREDGE: Complete Edition Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257052901/movie.293x165.jpg?t=1725614790",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1562430/751913/2f166531a359b6bbad73e42bb417a30b2eb61798/1750701525/hls_264_master.m3u8?t=1725614790"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256938596/movie.293x165.jpg?t=1680192002",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1562430/553322/db0df35acf025e6ecd0c3305a8b97ed97c0bab33/1750701500/hls_264_master.m3u8?t=1680192002"
+          },
+          {
+            "title": "Update 3 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970250/movie.293x165.jpg?t=1695055166",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1562430/608861/680db670dbc1eeb05185b000ed458f106f825856/1750701525/hls_264_master.m3u8?t=1695055166"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256928385/movie.293x165.jpg?t=1680171045",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1562430/535315/5c47677e95ebf76ce5026c01ab60fb82664e53b5/1750701489/hls_264_master.m3u8?t=1680171045"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903110/movie.293x165.jpg?t=1680171049",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1562430/491552/d660424ef5f5b2dbe26feec5545222ab434ee8c8/1750701487/hls_264_master.m3u8?t=1680171049"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1562430&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Aliens: Dark Descent",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1150440,
+      "release": {
+        "pc_release_date": "Jun 19, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tindalos Interactive"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1150440/",
+        "steam_listing_url": "https://store.steampowered.com/app/1150440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1150440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Planet Lethe.",
+        "source": "https://store.steampowered.com/app/1150440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Tactical",
+        "Action",
+        "RTS",
+        "Real Time Tactics",
+        "Sci-fi",
+        "Singleplayer",
+        "Aliens",
+        "Top-Down",
+        "Dark",
+        "Horror",
+        "Survival"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1150440"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/aliens-dark-descent?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/aliens-dark-descent"
+        },
+        "steam": {
+          "positive_percent": 87.9,
+          "review_count": 15652,
+          "positive_count": 13751,
+          "negative_count": 1901,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1150440",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 102,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1150440/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25.5,
+          "main_plus_extras_hours": 33,
+          "completionist_hours": 47.5,
+          "source": "https://www.dekudeals.com/items/aliens-dark-descent",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 898,
+        "steam_median_hours": 14.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1150440",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darkwood",
+        "Red Solstice 2: Survivors",
+        "Space Hulk: Tactics"
+      ],
+      "similar_games_source": "Editorial recommendations based on real-time squad tactics under alien attack.",
+      "media": {
+        "directory": "2025-04/Aliens- Dark Descent",
+        "images": [
+          {
+            "path": "2025-04/Aliens- Dark Descent/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/header.jpg?t=1757943677",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/capsule_231x87.jpg?t=1757943677",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/capsule_184x69.jpg?t=1757943677",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_613cab01d11c191e5edf899e45218282ba231b6c.1920x1080.jpg?t=1757943677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_7947e366afc7b13a627e7773092e00a06a88201f.1920x1080.jpg?t=1757943677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_0b85b226de1d88cb57b34a91bc5329d535a0ca2e.1920x1080.jpg?t=1757943677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Aliens- Dark Descent/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/ss_509fb1ba0eba05ed227b39d6c2acd715fa080017.1920x1080.jpg?t=1757943677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Aliens: Dark Descent - Launch Trailer",
+          "video_id": "1RBHmsKl624",
+          "watch_url": "https://www.youtube.com/watch?v=1RBHmsKl624",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1RBHmsKl624"
+        },
+        "local_media_page": "2025-04/Aliens- Dark Descent/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Aliens: Dark Descent - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953835/movie.293x165.jpg?t=1687267994",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/579726/a9d9488dcc89312f04e7f4d499dde222f2dcafc2/1750628671/hls_264_master.m3u8?t=1687267994"
+          },
+          {
+            "title": "Aliens: Dark Descent - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953049/movie.293x165.jpg?t=1686836210",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/578488/234f7b715c41e353053c0753a0048bdd319055c0/1750628671/hls_264_master.m3u8?t=1686836210"
+          },
+          {
+            "title": "Aliens: Dark Descent - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948959/movie.293x165.jpg?t=1685021796",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/571513/c9f61b082385e4be696499b22ea0f75dc304158a/1750628671/hls_264_master.m3u8?t=1685021796"
+          },
+          {
+            "title": "Aliens: Dark Descent - Official Pre-order Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256943206/movie.293x165.jpg?t=1682516869",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/561498/0d6cfd3dd719e770c27836f6c13e3045c6979f6c/1750629767/hls_264_master.m3u8?t=1682516869"
+          },
+          {
+            "title": "Aliens: Dark Descent - Commented Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256937174/movie.293x165.jpg?t=1679497175",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/550787/39ff62b211f2515af594f961ca589c0c77fdd57c/1750628612/hls_264_master.m3u8?t=1679497175"
+          },
+          {
+            "title": "Aliens: Dark Descent - Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890727/movie.293x165.jpg?t=1654798030",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150440/470310/faf232c5a8d0a1e1e30a7a18888551e20138bd72/1750628609/hls_264_master.m3u8?t=1654798030"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1150440&cc=us&l=en"
+      }
+    },
+    {
+      "name": "1000xRESIST",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1675830,
+      "release": {
+        "pc_release_date": "May 9, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "sunset visitor 斜陽過客"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1675830/",
+        "steam_listing_url": "https://store.steampowered.com/app/1675830/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1675830/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "1000xRESIST is a thrilling sci-fi adventure. The year is unknown, and a disease spread by an alien invasion keeps you underground. You are Watcher. You dutifully fulfil your purpose in serving the ALLMOTHER, until the day you discover a shocking secret that changes everything.",
+        "source": "https://store.steampowered.com/app/1675830/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Female Protagonist",
+        "Thriller",
+        "Futuristic",
+        "Post-apocalyptic",
+        "3D",
+        "Story Rich",
+        "Walking Simulator",
+        "Visual Novel",
+        "Sci-fi",
+        "Psychological Horror",
+        "Narrative",
+        "Anime"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1675830"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Gamepad Recommended",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/1000xresist?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/1000xresist"
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 5542,
+          "positive_count": 5310,
+          "negative_count": 232,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1675830",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 94,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1675830/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/1000xresist",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 470,
+        "steam_median_hours": 7.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1675830",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "NieR: Automata",
+        "SIGNALIS",
+        "13 Sentinels: Aegis Rim"
+      ],
+      "similar_games_source": "Editorial recommendations based on science-fiction storytelling and fragmented memories.",
+      "media": {
+        "directory": "2025-04/1000xRESIST",
+        "images": [
+          {
+            "path": "2025-04/1000xRESIST/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/header.jpg?t=1795802669",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/b81cf765f762c10fd2f2e616a9d92b212ebe8d08/capsule_231x87.jpg?t=1795802669",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/b81cf765f762c10fd2f2e616a9d92b212ebe8d08/capsule_184x69.jpg?t=1795802669",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/ss_31555847848f488834c689a1bae292c1277a11fa.1920x1080.jpg?t=1795802669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/ss_dcb4a4f1976652d191b459dfea395543f55d7a6c.1920x1080.jpg?t=1795802669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/ss_3356fdfb22efb582924561944494100bf8823a51.1920x1080.jpg?t=1795802669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/1000xRESIST/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/ss_00df2986d4bff270a9bde6140b4192462584a00f.1920x1080.jpg?t=1795802669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "1000xRESIST - Official Trailer | The Indie Horror Showcase 2023",
+          "video_id": "p0ZnmAu65XM",
+          "watch_url": "https://www.youtube.com/watch?v=p0ZnmAu65XM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/p0ZnmAu65XM"
+        },
+        "local_media_page": "2025-04/1000xRESIST/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1000xRESIST Localization Update - Out Now - English",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257226691/11b9717d96091e52216b9e968cfd327808ccb2e5/movie_600x337.jpg?t=1762271622",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1675830/611562886/d658e0ec627a330de9cc2f5fa9b92b0ebe20db3c/1762264354/hls_264_master.m3u8?t=1762271622"
+          },
+          {
+            "title": "1000xRESIST Launch Trailer (Flashing Lights)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021303/movie.293x165.jpg?t=1739145265",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1675830/696847/1caa95b60c61d6a4b9f57ba0eb41b6aeb56451ea/1750722876/hls_264_master.m3u8?t=1739145265"
+          },
+          {
+            "title": "Hekki Allmo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976557/movie.293x165.jpg?t=1713286975",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1675830/619783/bf8c96675619dca4f2e654cf16080c9361fd9f1a/1750722825/hls_264_master.m3u8?t=1713286975"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1675830&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nova Lands",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1501610,
+      "release": {
+        "pc_release_date": "Jun 22, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "BEHEMUTT"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1501610/",
+        "steam_listing_url": "https://store.steampowered.com/app/1501610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1501610/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Nova Lands is a factory building, exploration, and island management game. Explore, engage in combat, and automate your industry. The planet you’re on is full of mysteries, creatures, people, and things to do. Welcome to your new home amongst the stars!",
+        "source": "https://store.steampowered.com/app/1501610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Automation",
+        "Base-Building",
+        "Sandbox",
+        "Adventure",
+        "Open World Survival Craft",
+        "Pixel Graphics",
+        "Resource Management",
+        "Survival",
+        "Robots",
+        "Open World",
+        "Crafting",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1501610"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/nova-lands"
+        },
+        "steam": {
+          "positive_percent": 90.5,
+          "review_count": 2542,
+          "positive_count": 2300,
+          "negative_count": 242,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1501610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1501610/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 27,
+          "source": "https://www.dekudeals.com/items/nova-lands",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 207,
+        "steam_median_hours": 3.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1501610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Forager",
+        "Factorio",
+        "Autonauts"
+      ],
+      "similar_games_source": "Editorial recommendations based on island automation and resource gathering.",
+      "media": {
+        "directory": "2025-04/Nova Lands",
+        "images": [
+          {
+            "path": "2025-04/Nova Lands/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/header.jpg?t=1769181148",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/capsule_231x87.jpg?t=1769181148",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/capsule_184x69.jpg?t=1769181148",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/ss_0c3762e0d9bdaaa153e6c88a43a31bce4ace5863.1920x1080.jpg?t=1769181148",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/ss_10840014566b9375e62356a973c517c48de4c1f9.1920x1080.jpg?t=1769181148",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/ss_33fef1a016708b8b0367640262fc255c1bb1eac8.1920x1080.jpg?t=1769181148",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nova Lands/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/ss_f87fcd964c0bfe3f636909182399760e8c9d980c.1920x1080.jpg?t=1769181148",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nova Lands - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "6i0MrIj6vY4",
+          "watch_url": "https://www.youtube.com/watch?v=6i0MrIj6vY4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6i0MrIj6vY4"
+        },
+        "local_media_page": "2025-04/Nova Lands/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Nova Lands - Available Now!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256954600/movie.293x165.jpg?t=1687456593",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1501610/580976/f4abd164cdd620d8fbffce4bbdfd11e08ea03670/1750695677/hls_264_master.m3u8?t=1687456593"
+          },
+          {
+            "title": "Nova Lands - Quantum Gravity Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256986604/movie.293x165.jpg?t=1701704220",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1501610/636564/5173757745ff442529d339d41f3d186dee0dbc86/1750695699/hls_264_master.m3u8?t=1701704220"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1501610&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Diplomacy is Not an Option",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1272320,
+      "release": {
+        "pc_release_date": "Oct 4, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Door 407"
+        ],
+        "publishers": [
+          "Door 407"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1272320/",
+        "steam_listing_url": "https://store.steampowered.com/app/1272320/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/1272320/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build a medieval city and defend it against more than 25,000 enemies in this survival RTS. Feed your people, fortify the walls and raise an army. Pause the battle to give orders, then watch every arrow and catapult shot fly.",
+        "source": "https://store.steampowered.com/app/1272320/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Resource Management",
+        "Medieval",
+        "Historical",
+        "Zombies",
+        "Base-Building",
+        "Colony Sim",
+        "RTS",
+        "Tower Defense",
+        "Action RTS",
+        "Difficult",
+        "Strategy",
+        "Survival"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1272320"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/diplomacy-is-not-an-option?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.9,
+          "review_count": 11269,
+          "positive_count": 9679,
+          "negative_count": 1590,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1272320",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 134,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1272320/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 35,
+          "main_plus_extras_hours": 52,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/diplomacy-is-not-an-option",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 416,
+        "steam_median_hours": 6.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1272320",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "They Are Billions",
+        "Age of Darkness: Final Stand",
+        "The Last Spell"
+      ],
+      "similar_games_source": "Editorial recommendations based on base building and wave defense.",
+      "media": {
+        "directory": "2025-04/Diplomacy is Not an Option",
+        "images": [
+          {
+            "path": "2025-04/Diplomacy is Not an Option/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/b9da657ce0d6cf9e7229d908df712a0397c3b61c/header_alt_assets_14.jpg?t=1798035473",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/5717c02761c7f5e611db94aa3c5a832f2bc33a74/capsule_231x87_alt_assets_14.jpg?t=1798035473",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/5717c02761c7f5e611db94aa3c5a832f2bc33a74/capsule_184x69_alt_assets_14.jpg?t=1798035473",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/ss_287c59516b1bdb13c8c44427b8eee522c27bace2.1920x1080.jpg?t=1798035473",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/ss_8445452856adbc856f2ee9d1a4c5c36c1f04cbf9.1920x1080.jpg?t=1798035473",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/ss_49d5b616e90c1540abe95a2da803ad7a797dd7b6.1920x1080.jpg?t=1798035473",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Diplomacy is Not an Option/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272320/ss_e3e07e47b58c9cd7732e4a705e8b7d3d9d48509c.1920x1080.jpg?t=1798035473",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Diplomacy is Not an Option - Official Version 1.0 Launch Trailer",
+          "video_id": "mbAG9VMXIxY",
+          "watch_url": "https://www.youtube.com/watch?v=mbAG9VMXIxY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mbAG9VMXIxY"
+        },
+        "local_media_page": "2025-04/Diplomacy is Not an Option/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "New maps EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257566291/a8d789f9c38155005bad180fbac5d681229434fc/movie_600x337.jpg?t=1797530811",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/271994301/38e8cc5ba79b1114161744a7bc8c7e8fc3bd16d0/1797523127/hls_264_master.m3u8?t=1797530811"
+          },
+          {
+            "title": "DLC out now EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257499241/097774e97963806a89399d75cc15b72658856d09/movie_600x337.jpg?t=1794333738",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/545343201/0fedbc78976cd92e17ac0f17be5da2d1c0cdf321/1794250759/hls_264_master.m3u8?t=1794333738"
+          },
+          {
+            "title": "Hot Update EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257365499/c2c0541bd2ca3423229ef3891b5733562bbf7641/movie_600x337.jpg?t=1782407085",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/553530698/314d2e75282c5615e9ddc14ca565ad2c9dcf5d75/1782394385/hls_264_master.m3u8?t=1782407085"
+          },
+          {
+            "title": "DLC date announcement trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257442703/07e9faa88824818a9b6c44ea024383cce15d0ee3/movie_600x337.jpg?t=1790874350",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/1498600023/87b975c026a765f841db7f9dedc00494a4ca6355/1790863131/hls_264_master.m3u8?t=1790874350"
+          },
+          {
+            "title": "DLC announcement trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409008/1c46ea0497966e65bcef3b1dd6d4f3aa9b59bcfe/movie_600x337.jpg?t=1787743225",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/1488928617/15e8e50ff60dee66a72e57203ce69a32b2eb47dc/1787742591/hls_264_master.m3u8?t=1787743225"
+          },
+          {
+            "title": "Penetrative Update EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407382/645968d267b4f5d3db47cb44fffbd1f8c0c32085/movie_600x337.jpg?t=1787590917",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/209551429/a40505a6fce537bf41b4100dccc64b93d5c0a1b0/1787589288/hls_264_master.m3u8?t=1787590917"
+          },
+          {
+            "title": "Tacticon Update EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257373895/9a3266e4156c8b61fff76c6b72a06e5647a08157/movie_600x337.jpg?t=1783620561",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/1082242692/bc5769bdea351a3bf01ad9e2452b8fc2d2e4de4e/1783620006/hls_264_master.m3u8?t=1783620561"
+          },
+          {
+            "title": "Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257060863/5f535dc6ba45827166d4b642da7737782d0987ac/movie_600x337.jpg?t=1728046298",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/764943/840f02814f47eea7d068f009bd2d5f392ffaaae9/1750658990/hls_264_master.m3u8?t=1728046298"
+          },
+          {
+            "title": "Bigger, Longer Update EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257344262/af0788789288c1be2f9aec1d9d2a387cf740baf4/movie_600x337.jpg?t=1779901255",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/382360980/313ee148968f7be178f33286b2454470d5d65ceb/1779898659/hls_264_master.m3u8?t=1779901255"
+          },
+          {
+            "title": "Deep Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257322804/af210101580d2900c95a7bf18a163ee9922cd2f1/movie_600x337.jpg?t=1777021827",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/589443271/ab5ef837227d2585fae1b8f15c219331a8d7ba75/1777019327/hls_264_master.m3u8?t=1777021827"
+          },
+          {
+            "title": "Release New Easy Difficulty",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257252057/24ebfd17a95cd847bd292d64768e7e942e7abc5c/movie_600x337.jpg?t=1766081008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/563789956/0923246634ebd7c7b1bcfdc4247328a117566e87/1766056396/hls_264_master.m3u8?t=1766081008"
+          },
+          {
+            "title": "Release Undead Rework trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257233853/856f4b4a0a1b2e1f7f1961872d06f12b397e307e/movie_600x337.jpg?t=1763485780",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/688225400/5bd55c9204dcfe872164898d16a1a436d57a04b7/1763468038/hls_264_master.m3u8?t=1763485780"
+          },
+          {
+            "title": "Map Editor Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257138576/f310bd055e3410ba04bca4a91136c9d5b23fd76f/movie_600x337.jpg?t=1747069211",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/1048182219/16e7011c80424f8950039b8417ec467c80fd55a1/1750659168/hls_264_master.m3u8?t=1747069211"
+          },
+          {
+            "title": "Undead update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257074885/24e9fec800c3a96406ee0f74238a8efe5081bc1d/movie_600x337.jpg?t=1732017389",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/788082/ed44a7a508e8fe2f0990513fc65c3f4f9b87ccf9/1750658994/hls_264_master.m3u8?t=1732017389"
+          },
+          {
+            "title": "Gameplay trailer 10.2024",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257061550/95db591aae4f8017bd18bae5d859130f2163d6f1/movie_600x337.jpg?t=1728046304",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/766171/5c2a253a8bd8a445245a6e0dcf9fafe0b518d34c/1750658993/hls_264_master.m3u8?t=1728046304"
+          },
+          {
+            "title": "Trailer #1 remaster 9 feb fixed",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256869325/movie.293x165.jpg?t=1642243237",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272320/432012/8d91c1f59639088222eac137781aafa586b97282/1750658930/hls_264_master.m3u8?t=1642243237"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1272320&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Distant Worlds 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1531540,
+      "release": {
+        "pc_release_date": "Mar 10, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "CodeForce"
+        ],
+        "publishers": [
+          "Slitherine Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1531540/",
+        "steam_listing_url": "https://store.steampowered.com/app/1531540/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 17.49,
+        "source": "https://store.steampowered.com/app/1531540/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Distant Worlds 2 is a vast, pausable real-time 4X space strategy game.",
+        "source": "https://store.steampowered.com/app/1531540/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "4X",
+        "Grand Strategy",
+        "Space",
+        "Sci-fi",
+        "3D",
+        "Singleplayer",
+        "Procedural Generation",
+        "Combat",
+        "Real-Time with Pause",
+        "Early Access"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1531540"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/distant-worlds-2/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/distant-worlds-2"
+        },
+        "steam": {
+          "positive_percent": 71.7,
+          "review_count": 2692,
+          "positive_count": 1929,
+          "negative_count": 763,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1531540",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": 90.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/distant-worlds-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1160,
+        "steam_median_hours": 19.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1531540",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stellaris",
+        "Galactic Civilizations IV",
+        "Aurora 4X"
+      ],
+      "similar_games_source": "Editorial recommendations based on large-scale space simulation and diplomacy.",
+      "media": {
+        "directory": "2025-04/Distant Worlds 2",
+        "images": [
+          {
+            "path": "2025-04/Distant Worlds 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/header.jpg?t=1791550575",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/capsule_231x87.jpg?t=1791550575",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/capsule_184x69.jpg?t=1791550575",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/301f7c94e7b2a7fce7e2ea842cb116a4c953cd07/ss_301f7c94e7b2a7fce7e2ea842cb116a4c953cd07.1920x1080.jpg?t=1791550575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/323a83df53e3dd8b9270a6235f14d8e9b7d2e70a/ss_323a83df53e3dd8b9270a6235f14d8e9b7d2e70a.1920x1080.jpg?t=1791550575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/fb35685d55a9d5e601d3ec24f6f0327dfa4dff12/ss_fb35685d55a9d5e601d3ec24f6f0327dfa4dff12.1920x1080.jpg?t=1791550575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Distant Worlds 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1531540/7b1146f8bc168df1e6c2d8a901e68100c18fa58f/ss_7b1146f8bc168df1e6c2d8a901e68100c18fa58f.1920x1080.jpg?t=1791550575",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Distant Worlds 2 | Release Date Announcement",
+          "video_id": "M5KubosA__M",
+          "watch_url": "https://www.youtube.com/watch?v=M5KubosA__M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/M5KubosA__M"
+        },
+        "local_media_page": "2025-04/Distant Worlds 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877304/movie.293x165.jpg?t=1646923661",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/446023/9795acab6d6c456017b6768daf2eef2f45605ee7/1750698181/hls_264_master.m3u8?t=1646923661"
+          },
+          {
+            "title": "Two minutes video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877303/movie.293x165.jpg?t=1646923669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/446022/f5eeaf879aab37f8dad9e97dc37ab280c84e0850/1750698179/hls_264_master.m3u8?t=1646923669"
+          },
+          {
+            "title": "Tutorial 3 - War and Conflicts",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877003/movie.293x165.jpg?t=1646755057",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/445485/1b41461e5d15fdecea444a8f614d777e5cda59d8/1750698178/hls_264_master.m3u8?t=1646755057"
+          },
+          {
+            "title": "Tutorial 2 - Diplomacy",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877002/movie.293x165.jpg?t=1646755062",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/445484/75431a79bade7d43cb9730a51ef146ca682ceead/1750698170/hls_264_master.m3u8?t=1646755062"
+          },
+          {
+            "title": "Tutorial 1 - Economy",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876997/movie.293x165.jpg?t=1646755067",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/445477/a8f082650138cb97c5e464f5fda36441eda820a3/1750698170/hls_264_master.m3u8?t=1646755067"
+          },
+          {
+            "title": "Mortalens Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256845377/movie.293x165.jpg?t=1628083206",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/390075/b1ffcd78b5f71859b16eddfe99c149d88797cb20/1750698166/hls_264_master.m3u8?t=1628083206"
+          },
+          {
+            "title": "Ackdarian Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819654/movie.293x165.jpg?t=1611654896",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1531540/343185/e913154ce01e4ff562a96be2f6e4025dbd80c783/1750698159/hls_264_master.m3u8?t=1611654896"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1531540&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nomad Survival",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1929870,
+      "release": {
+        "pc_release_date": "Oct 8, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Fox Knocks"
+        ],
+        "publishers": [
+          "The Fox Knocks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1929870/",
+        "steam_listing_url": "https://store.steampowered.com/app/1929870/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 3.49,
+        "source": "https://store.steampowered.com/app/1929870/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Battle against hordes of enemies, conquer Boss encounters, and explore various character and skill combinations in this time-based auto-attacking Roguelite in your quest to become stronger and defeat the most menacing of creatures that lay in wait at the end of each run.",
+        "source": "https://store.steampowered.com/app/1929870/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Bullet Hell",
+        "Rogue-lite",
+        "Auto Battler",
+        "PvE",
+        "Rogue-like",
+        "2D",
+        "Character Customization",
+        "Top-Down",
+        "Pixel Graphics",
+        "Action",
+        "Deckbuilding"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1929870"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 84.7,
+          "review_count": 2059,
+          "positive_count": 1745,
+          "negative_count": 314,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1929870",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1n39/humble_choice_april_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 37,
+          "source": "https://www.dekudeals.com/items/nomad-survival",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 244,
+        "steam_median_hours": 4.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1929870",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire Survivors",
+        "Brotato",
+        "Halls of Torment"
+      ],
+      "similar_games_source": "Editorial recommendations based on survival against hordes with automatic attacks.",
+      "media": {
+        "directory": "2025-04/Nomad Survival",
+        "images": [
+          {
+            "path": "2025-04/Nomad Survival/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/header.jpg?t=1758053274",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/capsule_231x87.jpg?t=1758053274",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/capsule_184x69.jpg?t=1758053274",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/ss_585c5f91fbf86ea613ebca15b71979c7cc978fad.1920x1080.jpg?t=1758053274",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/ss_a8cc4b584ac2ee87771b4b0d2939a295c04a8d10.1920x1080.jpg?t=1758053274",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/ss_78d83315f96dd275dfdb4f9de376a875d2c6b38d.1920x1080.jpg?t=1758053274",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-04/Nomad Survival/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1929870/ss_d667803cd1628360296a9756e50c62a1e32ae428.1920x1080.jpg?t=1758053274",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nomad Survival 1.0 Release - Trailer",
+          "video_id": "zbmhXxZcF1E",
+          "watch_url": "https://www.youtube.com/watch?v=zbmhXxZcF1E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zbmhXxZcF1E"
+        },
+        "local_media_page": "2025-04/Nomad Survival/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Nomad Survival 1.0 Release - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256909920/movie.293x165.jpg?t=1665275483",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1929870/503192/76795c92f5e8e845ab91d22cd498764d3c7c416c/1751049468/hls_264_master.m3u8?t=1665275483"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/04/humble-choice-for-april-2025-has-a-quality-list-of-games/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1929870&cc=us&l=en"
+      }
+    }
+  ]
+}

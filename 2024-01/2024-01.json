@@ -1,0 +1,1636 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-01",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "The Doctor Strange Defenders Skin was an additional key subject to availability. https://www.indiegamebundles.com/humble-choice-january-2024/",
+    "The Red Lantern launched on PC before Steam. https://store.epicgames.com/p/the-red-lantern",
+    "Twin Mirror launched on PC before Steam. https://store.epicgames.com/news/pre-purchase-twin-mirror-on-the-epic-games-store-and-get-the-digital-soundtrack-for-free"
+  ],
+  "games": [
+    {
+      "name": "Marvel's Midnight Suns",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Doctor Strange Defenders Skin",
+          "storefront_url": "https://store.steampowered.com/app/1712442/",
+          "regular_price_usd": 2.99
+        }
+      ],
+      "steam_app_id": 368260,
+      "release": {
+        "pc_release_date": "Dec 1, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Firaxis Games"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/368260/",
+        "steam_listing_url": "https://store.steampowered.com/app/368260/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/368260/",
+        "included_content_regular_price": 2.99
+      },
+      "description": {
+        "short": "FIGHT AND STRATEGIZE LIKE A SUPER HERO IN THE DARKER CORNERS OF THE MARVEL UNIVERSE. Play as The Hunter, a legendary demon slayer who must lead a team of Super Heroes and supernatural warriors facing apocalyptic threats.",
+        "source": "https://store.steampowered.com/app/368260/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Superhero",
+        "Turn-Based Tactics",
+        "Deckbuilding",
+        "Turn-Based Strategy",
+        "Tactical RPG",
+        "Turn-Based Combat",
+        "Character Customization",
+        "Card Game",
+        "Strategy RPG",
+        "RPG",
+        "Card Battler",
+        "Tactical"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=368260"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "In-App Purchases",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/marvels-midnight-suns?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/marvels-midnight-suns"
+        },
+        "steam": {
+          "positive_percent": 82.1,
+          "review_count": 17491,
+          "positive_count": 14364,
+          "negative_count": 3127,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=368260",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 175,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/368260/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 40.5,
+          "main_plus_extras_hours": 66,
+          "completionist_hours": 97.5,
+          "source": "https://www.dekudeals.com/items/marvels-midnight-suns",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 360,
+        "steam_median_hours": 6.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=368260",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM 2",
+        "Into the Breach",
+        "Slay the Spire"
+      ],
+      "similar_games_source": "Editorial recommendations based on card-based squad tactics.",
+      "media": {
+        "directory": "2024-01/Marvel's Midnight Suns",
+        "images": [
+          {
+            "path": "2024-01/Marvel's Midnight Suns/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/d196b7c7f06339695d602b59f654893bddb11085/header.jpg?t=1797544383",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/22ceb95668e63bebc3ea4a9970e0b40cfe375b0c/capsule_231x87.jpg?t=1797544383",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/22ceb95668e63bebc3ea4a9970e0b40cfe375b0c/capsule_184x69.jpg?t=1797544383",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_c0f0441356bbad5922c0f0c91ba0798762f3fc5d.1920x1080.jpg?t=1797544383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_0221de76207668cc07a2e70fe41f669cf8cc7f3e.1920x1080.jpg?t=1797544383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_54800f81215b8494ea5eea0367e29394a628cecf.1920x1080.jpg?t=1797544383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Marvel's Midnight Suns/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/ss_25d7501c1db6998ce4398aa9be4e0bf71f77d402.1920x1080.jpg?t=1797544383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Marvel's Midnight Suns | Official Launch Trailer",
+          "video_id": "kTHMbNo4-n8",
+          "watch_url": "https://www.youtube.com/watch?v=kTHMbNo4-n8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kTHMbNo4-n8"
+        },
+        "local_media_page": "2024-01/Marvel's Midnight Suns/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Card Gameplay - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918747/movie.293x165.jpg?t=1669957282",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/368260/518242/77afdbba9531ffe6a129401c32cbb9c2b27aa13e/1750518201/hls_264_master.m3u8?t=1669957282"
+          },
+          {
+            "title": "Accolades - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918943/movie.293x165.jpg?t=1669957277",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/368260/518538/42089cfad7b9f4d139cc6744071b9bb23a67198a/1750518215/hls_264_master.m3u8?t=1669957277"
+          },
+          {
+            "title": "Launch - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918746/movie.293x165.jpg?t=1669957287",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/368260/518240/e0e35b750ad091aac49119eb930c21a3f8239056/1750518199/hls_264_master.m3u8?t=1669957287"
+          },
+          {
+            "title": "Welcome to the Abbey Launch - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918745/movie.293x165.jpg?t=1669957292",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/368260/518238/31194ba9717c5c4eef6f72d716542ddb3a60fe6d/1750518191/hls_264_master.m3u8?t=1669957292"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=368260&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Two Point Campus",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1649080,
+      "release": {
+        "pc_release_date": "Aug 9, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Two Point Studios"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1649080/",
+        "steam_listing_url": "https://store.steampowered.com/app/1649080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1649080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build the university of your dreams with Two Point Campus, the sim with a twist from the makers of Two Point Hospital. Build, hire staff and run an academic institution packed with wild courses.",
+        "source": "https://store.steampowered.com/app/1649080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Management",
+        "Simulation",
+        "Building",
+        "Strategy",
+        "City Builder",
+        "Casual",
+        "Sandbox",
+        "Funny",
+        "Cartoony",
+        "Comedy",
+        "Isometric",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1649080"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/two-point-campus?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/two-point-campus"
+        },
+        "steam": {
+          "positive_percent": 88.9,
+          "review_count": 6055,
+          "positive_count": 5383,
+          "negative_count": 672,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1649080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 65,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1649080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 27,
+          "main_plus_extras_hours": 51,
+          "completionist_hours": 66.5,
+          "source": "https://www.dekudeals.com/items/two-point-campus",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 236,
+        "steam_median_hours": 3.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1649080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Two Point Hospital",
+        "Planet Zoo",
+        "Academia: School Simulator"
+      ],
+      "similar_games_source": "Editorial recommendations based on campus and staff management.",
+      "media": {
+        "directory": "2024-01/Two Point Campus",
+        "images": [
+          {
+            "path": "2024-01/Two Point Campus/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/header.jpg?t=1763646611",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/capsule_231x87.jpg?t=1763646611",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/capsule_184x69.jpg?t=1763646611",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/ss_16f479087b83c987b75851de4f7fd0315c53081e.1920x1080.jpg?t=1763646611",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/ss_6adf00577f8e428f8768a7153d47a26187fbb7bc.1920x1080.jpg?t=1763646611",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/ss_c3afbbe69a27439e8cc6032867e1ea292dc613cc.1920x1080.jpg?t=1763646611",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Two Point Campus/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649080/ss_4001e9908cb5f8d0f9c9a67947e641389fb38dcc.1920x1080.jpg?t=1763646611",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Two Point Campus - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "eo-4CqRt61o",
+          "watch_url": "https://www.youtube.com/watch?v=eo-4CqRt61o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/eo-4CqRt61o"
+        },
+        "local_media_page": "2024-01/Two Point Campus/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB Out Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915201/movie.293x165.jpg?t=1667905295",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1649080/512083/77dc2fe3971294e1701bd9c6aca0afa517ebfb29/1750716734/hls_264_master.m3u8?t=1667905295"
+          },
+          {
+            "title": "Launch ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900115/movie.293x165.jpg?t=1660053599",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1649080/486370/0b23506a769674c25ae866767a4095840b6c9980/1750716699/hls_264_master.m3u8?t=1660053599"
+          },
+          {
+            "title": "Pre-Order 4K Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256865938/movie.293x165.jpg?t=1649255762",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1649080/426188/733cb3d96d46c3e08673e39f4b169af5bd5d1103/1750716499/hls_264_master.m3u8?t=1649255762"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1649080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Aragami 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1158370,
+      "release": {
+        "pc_release_date": "Sep 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lince Works"
+        ],
+        "publishers": [
+          "Lince Works"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1158370/",
+        "steam_listing_url": "https://store.steampowered.com/app/1158370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1158370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Aragami 2 is a third person stealth game where you play as an assassin with the power to control the shadows. Join the shadow clan and fight the invader armies to protect your people.",
+        "source": "https://store.steampowered.com/app/1158370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Stealth",
+        "Ninja",
+        "Assassins",
+        "Online Co-Op",
+        "Co-op Campaign",
+        "Action",
+        "Action-Adventure",
+        "Third Person",
+        "Stylized",
+        "3D",
+        "Dark",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1158370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 65,
+          "platform": "PC",
+          "source": "https://gg.deals/game/aragami-2/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/aragami-2"
+        },
+        "steam": {
+          "positive_percent": 76.9,
+          "review_count": 3491,
+          "positive_count": 2683,
+          "negative_count": 808,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1158370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1158370/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/aragami-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 237,
+        "steam_median_hours": 3.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1158370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mark of the Ninja",
+        "Tenchu",
+        "Dishonored"
+      ],
+      "similar_games_source": "Editorial recommendations based on shadow-based stealth and infiltration.",
+      "media": {
+        "directory": "2024-01/Aragami 2",
+        "images": [
+          {
+            "path": "2024-01/Aragami 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/header.jpg?t=1776370347",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/capsule_231x87.jpg?t=1776370347",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/capsule_184x69.jpg?t=1776370347",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/ss_078b3bcf1b1d14856938f4d3183ba3f7f92c5ea8.1920x1080.jpg?t=1776370347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/ss_a5165648cddc5855fede97fc61a41e29b0d5a7ad.1920x1080.jpg?t=1776370347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/ss_792828d036958dfce1ef9b15a3ecde0eba1d4e58.1920x1080.jpg?t=1776370347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Aragami 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158370/ss_b1e1ee6b6d51a35ac0770b834037ff75e65c04c6.1920x1080.jpg?t=1776370347",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Aragami 2 - Launch Trailer | PS5, PS4",
+          "video_id": "h0AdDM6y4ac",
+          "watch_url": "https://www.youtube.com/watch?v=h0AdDM6y4ac",
+          "embed_url": "https://www.youtube-nocookie.com/embed/h0AdDM6y4ac"
+        },
+        "local_media_page": "2024-01/Aragami 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851993/movie.293x165.jpg?t=1631874872",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158370/402070/17b28eb84f35c5e22e937103f0927b5a7d228972/1750630417/hls_264_master.m3u8?t=1631874872"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849149/movie.293x165.jpg?t=1630062611",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158370/396688/49955e7750973e34f2b49066452017fe841e8b47/1750630403/hls_264_master.m3u8?t=1630062611"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256837824/movie.293x165.jpg?t=1623145874",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158370/375328/5526c6387f3efb7fd51d4d68ee1e68c4c2f4ca21/1750630382/hls_264_master.m3u8?t=1623145874"
+          },
+          {
+            "title": "Annoucement trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798956/movie.293x165.jpg?t=1598628207",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158370/308667/223e609e8b474547ac5fe1cb38b5f1803d7812c8/1750630377/hls_264_master.m3u8?t=1598628207"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1158370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "OTXO",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1608640,
+      "release": {
+        "pc_release_date": "Apr 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lateralis Heavy Industries"
+        ],
+        "publishers": [
+          "Super Rare Originals"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1608640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1608640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1608640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Enter an inexplicable, abstract mansion to rescue a loved one in this fast-paced, brutal, and dark roguelite filled with precise but savage gunplay and time-bending slow motion. Face your inner demons and unveil the secrets of the Mansion.",
+        "source": "https://store.steampowered.com/app/1608640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Top-Down Shooter",
+        "Violent",
+        "Bullet Time",
+        "Fast-Paced",
+        "Shoot 'Em Up",
+        "Gore",
+        "Rogue-lite",
+        "Noir",
+        "Singleplayer",
+        "Mystery",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1608640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/otxo?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/otxo"
+        },
+        "steam": {
+          "positive_percent": 93.8,
+          "review_count": 3357,
+          "positive_count": 3150,
+          "negative_count": 207,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1608640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 31,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1608640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 15.5,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/otxo",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 125,
+        "steam_median_hours": 2.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1608640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hotline Miami",
+        "Ruiner",
+        "Nuclear Throne"
+      ],
+      "similar_games_source": "Editorial recommendations based on top-down gunplay and quick restarts.",
+      "media": {
+        "directory": "2024-01/OTXO",
+        "images": [
+          {
+            "path": "2024-01/OTXO/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/header.jpg?t=1775071242",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/capsule_231x87.jpg?t=1775071242",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/capsule_184x69.jpg?t=1775071242",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/ss_3241897a8f81cd66596a212abaf654ea03e26184.1920x1080.jpg?t=1775071242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/ss_3378013fa2c6ddd74ccfbe2aa14a43afa62a12f4.1920x1080.jpg?t=1775071242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/ss_de514e261c0a3ded9b13edcdfb8c29fbbbde0aed.1920x1080.jpg?t=1775071242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/OTXO/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1608640/ss_2410a255967ea001b8243dcbebfc7885b4438c11.1920x1080.jpg?t=1775071242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "OTXO - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "p-rjx5qBwdc",
+          "watch_url": "https://www.youtube.com/watch?v=p-rjx5qBwdc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/p-rjx5qBwdc"
+        },
+        "local_media_page": "2024-01/OTXO/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257011784/movie.293x165.jpg?t=1711622330",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608640/680593/00771defef1299dd9a9c47805c3753d09755fcb0/1750710850/hls_264_master.m3u8?t=1711622330"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256927048/movie.293x165.jpg?t=1711622338",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608640/533001/a7f9e6ebac4dc0e0ab59881f0eff11a3f50a4ed4/1750710847/hls_264_master.m3u8?t=1711622338"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908590/movie.293x165.jpg?t=1711622342",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1608640/500992/cb3c4fd5c698ac40fbce5dd73662ac9e1feab1c5/1750710846/hls_264_master.m3u8?t=1711622342"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1608640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Roguebook",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1076200,
+      "release": {
+        "pc_release_date": "Jun 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Abrakam Entertainment SA"
+        ],
+        "publishers": [
+          "Nacon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1076200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1076200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 1.74,
+        "source": "https://store.steampowered.com/app/1076200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embrace the challenge of a roguelike deckbuilder with unique mechanics from the developers of Faeria and Richard Garfield, creator of Magic: The Gathering™. Build a team of two heroes, unleash powerful combos and defeat the legends of the Roguebook!",
+        "source": "https://store.steampowered.com/app/1076200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Indie",
+        "Card Game",
+        "Deckbuilding",
+        "Strategy",
+        "Singleplayer",
+        "Rogue-lite",
+        "Turn-Based",
+        "Rogue-like",
+        "Turn-Based Tactics",
+        "Card Battler",
+        "Turn-Based Combat"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1076200"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/roguebook?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/roguebook"
+        },
+        "steam": {
+          "positive_percent": 84.1,
+          "review_count": 3517,
+          "positive_count": 2959,
+          "negative_count": 558,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1076200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 26,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1076200/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 117,
+          "source": "https://www.dekudeals.com/items/roguebook",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 518,
+        "steam_median_hours": 8.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1076200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Slay the Spire",
+        "Across the Obelisk",
+        "Monster Train"
+      ],
+      "similar_games_source": "Editorial recommendations based on party deck building and roguelike exploration.",
+      "media": {
+        "directory": "2024-01/Roguebook",
+        "images": [
+          {
+            "path": "2024-01/Roguebook/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg?t=1778174412",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/capsule_231x87.jpg?t=1778174412",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/capsule_184x69.jpg?t=1778174412",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/ss_e9f5e34790943705f7e04c3bdd7aa90679ef1508.1920x1080.jpg?t=1778174412",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/ss_eb323e8d1548c97550ef1d75e5cf74b177f01956.1920x1080.jpg?t=1778174412",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/ss_7f14e53d04a769dd87d0d8063dbeb0c96999d695.1920x1080.jpg?t=1778174412",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Roguebook/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076200/ss_fbe135a607091d42a91fc10d8c6879f06b24bd44.1920x1080.jpg?t=1778174412",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Roguebook - Launch Trailer | PS5, PS4",
+          "video_id": "sDHD5Kv_C3U",
+          "watch_url": "https://www.youtube.com/watch?v=sDHD5Kv_C3U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/sDHD5Kv_C3U"
+        },
+        "local_media_page": "2024-01/Roguebook/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Flash Gem EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256861072/movie.293x165.jpg?t=1645103602",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1076200/418139/8774ca2eb6642fff206aed5f4938e1cae6f09f5a/1750613031/hls_264_master.m3u8?t=1645103602"
+          },
+          {
+            "title": "Gem Mine DLC Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256841242/movie.293x165.jpg?t=1625592020",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1076200/381408/0622829047b107b7567dfd33a79c7bc768aea2f9/1750613013/hls_264_master.m3u8?t=1625592020"
+          },
+          {
+            "title": "Launch Trailer EN#2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839385/movie.293x165.jpg?t=1623921087",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1076200/377972/2630a371a7e5844b958dfdd4837e667778f07d14/1750612974/hls_264_master.m3u8?t=1623921087"
+          },
+          {
+            "title": "Roguebook PreOrder trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819241/movie.293x165.jpg?t=1612370328",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1076200/342426/1dc2a3e776dcf5fb7bd591c5c6c9e01417c6e1a1/1750612885/hls_264_master.m3u8?t=1612370328"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1076200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Red Lantern",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1053710,
+      "release": {
+        "pc_release_date": "Oct 22, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Timberline Studio"
+        ],
+        "publishers": [
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1053710/",
+        "steam_listing_url": "https://store.steampowered.com/app/1053710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1053710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Red Lantern is a narrative, dog sledding game about survival. You play as the Musher who, along with her team of 5 sled dogs, must find her way home. Care for your dogs, discover their stories, and learn how to navigate the unknowns of the Alaskan wilderness and prepare for your new life.",
+        "source": "https://store.steampowered.com/app/1053710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Dogs",
+        "Exploration",
+        "Choose Your Own Adventure",
+        "Interactive Fiction",
+        "Female Protagonist",
+        "Emotional",
+        "Snow",
+        "Rogue-lite",
+        "Relaxing",
+        "First-Person",
+        "Colorful",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1053710"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-red-lantern/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/the-red-lantern"
+        },
+        "steam": {
+          "positive_percent": 84.0,
+          "review_count": 970,
+          "positive_count": 815,
+          "negative_count": 155,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1053710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 16,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1053710/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/the-red-lantern",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 82,
+        "steam_median_hours": 1.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1053710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Long Dark",
+        "The Flame in the Flood",
+        "The Oregon Trail"
+      ],
+      "similar_games_source": "Editorial recommendations based on dogsled journeys and wilderness survival.",
+      "media": {
+        "directory": "2024-01/The Red Lantern",
+        "images": [
+          {
+            "path": "2024-01/The Red Lantern/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/header.jpg?t=1782202640",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/capsule_231x87.jpg?t=1782202640",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/capsule_184x69.jpg?t=1782202640",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/ss_6e6539e4c9da65b212acf74c05bc7d936ebd81f4.1920x1080.jpg?t=1782202640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/ss_3772305c94ea825740f538eb2f354dcb79a6c056.1920x1080.jpg?t=1782202640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/ss_7e56089032fdee11b0135fb3e814be1a205f1b8a.1920x1080.jpg?t=1782202640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/The Red Lantern/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1053710/ss_e4db187307257acd3620a6e03424d1c01bac1209.1920x1080.jpg?t=1782202640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Red Lantern - Launch Trailer - Out Now!",
+          "video_id": "CynRnEWF9sw",
+          "watch_url": "https://www.youtube.com/watch?v=CynRnEWF9sw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CynRnEWF9sw"
+        },
+        "local_media_page": "2024-01/The Red Lantern/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TheRedLantern_GameplayTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860224/movie.293x165.jpg?t=1636748750",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1053710/416639/030c7ed4c5bd10b01ed32f22109b39eea63c8838/1750610038/hls_264_master.m3u8?t=1636748750"
+          },
+          {
+            "title": "TheRedLantern_RevealTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745782/movie.293x165.jpg?t=1636668178",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1053710/214222/62be4b3302207ebd360cf78a20724cd2dd0267af/1750610025/hls_264_master.m3u8?t=1636668178"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1053710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hell Pie",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 889910,
+      "release": {
+        "pc_release_date": "Jul 21, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sluggerfly"
+        ],
+        "publishers": [
+          "Headup"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/889910/",
+        "steam_listing_url": "https://store.steampowered.com/app/889910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/889910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hell Pie is an obscene 3D platformer that takes bad taste to the next level! Hell Pie sees you grab the horns of Nate, the ‘Demon of Bad Taste’. He is given the honorable task of gathering the disgusting ingredients for Satan’s infamous birthday pie!",
+        "source": "https://store.steampowered.com/app/889910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Comedy",
+        "Third Person",
+        "Platformer",
+        "Singleplayer",
+        "3D Platformer",
+        "Collectathon",
+        "Cute",
+        "Adventure",
+        "Cartoony",
+        "Dark Humor",
+        "Action-Adventure",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=889910"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hell-pie?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/hell-pie"
+        },
+        "steam": {
+          "positive_percent": 91.2,
+          "review_count": 1163,
+          "positive_count": 1061,
+          "negative_count": 102,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=889910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 21,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/889910/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/hell-pie",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 97,
+        "steam_median_hours": 1.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=889910",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Conker's Bad Fur Day",
+        "A Hat in Time",
+        "Psychonauts"
+      ],
+      "similar_games_source": "Editorial recommendations based on collectible hunting and 3d platforming.",
+      "media": {
+        "directory": "2024-01/Hell Pie",
+        "images": [
+          {
+            "path": "2024-01/Hell Pie/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/header.jpg?t=1764867573",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/capsule_231x87.jpg?t=1764867573",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/capsule_184x69.jpg?t=1764867573",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/ss_5b1650f2aae58f1b940138f659fd15c0371a6b56.1920x1080.jpg?t=1764867573",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/ss_3f51cae6a2848c52b4975b87f68140927306c6a2.1920x1080.jpg?t=1764867573",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/ss_a565c1b7191f9e2475027491a2a7756358f28c6b.1920x1080.jpg?t=1764867573",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Hell Pie/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/889910/ss_e1cf54776ecd92a765707f12d2e1de0e33ea614f.1920x1080.jpg?t=1764867573",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hell Pie - Gameplay Trailer",
+          "video_id": "CqzaE14IVPM",
+          "watch_url": "https://www.youtube.com/watch?v=CqzaE14IVPM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CqzaE14IVPM"
+        },
+        "local_media_page": "2024-01/Hell Pie/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hell Pie - Gameplay Trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876196/movie.293x165.jpg?t=1646224303",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/889910/444080/2bdf1823c5fb1ddf32663cec5355d3daefc56c77/1751159052/hls_264_master.m3u8?t=1646224303"
+          },
+          {
+            "title": "Hell Pie - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804203/movie.293x165.jpg?t=1636571375",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/889910/318061/088b86232da474bc454b8e3773114384ccb29e1a/1751159051/hls_264_master.m3u8?t=1636571375"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=889910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Twin Mirror",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1552810,
+      "release": {
+        "pc_release_date": "Dec 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DON'T NOD"
+        ],
+        "publishers": [
+          "DON'T NOD"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1552810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1552810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1552810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The small town of Basswood will be changed forever by ex-investigative journalist Sam Higgs in this thrilling narrative experience from award-winning studio DON'T NOD. Will you find the truth – no matter the cost?",
+        "source": "https://store.steampowered.com/app/1552810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "Story Rich",
+        "Interactive Fiction",
+        "Psychological",
+        "Detective",
+        "Cinematic",
+        "Adventure",
+        "Third Person",
+        "3D",
+        "Mystery",
+        "Realistic",
+        "Crime"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1552810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 65,
+          "platform": "PC",
+          "source": "https://gg.deals/game/twin-mirror/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/twin-mirror"
+        },
+        "steam": {
+          "positive_percent": 76.8,
+          "review_count": 1040,
+          "positive_count": 799,
+          "negative_count": 241,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1552810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 13,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1552810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/18ww2j7/january_2024_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/twin-mirror",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 205,
+        "steam_median_hours": 3.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1552810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Heavy Rain",
+        "Life is Strange",
+        "Alan Wake"
+      ],
+      "similar_games_source": "Editorial recommendations based on investigative choices and psychological mysteries.",
+      "media": {
+        "directory": "2024-01/Twin Mirror",
+        "images": [
+          {
+            "path": "2024-01/Twin Mirror/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/header.jpg?t=1771331232",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/capsule_231x87.jpg?t=1771331232",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/capsule_184x69.jpg?t=1771331232",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/ss_f3706ad31db3e523149367cf6729663325cdef3a.1920x1080.jpg?t=1771331232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/ss_b7233f845e5fd6127afa2fef135ab19d1b588357.1920x1080.jpg?t=1771331232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/ss_9cb551bbc6696f6897becdbb4f0575901a8b330d.1920x1080.jpg?t=1771331232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-01/Twin Mirror/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552810/ss_dae00b97aedf41dfae0e8e67664f7396bf7025a6.1920x1080.jpg?t=1771331232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Twin Mirror - Launch Trailer",
+          "video_id": "uWAzGYjNl2c",
+          "watch_url": "https://www.youtube.com/watch?v=uWAzGYjNl2c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uWAzGYjNl2c"
+        },
+        "local_media_page": "2024-01/Twin Mirror/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TM_LAUNCHTRAILER_STEAM_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256867974/movie.293x165.jpg?t=1711032773",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1552810/429765/94a31d5cf620e672638e9dcd2738676b14e3200d/1751002300/hls_264_master.m3u8?t=1711032773"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/01/marvels-midnight-suns-and-two-point-campus-headline-humble-choice-for-january-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1552810&cc=us&l=en"
+      }
+    }
+  ]
+}

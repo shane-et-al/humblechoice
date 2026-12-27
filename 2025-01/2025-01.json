@@ -1,0 +1,1639 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-01",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1l76/humble_choice_january_2025",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Against the Storm",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1336490,
+      "release": {
+        "pc_release_date": "Dec 8, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eremite Games"
+        ],
+        "publishers": [
+          "Hooded Horse"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1336490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1336490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1336490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A dark fantasy city builder where you must rebuild civilization in the face of apocalyptic rains. As the Queen’s Viceroy, lead humans, beavers, lizards, foxes, and harpies to reclaim the wilderness and secure a future for civilization's last survivors.",
+        "source": "https://store.steampowered.com/app/1336490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "City Builder",
+        "Simulation",
+        "Base-Building",
+        "Grand Strategy",
+        "Rogue-lite",
+        "Building",
+        "Management",
+        "Colony Sim",
+        "Resource Management",
+        "Historical",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1336490"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 91,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/against-the-storm?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/against-the-storm"
+        },
+        "steam": {
+          "positive_percent": 94.6,
+          "review_count": 34291,
+          "positive_count": 32441,
+          "negative_count": 1850,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1336490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 489,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1336490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 37.5,
+          "main_plus_extras_hours": 104,
+          "completionist_hours": 260.5,
+          "source": "https://www.dekudeals.com/items/against-the-storm",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 500,
+        "steam_median_hours": 8.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1336490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "Banished",
+        "DotAGE"
+      ],
+      "similar_games_source": "Editorial recommendations based on roguelite settlement building and production chains.",
+      "media": {
+        "directory": "2025-01/Against the Storm",
+        "images": [
+          {
+            "path": "2025-01/Against the Storm/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_184x69.jpg?t=1797516394",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/ss_c7a8ad6065ddaa4789935d28d99e24c940c2181c.1920x1080.jpg?t=1797516394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/ss_c5e7f55444d87f26921736f2d228c092f4dda5f2.1920x1080.jpg?t=1797516394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/ss_1acb8473698a8801a83d5830c1dab3fde13dd781.1920x1080.jpg?t=1797516394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Against the Storm/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/ss_c72741bd63e61c8d952fed96bd0ba6c554a665b1.1920x1080.jpg?t=1797516394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Against the Storm  - 1.0 Launch Trailer",
+          "video_id": "MtA1BAeeOAE",
+          "watch_url": "https://www.youtube.com/watch?v=MtA1BAeeOAE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MtA1BAeeOAE"
+        },
+        "local_media_page": "2025-01/Against the Storm/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999957/movie.293x165.jpg?t=1707418034",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1336490/660550/41641960e08bbf11c6208f797d2e982c4cc3d89d/1750673929/hls_264_master.m3u8?t=1707418034"
+          },
+          {
+            "title": "1.0 Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256983576/movie.293x165.jpg?t=1700496041",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1336490/631505/7f7e94469d28c2482d7a66bfbf1ba9ddcefbf0a1/1750673808/hls_264_master.m3u8?t=1700496041"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Jagged Alliance 3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1084160,
+      "release": {
+        "pc_release_date": "Jul 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Haemimont Games"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1084160/",
+        "steam_listing_url": "https://store.steampowered.com/app/1084160/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1084160/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The country of Grand Chien is thrown into chaos when the elected president goes missing and the paramilitary force known as “the Legion” seizes control. Hire mercs, meet interesting characters, and fight in tactically deep turn-based combat in this true successor to a beloved franchise.",
+        "source": "https://store.steampowered.com/app/1084160/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Tactical",
+        "Turn-Based Combat",
+        "Turn-Based Strategy",
+        "RPG",
+        "Tactical RPG",
+        "Singleplayer",
+        "Isometric",
+        "Strategy RPG",
+        "Co-op Campaign",
+        "Loot"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1084160"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/jagged-alliance-3?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/jagged-alliance-3"
+        },
+        "steam": {
+          "positive_percent": 88.7,
+          "review_count": 11533,
+          "positive_count": 10229,
+          "negative_count": 1304,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1084160",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 100,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1084160/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 41.5,
+          "main_plus_extras_hours": 63.5,
+          "completionist_hours": 88,
+          "source": "https://www.dekudeals.com/items/jagged-alliance-3",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 639,
+        "steam_median_hours": 10.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1084160",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM 2",
+        "Wartales",
+        "Battle Brothers"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based squad tactics and mercenary management.",
+      "media": {
+        "directory": "2025-01/Jagged Alliance 3",
+        "images": [
+          {
+            "path": "2025-01/Jagged Alliance 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/header.jpg?t=1725000793",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/capsule_231x87.jpg?t=1725000793",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/capsule_184x69.jpg?t=1725000793",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_0edc29526ad201a59357234cd77a34a5ba507208.1920x1080.jpg?t=1725000793",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_7fd8325b9d792ca626b5bf9e9cf9487a42970a63.1920x1080.jpg?t=1725000793",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_af05dad044e27cfa9332ed6090fc2287df78c0aa.1920x1080.jpg?t=1725000793",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Jagged Alliance 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084160/ss_30b636d395cf1eaaddc0a825aa9c3999fcbb0e02.1920x1080.jpg?t=1725000793",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Jagged Alliance 3 | Release Trailer",
+          "video_id": "rza9Oou-XP8",
+          "watch_url": "https://www.youtube.com/watch?v=rza9Oou-XP8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rza9Oou-XP8"
+        },
+        "local_media_page": "2025-01/Jagged Alliance 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256958352/movie.293x165.jpg?t=1689427428",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084160/587819/ebb73b892d4c75beff21afa95a1bb0c847b68f8f/1750613830/hls_264_master.m3u8?t=1689427428"
+          },
+          {
+            "title": "Features Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949172/movie.293x165.jpg?t=1686056906",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084160/571879/2be321c012e1d281a0224aaf5d281118c9f3e9f5/1750613819/hls_264_master.m3u8?t=1686056906"
+          },
+          {
+            "title": "Legacy Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949040/movie.293x165.jpg?t=1686056911",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084160/571652/e20d5d793939eea663b429ffd2abb63e0df5c213/1750613796/hls_264_master.m3u8?t=1686056911"
+          },
+          {
+            "title": "Showcase Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900439/movie.293x165.jpg?t=1686056916",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084160/486966/76a360bfd51de96f0e6167ce1abb98e417e08db9/1750613747/hls_264_master.m3u8?t=1686056916"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256961072/movie.293x165.jpg?t=1695645448",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084160/592566/b6b2cfd3e25a4b99cfa3923b200db25c4fb8addd/1750613832/hls_264_master.m3u8?t=1695645448"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1084160&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Blasphemous 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2114740,
+      "release": {
+        "pc_release_date": "Aug 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Game Kitchen"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2114740/",
+        "steam_listing_url": "https://store.steampowered.com/app/2114740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/2114740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle. Dive into a perilous new world filled with mysteries and secrets to discover, and tear your way through monstrous foes that stand between you and your quest to end the cycle once and for all. ",
+        "source": "https://store.steampowered.com/app/2114740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Difficult",
+        "Combat",
+        "Fantasy",
+        "Metroidvania",
+        "Souls-like",
+        "Adventure",
+        "Pixel Graphics",
+        "2D Platformer",
+        "Side Scroller",
+        "Hack and Slash",
+        "2D",
+        "Platformer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2114740"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/blasphemous-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/blasphemous-2"
+        },
+        "steam": {
+          "positive_percent": 91.2,
+          "review_count": 17999,
+          "positive_count": 16409,
+          "negative_count": 1590,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2114740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 371,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2114740/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 21,
+          "completionist_hours": 27,
+          "source": "https://www.dekudeals.com/items/blasphemous-2",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1396,
+        "steam_median_hours": 23.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2114740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hollow Knight",
+        "The Last Faith",
+        "Ender Lilies"
+      ],
+      "similar_games_source": "Editorial recommendations based on gothic exploration and demanding melee combat.",
+      "media": {
+        "directory": "2025-01/Blasphemous 2",
+        "images": [
+          {
+            "path": "2025-01/Blasphemous 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/f159b10bb670fabbe0a4a1837b16547f9f9f6a78/header.jpg?t=1790929406",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/8dd2839fa91ada15f854a44863776f3436c652c2/capsule_231x87.jpg?t=1790929406",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/8dd2839fa91ada15f854a44863776f3436c652c2/capsule_184x69.jpg?t=1790929406",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/bf451315c76040de3472e7b95cafe2fb09a315b0/ss_bf451315c76040de3472e7b95cafe2fb09a315b0.1920x1080.jpg?t=1790929406",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/194e6bccd0a9db2a5b80d5cef9c0c694ba8a8eaf/ss_194e6bccd0a9db2a5b80d5cef9c0c694ba8a8eaf.1920x1080.jpg?t=1790929406",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/e736189232810f8477e51fd5abb3e00373deee15/ss_e736189232810f8477e51fd5abb3e00373deee15.1920x1080.jpg?t=1790929406",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Blasphemous 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/74e27f35ff29a24f35a4c3e73d125451d8668a97/ss_74e27f35ff29a24f35a4c3e73d125451d8668a97.1920x1080.jpg?t=1790929406",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Blasphemous 2 - Launch Trailer | PS5 Games",
+          "video_id": "82Ea8xljfqc",
+          "watch_url": "https://www.youtube.com/watch?v=82Ea8xljfqc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/82Ea8xljfqc"
+        },
+        "local_media_page": "2025-01/Blasphemous 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Blasphemous 2 - The Third Sin",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257349709/2adbc7b9a0a38ec2ff4ea86c65d2f73656206d64/movie_600x337.jpg?t=1780775110",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2114740/603832258/bf8e065f906893eed1609244ae7d5b587aa63388/1780510831/hls_264_master.m3u8?t=1780775110"
+          },
+          {
+            "title": "Blasphemous 2 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964913/movie.293x165.jpg?t=1692893336",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2114740/599350/7174fe23efbaad183eaf0df2aedc19c8161a5747/1750747027/hls_264_master.m3u8?t=1692893336"
+          },
+          {
+            "title": "Blasphemous 2 Pre-Order Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256960107/movie.293x165.jpg?t=1690375797",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2114740/590915/5064142795f26aa44b514cad3ee0e3d0303a3889/1750747027/hls_264_master.m3u8?t=1690375797"
+          },
+          {
+            "title": "Release Date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951846/movie.293x165.jpg?t=1686332780",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2114740/576444/56723661ee00b28ae6aa876967fb2ecb06a58b5f/1750747025/hls_264_master.m3u8?t=1686332780"
+          },
+          {
+            "title": "Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941591/movie.293x165.jpg?t=1683196003",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2114740/558635/479bdb5b441a76a4af7872fc1a73e987218ac30f/1750747024/hls_264_master.m3u8?t=1683196003"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2114740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Beneath Oresa",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1803400,
+      "release": {
+        "pc_release_date": "Sep 27, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Broken Spear Inc."
+        ],
+        "publishers": [
+          "Goblinz Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1803400/",
+        "steam_listing_url": "https://store.steampowered.com/app/1803400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/1803400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Beneath Oresa, a fighting roguelike deckbuilder, takes you deep within the city to confront your foes. As a strategist, choose your cards, upgrades, and artifacts wisely, but as a fighter, turn their positioning to your advantage.",
+        "source": "https://store.steampowered.com/app/1803400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Card Game",
+        "Strategy",
+        "Rogue-like",
+        "3D",
+        "Hand-drawn",
+        "Third Person",
+        "Cyberpunk",
+        "Futuristic",
+        "Post-apocalyptic",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1803400"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 78.2,
+          "review_count": 1148,
+          "positive_count": 898,
+          "negative_count": 250,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1803400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 63,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1803400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 151.5,
+          "source": "https://www.dekudeals.com/items/beneath-oresa",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 186,
+        "steam_median_hours": 3.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1803400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Slay the Spire",
+        "Monster Train",
+        "Gordian Quest"
+      ],
+      "similar_games_source": "Editorial recommendations based on roguelike deck building and positional combat.",
+      "media": {
+        "directory": "2025-01/Beneath Oresa",
+        "images": [
+          {
+            "path": "2025-01/Beneath Oresa/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/header.jpg?t=1739198900",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/capsule_231x87.jpg?t=1739198900",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/capsule_184x69.jpg?t=1739198900",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/ss_94c863bc78dcfc375934ef08718a4478fac2a5ae.1920x1080.jpg?t=1739198900",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/ss_fcfbfe6b22f7680856d88ba0378a966fb9ddfffc.1920x1080.jpg?t=1739198900",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/ss_1b89405a18f562eae2c074b8d84a04bc029ab0b6.1920x1080.jpg?t=1739198900",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Beneath Oresa/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803400/ss_df65030945e75dc082a5dfc758e93174ea23abe2.1920x1080.jpg?t=1739198900",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Beneath Oresa - Full Launch Trailer | Fighting Roguelike Deckbuilder",
+          "video_id": "4X_OaPGjZiU",
+          "watch_url": "https://www.youtube.com/watch?v=4X_OaPGjZiU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/4X_OaPGjZiU"
+        },
+        "local_media_page": "2025-01/Beneath Oresa/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Release Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969427/movie.293x165.jpg?t=1694623596",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1803400/607362/f6d8649d95a5887cc8cae8e0da15e720d6997d4c/1751032576/hls_264_master.m3u8?t=1694623596"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1803400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fort Solis",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1931730,
+      "release": {
+        "pc_release_date": "Aug 22, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fallen Leaf",
+          "Black Drakkar Games"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1931730/",
+        "steam_listing_url": "https://store.steampowered.com/app/1931730/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1931730/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Answer the call from a mining base on Mars as engineer Jack Leary and search for the missing crew. Fort Solis will immerse you with cinematic visuals powered by UE 5 and voice acting of Roger Clark and Troy Baker. Explore the mining complex and reach climax of this narrative thriller experience.",
+        "source": "https://store.steampowered.com/app/1931730/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Walking Simulator",
+        "Cinematic",
+        "Mars",
+        "Narration",
+        "Narrative",
+        "Space",
+        "Story Rich",
+        "Linear",
+        "Thriller",
+        "Immersive",
+        "Atmospheric",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1931730"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 56,
+          "platform": "PC",
+          "source": "https://gg.deals/au/game/fort-solis/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/fort-solis"
+        },
+        "steam": {
+          "positive_percent": 67.7,
+          "review_count": 2992,
+          "positive_count": 2026,
+          "negative_count": 966,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1931730",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 63,
+            "review_count": 36,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1931730/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/fort-solis",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 143,
+        "steam_median_hours": 2.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1931730",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Deliver Us the Moon",
+        "The Invincible",
+        "Observation"
+      ],
+      "similar_games_source": "Editorial recommendations based on cinematic science-fiction mysteries.",
+      "media": {
+        "directory": "2025-01/Fort Solis",
+        "images": [
+          {
+            "path": "2025-01/Fort Solis/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/header.jpg?t=1745509581",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/bc20cd4bc842be02228bbb4c6a7767c638fc2021/capsule_231x87.jpg?t=1745509581",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/bc20cd4bc842be02228bbb4c6a7767c638fc2021/capsule_184x69.jpg?t=1745509581",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/ss_a5d10c3d41eec484450debbbfd8918c2eefc60bb.1920x1080.jpg?t=1745509581",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/ss_fb0b23df74290cfa34722244e7076ed54122479d.1920x1080.jpg?t=1745509581",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/ss_d7448332c3fca1eee2531c954b9ba249703d2a35.1920x1080.jpg?t=1745509581",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Fort Solis/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931730/ss_10ca3fd1274b80a20e7f98227207250f2a4da786.1920x1080.jpg?t=1745509581",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fort Solis - Launch Trailer | PS5 Games",
+          "video_id": "iJ798YVfl1Q",
+          "watch_url": "https://www.youtube.com/watch?v=iJ798YVfl1Q",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iJ798YVfl1Q"
+        },
+        "local_media_page": "2025-01/Fort Solis/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Fort Solis - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257064981/c10179ee06ab0c700d329c0a7cbc400b1b68ca6a/movie_600x337.jpg?t=1728916439",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1931730/771666/2964132a045abd88c54e597e11bd171774504ed3/1750742829/hls_264_master.m3u8?t=1728916439"
+          },
+          {
+            "title": "Fort Solis - Anniversary Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256961509/movie.293x165.jpg?t=1724686193",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1931730/593402/0cfbe72283ba7122ec3bd1628f935eb358f7ee0e/1750741371/hls_264_master.m3u8?t=1724686193"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1931730&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Boxes: Lost Fragments",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2019810,
+      "release": {
+        "pc_release_date": "Feb 1, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Big Loop Studios"
+        ],
+        "publishers": [
+          "Snapbreak"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2019810/",
+        "steam_listing_url": "https://store.steampowered.com/app/2019810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 8.24,
+        "source": "https://store.steampowered.com/app/2019810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An immersive 3D first-person escape room game set in a lavish mansion full of intricate puzzle boxes. Crack hidden mechanisms, uncover the secrets inside, unveil a dark mystery, and solve your way to freedom.",
+        "source": "https://store.steampowered.com/app/2019810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Adventure",
+        "Mystery",
+        "Point & Click",
+        "Casual",
+        "3D",
+        "Atmospheric",
+        "Hidden Object",
+        "Indie",
+        "Story Rich",
+        "Clicker",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2019810"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://gg.deals/game/boxes-lost-fragments/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://gg.deals/game/boxes-lost-fragments/"
+        },
+        "steam": {
+          "positive_percent": 92.8,
+          "review_count": 3901,
+          "positive_count": 3621,
+          "negative_count": 280,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2019810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 32,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2019810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 4,
+          "source": "https://isthereanydeal.com/game/boxes-lost-fragments/regions/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 272,
+        "steam_median_hours": 4.53,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2019810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Room",
+        "The House of Da Vinci",
+        "Doors: Paradox"
+      ],
+      "similar_games_source": "Editorial recommendations based on mechanical puzzle boxes and hidden compartments.",
+      "media": {
+        "directory": "2025-01/Boxes- Lost Fragments",
+        "images": [
+          {
+            "path": "2025-01/Boxes- Lost Fragments/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/5e919cf0c60bc53034a0a31c4231b8e951da60c7/header.jpg?t=1794582190",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/af57a28a8a4c0e26642c577a3ee4c9225348c555/capsule_231x87.jpg?t=1794582190",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/af57a28a8a4c0e26642c577a3ee4c9225348c555/capsule_184x69.jpg?t=1794582190",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/a955f414ebef59c97600cdcf7209a1265444a786/ss_a955f414ebef59c97600cdcf7209a1265444a786.1920x1080.jpg?t=1794582190",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/bbecd93908901e070b81f98402d921bc068038e7/ss_bbecd93908901e070b81f98402d921bc068038e7.1920x1080.jpg?t=1794582190",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/edc25947630d057654d79842cd4e3a5e490f6bc9/ss_edc25947630d057654d79842cd4e3a5e490f6bc9.1920x1080.jpg?t=1794582190",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Boxes- Lost Fragments/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019810/0f3fe3996cb40298f72dbd6653f39cbbb14cfd46/ss_0f3fe3996cb40298f72dbd6653f39cbbb14cfd46.1920x1080.jpg?t=1794582190",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Boxes: Lost Fragments - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "JtjN85_EaTA",
+          "watch_url": "https://www.youtube.com/watch?v=JtjN85_EaTA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JtjN85_EaTA"
+        },
+        "local_media_page": "2025-01/Boxes- Lost Fragments/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Clockworks Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257504622/d68b72aefe39b639d69b44daf1dea51e75a8ae49/movie_600x337.jpg?t=1794562685",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2019810/1947628941/c7a8b2f1d3bd82896ba4f48ba01dbd741e266dd1/1794561798/hls_264_master.m3u8?t=1794562685"
+          },
+          {
+            "title": "Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256994310/movie.293x165.jpg?t=1793371720",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2019810/650572/aff1274b10892676cc9924303138a3b588e17dc0/1750744927/hls_264_master.m3u8?t=1793371720"
+          },
+          {
+            "title": "Wolff & Thunder",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942765/movie.293x165.jpg?t=1698329023",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2019810/560675/2fb53d500686d7264c123af5db3bb8691219cd00/1750744923/hls_264_master.m3u8?t=1698329023"
+          },
+          {
+            "title": "Mechanical Chest",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942766/movie.293x165.jpg?t=1698314362",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2019810/560676/b979753c614dd235e86f1cd5bb664bfdfb942588/1750744924/hls_264_master.m3u8?t=1698314362"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2019810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Dordogne",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1272840,
+      "release": {
+        "pc_release_date": "Jun 13, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "UN JE NE SAIS QUOI",
+          "UMANIMATION"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1272840/",
+        "steam_listing_url": "https://store.steampowered.com/app/1272840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1272840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Immerse yourself in a unique narrative experience and explore the thousand summer colors of Dordogne as you revisit your childhood to uncover lost family secrets in this touching formative journey.",
+        "source": "https://store.steampowered.com/app/1272840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Narrative",
+        "Wholesome",
+        "Cute",
+        "Casual",
+        "Emotional",
+        "Adventure",
+        "Female Protagonist",
+        "Relaxing",
+        "Exploration",
+        "Family Friendly",
+        "Story Rich",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1272840"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/dordogne/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/dordogne-switch"
+        },
+        "steam": {
+          "positive_percent": 92.7,
+          "review_count": 928,
+          "positive_count": 860,
+          "negative_count": 68,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1272840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/dordogne-switch",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 40,
+        "steam_median_hours": 0.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1272840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Memoir Blue",
+        "When the Past Was Around",
+        "Florence"
+      ],
+      "similar_games_source": "Editorial recommendations based on illustrated coming-of-age stories and family memories.",
+      "media": {
+        "directory": "2025-01/Dordogne",
+        "images": [
+          {
+            "path": "2025-01/Dordogne/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/header.jpg?t=1757944538",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/capsule_231x87.jpg?t=1757944538",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/capsule_184x69.jpg?t=1757944538",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/ss_0d2bac05234a73ac1cc9dbcbee31e6774e8846df.1920x1080.jpg?t=1757944538",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/ss_d1dbc0d779db775671116d7ee7e8e4a930275f5b.1920x1080.jpg?t=1757944538",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/ss_309cb4ce395696af6ec48224b66a1d0df8e8fa1a.1920x1080.jpg?t=1757944538",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/Dordogne/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272840/ss_8ac1b01d3ea25842019d5e91ceaba7b7c443500b.1920x1080.jpg?t=1757944538",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Dordogne - Launch Trailer",
+          "video_id": "Zdr2Pc_nVnM",
+          "watch_url": "https://www.youtube.com/watch?v=Zdr2Pc_nVnM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Zdr2Pc_nVnM"
+        },
+        "local_media_page": "2025-01/Dordogne/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Dordogne - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952587/movie.293x165.jpg?t=1686672911",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272840/577722/ffa1d969c39ac30dfc5fe42e3352df92d2d95abb/1751212944/hls_264_master.m3u8?t=1686672911"
+          },
+          {
+            "title": "Dordogne - A Colorful Palette of Emotions",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256949795/movie.293x165.jpg?t=1685462748",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272840/572990/fde0ab9b91fba4e88e8c83a100b4e3c931b162b8/1751212943/hls_264_master.m3u8?t=1685462748"
+          },
+          {
+            "title": "Dordogne - Release Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256946018/movie.293x165.jpg?t=1683650423",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272840/566234/76d4b157e34206ba236328fa24c5deb8ba259c06/1751214329/hls_264_master.m3u8?t=1683650423"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1272840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Pegasus Expedition",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1521070,
+      "release": {
+        "pc_release_date": "Jun 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Kalla Gameworks"
+        ],
+        "publishers": [
+          "Fulqrum Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1521070/",
+        "steam_listing_url": "https://store.steampowered.com/app/1521070/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1521070/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Pegasus Expedition is a story-driven sci-fi grand strategy game set in a key moment for humankind’s survival. Facing an overwhelming threat at home, humanity sends expeditions to the Pegasus Galaxy in a desperate attempt to find a refuge for the population of Earth.",
+        "source": "https://store.steampowered.com/app/1521070/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Grand Strategy",
+        "Strategy",
+        "4X",
+        "Space",
+        "Sci-fi",
+        "Diplomacy",
+        "Exploration",
+        "War",
+        "Story Rich",
+        "Narrative",
+        "Choices Matter",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1521070"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 69.0,
+          "review_count": 248,
+          "positive_count": 171,
+          "negative_count": 77,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1521070",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://tildes.net/~games/1l76/humble_choice_january_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": 29.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/the-pegasus-expedition",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 172,
+        "steam_median_hours": 2.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1521070",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stellaris",
+        "Endless Space 2",
+        "Star Dynasties"
+      ],
+      "similar_games_source": "Editorial recommendations based on space empire management and political decisions.",
+      "media": {
+        "directory": "2025-01/The Pegasus Expedition",
+        "images": [
+          {
+            "path": "2025-01/The Pegasus Expedition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/header.jpg?t=1760108232",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/capsule_231x87.jpg?t=1760108232",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/capsule_184x69.jpg?t=1760108232",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/ss_e96c10c8d9bd4dbb9cc4cad7a4d4bd55cb05eb85.1920x1080.jpg?t=1760108232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/ss_c7a8c5cbc51751bc69eab3bd783dcf316d61f7aa.1920x1080.jpg?t=1760108232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/ss_794e646209c69bcabf8a563caff64b4a0bb7b4dc.1920x1080.jpg?t=1760108232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-01/The Pegasus Expedition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1521070/ss_c7814090555226d020347ee4723312db1812202b.1920x1080.jpg?t=1760108232",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Pegasus Expedition - Full Launch Trailer",
+          "video_id": "NKqW3jrau0I",
+          "watch_url": "https://www.youtube.com/watch?v=NKqW3jrau0I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/NKqW3jrau0I"
+        },
+        "local_media_page": "2025-01/The Pegasus Expedition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Pegasus Real Full release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256954154/movie.293x165.jpg?t=1687280021",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1521070/580239/949b4ea09332a38553706b83b65d272e0b26e39c/1750998404/hls_264_master.m3u8?t=1687280021"
+          },
+          {
+            "title": "Pegasus EA Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256911866/movie.293x165.jpg?t=1666285025",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1521070/506507/08c536da0630d82b58c080c60406fa378e9a88aa/1750998396/hls_264_master.m3u8?t=1666285025"
+          },
+          {
+            "title": "Pegasus Full Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256950311/movie.293x165.jpg?t=1685624613",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1521070/573847/6e02814990f2cae4ee2b2788263aa4c6339a6583/1750998400/hls_264_master.m3u8?t=1685624613"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/01/you-can-get-against-the-storm-jagged-alliance-3-and-blasphemous-2-in-humble-choice-for-january-2025/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1521070&cc=us&l=en"
+      }
+    }
+  ]
+}

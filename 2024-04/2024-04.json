@@ -1,0 +1,1640 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-04",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1fcp/humble_choice_april_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "The Definitive Edition includes six add-ons. https://steamdb.info/sub/990156/apps/"
+  ],
+  "games": [
+    {
+      "name": "Victoria 3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 529340,
+      "release": {
+        "pc_release_date": "Oct 25, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Paradox Development Studio"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/529340/",
+        "steam_listing_url": "https://store.steampowered.com/app/529340/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/529340/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Paradox Development Studio invites you to build your ideal society in the tumult of the exciting and transformative 19th century. Balance the competing interests in your society and earn your place in the sun in Victoria 3, one of the most anticipated games in Paradox’s history.",
+        "source": "https://store.steampowered.com/app/529340/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Grand Strategy",
+        "Simulation",
+        "Economy",
+        "Political Sim",
+        "Historical",
+        "Capitalism",
+        "Diplomacy",
+        "Management",
+        "Resource Management",
+        "Moddable",
+        "Alternate History"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=529340"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://gg.deals/game/victoria-3/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/victoria-3"
+        },
+        "steam": {
+          "positive_percent": 70.9,
+          "review_count": 42324,
+          "positive_count": 30014,
+          "negative_count": 12310,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=529340",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 37,
+            "review_count": 907,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/529340/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 66,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 70.5,
+          "main_plus_extras_hours": 178.5,
+          "completionist_hours": 594.5,
+          "source": "https://www.dekudeals.com/items/victoria-3",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 1673,
+        "steam_median_hours": 27.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=529340",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Victoria II",
+        "Europa Universalis IV",
+        "Hearts of Iron IV"
+      ],
+      "similar_games_source": "Editorial recommendations based on grand strategy and economic simulation.",
+      "media": {
+        "directory": "2024-04/Victoria 3",
+        "images": [
+          {
+            "path": "2024-04/Victoria 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1797529814",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/59cd13f0a9b24fe3e1de7d3fb915c60d2193aa58/capsule_231x87.jpg?t=1797529814",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/59cd13f0a9b24fe3e1de7d3fb915c60d2193aa58/capsule_184x69.jpg?t=1797529814",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/4a1da4d1f072d157c25645ca8459c6573a0d5671/ss_4a1da4d1f072d157c25645ca8459c6573a0d5671.1920x1080.jpg?t=1797529814",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/5c1c7e53f8f05c984026bf58a7805d7c4d7782a0/ss_5c1c7e53f8f05c984026bf58a7805d7c4d7782a0.1920x1080.jpg?t=1797529814",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/f355c9c563eb159ae5a7cb13affef6c35b00f419/ss_f355c9c563eb159ae5a7cb13affef6c35b00f419.1920x1080.jpg?t=1797529814",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Victoria 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/39978f2ba06ed77e4ac0fad8e6b0e125071e3c09/ss_39978f2ba06ed77e4ac0fad8e6b0e125071e3c09.1920x1080.jpg?t=1797529814",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Victoria 3 - Official Release Trailer",
+          "video_id": "QmIh4sIQcPg",
+          "watch_url": "https://www.youtube.com/watch?v=QmIh4sIQcPg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QmIh4sIQcPg"
+        },
+        "local_media_page": "2024-04/Victoria 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918897/movie.293x165.jpg?t=1669908749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/529340/518465/64359b1c805b872d987a9c109024f8efabf45724/1750544718/hls_264_master.m3u8?t=1669908749"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=529340&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Callisto Protocol",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1544020,
+      "release": {
+        "pc_release_date": "Dec 1, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Striking Distance Studios"
+        ],
+        "publishers": [
+          "KRAFTON, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1544020/",
+        "steam_listing_url": "https://store.steampowered.com/app/1544020/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1544020/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Survive to escape the horrors of Callisto and uncover the dark secrets of Jupiter’s dead moon.",
+        "source": "https://store.steampowered.com/app/1544020/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Sci-fi",
+        "Survival Horror",
+        "Third-Person Shooter",
+        "Space",
+        "Shooter",
+        "Third Person",
+        "Action-Adventure",
+        "PvE",
+        "Story Rich",
+        "Action",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1544020"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-callisto-protocol",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/the-callisto-protocol"
+        },
+        "steam": {
+          "positive_percent": 66.3,
+          "review_count": 35547,
+          "positive_count": 23566,
+          "negative_count": 11981,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1544020",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 221,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1544020/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 64,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/the-callisto-protocol",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 488,
+        "steam_median_hours": 8.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1544020",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dead Space",
+        "Alien: Isolation",
+        "The Evil Within"
+      ],
+      "similar_games_source": "Editorial recommendations based on science-fiction survival horror.",
+      "media": {
+        "directory": "2024-04/The Callisto Protocol",
+        "images": [
+          {
+            "path": "2024-04/The Callisto Protocol/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/header.jpg?t=1760331403",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/capsule_231x87.jpg?t=1760331403",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/capsule_184x69.jpg?t=1760331403",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/ss_4daaba46ca4be453dfdc2c1c2af5f96c85921457.1920x1080.jpg?t=1760331403",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/ss_187717234058d8d23583cbde9dcd0b22456fcd2d.1920x1080.jpg?t=1760331403",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/ss_3eaa6817de5d3849c0f6fa04b937165147804c82.1920x1080.jpg?t=1760331403",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Callisto Protocol/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544020/ss_bcee7d0948cdcd3ff45012f10ebc6fc73a8ffc61.1920x1080.jpg?t=1760331403",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Callisto Protocol - Official Launch Trailer | PS5 & PS4 Games",
+          "video_id": "IT7swHyN8FQ",
+          "watch_url": "https://www.youtube.com/watch?v=IT7swHyN8FQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IT7swHyN8FQ"
+        },
+        "local_media_page": "2024-04/The Callisto Protocol/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Callisto Protocol - Anniversary Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256990264/movie.293x165.jpg?t=1703127517",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1544020/642833/25bdfb6eaababc4d89f9436df6df797da4692515/1750699522/hls_264_master.m3u8?t=1703127517"
+          },
+          {
+            "title": "The Callisto Protocol - Launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917573/movie.293x165.jpg?t=1669177504",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1544020/516133/f15080835c9cd0af66d6a52eeee6cb6d85b5cc63/1750700386/hls_264_master.m3u8?t=1669177504"
+          },
+          {
+            "title": "The Callisto Protocol - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256909030/movie.293x165.jpg?t=1664826639",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1544020/501742/8c2fbdb8e7ae0ccf40ef106a1f0c21277de0c30f/1750699466/hls_264_master.m3u8?t=1664826639"
+          },
+          {
+            "title": "The Callisto Protocol - Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890370/movie.293x165.jpg?t=1666658242",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1544020/469738/abd7fbae1a001713cfe3f89d758220801b141cd2/1750699465/hls_264_master.m3u8?t=1666658242"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1544020&cc=us&l=en"
+      }
+    },
+    {
+      "name": "HUMANKIND",
+      "edition": "Definitive Edition",
+      "included_dlc": [
+        {
+          "name": "Digital Deluxe Upgrade",
+          "storefront_url": "https://store.steampowered.com/app/1633650/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Cultures of Africa Pack",
+          "storefront_url": "https://store.steampowered.com/app/1819400/",
+          "regular_price_usd": 8.99
+        },
+        {
+          "name": "Cultures of Latin America Pack",
+          "storefront_url": "https://store.steampowered.com/app/1819410/",
+          "regular_price_usd": 8.99
+        },
+        {
+          "name": "Together We Rule Expansion Pack",
+          "storefront_url": "https://store.steampowered.com/app/1833990/",
+          "regular_price_usd": 19.99
+        },
+        {
+          "name": "Para Bellum Wonders Pack",
+          "storefront_url": "https://store.steampowered.com/app/2320210/",
+          "regular_price_usd": 2.99
+        },
+        {
+          "name": "Cultures of Oceania Pack",
+          "storefront_url": "https://store.steampowered.com/app/2320211/",
+          "regular_price_usd": 8.99
+        }
+      ],
+      "steam_app_id": 1124300,
+      "release": {
+        "pc_release_date": "Aug 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AMPLITUDE Studios"
+        ],
+        "publishers": [
+          "AMPLITUDE Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1124300/",
+        "steam_listing_url": "https://store.steampowered.com/app/1124300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/1124300/",
+        "included_content_regular_price": 59.94
+      },
+      "description": {
+        "short": "Rewrite history by shaping a civilization as unique as you are. Combine 60 cultures from the Ancient Era to the Modern Age to lead your empire to victory. Build thriving cities, outsmart rivals in epic battles, spread your influence and leave your mark on HUMANKIND™.",
+        "source": "https://store.steampowered.com/app/1124300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Strategy",
+        "4X",
+        "Multiplayer",
+        "City Builder",
+        "Historical",
+        "Grand Strategy",
+        "Management",
+        "Singleplayer",
+        "Turn-Based",
+        "War",
+        "Hex Grid"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1124300"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/humankind/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/humankind"
+        },
+        "steam": {
+          "positive_percent": 68.5,
+          "review_count": 22318,
+          "positive_count": 15282,
+          "negative_count": 7036,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1124300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 51,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1124300/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 66,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 47.5,
+          "completionist_hours": 217.5,
+          "source": "https://www.dekudeals.com/items/humankind",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 738,
+        "steam_median_hours": 12.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1124300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Civilization VI",
+        "Old World",
+        "Millennia"
+      ],
+      "similar_games_source": "Editorial recommendations based on civilizations evolving across historical eras.",
+      "media": {
+        "directory": "2024-04/HUMANKIND",
+        "images": [
+          {
+            "path": "2024-04/HUMANKIND/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/header.jpg?t=1787683756",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/capsule_231x87.jpg?t=1787683756",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/capsule_184x69.jpg?t=1787683756",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/ss_ada8d1a3fcf57994cfad1c237264c13fe37c23f3.1920x1080.jpg?t=1787683756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/ss_4b063b1fe81d8f4ebdd34078eebd7425251c9e05.1920x1080.jpg?t=1787683756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/ss_db02212187624500658a74a8355394b962912600.1920x1080.jpg?t=1787683756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/HUMANKIND/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/ss_6209337ec319e85cd5b3baf80f6d39b828aa517e.1920x1080.jpg?t=1787683756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "HUMANKIND™ - Official Launch Trailer",
+          "video_id": "nGi00HqpmS0",
+          "watch_url": "https://www.youtube.com/watch?v=nGi00HqpmS0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nGi00HqpmS0"
+        },
+        "local_media_page": "2024-04/HUMANKIND/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847152/movie.293x165.jpg?t=1661421476",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1124300/393328/f926027192f1b573be231b7135d4c03a992e8552/1750623877/hls_264_master.m3u8?t=1661421476"
+          },
+          {
+            "title": "Lucy ESRB 2.0",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812799/movie.293x165.jpg?t=1661421491",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1124300/332247/8af55e1371c1c345c0fbf1a65f9ec6d31e23f42f/1750623861/hls_264_master.m3u8?t=1661421491"
+          },
+          {
+            "title": "Deep Dive ESRB EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847564/movie.293x165.jpg?t=1661421507",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1124300/394249/369cf8dda331d715664e3663aaf3115f0f68cc08/1750623970/hls_264_master.m3u8?t=1661421507"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1124300&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fashion Police Squad",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1319460,
+      "release": {
+        "pc_release_date": "Aug 15, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mopeful Games"
+        ],
+        "publishers": [
+          "No More Robots"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1319460/",
+        "steam_listing_url": "https://store.steampowered.com/app/1319460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1319460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Even at this moment, our fashionable city is under assault. Baggy pants, dull suits, sightings of socks with sandals. A message needs to be sent, and it needs to be sent in style... Time to serve some good ol' Fashion Justice!",
+        "source": "https://store.steampowered.com/app/1319460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Boomer Shooter",
+        "FPS",
+        "Arena Shooter",
+        "Shooter",
+        "Action",
+        "Arcade",
+        "First-Person",
+        "Action RPG",
+        "Pixel Graphics",
+        "Funny",
+        "3D",
+        "Noir"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1319460"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/fashion-police-squad?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/fashion-police-squad"
+        },
+        "steam": {
+          "positive_percent": 90.1,
+          "review_count": 893,
+          "positive_count": 805,
+          "negative_count": 88,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1319460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/fashion-police-squad",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 124,
+        "steam_median_hours": 2.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1319460",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Postal: Brain Damaged",
+        "Chex Quest",
+        "Slayers X"
+      ],
+      "similar_games_source": "Editorial recommendations based on fast retro shooting and comic weapons.",
+      "media": {
+        "directory": "2024-04/Fashion Police Squad",
+        "images": [
+          {
+            "path": "2024-04/Fashion Police Squad/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/header.jpg?t=1760086773",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/capsule_231x87.jpg?t=1760086773",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/capsule_184x69.jpg?t=1760086773",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/ss_d46ede0841cff582b52187f6e35de369532f88bc.1920x1080.jpg?t=1760086773",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/ss_d1415fd141458c41fbc6481c3ffe4fe6bfa65a59.1920x1080.jpg?t=1760086773",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/ss_e98b5b9aebed17ae2d9b74e6a743ecc4b28b9dfc.1920x1080.jpg?t=1760086773",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Fashion Police Squad/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1319460/ss_488fccf0b93b0d8b84dd825e51118999a69792e0.1920x1080.jpg?t=1760086773",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fashion Police Squad - Official Consoles Release Date Trailer",
+          "video_id": "EfNzz77m6VI",
+          "watch_url": "https://www.youtube.com/watch?v=EfNzz77m6VI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EfNzz77m6VI"
+        },
+        "local_media_page": "2024-04/Fashion Police Squad/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256900897/movie.293x165.jpg?t=1660574636",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1319460/487829/dcdfda661355136c4d50c80e7d81797b1a15a2c9/1751221367/hls_264_master.m3u8?t=1660574636"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256889415/movie.293x165.jpg?t=1654091568",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1319460/468052/0ea9a96a10d835428e4a3cce122183b5d2c27e01/1751221365/hls_264_master.m3u8?t=1654091568"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1319460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Terraformers",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1244800,
+      "release": {
+        "pc_release_date": "Mar 9, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Asteroid Lab"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "IndieArk"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1244800/",
+        "steam_listing_url": "https://store.steampowered.com/app/1244800/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1244800/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Terraform Mars in this turn-based colony builder and resource management game with roguelike elements. Explore the planet, develop spectacular cities, spread life and turn the Red Planet into a green one!",
+        "source": "https://store.steampowered.com/app/1244800/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Procedural Generation",
+        "Survival",
+        "Atmospheric",
+        "Rogue-like",
+        "Sci-fi",
+        "Singleplayer",
+        "Space",
+        "Choices Matter",
+        "Science",
+        "Resource Management",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1244800"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/terraformers?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/terraformers"
+        },
+        "steam": {
+          "positive_percent": 88.5,
+          "review_count": 3058,
+          "positive_count": 2705,
+          "negative_count": 353,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1244800",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 15,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1244800/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25.5,
+          "main_plus_extras_hours": 42,
+          "completionist_hours": 157,
+          "source": "https://www.dekudeals.com/items/terraformers",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 74,
+        "steam_median_hours": 1.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1244800",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Terraforming Mars",
+        "Surviving Mars",
+        "Per Aspera"
+      ],
+      "similar_games_source": "Editorial recommendations based on planetary settlement and resource cards.",
+      "media": {
+        "directory": "2024-04/Terraformers",
+        "images": [
+          {
+            "path": "2024-04/Terraformers/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/header.jpg?t=1776675906",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/capsule_231x87.jpg?t=1776675906",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/capsule_184x69.jpg?t=1776675906",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/ss_fbf0994fba95dd58eb14524ca4c64b748b6e1515.1920x1080.jpg?t=1776675906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/ss_58e9760b9db2505a09a484292287289c4b930959.1920x1080.jpg?t=1776675906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/ss_f1f7ea8a8f823a139e81b0efcde946c3dad36bc6.1920x1080.jpg?t=1776675906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Terraformers/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244800/ss_7aeb18b410ccfb773cf6124543af0e78a315dc4b.1920x1080.jpg?t=1776675906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Terraformers - Official Full Launch Trailer",
+          "video_id": "q_U3Ug5tZd4",
+          "watch_url": "https://www.youtube.com/watch?v=q_U3Ug5tZd4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/q_U3Ug5tZd4"
+        },
+        "local_media_page": "2024-04/Terraformers/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256934772/movie.293x165.jpg?t=1678379516",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1244800/546526/630b329e3a0d350462ed41bdb9237d085072e1cd/1750649564/hls_264_master.m3u8?t=1678379516"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1244800&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Symphony of War: The Nephilim Saga",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1488200,
+      "release": {
+        "pc_release_date": "Jun 10, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dancing Dragon Games"
+        ],
+        "publishers": [
+          "Hooded Horse",
+          "Dancing Dragon Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1488200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1488200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1488200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Enter Tahnra, a land savaged by war. You, a fresh academy graduate with humble beginnings, will grow to lead a grand army against a corrupt adversary. Gather heroes, form bonds, and lead your force in turn-based battles. Make use of tactics, terrain, morale and more to bring peace to the land!",
+        "source": "https://store.steampowered.com/app/1488200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tactical RPG",
+        "RPG",
+        "Story Rich",
+        "Turn-Based Strategy",
+        "Fantasy",
+        "Adventure",
+        "Strategy RPG",
+        "Female Protagonist",
+        "Pixel Graphics",
+        "Romance",
+        "Lore-Rich",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1488200"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/symphony-of-war-the-nephilim-saga?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/symphony-of-war-the-nephilim-saga"
+        },
+        "steam": {
+          "positive_percent": 94.7,
+          "review_count": 13169,
+          "positive_count": 12475,
+          "negative_count": 694,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1488200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 130,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1488200/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 28.5,
+          "main_plus_extras_hours": 39.5,
+          "completionist_hours": 60.5,
+          "source": "https://www.dekudeals.com/items/symphony-of-war-the-nephilim-saga",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 588,
+        "steam_median_hours": 9.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1488200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fire Emblem",
+        "Ogre Battle",
+        "Wargroove"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based army formation and tactical campaigns.",
+      "media": {
+        "directory": "2024-04/Symphony of War- The Nephilim Saga",
+        "images": [
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/4bb38b692df35b5ce84e7ac3c95368c159b966fe/header.jpg?t=1797601585",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ca1cbd6e06cc80aa54784e23213fe3d2898c5688/capsule_231x87.jpg?t=1797601585",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ca1cbd6e06cc80aa54784e23213fe3d2898c5688/capsule_184x69.jpg?t=1797601585",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ss_585b01d262ccf69d527958ac4cea35792cb964bd.1920x1080.jpg?t=1797601585",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ss_49b9c029f5224d79acb24f633eebaff95733e496.1920x1080.jpg?t=1797601585",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ss_ffa5d3603817ee6aaacf1b5a27ec9f4197e605bf.1920x1080.jpg?t=1797601585",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Symphony of War- The Nephilim Saga/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1488200/ss_43d98ca3445ab81ce629a26cf8ca44dd52daa2f5.1920x1080.jpg?t=1797601585",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Symphony of War: The Nephilim Saga - Official Surprise Launch Trailer | Summer of Gaming 2022",
+          "video_id": "PO9RsbREfEM",
+          "watch_url": "https://www.youtube.com/watch?v=PO9RsbREfEM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/PO9RsbREfEM"
+        },
+        "local_media_page": "2024-04/Symphony of War- The Nephilim Saga/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "IGN Trailer 6/10/22",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256891089/movie.293x165.jpg?t=1797601583",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1488200/470839/82e59e44e942c648cedb1ad2706f9b38c9cf48c2/1750694205/hls_264_master.m3u8?t=1797601583"
+          },
+          {
+            "title": "Freedom Showcase 5/13/22",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256886497/movie.293x165.jpg?t=1797601584",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1488200/462886/02d17411e14e157b1e55aefe5c91ced5602dbdc2/1750694201/hls_264_master.m3u8?t=1797601584"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1488200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Coromon",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1218210,
+      "release": {
+        "pc_release_date": "Mar 31, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "TRAGsoft"
+        ],
+        "publishers": [
+          "indie.io"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1218210/",
+        "steam_listing_url": "https://store.steampowered.com/app/1218210/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1218210/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a complete 30+ hour monster-taming RPG adventure, now remastered for PC! Catch and train more than 120 Coromon, explore six diverse biomes, and master strategic turn-based battles as you unravel a mystery that could change Velua forever.",
+        "source": "https://store.steampowered.com/app/1218210/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Creature Collector",
+        "Exploration",
+        "JRPG",
+        "Turn-Based Combat",
+        "Turn-Based",
+        "Collectathon",
+        "Pixel Graphics",
+        "Character Customization",
+        "PvP",
+        "Strategy",
+        "2D",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1218210"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/coromon?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/coromon-switch?platform=all"
+        },
+        "steam": {
+          "positive_percent": 85.5,
+          "review_count": 6417,
+          "positive_count": 5489,
+          "negative_count": 928,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1218210",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 39,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1218210/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 33.5,
+          "completionist_hours": 50.5,
+          "source": "https://www.dekudeals.com/items/coromon-switch?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 157,
+        "steam_median_hours": 2.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1218210",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nexomon",
+        "Temtem",
+        "Cassette Beasts"
+      ],
+      "similar_games_source": "Editorial recommendations based on monster collecting and turn-based battles.",
+      "media": {
+        "directory": "2024-04/Coromon",
+        "images": [
+          {
+            "path": "2024-04/Coromon/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/6005d622740cc34589b36ab64eb2850c406b5432/header.jpg?t=1797516021",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/4fdb1c5d600763b0f088d1aa8bfacb694cfccfee/capsule_231x87.jpg?t=1797516021",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/4fdb1c5d600763b0f088d1aa8bfacb694cfccfee/capsule_184x69.jpg?t=1797516021",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/cc71607f945ff06c8b15af4555c92c6e884402f2/ss_cc71607f945ff06c8b15af4555c92c6e884402f2.1920x1080.jpg?t=1797516021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/f1b479f6ee1331406aeb74acc01d649b7996ff6d/ss_f1b479f6ee1331406aeb74acc01d649b7996ff6d.1920x1080.jpg?t=1797516021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/067518fb939c7ef00e1f701f5f1c049ba13ffeb6/ss_067518fb939c7ef00e1f701f5f1c049ba13ffeb6.1920x1080.jpg?t=1797516021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/Coromon/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1218210/569824665033a6b57fefb382a9cd1140aa9fd1bd/ss_569824665033a6b57fefb382a9cd1140aa9fd1bd.1920x1080.jpg?t=1797516021",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Coromon - Official Release Date Announcement Trailer",
+          "video_id": "ukTs15j3yYI",
+          "watch_url": "https://www.youtube.com/watch?v=ukTs15j3yYI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ukTs15j3yYI"
+        },
+        "local_media_page": "2024-04/Coromon/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Remastered Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257305041/082423bd9b187e3ae8911984e680bfa60df4e3e2/movie_600x337.jpg?t=1773936459",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1218210/2017833148/0b1f7573517bcd3564d63edf19ff689a0994e0b4/1773772662/hls_264_master.m3u8?t=1773936459"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1218210&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Excavation of Hob's Barrow",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1182310,
+      "release": {
+        "pc_release_date": "Sep 28, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cloak and Dagger Games"
+        ],
+        "publishers": [
+          "Wadjet Eye Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1182310/",
+        "steam_listing_url": "https://store.steampowered.com/app/1182310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.24,
+        "source": "https://store.steampowered.com/app/1182310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Excavation of Hob's Barrow is a folk horror narrative-driven adventure. Explore the isolated moors of rural Victorian England as you uncover the mysteries of Hob's Barrow. The answers lie in the soil...",
+        "source": "https://store.steampowered.com/app/1182310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Point & Click",
+        "Adventure",
+        "Horror",
+        "Pixel Graphics",
+        "Female Protagonist",
+        "Puzzle",
+        "Atmospheric",
+        "Dark",
+        "Interactive Fiction",
+        "Mystery",
+        "Indie",
+        "Emotional"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1182310"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Captions available",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Commentary available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-excavation-of-hobs-barrow?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/the-excavation-of-hobs-barrow"
+        },
+        "steam": {
+          "positive_percent": 92.8,
+          "review_count": 2569,
+          "positive_count": 2384,
+          "negative_count": 185,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1182310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 33,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1182310/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/1fcp/humble_choice_april_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/the-excavation-of-hobs-barrow",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 281,
+        "steam_median_hours": 4.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1182310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Last Door",
+        "Kathy Rain",
+        "Unavowed"
+      ],
+      "similar_games_source": "Editorial recommendations based on folk horror and point-and-click investigation.",
+      "media": {
+        "directory": "2024-04/The Excavation of Hob's Barrow",
+        "images": [
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/header.jpg?t=1795026392",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/capsule_231x87.jpg?t=1795026392",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/capsule_184x69.jpg?t=1795026392",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_1cbde44706c0f43e70dfa9470e7eae637a3997ce.1920x1080.jpg?t=1795026392",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_e2c110ce7b194b07ae1f87ff63d3f4940ff07b57.1920x1080.jpg?t=1795026392",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_831c707acda02342342596916de5c245b23cbf98.1920x1080.jpg?t=1795026392",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-04/The Excavation of Hob's Barrow/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_20ccd173329bf905f3b575101063af77a329d5be.1920x1080.jpg?t=1795026392",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Excavation of Hob's Barrow: Launch trailer!",
+          "video_id": "x-1C_9RQJb8",
+          "watch_url": "https://www.youtube.com/watch?v=x-1C_9RQJb8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/x-1C_9RQJb8"
+        },
+        "local_media_page": "2024-04/The Excavation of Hob's Barrow/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Excavation of Hob's Barrow - launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907934/233f91295a37a3561f7ccccfc5f82c07092b77e4/movie_600x337.jpg?t=1783588403",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182310/499883/6c28503a8b6f06d790e2f16835f9b4eae739fec3/1751200186/hls_264_master.m3u8?t=1783588403"
+          },
+          {
+            "title": "Excavation of Hob's Barrow - teaser trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256898366/movie.293x165.jpg?t=1658935439",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182310/483117/6cb582bd234a9f0d111e76ad017287024191a6ca/1751200179/hls_264_master.m3u8?t=1658935439"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-april-2024/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1182310&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1711 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-03",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1epj/humble_choice_march_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Ultimate Edition includes the Deluxe Upgrade and two hero packs. https://steamdb.info/sub/909810/apps/",
+    "Nioh 2 includes three expansions in the PC release. Steam lists one price for the complete game. https://store.steampowered.com/app/1325200/",
+    "Saints Row launched on PC before Steam. https://store.epicgames.com/news/be-your-own-boss-saints-row-is-out-now-on-the-epic-games-store?lang=en-US"
+  ],
+  "games": [
+    {
+      "name": "Warhammer Age of Sigmar: Realms of Ruin",
+      "edition": "Ultimate Edition",
+      "included_dlc": [
+        {
+          "name": "Deluxe Upgrade Pack",
+          "storefront_url": "https://store.steampowered.com/app/2531130/",
+          "regular_price_usd": 14.99
+        },
+        {
+          "name": "The Yndrasta, Celestial Spear Pack",
+          "storefront_url": "https://store.steampowered.com/app/2531100/",
+          "regular_price_usd": 4.99
+        },
+        {
+          "name": "The Gobsprakk, The Mouth of Mork Pack",
+          "storefront_url": "https://store.steampowered.com/app/2531110/",
+          "regular_price_usd": 4.99
+        }
+      ],
+      "steam_app_id": 1844380,
+      "release": {
+        "pc_release_date": "Nov 17, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frontier Developments"
+        ],
+        "publishers": [
+          "Frontier Developments"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1844380/",
+        "steam_listing_url": "https://store.steampowered.com/app/1844380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1844380/",
+        "included_content_regular_price": 24.97
+      },
+      "description": {
+        "short": "Wage a campaign of brutal conquest in this realm-shattering real-time strategy game set in the Warhammer Age of Sigmar universe. Become a warlord and lead four unique factions to conquer the wild and savage Realm of Ghur in tense and tactical battles.",
+        "source": "https://store.steampowered.com/app/1844380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Action",
+        "RTS",
+        "Action RTS",
+        "Real Time Tactics",
+        "Fantasy",
+        "Wargame",
+        "3D",
+        "Cinematic",
+        "Stylized",
+        "Story Rich",
+        "Lore-Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1844380"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 67,
+          "platform": "PC",
+          "source": "https://gg.deals/game/warhammer-age-of-sigmar-realms-of-ruin/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/warhammer-age-of-sigmar-realms-of-ruin"
+        },
+        "steam": {
+          "positive_percent": 54.9,
+          "review_count": 1897,
+          "positive_count": 1042,
+          "negative_count": 855,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1844380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 33,
+            "review_count": 12,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1844380/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 60,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/warhammer-age-of-sigmar-realms-of-ruin",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 97,
+        "steam_median_hours": 1.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1844380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warhammer 40,000: Dawn of War II",
+        "Company of Heroes 3",
+        "Northgard"
+      ],
+      "similar_games_source": "Editorial recommendations based on fantasy armies and real-time battlefield control.",
+      "media": {
+        "directory": "2024-03/Warhammer Age of Sigmar- Realms of Ruin",
+        "images": [
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/header.jpg?t=1728992684",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/capsule_231x87.jpg?t=1728992684",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/capsule_184x69.jpg?t=1728992684",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/ss_65c79128b24b5f3ff0efcca9a1bad3879f67470e.1920x1080.jpg?t=1728992684",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/ss_730d5e2f078dc0037a7c3ba1204a84c144d87075.1920x1080.jpg?t=1728992684",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/ss_f8dfa3dbab69ed867fc9f326f619a54d5f7349e1.1920x1080.jpg?t=1728992684",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1844380/ss_b14292e67c98565bc37915327376c22ec0311b2b.1920x1080.jpg?t=1728992684",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer Age of Sigmar: Realms of Ruin - Launch Trailer | PS5 Games",
+          "video_id": "mR83Higi5Is",
+          "watch_url": "https://www.youtube.com/watch?v=mR83Higi5Is",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mR83Higi5Is"
+        },
+        "local_media_page": "2024-03/Warhammer Age of Sigmar- Realms of Ruin/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Warhammer Age of Sigmar: Realms of Ruin Launch Trailer - En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982482/movie.293x165.jpg?t=1699977702",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/629532/09ad1dca29f95f56cc05e274fce737d8719ad0ff/1751037903/hls_264_master.m3u8?t=1699977702"
+          },
+          {
+            "title": "Warhammer Age of Sigmar: Realms of Ruin Gameplay Overview - En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969632/movie.293x165.jpg?t=1694772057",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/607749/9f429391b2661f8fecb9482977a4323fd41432c6/1751491805/hls_264_master.m3u8?t=1694772057"
+          },
+          {
+            "title": "Warhammer Age of Sigmar: Realms of Ruin Preorder Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256965102/movie.293x165.jpg?t=1692727020",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/599673/5f31e8e9f12e6f06cb0ccbc866b5c44f3e5139b4/1751037896/hls_264_master.m3u8?t=1692727020"
+          },
+          {
+            "title": "Age of Sigmar: Realms of Ruin Gameplay Trailer - En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256952302/movie.293x165.jpg?t=1686559427",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/577205/66fc766bc0161431da28780d8039abd0ceff3905/1751037888/hls_264_master.m3u8?t=1686559427"
+          },
+          {
+            "title": "Age of Sigmar: Realms of Ruin Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948925/movie.293x165.jpg?t=1685033239",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/571461/e4c999284f8ab4b0056c4037e5b2d772eaeb0cb8/1751037882/hls_264_master.m3u8?t=1685033239"
+          },
+          {
+            "title": "Warhammer Age of Sigmar: Realms of Ruin Disciples Faction Focus - En",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979541/movie.293x165.jpg?t=1698840143",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1844380/624853/452d20c47ba69dfbfcfef391fc756358fb6b0db9/1751037902/hls_264_master.m3u8?t=1698840143"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1844380&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nioh 2",
+      "edition": "The Complete Edition",
+      "included_dlc": [
+        {
+          "name": "The Tengu’s Disciple",
+          "storefront_url": "https://store.steampowered.com/app/1325200/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Darkness in the Capital",
+          "storefront_url": "https://store.steampowered.com/app/1325200/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "The First Samurai",
+          "storefront_url": "https://store.steampowered.com/app/1325200/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 1325200,
+      "release": {
+        "pc_release_date": "Feb 5, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KOEI TECMO GAMES CO., LTD."
+        ],
+        "publishers": [
+          "KOEI TECMO GAMES CO., LTD."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1325200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1325200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1325200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Battle hordes of yokai in this masocore Action RPG. Create your protagonist and embark on an adventure through a myriad of locales across Japan during the Sengoku period. Utilize the new Yokai Shift ability to defeat even the most ferocious yokai and be prepared to brave through Dark Realms created by your enemies.",
+        "source": "https://store.steampowered.com/app/1325200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "RPG",
+        "Souls-like",
+        "Character Customization",
+        "Difficult",
+        "Co-op",
+        "Multiplayer",
+        "JRPG",
+        "Dark Fantasy",
+        "Fantasy",
+        "Hack and Slash",
+        "Historical"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1325200"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/nioh-2-the-complete-edition?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/nioh-2"
+        },
+        "steam": {
+          "positive_percent": 87.7,
+          "review_count": 34222,
+          "positive_count": 30008,
+          "negative_count": 4214,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1325200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 126,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1325200/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 44,
+          "main_plus_extras_hours": 85,
+          "completionist_hours": 145,
+          "source": "https://isthereanydeal.com/game/nioh-2-the-complete-edition/history/",
+          "scope": "Complete Edition via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1981,
+        "steam_median_hours": 33.02,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1325200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nioh",
+        "Wo Long: Fallen Dynasty",
+        "Sekiro"
+      ],
+      "similar_games_source": "Editorial recommendations based on stance-based melee and demanding boss fights.",
+      "media": {
+        "directory": "2024-03/Nioh 2",
+        "images": [
+          {
+            "path": "2024-03/Nioh 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/header.jpg?t=1775540023",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/capsule_231x87.jpg?t=1775540023",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/capsule_184x69.jpg?t=1775540023",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_c8ad5efb3acdb4099f77b8b611289e2aa00cd19c.1920x1080.jpg?t=1775540023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_bb996dea7ada75409e8c328b4f60e1f262e165d9.1920x1080.jpg?t=1775540023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_7fcca74473ea2678e90ee4cff018392007b8f1c0.1920x1080.jpg?t=1775540023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Nioh 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_899a1bef5a95596f54139852a4e6585309ae66c4.1920x1080.jpg?t=1775540023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nioh 2 - The Complete Edition PC Launch Trailer",
+          "video_id": "HVQGmAOrcfc",
+          "watch_url": "https://www.youtube.com/watch?v=HVQGmAOrcfc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HVQGmAOrcfc"
+        },
+        "local_media_page": "2024-03/Nioh 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256821620/movie.293x165.jpg?t=1683699459",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325200/346472/4d5f1d1a09b82c85f3c27946ccdfe3bda2d837a9/1750672524/hls_264_master.m3u8?t=1683699459"
+          },
+          {
+            "title": "PC Features Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818586/movie.293x165.jpg?t=1683699476",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325200/341209/f84a5f10cb1e8cad96e52b20685babe2ecae2bc0/1750672501/hls_264_master.m3u8?t=1683699476"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256809409/movie.293x165.jpg?t=1683699492",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1325200/326445/8f3b164fad6eda9e0a4889098216e39818257f49/1750672472/hls_264_master.m3u8?t=1683699492"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1325200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Saints Row",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 742420,
+      "release": {
+        "pc_release_date": "Aug 23, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Volition"
+        ],
+        "publishers": [
+          "Deep Silver"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/742420/",
+        "steam_listing_url": "https://store.steampowered.com/app/742420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/742420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to Santo Ileso, a vibrant fictional city in the American Southwest. In a world rife with crime, where lawless factions fight for power, a group of young friends embark on their own criminal venture, as they rise to the top in their bid to become Self Made.",
+        "source": "https://store.steampowered.com/app/742420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Character Customization",
+        "Action",
+        "Co-op",
+        "Crime",
+        "Third-Person Shooter",
+        "Adventure",
+        "Singleplayer",
+        "Sandbox",
+        "Multiplayer",
+        "Funny",
+        "Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=742420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 63,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/saints-row/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/saints-row-2022"
+        },
+        "steam": {
+          "positive_percent": 61.2,
+          "review_count": 5922,
+          "positive_count": 3625,
+          "negative_count": 2297,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=742420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 57,
+            "review_count": 136,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/742420/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 64,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 52.5,
+          "source": "https://www.dekudeals.com/items/saints-row-2022",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 232,
+        "steam_median_hours": 3.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=742420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Grand Theft Auto V",
+        "Just Cause 4",
+        "Watch Dogs 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on open-world gang missions and vehicle combat.",
+      "media": {
+        "directory": "2024-03/Saints Row",
+        "images": [
+          {
+            "path": "2024-03/Saints Row/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/header.jpg?t=1764670956",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/capsule_231x87.jpg?t=1764670956",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/capsule_184x69.jpg?t=1764670956",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/ss_974e0c2f62c2e2f62decce8ef0c7333a63472f0e.1920x1080.jpg?t=1764670956",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/ss_57b10b0cea3e7830ebf78146960571cc973cad85.1920x1080.jpg?t=1764670956",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/ss_b694ae02f4c1d9dc42f48c1707e228836eacc20f.1920x1080.jpg?t=1764670956",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Saints Row/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742420/ss_bf4bc754372dd48e7aa7e4cccfcad57bdb4be69c.1920x1080.jpg?t=1764670956",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SAINTS ROW Official Announce Trailer",
+          "video_id": "YgjzDJA1o1E",
+          "watch_url": "https://www.youtube.com/watch?v=YgjzDJA1o1E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/YgjzDJA1o1E"
+        },
+        "local_media_page": "2024-03/Saints Row/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Steam Launch Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964973/movie.293x165.jpg?t=1692888017",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/742420/599439/8837ce8986a74f1c51f5916082b3a9c945729352/1750577297/hls_264_master.m3u8?t=1692888017"
+          },
+          {
+            "title": "This is Saints Row Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948739/movie.293x165.jpg?t=1686923760",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/742420/571171/b26ce1ab6e40288c1c67a001d5593a17c6cdfe75/1750577287/hls_264_master.m3u8?t=1686923760"
+          },
+          {
+            "title": "Launch Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948733/movie.293x165.jpg?t=1686923777",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/742420/571165/880eda93af22b5f10190430d1b6564d167868259/1750577272/hls_264_master.m3u8?t=1686923777"
+          },
+          {
+            "title": "Customization Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948736/movie.293x165.jpg?t=1686923792",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/742420/571168/5ca3f8048b82cf404e7d21f0da3bbfc140e2271d/1750577280/hls_264_master.m3u8?t=1686923792"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=742420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Citizen Sleeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1578650,
+      "release": {
+        "pc_release_date": "May 5, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Jump Over The Age"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1578650/",
+        "steam_listing_url": "https://store.steampowered.com/app/1578650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1578650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Roleplaying in the ruins of interplanetary capitalism. Live the life of an escaped worker, washed-up on a lawless station at the edge of an interstellar society. Inspired by the flexibility and freedom of TTRPGs, explore the station, choose your friends, escape your past and change your future.",
+        "source": "https://store.steampowered.com/app/1578650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Story Rich",
+        "Dice",
+        "Cyberpunk",
+        "Sci-fi",
+        "Narrative",
+        "Tabletop",
+        "Interactive Fiction",
+        "Dystopian ",
+        "Text-Based",
+        "Indie",
+        "Hand-drawn"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1578650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/citizen-sleeper?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/citizen-sleeper"
+        },
+        "steam": {
+          "positive_percent": 92.9,
+          "review_count": 8499,
+          "positive_count": 7892,
+          "negative_count": 607,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1578650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 168,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1578650/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/citizen-sleeper",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 259,
+        "steam_median_hours": 4.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1578650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Disco Elysium",
+        "The Pale Beyond",
+        "Roadwarden"
+      ],
+      "similar_games_source": "Editorial recommendations based on dice-driven choices and science-fiction survival.",
+      "media": {
+        "directory": "2024-03/Citizen Sleeper",
+        "images": [
+          {
+            "path": "2024-03/Citizen Sleeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/header.jpg?t=1797545899",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/b875228502cf99c29540c4fd5ba33bdd6989b397/capsule_231x87.jpg?t=1797545899",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/b875228502cf99c29540c4fd5ba33bdd6989b397/capsule_184x69.jpg?t=1797545899",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/ss_6b528fa7988c1e5048871f3c530be67ce574eadb.1920x1080.jpg?t=1797545899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/ss_9db68bf85c1d9e44331f5a8dd4134aae8a744076.1920x1080.jpg?t=1797545899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/ss_730f225650cb14351559b6e51045bc93f207593f.1920x1080.jpg?t=1797545899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Citizen Sleeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/ss_2b9b5a8363db89fad8386d91b3427900632be27f.1920x1080.jpg?t=1797545899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Citizen Sleeper - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "OqUf0pyUbg4",
+          "watch_url": "https://www.youtube.com/watch?v=OqUf0pyUbg4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OqUf0pyUbg4"
+        },
+        "local_media_page": "2024-03/Citizen Sleeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256934033/movie.293x165.jpg?t=1706587648",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1578650/545153/eaf66df68e6ff868e50a95aec85d0409c8aadc40/1750703533/hls_264_master.m3u8?t=1706587648"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1578650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Black Skylands",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1143810,
+      "release": {
+        "pc_release_date": "Aug 15, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hungry Couch Games"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1143810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1143810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1143810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become the captain of an airship and explore the world of the skies, gather resources and build powerful weapons, uncover ancient secrets and fight beneath your ship's sails.",
+        "source": "https://store.steampowered.com/app/1143810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Open World",
+        "Sandbox",
+        "Top-Down Shooter",
+        "Base-Building",
+        "Indie",
+        "Simulation",
+        "Atmospheric",
+        "RPG",
+        "Singleplayer",
+        "Steampunk",
+        "Survival"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1143810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/black-skylands"
+        },
+        "steam": {
+          "positive_percent": 82.9,
+          "review_count": 2891,
+          "positive_count": 2398,
+          "negative_count": 493,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1143810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13.5,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 20.5,
+          "source": "https://www.dekudeals.com/items/black-skylands",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 586,
+        "steam_median_hours": 9.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1143810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Airborne Kingdom",
+        "Sunless Skies",
+        "Windward"
+      ],
+      "similar_games_source": "Editorial recommendations based on airship combat and island exploration.",
+      "media": {
+        "directory": "2024-03/Black Skylands",
+        "images": [
+          {
+            "path": "2024-03/Black Skylands/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/header.jpg?t=1781522062",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/capsule_231x87.jpg?t=1781522062",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/capsule_184x69.jpg?t=1781522062",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/ss_f090a42f4fab55153de835af5b37fad7e99fa4b4.1920x1080.jpg?t=1781522062",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/ss_c7f7a77fe6acbdbd42424a322e40a84846eac668.1920x1080.jpg?t=1781522062",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/ss_ed1f1584c9b05dfad1ba04b2cfe5824f5b1c5b43.1920x1080.jpg?t=1781522062",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Black Skylands/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143810/ss_bf9c20ff25b8eca209f4cab37ddefd6f32b8c073.1920x1080.jpg?t=1781522062",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Black Skylands - Official Launch Trailer | PC, PlayStation, Xbox, Nintendo Switch",
+          "video_id": "6n_IWiXYIuw",
+          "watch_url": "https://www.youtube.com/watch?v=6n_IWiXYIuw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6n_IWiXYIuw"
+        },
+        "local_media_page": "2024-03/Black Skylands/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer GL",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256963795/movie.293x165.jpg?t=1692123323",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1143810/597476/3dd2a06db7b667a04685d0c8292f0af7a3d809c7/1751194764/hls_264_master.m3u8?t=1692123323"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1143810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Soulstice",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1602080,
+      "release": {
+        "pc_release_date": "Sep 19, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Reply Game Studios"
+        ],
+        "publishers": [
+          "Maximum Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1602080/",
+        "steam_listing_url": "https://store.steampowered.com/app/1602080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 39.99,
+        "source": "https://store.steampowered.com/app/1602080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore a dark world brimming with hidden mysteries, master a diverse combat system, and inhabit the dual forces of two sisters in a coming-of-age dark fantasy story with fast-paced action, vicious enemies, and spectacular boss fights.",
+        "source": "https://store.steampowered.com/app/1602080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Hack and Slash",
+        "Spectacle fighter",
+        "Female Protagonist",
+        "Character Action Game",
+        "Action-Adventure",
+        "Third Person",
+        "Dark Fantasy",
+        "Exploration",
+        "3D Platformer",
+        "Action RPG",
+        "Beat 'em up",
+        "Swordplay"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1602080"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/soulstice/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/soulstice"
+        },
+        "steam": {
+          "positive_percent": 75.9,
+          "review_count": 1887,
+          "positive_count": 1432,
+          "negative_count": 455,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1602080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1602080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 33.5,
+          "source": "https://www.dekudeals.com/items/soulstice",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 52,
+        "steam_median_hours": 0.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1602080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Devil May Cry 5",
+        "Bayonetta",
+        "Darksiders"
+      ],
+      "similar_games_source": "Editorial recommendations based on stylish melee combos and weapon switching.",
+      "media": {
+        "directory": "2024-03/Soulstice",
+        "images": [
+          {
+            "path": "2024-03/Soulstice/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/header.jpg?t=1746539339",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/capsule_231x87.jpg?t=1746539339",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/capsule_184x69.jpg?t=1746539339",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/ss_2a586a736a8e58336733d50222966a95462a057c.1920x1080.jpg?t=1746539339",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/ss_85cb272e583619562b20a455c3bcb7d84ee7664d.1920x1080.jpg?t=1746539339",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/ss_10da647594622308d426abcc5b38b636da13db8f.1920x1080.jpg?t=1746539339",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Soulstice/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602080/ss_a8254e89b61079225a212f1b34be5c847f688a19.1920x1080.jpg?t=1746539339",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Soulstice - Launch Trailer | PS5 Games",
+          "video_id": "dTPGHuKvPt8",
+          "watch_url": "https://www.youtube.com/watch?v=dTPGHuKvPt8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dTPGHuKvPt8"
+        },
+        "local_media_page": "2024-03/Soulstice/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Cinematic Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892933/movie.293x165.jpg?t=1660705536",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1602080/473793/447e7f525cadd2f5776efdc8143174c8ca9e25aa/1751008712/hls_264_master.m3u8?t=1660705536"
+          },
+          {
+            "title": "GamesCom Trailer 2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849756/movie.293x165.jpg?t=1630474652",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1602080/397789/fa555b7848054d49a42c0f0f3fd013e5f6f23536/1751008711/hls_264_master.m3u8?t=1630474652"
+          },
+          {
+            "title": "Annoucement Trailer - PC Gamer Show 2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838079/movie.293x165.jpg?t=1623623342",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1602080/375802/fcfcbd8da57dd52c78bdbab6544d57e90cc3e0a1/1751008711/hls_264_master.m3u8?t=1623623342"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1602080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Afterimage",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1701520,
+      "release": {
+        "pc_release_date": "Apr 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aurogon Shanghai"
+        ],
+        "publishers": [
+          "Maximum Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1701520/",
+        "steam_listing_url": "https://store.steampowered.com/app/1701520/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1701520/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Afterimage is a hand-drawn 2D action adventure that emphasizes fast-paced combat with diversified character builds, non-linear levels, and a gripping story set in the ruins of a fantasy world.",
+        "source": "https://store.steampowered.com/app/1701520/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Female Protagonist",
+        "2D Platformer",
+        "Anime",
+        "Side Scroller",
+        "Exploration",
+        "Souls-like",
+        "Hack and Slash",
+        "Action RPG",
+        "Difficult",
+        "Platformer",
+        "Action-Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1701520"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://gg.deals/game/afterimage/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/afterimage?platform=all"
+        },
+        "steam": {
+          "positive_percent": 79.2,
+          "review_count": 7142,
+          "positive_count": 5655,
+          "negative_count": 1487,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1701520",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 59,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1701520/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 34,
+          "completionist_hours": 43.5,
+          "source": "https://www.dekudeals.com/items/afterimage?platform=all",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 208,
+        "steam_median_hours": 3.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1701520",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hollow Knight",
+        "Ender Lilies",
+        "Ori and the Will of the Wisps"
+      ],
+      "similar_games_source": "Editorial recommendations based on interconnected hand-drawn platforming.",
+      "media": {
+        "directory": "2024-03/Afterimage",
+        "images": [
+          {
+            "path": "2024-03/Afterimage/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/header.jpg?t=1787333685",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/capsule_231x87.jpg?t=1787333685",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/capsule_184x69.jpg?t=1787333685",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_c3787906297174e66a0f99d4cf52395005e303f7.1920x1080.jpg?t=1787333685",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_5cb257f074cf9e450f9d82f8a6b6856369ee5b6c.1920x1080.jpg?t=1787333685",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_44a8329c8f56d9929f2e05384c0ad1e2f5eca399.1920x1080.jpg?t=1787333685",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Afterimage/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1701520/ss_cb7674c9ded518429555b2ec3c59df5faf16f353.1920x1080.jpg?t=1787333685",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Afterimage - Launch Trailer",
+          "video_id": "YqIO9LUqNdk",
+          "watch_url": "https://www.youtube.com/watch?v=YqIO9LUqNdk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/YqIO9LUqNdk"
+        },
+        "local_media_page": "2024-03/Afterimage/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Final Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988883/movie.293x165.jpg?t=1702573335",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/640387/38bb582617957f9917099b9ef013b710b4c1796a/1751021409/hls_264_master.m3u8?t=1702573335"
+          },
+          {
+            "title": "DLC Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256955848/movie.293x165.jpg?t=1688073856",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/583178/5499678011d6e74d0ab428b4c28ccd818fc3fe00/1751021408/hls_264_master.m3u8?t=1688073856"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256943090/movie.293x165.jpg?t=1682455532",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/561295/3cc9401ab465455a40006c303718d30620d0750e/1751021400/hls_264_master.m3u8?t=1682455532"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922564/movie.293x165.jpg?t=1671753963",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/524575/397c100af10d40567011da81ce761f09ad1f8612/1751021400/hls_264_master.m3u8?t=1671753963"
+          },
+          {
+            "title": "Kickstarter PV",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878913/movie.293x165.jpg?t=1648036800",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/448920/89a9d6ec7a228f25b660e6a1dc1a4b1357a63f3f/1751021396/hls_264_master.m3u8?t=1648036800"
+          },
+          {
+            "title": "Steam Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256863052/movie.293x165.jpg?t=1638805897",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1701520/421543/0cbefd503069a7e7251b47551f32e16f331f8005/1751021396/hls_264_master.m3u8?t=1638805897"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1701520&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Destroyer: The U-Boat Hunter",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1272010,
+      "release": {
+        "pc_release_date": "Dec 6, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Iron Wolf Studio S.A."
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1272010/",
+        "steam_listing_url": "https://store.steampowered.com/app/1272010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1272010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Destroyer: The U-Boat Hunter brings you an authentic and historically accurate destroyer simulation along with gripping anti-submarine warfare set in the turmoils of the Atlantic Ocean during World War II.",
+        "source": "https://store.steampowered.com/app/1272010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Naval Combat",
+        "World War II",
+        "Military",
+        "Immersive Sim",
+        "Action",
+        "Real Time Tactics",
+        "Naval",
+        "Submarine",
+        "RTS",
+        "War",
+        "Tactical"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1272010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 74.0,
+          "review_count": 869,
+          "positive_count": 643,
+          "negative_count": 226,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1272010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://tildes.net/~games/1epj/humble_choice_march_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 120,
+        "steam_median_hours": 2.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1272010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cold Waters",
+        "Atlantic Fleet",
+        "Silent Hunter III"
+      ],
+      "similar_games_source": "Editorial recommendations based on naval simulation and submarine detection.",
+      "media": {
+        "directory": "2024-03/Destroyer- The U-Boat Hunter",
+        "images": [
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/header.jpg?t=1796225329",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/capsule_231x87.jpg?t=1796225329",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/capsule_184x69.jpg?t=1796225329",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/ss_21abd5230f285255339cbefa04df5608681cc0b6.1920x1080.jpg?t=1796225329",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/ss_ff843fd09da5d36e7f5029c15ae0e107a6a43254.1920x1080.jpg?t=1796225329",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/ss_dd35377ed23f759a81c568fc277a94797f26a840.1920x1080.jpg?t=1796225329",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-03/Destroyer- The U-Boat Hunter/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272010/ss_136895c1d12ff230733041e11572bf07d083f3c3.1920x1080.jpg?t=1796225329",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Destroyer: The U-Boat Hunter - Release Trailer #videogame #pc #simulation",
+          "video_id": "t8Ofp0i9jLI",
+          "watch_url": "https://www.youtube.com/watch?v=t8Ofp0i9jLI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/t8Ofp0i9jLI"
+        },
+        "local_media_page": "2024-03/Destroyer- The U-Boat Hunter/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "FullRelease_Trailer_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987162/movie.293x165.jpg?t=1701882356",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272010/637483/f8c4428a8ab6e3d1d1c3ea715f747eb3df261d17/1751212811/hls_264_master.m3u8?t=1701882356"
+          },
+          {
+            "title": "EA_releasedate_trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901097/movie.293x165.jpg?t=1701882365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272010/488188/f91f247c438d0e8d04156c69169e0618a9877dec/1751212800/hls_264_master.m3u8?t=1701882365"
+          },
+          {
+            "title": "OUTNOW_overview_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908137/movie.293x165.jpg?t=1701882373",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272010/500234/78371b44d0f075bae616ac0e1dcc987afc3af0b4/1751213588/hls_264_master.m3u8?t=1701882373"
+          },
+          {
+            "title": "DESTROYER gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802833/movie.293x165.jpg?t=1601384140",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272010/315462/b1a8769088e38d16a92cae6c0ddf1dc28ee924ea/1751212799/hls_264_master.m3u8?t=1601384140"
+          },
+          {
+            "title": "DESTROYER cinematic trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256790349/movie.293x165.jpg?t=1592829920",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1272010/294120/8420937f12ec98e2bedc4c8396857949639dbf73/1751212790/hls_264_master.m3u8?t=1592829920"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/03/humble-choice-for-march-2024-has-nioh-2-saints-row-citizen-sleeper/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1272010&cc=us&l=en"
+      }
+    }
+  ]
+}

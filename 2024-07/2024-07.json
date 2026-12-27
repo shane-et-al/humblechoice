@@ -1,0 +1,1691 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-07",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1hef/humble_choice_july_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "HYPERVIOLENT was in early access when bundled. The release date reflects the full release."
+  ],
+  "games": [
+    {
+      "name": "A Plague Tale: Requiem",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1182900,
+      "release": {
+        "pc_release_date": "Oct 17, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Asobo Studio"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1182900/",
+        "steam_listing_url": "https://store.steampowered.com/app/1182900/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1182900/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a heartrending journey into a brutal, breathtaking world, and discover the cost of saving those you love in a desperate struggle for survival. Strike from the shadows or unleash hell with a variety of weapons, tools and unearthly powers.",
+        "source": "https://store.steampowered.com/app/1182900/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Action",
+        "Action-Adventure",
+        "Cinematic",
+        "Exploration",
+        "Female Protagonist",
+        "Third Person",
+        "Atmospheric",
+        "Interactive Fiction",
+        "Realistic",
+        "3D",
+        "Dark"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1182900"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/a-plague-tale-requiem?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/a-plague-tale-requiem"
+        },
+        "steam": {
+          "positive_percent": 90.7,
+          "review_count": 22077,
+          "positive_count": 20018,
+          "negative_count": 2059,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1182900",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 312,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1182900/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 27.5,
+          "source": "https://www.dekudeals.com/items/a-plague-tale-requiem",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 626,
+        "steam_median_hours": 10.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1182900",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Plague Tale: Innocence",
+        "The Last of Us Part I",
+        "Hellblade"
+      ],
+      "similar_games_source": "Editorial recommendations based on story-driven historical stealth.",
+      "media": {
+        "directory": "2024-07/A Plague Tale- Requiem",
+        "images": [
+          {
+            "path": "2024-07/A Plague Tale- Requiem/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/header.jpg?t=1784712272",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/capsule_231x87.jpg?t=1784712272",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/capsule_184x69.jpg?t=1784712272",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_9cbcd6b81cc32ecf75b36f40b92157da78a19598.1920x1080.jpg?t=1784712272",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_1429300fd4c86bac7a5abfd31c3e14a4115bf641.1920x1080.jpg?t=1784712272",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_a8ce48e34efa5b0bbb4fbe6efa601ed7a33f6c23.1920x1080.jpg?t=1784712272",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/A Plague Tale- Requiem/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_3a36ec0873d4c9be584c99a2a62a41e712bb5e6a.1920x1080.jpg?t=1784712272",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "A Plague Tale: Requiem - Launch Trailer",
+          "video_id": "qIbzwb8vzNI",
+          "watch_url": "https://www.youtube.com/watch?v=qIbzwb8vzNI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qIbzwb8vzNI"
+        },
+        "local_media_page": "2024-07/A Plague Tale- Requiem/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "A Plague Tale: Requiem - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915012/movie.293x165.jpg?t=1667820594",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182900/511732/2f9fb439ffce76b95396f9902ebcfb2c7bd7e1c6/1750635289/hls_264_master.m3u8?t=1667820594"
+          },
+          {
+            "title": "A Plague Tale: Requiem - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256911442/movie.293x165.jpg?t=1666099034",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182900/505834/95631b25ff469959a93f473540004f210e4f73ce/1750635280/hls_264_master.m3u8?t=1666099034"
+          },
+          {
+            "title": "A Plague Tale: Requiem - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907951/movie.293x165.jpg?t=1664291114",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182900/499905/592ea3564f5158eaae0f8b02beff29d4c14a01d0/1750635274/hls_264_master.m3u8?t=1664291114"
+          },
+          {
+            "title": "A Plague Tale: Requiem - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901415/movie.293x165.jpg?t=1660826120",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182900/488735/1e6148795f652a2295248be58a4fcf59f7875335/1750635255/hls_264_master.m3u8?t=1660826120"
+          },
+          {
+            "title": "A Plague Tale: Requiem - Extended Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256893452/movie.293x165.jpg?t=1656317531",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1182900/474629/ff2dce0338fe921f3476e8025da47e0c7b60afce/1750639621/hls_264_master.m3u8?t=1656317531"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1182900&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ghostrunner 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2144740,
+      "release": {
+        "pc_release_date": "Oct 26, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "One More Level"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2144740/",
+        "steam_listing_url": "https://store.steampowered.com/app/2144740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/2144740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Blood will run in Ghostrunner 2, a hardcore FPP slasher set in a post-apocalyptic cyberpunk future. Become the ultimate cyber ninja and prepare for epic boss fights, improved skills, an interactive story, new game modes, and captivating synthwave soundtrack.",
+        "source": "https://store.steampowered.com/app/2144740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Cyberpunk",
+        "Action",
+        "Runner",
+        "Hack and Slash",
+        "Fast-Paced",
+        "First-Person",
+        "Difficult",
+        "Swordplay",
+        "Violent",
+        "Vehicular Combat",
+        "Music",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2144740"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ghostrunner-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/ghostrunner-ii"
+        },
+        "steam": {
+          "positive_percent": 80.7,
+          "review_count": 9516,
+          "positive_count": 7676,
+          "negative_count": 1840,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2144740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 67,
+            "review_count": 97,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2144740/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 17,
+          "source": "https://www.dekudeals.com/items/ghostrunner-ii",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 253,
+        "steam_median_hours": 4.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2144740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ghostrunner",
+        "Mirror's Edge",
+        "Neon White"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person parkour and precision combat.",
+      "media": {
+        "directory": "2024-07/Ghostrunner 2",
+        "images": [
+          {
+            "path": "2024-07/Ghostrunner 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/header.jpg?t=1793370527",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/2553a29b164258cb9de5dc87565e94bff88e9108/capsule_231x87.jpg?t=1793370527",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/2553a29b164258cb9de5dc87565e94bff88e9108/capsule_184x69.jpg?t=1793370527",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_3b9cb9c059cafa7a5bb17baff503ae78b9966e9e.1920x1080.jpg?t=1793370527",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_d0e6f74cfa9705bb401d412b1647f6773cc25071.1920x1080.jpg?t=1793370527",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_bee54966d012fe23982392fe102e23958860e4fe.1920x1080.jpg?t=1793370527",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Ghostrunner 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/ss_f76c84f32e92841ddc88b16a8ccf28060db6d1bd.1920x1080.jpg?t=1793370527",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ghostrunner 2 - Launch Trailer | PS5 Games",
+          "video_id": "mABnow5CUSo",
+          "watch_url": "https://www.youtube.com/watch?v=mABnow5CUSo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mABnow5CUSo"
+        },
+        "local_media_page": "2024-07/Ghostrunner 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256981052/movie.293x165.jpg?t=1699632098",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/627589/a36e93c2b342544cf3508c0f85df281d388ca3ff/1750765761/hls_264_master.m3u8?t=1699632098"
+          },
+          {
+            "title": "GR2_Hardcore_Trailer_STEAM_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257007452/movie.293x165.jpg?t=1710952100",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/673973/ff6cfc68e54ef84e7548efdef7c55d5885e1c90d/1750767336/hls_264_master.m3u8?t=1710952100"
+          },
+          {
+            "title": "Launch Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978321/movie.293x165.jpg?t=1698332024",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/622729/fde29f6b7e1c06808fefd121c42c649659e782e4/1750764679/hls_264_master.m3u8?t=1698332024"
+          },
+          {
+            "title": "Season Pass Announce Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256981090/movie.293x165.jpg?t=1699632145",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/627638/780deab47891cdce8d4d0638088c568f82b72fc3/1750748015/hls_264_master.m3u8?t=1699632145"
+          },
+          {
+            "title": "Demo Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969654/movie.293x165.jpg?t=1694728235",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/607785/653791de40aa2c6b9a9895e052b4410151aceb30/1750762712/hls_264_master.m3u8?t=1694728235"
+          },
+          {
+            "title": "Pre-order Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964734/movie.293x165.jpg?t=1692625540",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/599010/d6c0293dbce46f466bfe4eb5f4c33360a9294199/1750837519/hls_264_master.m3u8?t=1692625540"
+          },
+          {
+            "title": "Announce Trailer - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256947729/movie.293x165.jpg?t=1684959487",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2144740/569316/2952673b26be757f7f52c1ae6cd5ef2ccc23f4d1/1750837477/hls_264_master.m3u8?t=1684959487"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2144740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Starship Troopers: Terran Command",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1202130,
+      "release": {
+        "pc_release_date": "Jun 16, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Artistocrats"
+        ],
+        "publishers": [
+          "Slitherine Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1202130/",
+        "steam_listing_url": "https://store.steampowered.com/app/1202130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 16.49,
+        "source": "https://store.steampowered.com/app/1202130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lead the Mobile Infantry in this RTS game set in the Starship Troopers film universe. Balance your army composition with a diverse set of unit types, overcome line-of-sight and line-of-fire challenges through tactical positioning, and use special abilities to smash the Arachnid hordes!",
+        "source": "https://store.steampowered.com/app/1202130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "RTS",
+        "Singleplayer",
+        "Military",
+        "Tactical",
+        "War",
+        "Sci-fi",
+        "Resource Management",
+        "Real-Time",
+        "Wargame",
+        "Aliens",
+        "Tower Defense"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1202130"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://gg.deals/game/starship-troopers-terran-command/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/starship-troopers-terran-command"
+        },
+        "steam": {
+          "positive_percent": 88.0,
+          "review_count": 9322,
+          "positive_count": 8203,
+          "negative_count": 1119,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1202130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 41,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1202130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 16.5,
+          "completionist_hours": 21,
+          "source": "https://www.dekudeals.com/items/starship-troopers-terran-command",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 395,
+        "steam_median_hours": 6.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1202130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "They Are Billions",
+        "StarCraft II",
+        "Aliens: Dark Descent"
+      ],
+      "similar_games_source": "Editorial recommendations based on real-time squad command against alien swarms.",
+      "media": {
+        "directory": "2024-07/Starship Troopers- Terran Command",
+        "images": [
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/b4ca580246e8fb56649578a349b941ac645eb7d5/header.jpg?t=1792488369",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/76300e6dbe533297063a1060abcb5c5e6c745189/capsule_231x87.jpg?t=1792488369",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/76300e6dbe533297063a1060abcb5c5e6c745189/capsule_184x69.jpg?t=1792488369",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/b9b626ea030a78fc66ad7b3d0013b4581cc905e6/ss_b9b626ea030a78fc66ad7b3d0013b4581cc905e6.1920x1080.jpg?t=1792488369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/2e4d43db75b24c0d404a8e9bc637bcc9ebf09e00/ss_2e4d43db75b24c0d404a8e9bc637bcc9ebf09e00.1920x1080.jpg?t=1792488369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/cc369a78dac65b3464d930c8af59eff3f16010cb/ss_cc369a78dac65b3464d930c8af59eff3f16010cb.1920x1080.jpg?t=1792488369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Starship Troopers- Terran Command/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202130/5ea126df5b1e2750a9c28f4a4a4316122c1ff1d9/ss_5ea126df5b1e2750a9c28f4a4a4316122c1ff1d9.1920x1080.jpg?t=1792488369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Starship Troopers: Terran Command | Cinematic Trailer",
+          "video_id": "EnRVvLq9g3k",
+          "watch_url": "https://www.youtube.com/watch?v=EnRVvLq9g3k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EnRVvLq9g3k"
+        },
+        "local_media_page": "2024-07/Starship Troopers- Terran Command/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Starship Troopers: Terran Command - Territory Mode | Gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257220412/73f2a34a7800881d07f0b974c837a53884c13b5d/movie_600x337.jpg?t=1761055386",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/143591935/3c2a58a459392a11bbf3a97dc8d8921508ff76b7/1761036311/hls_264_master.m3u8?t=1761055386"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892258/movie.293x165.jpg?t=1655398801",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/472625/67bc9ec470d380115a56db2fef64492de0a04468/1750638583/hls_264_master.m3u8?t=1655398801"
+          },
+          {
+            "title": "Starship Troopers - Gameplay Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892091/movie.293x165.jpg?t=1655299248",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/472342/e941f6c5863ddefb00dea7bd46b4e15c9be81f7e/1750638578/hls_264_master.m3u8?t=1655299248"
+          },
+          {
+            "title": "Starship Troopers - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892011/movie.293x165.jpg?t=1655283078",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/472224/3d36ad6eae84b6ecfe796ce3c3d3e7ae551cf61f/1750638560/hls_264_master.m3u8?t=1655283078"
+          },
+          {
+            "title": "Live Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887383/movie.293x165.jpg?t=1653034365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/464475/65971eb118b26fe8105e64a93e74b2b49fe0a862/1750638515/hls_264_master.m3u8?t=1653034365"
+          },
+          {
+            "title": "Kejero Video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256865943/movie.293x165.jpg?t=1640009980",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1202130/426193/4f103c26c9fd6f8e7e8155e5ac4d5ec54f1c6a0f/1750638512/hls_264_master.m3u8?t=1640009980"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1202130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Sticky Business",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2303350,
+      "release": {
+        "pc_release_date": "Jul 17, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Spellgarden Games"
+        ],
+        "publishers": [
+          "Assemble Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2303350/",
+        "steam_listing_url": "https://store.steampowered.com/app/2303350/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/2303350/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience the joy of running your own cozy small business: Create stickers, pack orders and hear your customers’ stories. Time to build the cutest shop on the internet!",
+        "source": "https://store.steampowered.com/app/2303350/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Casual",
+        "Relaxing",
+        "Simulation",
+        "Cute",
+        "Indie",
+        "Wholesome",
+        "Pixel Graphics",
+        "Colorful",
+        "Puzzle",
+        "LGBTQ+",
+        "Family Friendly",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2303350"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/sticky-business?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/sticky-business"
+        },
+        "steam": {
+          "positive_percent": 94.5,
+          "review_count": 6171,
+          "positive_count": 5833,
+          "negative_count": 338,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2303350",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 42,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2303350/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/sticky-business",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 131,
+        "steam_median_hours": 2.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2303350",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Unpacking",
+        "Minami Lane",
+        "Littlewood"
+      ],
+      "similar_games_source": "Editorial recommendations based on cozy shopkeeping and creative design.",
+      "media": {
+        "directory": "2024-07/Sticky Business",
+        "images": [
+          {
+            "path": "2024-07/Sticky Business/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/e58c5499c07af0bd1f9e9a96415a69d108e6f6ef/header.jpg?t=1785331313",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/capsule_231x87.jpg?t=1785331313",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/capsule_184x69.jpg?t=1785331313",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/ss_3068ee081c788e448f84bba80a0bb359bcddd44a.1920x1080.jpg?t=1785331313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/ss_083034cb291d0e37505f706514762f735153a99a.1920x1080.jpg?t=1785331313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/ss_1e654b919e19d8d0baaeec6175f73905c5b587c7.1920x1080.jpg?t=1785331313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Sticky Business/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303350/ss_c0b79a819b0fa08ba75218208ad6a51ed8d013ed.1920x1080.jpg?t=1785331313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sticky Business - Official Release Trailer",
+          "video_id": "f8G5ycvoNYQ",
+          "watch_url": "https://www.youtube.com/watch?v=f8G5ycvoNYQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/f8G5ycvoNYQ"
+        },
+        "local_media_page": "2024-07/Sticky Business/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256958248/movie.293x165.jpg?t=1718905917",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2303350/587626/d2a56f3575d40942f109566eb32a98c126339e88/1750811228/hls_264_master.m3u8?t=1718905917"
+          },
+          {
+            "title": "Among Us Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257056699/0c107cfb093376a6345b2c71de0ad306efa63dc5/movie_600x337.jpg?t=1736246816",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2303350/758401/20d506be38fe3aa7d8389677fcd29377a5195e27/1750811228/hls_264_master.m3u8?t=1736246816"
+          },
+          {
+            "title": "Pride Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257032687/movie.293x165.jpg?t=1726776003",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2303350/716513/87134fc55f36594edae9a4f10050626cc5dc300a/1750811228/hls_264_master.m3u8?t=1726776003"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2303350&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Zoeti",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1434540,
+      "release": {
+        "pc_release_date": "Apr 20, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dusklight CO., LTD."
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1434540/",
+        "steam_listing_url": "https://store.steampowered.com/app/1434540/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1434540/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Zoeti is a turn-based roguelite that features a deck of playing cards used to create card combos and activate skills in the heat of battle. Bolster your arsenal of skills through battles, discoverable upgrades, or aid from the locals which enhance your plays to overcome the evil plaguing your land.",
+        "source": "https://store.steampowered.com/app/1434540/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Card Battler",
+        "Singleplayer",
+        "Rogue-like",
+        "Turn-Based",
+        "Strategy",
+        "Rogue-lite",
+        "Replay Value",
+        "Turn-Based Strategy",
+        "Deckbuilding",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1434540"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/zoeti",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/zoeti"
+        },
+        "steam": {
+          "positive_percent": 76.8,
+          "review_count": 82,
+          "positive_count": 63,
+          "negative_count": 19,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1434540",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/zoeti",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 203,
+        "steam_median_hours": 3.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1434540",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Balatro",
+        "Dicey Dungeons",
+        "Slay the Spire"
+      ],
+      "similar_games_source": "Editorial recommendations based on poker hands and roguelike deck building.",
+      "media": {
+        "directory": "2024-07/Zoeti",
+        "images": [
+          {
+            "path": "2024-07/Zoeti/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/header.jpg?t=1791222560",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/capsule_231x87.jpg?t=1791222560",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/capsule_184x69.jpg?t=1791222560",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/ss_20037414fb14d95b12608af18a6a864c76d03f47.1920x1080.jpg?t=1791222560",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/ss_0d7a8fbafa1917ca42708e0e5bcdb4164f182805.1920x1080.jpg?t=1791222560",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/ss_48502e927a2ba4013cc581e88925248e9bc2b4cc.1920x1080.jpg?t=1791222560",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Zoeti/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1434540/ss_7c88314c33eb6fe08b313f523d1391a992a81f42.1920x1080.jpg?t=1791222560",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Zoeti - Official Launch Trailer",
+          "video_id": "kYsg2vaE0Sk",
+          "watch_url": "https://www.youtube.com/watch?v=kYsg2vaE0Sk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kYsg2vaE0Sk"
+        },
+        "local_media_page": "2024-07/Zoeti/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ZO | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257283036/4e6e50a8f4b3647fecb9b79ab646fe4694aa0bc0/movie_600x337.jpg?t=1770664955",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1434540/37802242/a9b02df56c9d93f0bde0f348de94ddf115bf3870/1770662594/hls_264_master.m3u8?t=1770664955"
+          },
+          {
+            "title": "30sec Steam Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929968/movie.293x165.jpg?t=1676060000",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1434540/538107/0476c0557f5cc931b765f9027d1c30708d43ea6f/1750988157/hls_264_master.m3u8?t=1676060000"
+          },
+          {
+            "title": "Announce Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941138/movie.293x165.jpg?t=1681423188",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1434540/557892/1c8ce3b90a42517c672ec84c084790351ace05ce/1750988157/hls_264_master.m3u8?t=1681423188"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1434540&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Figment 2: Creed Valley",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1085220,
+      "release": {
+        "pc_release_date": "Mar 9, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bedtime Digital Games"
+        ],
+        "publishers": [
+          "Bedtime Digital Games",
+          "4Divinity"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1085220/",
+        "steam_listing_url": "https://store.steampowered.com/app/1085220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1085220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Figment 2: Creed Valley is an action-adventure game set in the human mind. Face bosses in musical showdowns, make your way through puzzles, and explore unique environments.",
+        "source": "https://store.steampowered.com/app/1085220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Soundtrack",
+        "Exploration",
+        "Puzzle",
+        "Cute",
+        "Action",
+        "Controller",
+        "2D",
+        "Action-Adventure",
+        "Fantasy",
+        "Story Rich",
+        "Atmospheric",
+        "Emotional"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1085220"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/figment-creed-valley",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/figment-2-creed-valley"
+        },
+        "steam": {
+          "positive_percent": 94.7,
+          "review_count": 929,
+          "positive_count": 880,
+          "negative_count": 49,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1085220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/figment-2-creed-valley",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 256,
+        "steam_median_hours": 4.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1085220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Figment",
+        "Psychonauts 2",
+        "Wandersong"
+      ],
+      "similar_games_source": "Editorial recommendations based on musical puzzles in surreal landscapes.",
+      "media": {
+        "directory": "2024-07/Figment 2- Creed Valley",
+        "images": [
+          {
+            "path": "2024-07/Figment 2- Creed Valley/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/header.jpg?t=1729500878",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/capsule_231x87.jpg?t=1729500878",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/capsule_184x69.jpg?t=1729500878",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/ss_b600455a40544b1b8d559b527d2916455114b46d.1920x1080.jpg?t=1729500878",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/ss_43990d024adb878a13af0b279baed3adc8aa4791.1920x1080.jpg?t=1729500878",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/ss_b4792b92115107cf760ab2d52f0616f1e19afcf5.1920x1080.jpg?t=1729500878",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Figment 2- Creed Valley/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085220/ss_91be22e1b91b4660d0aaa29363492e91d85e2f22.1920x1080.jpg?t=1729500878",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Figment 2: Creed Valley - Launch Trailer",
+          "video_id": "AswEtHeQx4c",
+          "watch_url": "https://www.youtube.com/watch?v=AswEtHeQx4c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/AswEtHeQx4c"
+        },
+        "local_media_page": "2024-07/Figment 2- Creed Valley/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Figment 2 - Animated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929912/movie.293x165.jpg?t=1683192088",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1085220/538015/f2caf112eb8da8039067e299595fcfd5cbabebaf/1751186342/hls_264_master.m3u8?t=1683192088"
+          },
+          {
+            "title": "Figment 2: Creed Valley - Discarded Opinion Song",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890721/movie.293x165.jpg?t=1683192095",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1085220/470299/6496583c82eca6e24bb6b57f471dad360eddadc2/1751186339/hls_264_master.m3u8?t=1683192095"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1085220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Heretic's Fork",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2181610,
+      "release": {
+        "pc_release_date": "Sep 13, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "9FingerGames"
+        ],
+        "publishers": [
+          "Ravenage Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2181610/",
+        "steam_listing_url": "https://store.steampowered.com/app/2181610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/2181610/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Dear candidate, we are pleased to invite you to take up the position of manager of Hell. You will punish sinners by using our deck-building computer system to construct hellish towers capable of keeping the endless hordes of the underworld in check. Best of luck!",
+        "source": "https://store.steampowered.com/app/2181610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Deckbuilding",
+        "Tower Defense",
+        "Arcade",
+        "Strategy",
+        "Card Game",
+        "Action",
+        "Roguelike Deckbuilder",
+        "2D",
+        "Bullet Hell",
+        "Tactical",
+        "Rogue-lite",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2181610"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.8,
+          "review_count": 3591,
+          "positive_count": 3080,
+          "negative_count": 511,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2181610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 20,
+          "completionist_hours": 30,
+          "source": "https://www.dekudeals.com/items/heretics-fork",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 286,
+        "steam_median_hours": 4.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2181610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Rogue Tower",
+        "Monster Train",
+        "Tower Tactics: Liberation"
+      ],
+      "similar_games_source": "Editorial recommendations based on card-based tower defense.",
+      "media": {
+        "directory": "2024-07/Heretic's Fork",
+        "images": [
+          {
+            "path": "2024-07/Heretic's Fork/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/911fc608027a0f2946f5e0bcd3337597151bb9d1/header.jpg?t=1796302049",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/2195848f108e434f66a4a7bf168a8b47f52f01ce/capsule_231x87.jpg?t=1796302049",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/2195848f108e434f66a4a7bf168a8b47f52f01ce/capsule_184x69.jpg?t=1796302049",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/ss_8a2fc209ec8fd62d6b420d4345410d85b6a573a1.1920x1080.jpg?t=1796302049",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/ss_8552e7638df5e99534a2419ce4ca23a36d5750cb.1920x1080.jpg?t=1796302049",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/ss_9ea54f302500a1cfc8a614042262617435617bf5.1920x1080.jpg?t=1796302049",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/Heretic's Fork/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2181610/ss_d3e2aeed477ad6621f8b8de52da8a1d82710d523.1920x1080.jpg?t=1796302049",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Heretic's Fork - Official Launch Trailer",
+          "video_id": "XdW_MI0OHoI",
+          "watch_url": "https://www.youtube.com/watch?v=XdW_MI0OHoI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XdW_MI0OHoI"
+        },
+        "local_media_page": "2024-07/Heretic's Fork/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "THE SAVIOR’S DESCENT UPDATE",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257034334/movie.293x165.jpg?t=1719507518",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2181610/719511/d332a346929228854cb33848b9c4b35db3b6c676/1751086459/hls_264_master.m3u8?t=1719507518"
+          },
+          {
+            "title": "Heretic's Fork New Trailer (13.09.23)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969387/movie.293x165.jpg?t=1694613028",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2181610/607304/7a6a6ab7e63cc64c39f3371b523976f62a32e316/1751086459/hls_264_master.m3u8?t=1694613028"
+          },
+          {
+            "title": "Heretic's Fork  New Trailer (02.06.23)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256950548/movie.293x165.jpg?t=1687174460",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2181610/574293/2ddc9fd8836c3c87e867e49e97fd08b2abedfbed/1751086458/hls_264_master.m3u8?t=1687174460"
+          },
+          {
+            "title": "Heretic's Fork",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256944732/movie.293x165.jpg?t=1683023629",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2181610/563781/20fef72adbad8791563857de7ac7c426382b55ce/1751086453/hls_264_master.m3u8?t=1683023629"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2181610&cc=us&l=en"
+      }
+    },
+    {
+      "name": "HYPERVIOLENT",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1409200,
+      "release": {
+        "pc_release_date": "Sep 23, 2025",
+        "publication_year": 2025,
+        "original_publication_year": 2025,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "nfoPRINCE",
+          "Terminist Arcade"
+        ],
+        "publishers": [
+          "Fulqrum Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1409200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1409200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1409200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An ancient evil has awoken in the depths of a remote mining asteroid, stirred from its slumber by man's lust for power. Unaware, you answer a distress call and become stranded, surrounded by monstrous foes. Unravel the mystery of this madness and stop its spread in this horror retro shooter!",
+        "source": "https://store.steampowered.com/app/1409200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Lovecraftian",
+        "FPS",
+        "Boomer Shooter",
+        "Immersive Sim",
+        "Shooter",
+        "RPG",
+        "First-Person",
+        "Horror",
+        "3D",
+        "Atmospheric",
+        "Survival Horror",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1409200"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 67.9,
+          "review_count": 159,
+          "positive_count": 108,
+          "negative_count": 51,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1409200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://tildes.net/~games/1hef/humble_choice_july_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 7,
+          "source": "https://isthereanydeal.com/game/hyperviolent/stats/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 63,
+        "steam_median_hours": 1.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1409200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "System Shock",
+        "Prodeus",
+        "Doom 64"
+      ],
+      "similar_games_source": "Editorial recommendations based on retro first-person shooting and space horror.",
+      "media": {
+        "directory": "2024-07/HYPERVIOLENT",
+        "images": [
+          {
+            "path": "2024-07/HYPERVIOLENT/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/1bdb9648b818f49c0b2d059ac0d10d60f3b9721d/header.jpg?t=1794333714",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/1877e120749b42b06288c72e4dd6a8735d2a5002/capsule_231x87.jpg?t=1794333714",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/1877e120749b42b06288c72e4dd6a8735d2a5002/capsule_184x69.jpg?t=1794333714",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/0bb26e92b48dd8350eb711f74b00464706731e87/ss_0bb26e92b48dd8350eb711f74b00464706731e87.1920x1080.jpg?t=1794333714",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/ss_de42287d2e1b1c086538debae2e6dec4dd3c4f7f.1920x1080.jpg?t=1794333714",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/ss_e0cd4d903c338c4fd800f5fb8d0df62b2d3f3596.1920x1080.jpg?t=1794333714",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-07/HYPERVIOLENT/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1409200/eecf437777e741301a939d479e3515326aac7258/ss_eecf437777e741301a939d479e3515326aac7258.1920x1080.jpg?t=1794333714",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "HYPERVIOLENT - Launch Trailer",
+          "video_id": "d7Bm75Ox_04",
+          "watch_url": "https://www.youtube.com/watch?v=d7Bm75Ox_04",
+          "embed_url": "https://www.youtube-nocookie.com/embed/d7Bm75Ox_04"
+        },
+        "local_media_page": "2024-07/HYPERVIOLENT/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257204605/3a2aea1288c98b571f4201df8f2daa49f719d566/movie_600x337.jpg?t=1758646403",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1409200/1674076473/e3c0a781a114fba227534ba279009f46444cef3a/1758624602/hls_264_master.m3u8?t=1758646403"
+          },
+          {
+            "title": "Full release announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257198781/3f933d126250d05cced4d538f93015fb6747308f/movie_600x337.jpg?t=1758034535",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1409200/959004162/44942e353f566c0210b20ebbc86726b42a1b42d9/1758033231/hls_264_master.m3u8?t=1758034535"
+          },
+          {
+            "title": "Content Update 3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257127422/a3b274c771786d36d35d55aedafbb608cfb4ff5d/movie_600x337.jpg?t=1744917414",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1409200/872477/057cd2d949764d2d9d0a44ff74ae551863a6d0c9/1751234042/hls_264_master.m3u8?t=1744917414"
+          },
+          {
+            "title": "Content Update 2 - Viscera of Commodus Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058030/movie.293x165.jpg?t=1727186464",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1409200/760625/03742c9b22d41f6b40449787f0cd977c4b97bdc1/1751234042/hls_264_master.m3u8?t=1727186464"
+          },
+          {
+            "title": "EA Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256939912/movie.293x165.jpg?t=1680800279",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1409200/555748/88b82fdc5c85e6d5297c3633c61e466f1f2182a4/1751234040/hls_264_master.m3u8?t=1680800279"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://insider-gaming.com/humble-choice-games-for-july-2024-revealed/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1409200&cc=us&l=en"
+      }
+    }
+  ]
+}

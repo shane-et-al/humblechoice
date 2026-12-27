@@ -1,0 +1,1732 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-05",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1nub/humble_choice_may_2025",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "The Thaumaturge Deluxe Edition includes Digital Deluxe Content and the soundtrack. https://store.steampowered.com/bundle/37844/"
+  ],
+  "games": [
+    {
+      "name": "The Thaumaturge",
+      "edition": "Deluxe Edition",
+      "included_dlc": [
+        {
+          "name": "The Thaumaturge: Digital Deluxe Content",
+          "storefront_url": "https://store.steampowered.com/app/2777010/",
+          "regular_price_usd": 5.99
+        },
+        {
+          "name": "The Thaumaturge: Original Soundtrack",
+          "storefront_url": "https://store.steampowered.com/app/2776970/",
+          "regular_price_usd": 3.99
+        }
+      ],
+      "steam_app_id": 1684350,
+      "release": {
+        "pc_release_date": "Mar 4, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fool's Theory"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1684350/",
+        "steam_listing_url": "https://store.steampowered.com/app/1684350/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 3.49,
+        "source": "https://store.steampowered.com/app/1684350/",
+        "included_content_regular_price": 9.98
+      },
+      "description": {
+        "short": "The Thaumaturge is a character-driven RPG with a rich story, morally ambiguous choices, and turn-based combat. In a city on the brink of change, use your mystical powers to read emotions, uncover motives, and command folklore-inspired demons — while resisting the temptation of your own pride.",
+        "source": "https://store.steampowered.com/app/1684350/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Isometric",
+        "Singleplayer",
+        "CRPG",
+        "Story Rich",
+        "Detective",
+        "Choices Matter",
+        "Turn-Based Combat",
+        "Narrative",
+        "Exploration",
+        "Atmospheric",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1684350"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-thaumaturge/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/the-thaumaturge"
+        },
+        "steam": {
+          "positive_percent": 81.2,
+          "review_count": 4072,
+          "positive_count": 3307,
+          "negative_count": 765,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1684350",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 71,
+            "review_count": 106,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1684350/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 26,
+          "completionist_hours": 38.5,
+          "source": "https://www.dekudeals.com/items/the-thaumaturge",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 390,
+        "steam_median_hours": 6.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1684350",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Disco Elysium",
+        "Vampyr",
+        "The Council"
+      ],
+      "similar_games_source": "Editorial recommendations based on supernatural investigation and branching role-playing.",
+      "media": {
+        "directory": "2025-05/The Thaumaturge",
+        "images": [
+          {
+            "path": "2025-05/The Thaumaturge/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/header.jpg?t=1798050359",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/448960e01c761c4b9a4046ee47b44b409c813313/capsule_231x87.jpg?t=1798050359",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/448960e01c761c4b9a4046ee47b44b409c813313/capsule_184x69.jpg?t=1798050359",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/ss_8008db0bf3a1a3f85845681f076938ea92cb2054.1920x1080.jpg?t=1798050359",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/ss_4e51d9d6a1e377ac030cf50bc7bd9e4b0d325535.1920x1080.jpg?t=1798050359",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/ss_edbc9dd022ce640ba828451459aab4885ed10c27.1920x1080.jpg?t=1798050359",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/The Thaumaturge/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684350/ss_302cf221733f6130b8702f508836f07f51215c3b.1920x1080.jpg?t=1798050359",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Thaumaturge | Launch Trailer",
+          "video_id": "lL57ftcwSSM",
+          "watch_url": "https://www.youtube.com/watch?v=lL57ftcwSSM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lL57ftcwSSM"
+        },
+        "local_media_page": "2025-05/The Thaumaturge/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Features Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257015011/movie.293x165.jpg?t=1712768508",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/685915/c687914b2578d812af4f70d99f6192a7b4304018/1750725218/hls_264_master.m3u8?t=1712768508"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257078521/adb75116a14bac5ff266b5cc8a0a8819062c84b9/movie_600x337.jpg?t=1733321318",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/794395/f128dfc80d02ec31a1f18372c22f571d54776bcf/1750725257/hls_264_master.m3u8?t=1733321318"
+          },
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257072971/2747585316ed9c347b3b50b828b0e652a6a57e08/movie_600x337.jpg?t=1731507549",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/785123/24a2eb331c77239fda819f8e3b2682389ed5de12/1750725256/hls_264_master.m3u8?t=1731507549"
+          },
+          {
+            "title": "Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257010437/movie.293x165.jpg?t=1711113662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/678299/b4bd1f875960fac828f9d51049e2a15158bc6808/1750725191/hls_264_master.m3u8?t=1711113662"
+          },
+          {
+            "title": "11 facts",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257004903/movie.293x165.jpg?t=1709414042",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/669352/071642ca4fe74f0e0cec98346ba62a2692cd1b5d/1750725167/hls_264_master.m3u8?t=1709414042"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257005182/movie.293x165.jpg?t=1709575484",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/669880/1a11d858c98795fd2d9b6e09d7f8b0785e76d299/1750725173/hls_264_master.m3u8?t=1709575484"
+          },
+          {
+            "title": "Quest Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256997920/movie.293x165.jpg?t=1708348995",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/657226/b43e7cf771b509af3d41524118b269db0e8dd74a/1750730333/hls_264_master.m3u8?t=1708348995"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256983201/movie.293x165.jpg?t=1708348999",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1684350/630780/b9032c69b03030debe1849c7e603a45fec103928/1750725158/hls_264_master.m3u8?t=1708348999"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1684350&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Amnesia: The Bunker",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1944430,
+      "release": {
+        "pc_release_date": "Jun 6, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frictional Games"
+        ],
+        "publishers": [
+          "Frictional Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1944430/",
+        "steam_listing_url": "https://store.steampowered.com/app/1944430/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1944430/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Amnesia: The Bunker is a first-person horror game set in a WW1 bunker. A relentless, AI-driven monster stalks you. Survival depends on finding tools, crafting items, and keeping the lights on.",
+        "source": "https://store.steampowered.com/app/1944430/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Survival Horror",
+        "Atmospheric",
+        "Immersive Sim",
+        "Stealth",
+        "First-Person",
+        "Survival",
+        "Singleplayer",
+        "Difficult",
+        "Action",
+        "Action-Adventure",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1944430"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/amnesia-the-bunker/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/amnesia-the-bunker"
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 9094,
+          "positive_count": 8501,
+          "negative_count": 593,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1944430",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 240,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1944430/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/amnesia-the-bunker",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 175,
+        "steam_median_hours": 2.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1944430",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Alien: Isolation",
+        "Outlast",
+        "SOMA"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person survival horror and limited resources.",
+      "media": {
+        "directory": "2025-05/Amnesia- The Bunker",
+        "images": [
+          {
+            "path": "2025-05/Amnesia- The Bunker/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/header.jpg?t=1786607210",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/9e708ff9b75902fb2d30b05fd6953881316edaf0/capsule_231x87.jpg?t=1786607210",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/9e708ff9b75902fb2d30b05fd6953881316edaf0/capsule_184x69.jpg?t=1786607210",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_aefa02b00622834d9dc4dc63e63c34f60fcb8521.1920x1080.jpg?t=1786607210",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_9b76a5884a33d51e67a4b46ff1037dab6e49b354.1920x1080.jpg?t=1786607210",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_ca819d1e17bdff120bfe48994e5b2f42e95530ee.1920x1080.jpg?t=1786607210",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Amnesia- The Bunker/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_8c58ab8d9364ba43b2ca9991d430dd927479a795.1920x1080.jpg?t=1786607210",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Amnesia: The Bunker - Official Launch Trailer",
+          "video_id": "qDYgPMxkLzo",
+          "watch_url": "https://www.youtube.com/watch?v=qDYgPMxkLzo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qDYgPMxkLzo"
+        },
+        "local_media_page": "2025-05/Amnesia- The Bunker/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Amnesia: The Bunker - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951370/movie.293x165.jpg?t=1686140318",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/575680/c3899ad4aa30a858af79ac878f3f0f0f7f47fe5a/1750742109/hls_264_master.m3u8?t=1686140318"
+          },
+          {
+            "title": "Amnesia: The Bunker - Gameplay Demo",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948231/movie.293x165.jpg?t=1684754863",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/570228/3612c77639ecdec9b31ae2439f907ee8ee419322/1750837072/hls_264_master.m3u8?t=1684754863"
+          },
+          {
+            "title": "Amnesia: The Bunker - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917811/movie.293x165.jpg?t=1683094662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/516603/861d6899c057cbe72c09cd9d0042cf3f72abe37e/1750742101/hls_264_master.m3u8?t=1683094662"
+          },
+          {
+            "title": "Amnesia: The Bunker | Halloween Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978123/movie.293x165.jpg?t=1698238796",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/622444/226e6d10f4b817273640440456c43792434c70c5/1750742111/hls_264_master.m3u8?t=1698238796"
+          },
+          {
+            "title": "Amnesia: The Bunker - Monster Encounter",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256932855/movie.293x165.jpg?t=1683094656",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/543068/12439225cf8b2a0738841df4c3d7c8e1fd3ea7da/1750742107/hls_264_master.m3u8?t=1683094656"
+          },
+          {
+            "title": "Amnesia: The Bunker - Dynamic Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929326/movie.293x165.jpg?t=1683094669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/536905/7913e632bd12e91323c213b22bd70ab087265cc7/1750742107/hls_264_master.m3u8?t=1683094669"
+          },
+          {
+            "title": "Amnesia: The Bunker - Gameplay Clip",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922469/movie.293x165.jpg?t=1683094676",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1944430/524419/ef91fd1d3c60e24899171b8b00ed1c75e6340a38/1750742101/hls_264_master.m3u8?t=1683094676"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1944430&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Evil West",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1065310,
+      "release": {
+        "pc_release_date": "Nov 21, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Flying Wild Hog"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1065310/",
+        "steam_listing_url": "https://store.steampowered.com/app/1065310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1065310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A dark menace consumes the Old West. In solo or coop, fight with style in visceral, explosive combat against bloodthirsty monstrosities. Eradicate the vampiric hordes with your lightning-fueled gauntlet and become a Wild West Superhero.",
+        "source": "https://store.steampowered.com/app/1065310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Western",
+        "Action-Adventure",
+        "Co-op",
+        "Beat 'em up",
+        "Third-Person Shooter",
+        "Vampires",
+        "Character Action Game",
+        "Story Rich",
+        "Demons",
+        "Gore",
+        "Action",
+        "Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1065310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/evil-west/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/evil-west"
+        },
+        "steam": {
+          "positive_percent": 74.5,
+          "review_count": 10440,
+          "positive_count": 7774,
+          "negative_count": 2666,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1065310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 110,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1065310/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 74,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 22.5,
+          "source": "https://www.dekudeals.com/items/evil-west",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 283,
+        "steam_median_hours": 4.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1065310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Devil May Cry 5",
+        "Darksiders II",
+        "God Hand"
+      ],
+      "similar_games_source": "Editorial recommendations based on supernatural western action and combo combat.",
+      "media": {
+        "directory": "2025-05/Evil West",
+        "images": [
+          {
+            "path": "2025-05/Evil West/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/header.jpg?t=1761845937",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/capsule_231x87.jpg?t=1761845937",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/capsule_184x69.jpg?t=1761845937",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/ss_1b789d8ba2b3d248349ab3d1fef87b5e680a7e55.1920x1080.jpg?t=1761845937",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/ss_feae13d5c4d396ab932842ea24159689b1c3fc85.1920x1080.jpg?t=1761845937",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/ss_e912a2574a3df8bec9b182a2f9a2071122d2a52a.1920x1080.jpg?t=1761845937",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Evil West/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/ss_0aca93e30a2a978e96bc8993610ddd6ea6e8a337.1920x1080.jpg?t=1761845937",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Evil West - Launch Trailer",
+          "video_id": "5ERcyYnqU9M",
+          "watch_url": "https://www.youtube.com/watch?v=5ERcyYnqU9M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5ERcyYnqU9M"
+        },
+        "local_media_page": "2025-05/Evil West/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Evil West - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256917452/movie.293x165.jpg?t=1669115945",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1065310/515921/b5b8c97df2aef74cff55b501e9cf0c75f5a47bae/1750611925/hls_264_master.m3u8?t=1669115945"
+          },
+          {
+            "title": "Evil West - Gameplay Overview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913778/movie.293x165.jpg?t=1667224159",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1065310/509719/f019ad5d609c16357c884833cd708e40bc76029f/1750611924/hls_264_master.m3u8?t=1667224159"
+          },
+          {
+            "title": "Evil West - Extended Gameplay Trailer #2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904947/movie.293x165.jpg?t=1662654216",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1065310/494714/62fb736d6cd28886bfab8668c070f0b00f2195e1/1750611923/hls_264_master.m3u8?t=1662654216"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1065310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shadow Gambit: The Cursed Crew",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1545560,
+      "release": {
+        "pc_release_date": "Aug 17, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mimimi Games"
+        ],
+        "publishers": [
+          "Hooded Horse",
+          "Mimimi Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1545560/",
+        "steam_listing_url": "https://store.steampowered.com/app/1545560/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/1545560/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Assemble your crew and set sail on an infamous ghost ship to sneak, stab, and spellcast your way through the Inquisition in this non-linear stealth strategy game. Chart a course, develop uncanny abilities, and use unconventional tactics to find a powerful pirate artifact!",
+        "source": "https://store.steampowered.com/app/1545560/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Strategy",
+        "Character Customization",
+        "Choices Matter",
+        "Story Rich",
+        "CRPG",
+        "Fantasy",
+        "Adventure",
+        "Pirates",
+        "Turn-Based Combat",
+        "Turn-Based Strategy",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1545560"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/shadow-gambit-the-cursed-crew?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/shadow-gambit-the-cursed-crew"
+        },
+        "steam": {
+          "positive_percent": 91.2,
+          "review_count": 5331,
+          "positive_count": 4861,
+          "negative_count": 470,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1545560",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 57,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1545560/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 27.5,
+          "main_plus_extras_hours": 40,
+          "completionist_hours": 76,
+          "source": "https://www.dekudeals.com/items/shadow-gambit-the-cursed-crew",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 535,
+        "steam_median_hours": 8.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1545560",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Desperados III",
+        "Shadow Tactics: Blades of the Shogun",
+        "Commandos 2"
+      ],
+      "similar_games_source": "Editorial recommendations based on squad stealth and synchronized takedowns.",
+      "media": {
+        "directory": "2025-05/Shadow Gambit- The Cursed Crew",
+        "images": [
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/bb7160b14abe27cca471ac6eca0f1bcead3cc0ba/header.jpg?t=1797518024",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/f70bf71bdefff1bc7d523260bc58e745e40b194f/capsule_231x87.jpg?t=1797518024",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/f70bf71bdefff1bc7d523260bc58e745e40b194f/capsule_184x69.jpg?t=1797518024",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_82623aed56e92c85b8c0fdb618871162003006c6.1920x1080.jpg?t=1797518024",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_9678a22bc57dc3040ca42127d711a3b05e9142db.1920x1080.jpg?t=1797518024",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_28c45a841d13c53c832e9b40a214c06f5e504984.1920x1080.jpg?t=1797518024",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Shadow Gambit- The Cursed Crew/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/ss_aba52d73059f8532c936ab880cc07fddb2c92f16.1920x1080.jpg?t=1797518024",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shadow Gambit: The Cursed Crew - Launch Trailer",
+          "video_id": "1ZxCTDl1EJw",
+          "watch_url": "https://www.youtube.com/watch?v=1ZxCTDl1EJw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1ZxCTDl1EJw"
+        },
+        "local_media_page": "2025-05/Shadow Gambit- The Cursed Crew/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256963011/b1df4a9ccfdedc9f976975b3622fcd6a302a8dd8/movie_600x337.jpg?t=1743007997",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1545560/596019/10db8e42a3b756a792f1358051ebc8878a1d603b/1751001244/hls_264_master.m3u8?t=1743007997"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256924941/de36791acdc595d180d33d09daf2d4677a0a62c6/movie_600x337.jpg?t=1743008054",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1545560/529060/96b34fd414aa5d1e6fccbf42eeaa100913b0de45/1751001198/hls_264_master.m3u8?t=1743008054"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Eiyuden Chronicle: Hundred Heroes",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1658280,
+      "release": {
+        "pc_release_date": "Apr 23, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rabbit & Bear Studios"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1658280/",
+        "steam_listing_url": "https://store.steampowered.com/app/1658280/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1658280/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Eiyuden Chronicle: Hundred Heroes is designed to bring players a modern take on a classic JRPG experience. Get ready to lead 100+ playable characters through a war-torn world only you can save.",
+        "source": "https://store.steampowered.com/app/1658280/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "JRPG",
+        "RPG",
+        "Pixel Graphics",
+        "2.5D",
+        "Story Rich",
+        "Turn-Based Combat",
+        "Fantasy",
+        "Singleplayer",
+        "Adventure",
+        "Anime",
+        "2D",
+        "Combat"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1658280"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/eiyuden-chronicle-hundred-heroes?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/eiyuden-chronicle-hundred-heroes"
+        },
+        "steam": {
+          "positive_percent": 75.6,
+          "review_count": 3238,
+          "positive_count": 2447,
+          "negative_count": 791,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1658280",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 21,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1658280/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 47.5,
+          "main_plus_extras_hours": 67,
+          "completionist_hours": 100,
+          "source": "https://www.dekudeals.com/items/eiyuden-chronicle-hundred-heroes",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 207,
+        "steam_median_hours": 3.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1658280",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Suikoden II",
+        "Chained Echoes",
+        "Octopath Traveler II"
+      ],
+      "similar_games_source": "Editorial recommendations based on large recruitable casts and turn-based battles.",
+      "media": {
+        "directory": "2025-05/Eiyuden Chronicle- Hundred Heroes",
+        "images": [
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/header.jpg?t=1793370653",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/287e9ccf974afc26270a47213a5d1622b5ac715e/capsule_231x87.jpg?t=1793370653",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/287e9ccf974afc26270a47213a5d1622b5ac715e/capsule_184x69.jpg?t=1793370653",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/ss_dba9cc20fa64585ab90693a9ef79045c05aa823a.1920x1080.jpg?t=1793370653",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/ss_f3b199c9360ae999b8953379ce4e00fef5aaf906.1920x1080.jpg?t=1793370653",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/ss_a8878541b4d51645c66427176abf85144b8cb0eb.1920x1080.jpg?t=1793370653",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Eiyuden Chronicle- Hundred Heroes/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1658280/ss_aa10df90a0d2fab86a4064ce5996137f8bba6d50.1920x1080.jpg?t=1793370653",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Eiyuden Chronicle: Hundred Heroes Launch Trailer (ESRB)",
+          "video_id": "ByASCChCtl8",
+          "watch_url": "https://www.youtube.com/watch?v=ByASCChCtl8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ByASCChCtl8"
+        },
+        "local_media_page": "2025-05/Eiyuden Chronicle- Hundred Heroes/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes Accolades Trailer [ESRB]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257021523/movie.293x165.jpg?t=1715187683",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/697229/4a361a5829a56ebe5a92bd172a81086f4d2119df/1750719672/hls_264_master.m3u8?t=1715187683"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes Launch Trailer [ESRB]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257017298/movie.293x165.jpg?t=1713879631",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/689789/df2340d75de0641f2bb9b3639f028123538b416c/1750719497/hls_264_master.m3u8?t=1713879631"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes Pre-Launch Trailer [ESRB]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257007094/movie.293x165.jpg?t=1710810088",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/673404/a02ea5c3daa3546afaa4d028f875cfb26825ca95/1750719216/hls_264_master.m3u8?t=1710810088"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes [EN ESRB]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988947/movie.293x165.jpg?t=1705603928",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/640508/8c57674f76b20c8485404c6f519c188315b5b56f/1750721322/hls_264_master.m3u8?t=1705603928"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes - Pre-order (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970550/movie.293x165.jpg?t=1705604244",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/609395/aa5a74f80afdfb36db3f24343610fe0c9119c4cf/1750718992/hls_264_master.m3u8?t=1705604244"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes - Gamescom 2022 (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903264/movie.293x165.jpg?t=1661992539",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/491829/4e6f033f85412e4dad5364c48a8442d88e8c6762/1750718588/hls_264_master.m3u8?t=1661992539"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes - Honeydew Trailer (No Rating)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838337/movie.293x165.jpg?t=1695286950",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/376221/f62bffb741064db80236486543d4aacf9c660619/1750718556/hls_264_master.m3u8?t=1695286950"
+          },
+          {
+            "title": "Eiyuden Chronicle: Hundred Heroes - Boss Fight Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838292/movie.293x165.jpg?t=1635816390",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1658280/376157/f10a0a195433f0069eaf9997a358fd05fadba140/1750718556/hls_264_master.m3u8?t=1635816390"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1658280&cc=us&l=en"
+      }
+    },
+    {
+      "name": "STAR WARS: Bounty Hunter",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2419090,
+      "release": {
+        "pc_release_date": "Jul 31, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aspyr"
+        ],
+        "publishers": [
+          "Aspyr"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2419090/",
+        "steam_listing_url": "https://store.steampowered.com/app/2419090/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/2419090/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bring In Your Bounty, Dead or Alive",
+        "source": "https://store.steampowered.com/app/2419090/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Third-Person Shooter",
+        "Action",
+        "Sci-fi",
+        "Action-Adventure",
+        "Combat",
+        "Space",
+        "Adventure",
+        "Platformer",
+        "Assassin",
+        "Shooter",
+        "3D Platformer",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2419090"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 64,
+          "platform": "PC",
+          "source": "https://gg.deals/gb/game/star-wars-bounty-hunter/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/star-wars-bounty-hunter-2024"
+        },
+        "steam": {
+          "positive_percent": 83.9,
+          "review_count": 1052,
+          "positive_count": 883,
+          "negative_count": 169,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2419090",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2419090/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 16,
+          "source": "https://isthereanydeal.com/game/star-wars-bounty-hunter/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 118,
+        "steam_median_hours": 1.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2419090",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Star Wars: Shadows of the Empire",
+        "Oddworld: Stranger's Wrath",
+        "Star Wars Jedi Knight II: Jedi Outcast"
+      ],
+      "similar_games_source": "Editorial recommendations based on third-person blaster combat and bounty hunting.",
+      "media": {
+        "directory": "2025-05/STAR WARS- Bounty Hunter",
+        "images": [
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/header.jpg?t=1742931481",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/capsule_231x87.jpg?t=1742931481",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/capsule_184x69.jpg?t=1742931481",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/ss_3eae7a8c2364363ec9d53de41c52202ecd849ae6.1920x1080.jpg?t=1742931481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/ss_25f267e3abf1980da54e3a90a48e62d2576cbbec.1920x1080.jpg?t=1742931481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/ss_a4c849f21c74cbfacc2e84494540abfbcadb0751.1920x1080.jpg?t=1742931481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/STAR WARS- Bounty Hunter/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/ss_51004c8cade9d6c705d9215555c0783a3309ca17.1920x1080.jpg?t=1742931481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Star Wars: Bounty Hunter - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "Fbq6OUWygyk",
+          "watch_url": "https://www.youtube.com/watch?v=Fbq6OUWygyk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Fbq6OUWygyk"
+        },
+        "local_media_page": "2025-05/STAR WARS- Bounty Hunter/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "STAR WARS™: Bounty Hunter™ - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257038843/movie.293x165.jpg?t=1722487855",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2419090/727867/28d5f136abccf1e89cba382bdf12a41c4c00a43e/1750814427/hls_264_master.m3u8?t=1722487855"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2419090&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ultros",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2386310,
+      "release": {
+        "pc_release_date": "Feb 13, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hadoque"
+        ],
+        "publishers": [
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2386310/",
+        "steam_listing_url": "https://store.steampowered.com/app/2386310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/2386310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ULTROS is a psychedelic metroidvania where you wake up stranded on The Sarcophagus — a cosmic uterus holding an ancient, demonic being. Trapped in the loop of a black hole, you will have to explore The Sarcophagus and meet its inhabitants to understand the part you play...",
+        "source": "https://store.steampowered.com/app/2386310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Adventure",
+        "Platformer",
+        "Sci-fi",
+        "2D Platformer",
+        "Female Protagonist",
+        "Exploration",
+        "Action",
+        "Psychedelic",
+        "Singleplayer",
+        "2D",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2386310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ultros?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/ultros"
+        },
+        "steam": {
+          "positive_percent": 79.8,
+          "review_count": 744,
+          "positive_count": 594,
+          "negative_count": 150,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2386310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2386310/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/ultros",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 556,
+        "steam_median_hours": 9.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2386310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hollow Knight",
+        "Axiom Verge",
+        "Animal Well"
+      ],
+      "similar_games_source": "Editorial recommendations based on surreal exploration and interconnected environments.",
+      "media": {
+        "directory": "2025-05/Ultros",
+        "images": [
+          {
+            "path": "2025-05/Ultros/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/header.jpg?t=1733844176",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/capsule_231x87.jpg?t=1733844176",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/capsule_184x69.jpg?t=1733844176",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/ss_94c4b6ae2492fec3672fa1f6f4d07433790d41f6.1920x1080.jpg?t=1733844176",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/ss_ed4348c57384f9a847e9bc8a1ec176dcbcf51e10.1920x1080.jpg?t=1733844176",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/ss_70671bfad1c4758e122bffe1df5f9e6011213596.1920x1080.jpg?t=1733844176",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Ultros/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386310/ss_e901807db24e5034f0bfed0e1aef060c74e0818b.1920x1080.jpg?t=1733844176",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ultros - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "CM2aVGNGu6Q",
+          "watch_url": "https://www.youtube.com/watch?v=CM2aVGNGu6Q",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CM2aVGNGu6Q"
+        },
+        "local_media_page": "2025-05/Ultros/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257004270/movie.293x165.jpg?t=1709127223",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2386310/668158/195ba2df7ca8ae5845e03552c9e73b04e4b43d63/1750813630/hls_264_master.m3u8?t=1709127223"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257000522/movie.293x165.jpg?t=1707811411",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2386310/661605/a4b3d944aa59d0c56c36ec5295ef372c442c6876/1750813630/hls_264_master.m3u8?t=1707811411"
+          },
+          {
+            "title": "Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256985436/movie.293x165.jpg?t=1707811207",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2386310/634801/2fe2c8703505f1735df0e4c75690884a0e7bcbb3/1750813630/hls_264_master.m3u8?t=1707811207"
+          },
+          {
+            "title": "First Look",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964957/movie.293x165.jpg?t=1696595382",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2386310/599412/4d56ef80d303de9f5fb0e830edbfbf4acda5a0cf/1750813630/hls_264_master.m3u8?t=1696595382"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256948298/movie.293x165.jpg?t=1684960912",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2386310/570343/db991111c746b1d1985780a72c88ec3edae6963d/1750813630/hls_264_master.m3u8?t=1684960912"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2386310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Corpse Keeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1601740,
+      "release": {
+        "pc_release_date": "May 28, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Melancholia Studio"
+        ],
+        "publishers": [
+          "Thermite Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1601740/",
+        "steam_listing_url": "https://store.steampowered.com/app/1601740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1601740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Corpse Keeper is a very challenging action-strategy roguelite. You'll need to lead a squad of three corpses to explore the grim and dark medieval world within limited time, build a powerful army of the living dead, and finally kill the demon lurking in the deep end of the cathedral.",
+        "source": "https://store.steampowered.com/app/1601740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Action RPG",
+        "Dark",
+        "Fantasy",
+        "Singleplayer",
+        "3D",
+        "Hack and Slash",
+        "Dungeon Crawler",
+        "Replay Value",
+        "Difficult",
+        "Strategy",
+        "Souls-like",
+        "Action Roguelike"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1601740"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 76.3,
+          "review_count": 1128,
+          "positive_count": 861,
+          "negative_count": 267,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1601740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://tildes.net/~games/1nub/humble_choice_may_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 25.5,
+          "source": "https://www.dekudeals.com/items/corpse-keeper",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 271,
+        "steam_median_hours": 4.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1601740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dead Cells",
+        "Darkest Dungeon",
+        "Mortal Shell"
+      ],
+      "similar_games_source": "Editorial recommendations based on precise duels and roguelite resource management.",
+      "media": {
+        "directory": "2025-05/Corpse Keeper",
+        "images": [
+          {
+            "path": "2025-05/Corpse Keeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/header.jpg?t=1726282158",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/af58f0a8d1a1b4778a9c670499f4f8aaddbe7981/capsule_231x87.jpg?t=1726282158",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/af58f0a8d1a1b4778a9c670499f4f8aaddbe7981/capsule_184x69.jpg?t=1726282158",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/ss_bb3f0c95b9e84b1757960ad66e4bf165a27ae982.1920x1080.jpg?t=1726282158",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/ss_bcf05e49ae210440cf8d92bbcd667e647ad99843.1920x1080.jpg?t=1726282158",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/ss_fcad7ebc1010dd9c80df789f4fe55b47990459a2.1920x1080.jpg?t=1726282158",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-05/Corpse Keeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601740/ss_e8bcbd8825111300f1da5acb4e759ef9d776498a.1920x1080.jpg?t=1726282158",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Corpse Keeper | Full Launch Trailer",
+          "video_id": "sy6N7ipP9CQ",
+          "watch_url": "https://www.youtube.com/watch?v=sy6N7ipP9CQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/sy6N7ipP9CQ"
+        },
+        "local_media_page": "2025-05/Corpse Keeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Corpse Keeper Out Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257026009/movie.293x165.jpg?t=1716879006",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601740/705346/ddfec40be4bf6085dfee7a189b55cd41067c5da3/1751008638/hls_264_master.m3u8?t=1716879006"
+          },
+          {
+            "title": "Corpse Keeper_new_en",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892238/movie.293x165.jpg?t=1655381333",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601740/472595/356830168170acc4278a415c157df154b61b4245/1751008631/hls_264_master.m3u8?t=1655381333"
+          },
+          {
+            "title": "Corpse Keeper - Gameplay Introduction",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256930621/movie.293x165.jpg?t=1716883416",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1601740/539232/dfdc28c8b06495d996951a5a42ce052683b3632b/1751008634/hls_264_master.m3u8?t=1716883416"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/05/humble-choice-for-may-is-stacked-with-star-wars-bounty-hunter-the-thaumaturge-amnesia-the-bunker-and-more/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1601740&cc=us&l=en"
+      }
+    }
+  ]
+}

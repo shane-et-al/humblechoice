@@ -1,0 +1,1668 @@
+{
+  "schema_version": "1.0",
+  "month": "2024-05",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1g5j/humble_choice_may_2024",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition."
+  ],
+  "games": [
+    {
+      "name": "Yakuza: Like a Dragon",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1235140,
+      "release": {
+        "pc_release_date": "Nov 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1235140/",
+        "steam_listing_url": "https://store.steampowered.com/app/1235140/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/1235140/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become Ichiban Kasuga, a low-ranking yakuza grunt left on the brink of death by the man he trusted most. Take up your legendary bat and get ready to crack some underworld skulls in dynamic RPG combat set against the backdrop of modern-day Japan.",
+        "source": "https://store.steampowered.com/app/1235140/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Adventure",
+        "Action",
+        "Turn-Based Combat",
+        "JRPG",
+        "Story Rich",
+        "Turn-Based",
+        "Open World",
+        "Singleplayer",
+        "Funny",
+        "Crime",
+        "Comedy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1235140"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/yakuza-like-a-dragon?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/yakuza-like-a-dragon"
+        },
+        "steam": {
+          "positive_percent": 93.8,
+          "review_count": 28579,
+          "positive_count": 26801,
+          "negative_count": 1778,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1235140",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 248,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1235140/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 46,
+          "main_plus_extras_hours": 68,
+          "completionist_hours": 103,
+          "source": "https://www.dekudeals.com/items/yakuza-like-a-dragon",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 2772,
+        "steam_median_hours": 46.2,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1235140",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Like a Dragon: Infinite Wealth",
+        "Persona 5 Royal",
+        "Dragon Quest XI"
+      ],
+      "similar_games_source": "Editorial recommendations based on urban party role-playing and turn-based combat.",
+      "media": {
+        "directory": "2024-05/Yakuza- Like a Dragon",
+        "images": [
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg?t=1797348774",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/capsule_231x87.jpg?t=1797348774",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/capsule_184x69.jpg?t=1797348774",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/ss_3672df00523861cd37b0f969d80604003ba14fd4.1920x1080.jpg?t=1797348774",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/ss_9cecfb713527a480f607bbde54c01763b18bf354.1920x1080.jpg?t=1797348774",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/ss_d8bcb8c72368ec09506d3a60d42ff2a1901e39f7.1920x1080.jpg?t=1797348774",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Yakuza- Like a Dragon/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/ss_23d607ec8ceaca26edc88b6445d92ddcd111fea4.1920x1080.jpg?t=1797348774",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yakuza: Like a Dragon - Launch Trailer | PS4",
+          "video_id": "hkygiqC7ulQ",
+          "watch_url": "https://www.youtube.com/watch?v=hkygiqC7ulQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hkygiqC7ulQ"
+        },
+        "local_media_page": "2024-05/Yakuza- Like a Dragon/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "YLAD_Launch_16x9_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256808897/movie.293x165.jpg?t=1605027728",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1235140/325573/5e8c72a66ccd699fce5f2fbb082ec3cbe275b596/1750646874/hls_264_master.m3u8?t=1605027728"
+          },
+          {
+            "title": "Yazawa_IchiQuest_Steam_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803879/movie.293x165.jpg?t=1602066147",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1235140/317517/5edc59b3dd0b0dfade827dfd50542f10c70f79eb/1750646822/hls_264_master.m3u8?t=1602066147"
+          },
+          {
+            "title": "Yakuza_Howwillyourise_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798066/movie.293x165.jpg?t=1661159086",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1235140/307244/fdeece6378a2b5b8d68958bd3673afb587d1a77e/1750646794/hls_264_master.m3u8?t=1661159086"
+          },
+          {
+            "title": "YakuzaGameplay_Full_16x9_STEAM_ESRB_Preorder_FINAL",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793637/movie.293x165.jpg?t=1595433924",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1235140/299904/1a45772d30214f7ae8c5dc3ceb25bfcfd3dddb30/1750646761/hls_264_master.m3u8?t=1595433924"
+          },
+          {
+            "title": "Announce_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784455/movie.293x165.jpg?t=1588868821",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1235140/283646/4bfaf92e70fe9b84fe2f7ecaa0fab12229ceff59/1750646692/hls_264_master.m3u8?t=1588868821"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1235140&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hi-Fi RUSH",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1817230,
+      "release": {
+        "pc_release_date": "Jan 25, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tango Gameworks"
+        ],
+        "publishers": [
+          "KRAFTON, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1817230/",
+        "steam_listing_url": "https://store.steampowered.com/app/1817230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1817230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Test your abilities in two new game modes, uncover new rewards and even a few secrets in the Arcade Challenge! Update! Feel the beat as wannabe rockstar Chai and his ragtag team fight against an evil megacorp in a world that syncs to the music.",
+        "source": "https://store.steampowered.com/app/1817230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Rhythm",
+        "Action",
+        "Hack and Slash",
+        "Great Soundtrack",
+        "Singleplayer",
+        "Cartoony",
+        "Action-Adventure",
+        "Music",
+        "Platformer",
+        "Character Action Game",
+        "Spectacle fighter",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1817230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 90,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hi-fi-rush?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/hi-fi-rush"
+        },
+        "steam": {
+          "positive_percent": 97.2,
+          "review_count": 27766,
+          "positive_count": 26988,
+          "negative_count": 778,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1817230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 146,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1817230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 60.5,
+          "source": "https://www.dekudeals.com/items/hi-fi-rush",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 297,
+        "steam_median_hours": 4.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1817230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Metal: Hellsinger",
+        "No Straight Roads",
+        "Crypt of the NecroDancer"
+      ],
+      "similar_games_source": "Editorial recommendations based on rhythm-driven action and timed attacks.",
+      "media": {
+        "directory": "2024-05/Hi-Fi RUSH",
+        "images": [
+          {
+            "path": "2024-05/Hi-Fi RUSH/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg?t=1764916407",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/capsule_231x87.jpg?t=1764916407",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/capsule_184x69.jpg?t=1764916407",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/ss_382e9d5abb00498eee6a86b0366a2db7826268b7.1920x1080.jpg?t=1764916407",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/ss_8a13650ffe930da77593dae80f0118588c46a5ca.1920x1080.jpg?t=1764916407",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/ss_62a7ff68fff7850be6a0784eff41edafd33b2099.1920x1080.jpg?t=1764916407",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Hi-Fi RUSH/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/ss_7dfaee4616fbed65b2b0fcb82d55dc0a957fd8a5.1920x1080.jpg?t=1764916407",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hi-Fi RUSH | Launch Trailer",
+          "video_id": "O2i1Vq3Odbg",
+          "watch_url": "https://www.youtube.com/watch?v=O2i1Vq3Odbg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/O2i1Vq3Odbg"
+        },
+        "local_media_page": "2024-05/Hi-Fi RUSH/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hi-Fi RUSH | Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257228999/6f17ed80a4a0505208b6e3ef68a20be024718416/movie_600x337.jpg?t=1763072078",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1817230/1666817001/b4923fadd44dd5642228e85bc522ac6f739a781e/1762755913/hls_264_master.m3u8?t=1763072078"
+          },
+          {
+            "title": "Hi-Fi RUSH | Gameplay Deep Dive Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257229003/cbf1a964eed26318ff003c0e6c2eda0e94d733c2/movie_600x337.jpg?t=1763072079",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1817230/1281668388/8472e30dd411a996f0f6f42cef1a7ee529b54d40/1762756682/hls_264_master.m3u8?t=1763072079"
+          },
+          {
+            "title": "Hi-Fi RUSH | Arcade Challenge! Update!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257228983/26a4795de3c32b7b949c27ac213ddea3bc30c5c8/movie_600x337.jpg?t=1763072077",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1817230/1375941995/bd60ab93fcebc480aca0143a5c0402ba68b74631/1762754622/hls_264_master.m3u8?t=1763072077"
+          },
+          {
+            "title": "Hi-Fi RUSH | Tango Remix Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257229428/856015557d7b952ae7b00748fb778f2a333daabc/movie_600x337.jpg?t=1763072080",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1817230/1164029476/201addb4c2a07850a1abc506212068cd686e7149/1762843036/hls_264_master.m3u8?t=1763072080"
+          },
+          {
+            "title": "Hi-Fi RUSH | Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257229433/f860c273c6f3acc8823351f0ee677f321535ae2a/movie_600x337.jpg?t=1763072081",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1817230/1077749094/ad37add9c5d134938a2839e9f766e69103cf95d3/1762844324/hls_264_master.m3u8?t=1763072081"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1817230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Steelrising",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1283400,
+      "release": {
+        "pc_release_date": "Sep 8, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Spiders"
+        ],
+        "publishers": [
+          "Nacon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1283400/",
+        "steam_listing_url": "https://store.steampowered.com/app/1283400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1283400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Paris, 1789. The French Revolution has been suppressed with bloodshed by Louis XVI and his merciless mechanical army. Aegis, a mysterious automaton masterpiece, must confront the king's army alone to save history in this challenging action-RPG.",
+        "source": "https://store.steampowered.com/app/1283400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Atmospheric",
+        "Action",
+        "Singleplayer",
+        "Third Person",
+        "RPG",
+        "Adventure",
+        "Action RPG",
+        "Difficult",
+        "Character Customization",
+        "Fantasy",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1283400"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/steelrising/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/steelrising"
+        },
+        "steam": {
+          "positive_percent": 72.4,
+          "review_count": 4840,
+          "positive_count": 3506,
+          "negative_count": 1334,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1283400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 64,
+            "review_count": 84,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1283400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 30,
+          "source": "https://www.dekudeals.com/items/steelrising",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 544,
+        "steam_median_hours": 9.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1283400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Lies of P",
+        "The Surge",
+        "Bloodborne"
+      ],
+      "similar_games_source": "Editorial recommendations based on soulslike combat against mechanical enemies.",
+      "media": {
+        "directory": "2024-05/Steelrising",
+        "images": [
+          {
+            "path": "2024-05/Steelrising/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/header.jpg?t=1778174679",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/capsule_231x87.jpg?t=1778174679",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/capsule_184x69.jpg?t=1778174679",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/ss_36bbcf7bf45bd49b32353193dc512f27969ca028.1920x1080.jpg?t=1778174679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/ss_bdc54658ad2d4e869a24a805bec93058b8ce686b.1920x1080.jpg?t=1778174679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/ss_db9817addebaa96e799b00b90b8e859c68096c82.1920x1080.jpg?t=1778174679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Steelrising/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283400/ss_33b0b20cceecf79b9e07e4211a927296300a2421.1920x1080.jpg?t=1778174679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Steelrising - Launch Trailer | PS5 Games",
+          "video_id": "smOpYjOJcsI",
+          "watch_url": "https://www.youtube.com/watch?v=smOpYjOJcsI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/smOpYjOJcsI"
+        },
+        "local_media_page": "2024-05/Steelrising/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904779/movie.293x165.jpg?t=1662652838",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/494395/f3c8067898a935072153b24bb621fb92433a4bbe/1751214770/hls_264_master.m3u8?t=1662652838"
+          },
+          {
+            "title": "Gameplay Trailer: Titans",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894384/movie.293x165.jpg?t=1657214499",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/476333/0fa5f6c002941eeaccaa0f06409f5ca3f1c7b244/1751214768/hls_264_master.m3u8?t=1657214499"
+          },
+          {
+            "title": "Story trailer Mai 2022",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887113/movie.293x165.jpg?t=1662652842",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/464000/9f2ce7b8bd5e9bc0d3c7be8ab7fc878bf62d6d88/1751214764/hls_264_master.m3u8?t=1662652842"
+          },
+          {
+            "title": "Game Award Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256863058/movie.293x165.jpg?t=1639126218",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/421556/a885f8035191a24c386550c4dbd525a7bb81f8fe/1751214762/hls_264_master.m3u8?t=1639126218"
+          },
+          {
+            "title": "Gameplay Trailer Nacon Connect",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256841244/movie.293x165.jpg?t=1625592450",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/381410/c9abf1c76c004dd4b37157692713c8a981822d25/1751214761/hls_264_master.m3u8?t=1625592450"
+          },
+          {
+            "title": "Uprising",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838982/movie.293x165.jpg?t=1662652846",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/377317/7d1628111ad6f74e8793c48ce4a20400abb365bc/1751214758/hls_264_master.m3u8?t=1662652846"
+          },
+          {
+            "title": "Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792014/movie.293x165.jpg?t=1594142961",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1283400/297057/d22ac18be48b9a48a5fc5083bae5fbe7cccf7a56/1751214757/hls_264_master.m3u8?t=1594142961"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1283400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Loddlenaut",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1644940,
+      "release": {
+        "pc_release_date": "Nov 16, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Moon Lagoon"
+        ],
+        "publishers": [
+          "Secret Mode"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1644940/",
+        "steam_listing_url": "https://store.steampowered.com/app/1644940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1644940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Play as an interstellar custodian sent to clean up a polluted ocean planet. Pick up trash, explore the vibrant waters, and take care of axolotl-like alien creatures!",
+        "source": "https://store.steampowered.com/app/1644940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Underwater",
+        "Relaxing",
+        "Cute",
+        "Open World",
+        "Colorful",
+        "Cozy",
+        "Adventure",
+        "Creature Collector",
+        "3D",
+        "Cleaning",
+        "Exploration",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1644940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/loddlenaut?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/loddlenaut"
+        },
+        "steam": {
+          "positive_percent": 98.3,
+          "review_count": 4004,
+          "positive_count": 3935,
+          "negative_count": 69,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1644940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 38,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1644940/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/loddlenaut",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 182,
+        "steam_median_hours": 3.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1644940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "PowerWash Simulator",
+        "Fresh Start Cleaning Simulator",
+        "Alba: A Wildlife Adventure"
+      ],
+      "similar_games_source": "Editorial recommendations based on relaxing environmental restoration.",
+      "media": {
+        "directory": "2024-05/Loddlenaut",
+        "images": [
+          {
+            "path": "2024-05/Loddlenaut/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/header.jpg?t=1785749996",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/41ce3770c4aae34b3f7f21b32467b057f08b8a66/capsule_231x87.jpg?t=1785749996",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/41ce3770c4aae34b3f7f21b32467b057f08b8a66/capsule_184x69.jpg?t=1785749996",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/ss_1dd4b9ba1e8d51e03bc0dbbd4278cbcab674ae45.1920x1080.jpg?t=1785749996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/ss_5772e1e2951bf4f909169901cc43e37818dd514e.1920x1080.jpg?t=1785749996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/ss_ef1be35a4b6ce1e2fb65eadc53dd38d76892cfd1.1920x1080.jpg?t=1785749996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Loddlenaut/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1644940/ss_cfe9af83e67ed29c1f82ae2271fa43208f56dba9.1920x1080.jpg?t=1785749996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Loddlenaut - Official Launch Trailer",
+          "video_id": "Lkw6TwilWmM",
+          "watch_url": "https://www.youtube.com/watch?v=Lkw6TwilWmM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Lkw6TwilWmM"
+        },
+        "local_media_page": "2024-05/Loddlenaut/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Goddles Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257055413/movie.293x165.jpg?t=1749478827",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1644940/756295/3742a5663d4a78df0929a84927b1597dda82a45d/1750715110/hls_264_master.m3u8?t=1749478827"
+          },
+          {
+            "title": "Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256970014/movie.293x165.jpg?t=1749478830",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1644940/608437/a748af68343f31e1c49aa801aa35cba5435ed986/1750715105/hls_264_master.m3u8?t=1749478830"
+          },
+          {
+            "title": "Recruitment Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256983061/movie.293x165.jpg?t=1749478833",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1644940/630528/86ea8f37d147a5554b455fa6015f7495cc979482/1750715106/hls_264_master.m3u8?t=1749478833"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1644940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "King of the Castle",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1839880,
+      "release": {
+        "pc_release_date": "Mar 2, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tributary Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1839880/",
+        "steam_listing_url": "https://store.steampowered.com/app/1839880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1839880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Take your rightful place on the throne in this multiplayer-only party game for 4+ players. Rule the kingdom with an iron fist or silver tongue as you steer through bloodshed, intrigue & madcap disaster! Can you keep your crown when others plot your downfall? More importantly, can you keep your head?",
+        "source": "https://store.steampowered.com/app/1839880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Choices Matter",
+        "Fantasy",
+        "Story Rich",
+        "Co-op",
+        "Medieval",
+        "Multiplayer",
+        "Political Sim",
+        "Choose Your Own Adventure",
+        "Party Game",
+        "Turn-Based Tactics",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1839880"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 89.8,
+          "review_count": 1418,
+          "positive_count": 1274,
+          "negative_count": 144,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1839880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/king-of-the-castle/info/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 123,
+        "steam_median_hours": 2.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1839880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The King's Dilemma",
+        "Reigns",
+        "Throne of Lies"
+      ],
+      "similar_games_source": "Editorial recommendations based on group voting and political intrigue.",
+      "media": {
+        "directory": "2024-05/King of the Castle",
+        "images": [
+          {
+            "path": "2024-05/King of the Castle/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/header.jpg?t=1793640700",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/capsule_231x87.jpg?t=1793640700",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/capsule_184x69.jpg?t=1793640700",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/ss_4beb28c1943d2717e3a386629b9cf5b1fa4beac6.1920x1080.jpg?t=1793640700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/ss_055aed91edeebdc18eddae5704cda0ca591dd2ea.1920x1080.jpg?t=1793640700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/ss_606bf59acafd80b3b2b9f46f1cf3c71521af6638.1920x1080.jpg?t=1793640700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/King of the Castle/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839880/ss_b3bddde9746e7079d2eece2c77f482e2ff56b199.1920x1080.jpg?t=1793640700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "King of the Castle | Launch Trailer",
+          "video_id": "kSFPyBhuQ3U",
+          "watch_url": "https://www.youtube.com/watch?v=kSFPyBhuQ3U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kSFPyBhuQ3U"
+        },
+        "local_media_page": "2024-05/King of the Castle/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "King Of The Castle - Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256933453/movie.293x165.jpg?t=1677765914",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1839880/544149/92c140b11e065af049fd2eeff2355d32bc6d1a6c/1750738111/hls_264_master.m3u8?t=1677765914"
+          },
+          {
+            "title": "King Of The Castle - Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256925635/movie.293x165.jpg?t=1673964072",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1839880/530283/99d225d800c29fc96d0964fe8f02240a544dd7c7/1750738111/hls_264_master.m3u8?t=1673964072"
+          },
+          {
+            "title": "King Of The Castle - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908923/movie.293x165.jpg?t=1665158384",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1839880/501547/005ce5fb2caf28ad2540404c15403ac480a1c371/1750738111/hls_264_master.m3u8?t=1665158384"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1839880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Bravery and Greed",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 943370,
+      "release": {
+        "pc_release_date": "Nov 15, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rekka Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/943370/",
+        "steam_listing_url": "https://store.steampowered.com/app/943370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/943370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bravery and Greed is a beat 'em up, roguelite, dungeon brawler for up to four players. Choose from four classic fantasy classes, engage in a deep robust combat system, and play a variety of co-operative and competitive game modes with friends via local, online or both. Get rich, or die trying!",
+        "source": "https://store.steampowered.com/app/943370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Rogue-lite",
+        "Hack and Slash",
+        "Beat 'em up",
+        "Action Roguelike",
+        "Action",
+        "Rogue-like",
+        "Perma Death",
+        "RPG",
+        "Action RPG",
+        "Dungeon Crawler",
+        "Pixel Graphics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=943370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "LAN PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/bravery-and-greed"
+        },
+        "steam": {
+          "positive_percent": 78.2,
+          "review_count": 648,
+          "positive_count": 507,
+          "negative_count": 141,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=943370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/bravery-and-greed",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 126,
+        "steam_median_hours": 2.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=943370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Castle Crashers",
+        "Rampage Knights",
+        "Lost Castle"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative roguelike brawling.",
+      "media": {
+        "directory": "2024-05/Bravery and Greed",
+        "images": [
+          {
+            "path": "2024-05/Bravery and Greed/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/header.jpg?t=1780479530",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/capsule_231x87.jpg?t=1780479530",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/capsule_184x69.jpg?t=1780479530",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/ss_fb9035ad8359d76ae70904503bf872a9233c3e8c.1920x1080.jpg?t=1780479530",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/ss_bd82fd214522733e955e86714515b86c7ee06514.1920x1080.jpg?t=1780479530",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/ss_020e1bfe03879043a143b58c99ff6703a327c11c.1920x1080.jpg?t=1780479530",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Bravery and Greed/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/943370/ss_d92c617db2c12f79d34cb98b2d7f5dd3daf52a89.1920x1080.jpg?t=1780479530",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bravery and Greed | Launch Trailer",
+          "video_id": "S0GLYb55hL4",
+          "watch_url": "https://www.youtube.com/watch?v=S0GLYb55hL4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/S0GLYb55hL4"
+        },
+        "local_media_page": "2024-05/Bravery and Greed/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Bravery and Greed Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256916360/movie.293x165.jpg?t=1668521260",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/943370/514004/3c96aa3c63895117958cedffef5dfbc16d188da7/1750599196/hls_264_master.m3u8?t=1668521260"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=943370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Amanda the Adventurer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2166060,
+      "release": {
+        "pc_release_date": "Apr 25, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "MANGLEDmaw Games"
+        ],
+        "publishers": [
+          "DreadXP"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2166060/",
+        "steam_listing_url": "https://store.steampowered.com/app/2166060/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 8.99,
+        "current_base_game_price": 3.14,
+        "source": "https://store.steampowered.com/app/2166060/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Join Amanda and her pal Wooly on a series of adventures as they explore and learn about our wonderful world! With several NEW play-along, laugh-along, learn-along episodes there's always fun to be had! Just make sure to do everything Amanda says or she might get angry.",
+        "source": "https://store.steampowered.com/app/2166060/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "First-Person",
+        "Puzzle",
+        "1990's",
+        "Old School",
+        "Mystery",
+        "Story Rich",
+        "Atmospheric",
+        "Adventure",
+        "Interactive Fiction",
+        "Point & Click",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2166060"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/amanda-the-adventurer"
+        },
+        "steam": {
+          "positive_percent": 93.9,
+          "review_count": 6384,
+          "positive_count": 5993,
+          "negative_count": 391,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2166060",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 39,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2166060/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 2.5,
+          "completionist_hours": 2.5,
+          "source": "https://www.dekudeals.com/items/amanda-the-adventurer",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 182,
+        "steam_median_hours": 3.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2166060",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Inscryption",
+        "Poppy Playtime",
+        "Pony Island"
+      ],
+      "similar_games_source": "Editorial recommendations based on disturbing recordings and escape-room puzzles.",
+      "media": {
+        "directory": "2024-05/Amanda the Adventurer",
+        "images": [
+          {
+            "path": "2024-05/Amanda the Adventurer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/header.jpg?t=1730134058",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/capsule_231x87.jpg?t=1730134058",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/capsule_184x69.jpg?t=1730134058",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/ss_65203f110c71e915c42174e93b7f13eded0efc35.1920x1080.jpg?t=1730134058",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/ss_9f60e9e62bee830aae88d413f1eb69c9f7c185db.1920x1080.jpg?t=1730134058",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/ss_4ea18714d29439d2af406178f771978b8c3ea61b.1920x1080.jpg?t=1730134058",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Amanda the Adventurer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2166060/ss_43cfe61caa88310e7d1e32f96aad6ab215e06b9c.1920x1080.jpg?t=1730134058",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Amanda the Adventurer - Official Launch Trailer",
+          "video_id": "jgPqS--6hcA",
+          "watch_url": "https://www.youtube.com/watch?v=jgPqS--6hcA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jgPqS--6hcA"
+        },
+        "local_media_page": "2024-05/Amanda the Adventurer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942863/movie.293x165.jpg?t=1682358598",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2166060/560872/8bd1ed7830d4194d00c378edbb7e2aec6c307b4b/1750749200/hls_264_master.m3u8?t=1682358598"
+          },
+          {
+            "title": "New Demo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256929104/movie.293x165.jpg?t=1675696857",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2166060/536519/f76c9df043b5fa4687eab92c8cc3fb9607414dc2/1750749199/hls_264_master.m3u8?t=1675696857"
+          },
+          {
+            "title": "Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913361/movie.293x165.jpg?t=1666921252",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2166060/508981/34a20a38ef0098f7c914ac977d8b240a2284b007/1750749196/hls_264_master.m3u8?t=1666921252"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2166060&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Mediterranea Inferno",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2103680,
+      "release": {
+        "pc_release_date": "Aug 24, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eyeguys",
+          "Lorenzo Redaelli"
+        ],
+        "publishers": [
+          "Santa Ragione"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2103680/",
+        "steam_listing_url": "https://store.steampowered.com/app/2103680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.24,
+        "source": "https://store.steampowered.com/app/2103680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore the inner demons of three childhood friends on a summer retreat. Unearth secrets, fears and obsessions as you help them reconnect and rediscover themselves. A mature and treacherous visual novel from the creator of Milky Way Prince – The Vampire Star.",
+        "source": "https://store.steampowered.com/app/2103680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "LGBTQ+",
+        "Choose Your Own Adventure",
+        "Visual Novel",
+        "Horror",
+        "Comic Book",
+        "Romance",
+        "Surreal",
+        "Choices Matter",
+        "Multiple Endings",
+        "Story Rich",
+        "Anime",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2103680"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/mediterranea-inferno?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/mediterranea-inferno"
+        },
+        "steam": {
+          "positive_percent": 82.6,
+          "review_count": 431,
+          "positive_count": 356,
+          "negative_count": 75,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2103680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://tildes.net/~games/1g5j/humble_choice_may_2024"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/mediterranea-inferno",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 56,
+        "steam_median_hours": 0.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2103680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "We Know the Devil",
+        "If Found...",
+        "Milky Way Prince"
+      ],
+      "similar_games_source": "Editorial recommendations based on branching visual novels about intimacy and identity.",
+      "media": {
+        "directory": "2024-05/Mediterranea Inferno",
+        "images": [
+          {
+            "path": "2024-05/Mediterranea Inferno/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/header.jpg?t=1727787632",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/capsule_231x87.jpg?t=1727787632",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/capsule_184x69.jpg?t=1727787632",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/ss_48b9e7c4ab09ddd46ab09701d2b60ff482cab569.1920x1080.jpg?t=1727787632",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/ss_755d0b7c0741b1efb4c54e197d6ee9c9d7ba4438.1920x1080.jpg?t=1727787632",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/ss_d4d1439211b1fdaab31fce0dd16dae5a1ca97ff3.1920x1080.jpg?t=1727787632",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2024-05/Mediterranea Inferno/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103680/ss_d015b87307e2487e21f11e0378247633279b5bc3.1920x1080.jpg?t=1727787632",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mediterranea Inferno | Launch Trailer",
+          "video_id": "ipcU_VovbAo",
+          "watch_url": "https://www.youtube.com/watch?v=ipcU_VovbAo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ipcU_VovbAo"
+        },
+        "local_media_page": "2024-05/Mediterranea Inferno/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964981/movie.293x165.jpg?t=1692892708",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2103680/599453/fa4bc9915bad26db2722986421099ec55c54afac/1751076523/hls_264_master.m3u8?t=1692892708"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941861/movie.293x165.jpg?t=1685462319",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2103680/559054/0f61b8f33f24ff961601a4258570462a196595ac/1751076521/hls_264_master.m3u8?t=1685462319"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256963137/movie.293x165.jpg?t=1692631070",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2103680/596295/cc4fcf2db81b50103e7faf7ec930480dbb568325/1751076523/hls_264_master.m3u8?t=1692631070"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2024/05/humble-choice-has-hi-fi-rush-yakuza-like-a-dragon-and-a-humble-store-spring-sale/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2103680&cc=us&l=en"
+      }
+    }
+  ]
+}

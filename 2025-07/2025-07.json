@@ -1,0 +1,1711 @@
+{
+  "schema_version": "1.0",
+  "month": "2025-07",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/1ovg/humble_choice_july_2025",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "DAEMON X MACHINA debuted on Switch in 2019. https://marvelousgames.com/games/daemon-x-machina"
+  ],
+  "games": [
+    {
+      "name": "Warhammer 40,000: Rogue Trader",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2186680,
+      "release": {
+        "pc_release_date": "Dec 7, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Owlcat Games"
+        ],
+        "publishers": [
+          "Owlcat Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2186680/",
+        "steam_listing_url": "https://store.steampowered.com/app/2186680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/2186680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
+        "source": "https://store.steampowered.com/app/2186680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Choices Matter",
+        "CRPG",
+        "Character Customization",
+        "Turn-Based Strategy",
+        "Turn-Based Combat",
+        "Strategy",
+        "Tactical RPG",
+        "Adventure",
+        "Atmospheric",
+        "Co-op",
+        "Space"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2186680"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://gg.deals/game/warhammer-40000-rogue-trader/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/warhammer-40000-rogue-trader"
+        },
+        "steam": {
+          "positive_percent": 87.6,
+          "review_count": 36315,
+          "positive_count": 31814,
+          "negative_count": 4501,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2186680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 1225,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2186680/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 74,
+          "main_plus_extras_hours": 105,
+          "completionist_hours": 157.5,
+          "source": "https://www.dekudeals.com/items/warhammer-40000-rogue-trader",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 969,
+        "steam_median_hours": 16.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2186680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pathfinder: Wrath of the Righteous",
+        "Baldur's Gate 3",
+        "Wasteland 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on party-based role-playing and tactical combat.",
+      "media": {
+        "directory": "2025-07/Warhammer 40,000- Rogue Trader",
+        "images": [
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg?t=1796743300",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_184x69.jpg?t=1796743300",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_08b5137eea0f70b4bb14ac6370453c1214de7b20.1920x1080.jpg?t=1796743300",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_f9d680163b6ae13607b7c9a3f4484454f2742ae0.1920x1080.jpg?t=1796743300",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_96af51982089d5bf7621a4fc44f095628f20bc57.1920x1080.jpg?t=1796743300",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Warhammer 40,000- Rogue Trader/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/ss_ebf26ce78ead568ecc029d71fbd5918aab8a5add.1920x1080.jpg?t=1796743300",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Launch Trailer | Warhammer 40,000: Rogue Trader",
+          "video_id": "7mYd1aV5mW4",
+          "watch_url": "https://www.youtube.com/watch?v=7mYd1aV5mW4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7mYd1aV5mW4"
+        },
+        "local_media_page": "2025-07/Warhammer 40,000- Rogue Trader/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987497/91004615dda8244958e52028de89835e52e133f5/movie_600x337.jpg?t=1728994758",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2186680/638048/38a392c9ce74f5e44691feba011feef5c7f57a9e/1750798886/hls_264_master.m3u8?t=1728994758"
+          },
+          {
+            "title": "1st release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987188/movie.293x165.jpg?t=1701964553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2186680/637526/b0be28fa7f21db1469ce7add5eb1fb25c6339b30/1750798877/hls_264_master.m3u8?t=1701964553"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2186680&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cat Quest III",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 2305840,
+      "release": {
+        "pc_release_date": "Aug 8, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Gentlebros"
+        ],
+        "publishers": [
+          "Kepler Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/2305840/",
+        "steam_listing_url": "https://store.steampowered.com/app/2305840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/2305840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In Cat Quest III you play as a purrivateer in a freely explorable 2.5D open-world swarming with Pi-rats. You can sail the seas in your ship for treasures galore! But prepare for peril, as the Pirate King aims to hunt you down...",
+        "source": "https://store.steampowered.com/app/2305840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Cats",
+        "Action RPG",
+        "Local Co-Op",
+        "Exploration",
+        "Cute",
+        "Pirates",
+        "Character Customization",
+        "2.5D",
+        "Combat",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=2305840"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/cat-quest-iii?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/cat-quest-3"
+        },
+        "steam": {
+          "positive_percent": 95.0,
+          "review_count": 2742,
+          "positive_count": 2604,
+          "negative_count": 138,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=2305840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 46,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/2305840/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/cat-quest-3",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 359,
+        "steam_median_hours": 5.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=2305840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cat Quest II",
+        "Nobody Saves the World",
+        "Minecraft Dungeons"
+      ],
+      "similar_games_source": "Editorial recommendations based on lighthearted cooperative action role-playing.",
+      "media": {
+        "directory": "2025-07/Cat Quest III",
+        "images": [
+          {
+            "path": "2025-07/Cat Quest III/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/f7da72faf8053958400677c4411b15816e78460c/header.jpg?t=1760435595",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/9da5b142f1fe635cfa80a589fc3e79b726dfc613/capsule_231x87.jpg?t=1760435595",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/9da5b142f1fe635cfa80a589fc3e79b726dfc613/capsule_184x69.jpg?t=1760435595",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/ss_9934cb3e03cba2440f6eac8631fa69b3ce6b4d7d.1920x1080.jpg?t=1760435595",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/ss_d4714cf64cf250d843157129ed318565619124de.1920x1080.jpg?t=1760435595",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/ss_b0fa2769d024f88bb5036ede0d911b3a3e2c2c6b.1920x1080.jpg?t=1760435595",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Cat Quest III/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/ss_a1de47564302f566afb760c0cfa1eb61eec52496.1920x1080.jpg?t=1760435595",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cat Quest III - Launch Trailer",
+          "video_id": "JoIGmxVr0P8",
+          "watch_url": "https://www.youtube.com/watch?v=JoIGmxVr0P8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JoIGmxVr0P8"
+        },
+        "local_media_page": "2025-07/Cat Quest III/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release trailer (WW)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257043804/movie.293x165.jpg?t=1751893292",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/736268/273b639c8dfbb33f7879c43d94bf50cc202367e1/1750811289/hls_264_master.m3u8?t=1751893292"
+          },
+          {
+            "title": "How to Be A Pirate [Worldwide]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257040209/movie.293x165.jpg?t=1751547966",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/730260/c1999d80aa4c7ae027820773abad684b56da8702/1750811289/hls_264_master.m3u8?t=1751547966"
+          },
+          {
+            "title": "How to Be A Pirate [Traditional CH]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257040208/movie.293x165.jpg?t=1751547969",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/730259/808fd22c8c594c0d6e387aafc812206971de0e1a/1750811289/hls_264_master.m3u8?t=1751547969"
+          },
+          {
+            "title": "How to Be A Pirate [Simplified CH]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257040207/movie.293x165.jpg?t=1751547972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/730258/9320833f76ad0bf57033834a87ea01ec223729ee/1750811289/hls_264_master.m3u8?t=1751547972"
+          },
+          {
+            "title": "How to Be A Pirate [Korea]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257040206/movie.293x165.jpg?t=1751547975",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/730257/c2b686c00f032ebf886f5d8583947e137703afcc/1750811289/hls_264_master.m3u8?t=1751547975"
+          },
+          {
+            "title": "How to Be A Pirate [Japan]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257040205/movie.293x165.jpg?t=1751547978",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/730255/f65807bdbb3599d0162313a4e1ecc639c056e358/1750811289/hls_264_master.m3u8?t=1751547978"
+          },
+          {
+            "title": "Release Date Reveal (April 2024) China",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257016431/movie.293x165.jpg?t=1751547981",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/688293/03309d05485774dd68566f4d22cc1181239ba260/1750811289/hls_264_master.m3u8?t=1751547981"
+          },
+          {
+            "title": "Release Date Reveal (April 2024) Korea",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257016430/movie.293x165.jpg?t=1751547985",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/688292/0c08bcf5d084a45221960e65211b91e239464612/1750811289/hls_264_master.m3u8?t=1751547985"
+          },
+          {
+            "title": "Release Date Reveal (April 2024) Japan",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257016429/movie.293x165.jpg?t=1751547988",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/688291/a872cf3a580b4a835f050f03986fdc3f110661f5/1750811289/hls_264_master.m3u8?t=1751547988"
+          },
+          {
+            "title": "Release Date Reveal (April 2024) ENGLISH",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257015301/movie.293x165.jpg?t=1751547992",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/2305840/686380/237f5af8a340dda2b58abfe8671082f19a34c1d2/1750811288/hls_264_master.m3u8?t=1751547992"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=2305840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Death's Door",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 894020,
+      "release": {
+        "pc_release_date": "Jul 20, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Acid Nerve"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/894020/",
+        "steam_listing_url": "https://store.steampowered.com/app/894020/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/894020/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Reaping souls of the dead and punching a clock might get monotonous but it's honest work for a Crow. The job gets lively when your assigned soul is stolen and you must track down a desperate thief to a realm untouched by death - where creatures grow far past their expiry.",
+        "source": "https://store.steampowered.com/app/894020/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Cute",
+        "3D Platformer",
+        "Cartoony",
+        "Action",
+        "Dark Fantasy",
+        "Adventure",
+        "Action-Adventure",
+        "Hack and Slash",
+        "Isometric",
+        "Exploration",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=894020"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/deaths-door?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 88,
+          "source": "https://www.dekudeals.com/items/deaths-door"
+        },
+        "steam": {
+          "positive_percent": 92.8,
+          "review_count": 21184,
+          "positive_count": 19658,
+          "negative_count": 1526,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=894020",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 329,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/894020/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/deaths-door",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 499,
+        "steam_median_hours": 8.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=894020",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tunic",
+        "Hyper Light Drifter",
+        "Titan Souls"
+      ],
+      "similar_games_source": "Editorial recommendations based on isometric combat and interconnected puzzle areas.",
+      "media": {
+        "directory": "2025-07/Death's Door",
+        "images": [
+          {
+            "path": "2025-07/Death's Door/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/header.jpg?t=1788311627",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/capsule_231x87.jpg?t=1788311627",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/capsule_184x69.jpg?t=1788311627",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_dd9b5a2e40d3d512d1c978a5dfda5999c458a517.1920x1080.jpg?t=1788311627",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_46cbadf5477da2909c9ef5c4539a977314da03e0.1920x1080.jpg?t=1788311627",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_bf0108947fe505dc28e4cf0cad288c57b4efeca0.1920x1080.jpg?t=1788311627",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Death's Door/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_83e57d823ecb8559cd3c70cef500b33d4b841787.1920x1080.jpg?t=1788311627",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Death's Door - Official Launch Trailer",
+          "video_id": "1jsDQ_58X28",
+          "watch_url": "https://www.youtube.com/watch?v=1jsDQ_58X28",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1jsDQ_58X28"
+        },
+        "local_media_page": "2025-07/Death's Door/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844444/movie.293x165.jpg?t=1627414731",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/894020/388354/7a1bbbcec4288bf50bbcc30ffba7b42e83b22839/1750594138/hls_264_master.m3u8?t=1627414731"
+          },
+          {
+            "title": "Death's Door Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843075/movie.293x165.jpg?t=1626362573",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/894020/385069/89d7c9881745ce92751efc2bfcbb4f21eb55a0c8/1750594132/hls_264_master.m3u8?t=1626362573"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826970/movie.293x165.jpg?t=1616782844",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/894020/355869/47d42b3bf31716dd57b5ad9446f2fc172c32419d/1750594132/hls_264_master.m3u8?t=1616782844"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=894020&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DAEMON X MACHINA",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1167450,
+      "release": {
+        "pc_release_date": "Feb 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Marvelous Inc."
+        ],
+        "publishers": [
+          "XSEED Games",
+          "Marvelous USA, Inc.",
+          "Marvelous Europe"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1167450/",
+        "steam_listing_url": "https://store.steampowered.com/app/1167450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1167450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Pilot your fully customizable Arsenal mech and join your fellow mercenaries in defending humanity from the corrupted machines and gigantic robots in this post-apocalyptic action game!",
+        "source": "https://store.steampowered.com/app/1167450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Mechs",
+        "Action",
+        "Character Customization",
+        "Robots",
+        "Anime",
+        "Sci-fi",
+        "Singleplayer",
+        "Post-apocalyptic",
+        "Multiplayer",
+        "PvP",
+        "Third-Person Shooter",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1167450"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/daemon-x-machina?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/daemon-x-machina"
+        },
+        "steam": {
+          "positive_percent": 85.3,
+          "review_count": 6204,
+          "positive_count": 5294,
+          "negative_count": 910,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1167450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 60,
+            "review_count": 23,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1167450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 63,
+          "source": "https://www.dekudeals.com/items/daemon-x-machina",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 405,
+        "steam_median_hours": 6.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1167450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Armored Core VI",
+        "Zone of the Enders",
+        "Project Nimbus"
+      ],
+      "similar_games_source": "Editorial recommendations based on customizable mechs and aerial battles.",
+      "media": {
+        "directory": "2025-07/DAEMON X MACHINA",
+        "images": [
+          {
+            "path": "2025-07/DAEMON X MACHINA/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/header.jpg?t=1752000237",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/capsule_231x87.jpg?t=1752000237",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/capsule_184x69.jpg?t=1752000237",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/ss_5e8d8bf9609d06b35cd2540dfb3f4f5fc1626816.1920x1080.jpg?t=1752000237",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/ss_2212e4e5e047f1544f0909de7cbb220b8577e896.1920x1080.jpg?t=1752000237",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/ss_b195390e8bacf9759887f8157279bce78d09270b.1920x1080.jpg?t=1752000237",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/DAEMON X MACHINA/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167450/ss_456a8b2cb173a7ac1ee93cae14587cf7e66294ce.1920x1080.jpg?t=1752000237",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DAEMON X MACHINA - Launch Trailer - Nintendo Switch",
+          "video_id": "G3_dAuEqGJo",
+          "watch_url": "https://www.youtube.com/watch?v=G3_dAuEqGJo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/G3_dAuEqGJo"
+        },
+        "local_media_page": "2025-07/DAEMON X MACHINA/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773763/movie.293x165.jpg?t=1580753460",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167450/264433/b567b65465fa3f4d1101d3a91f74ddf77924e940/1750631535/hls_264_master.m3u8?t=1580753460"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256774058/movie.293x165.jpg?t=1580759352",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167450/264999/beae3bb2fb662c15c07fa5578a313b428d7bd16d/1750631547/hls_264_master.m3u8?t=1580759352"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1167450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Wizard With a Gun",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1150530,
+      "release": {
+        "pc_release_date": "Oct 17, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Galvanic Games"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1150530/",
+        "steam_listing_url": "https://store.steampowered.com/app/1150530/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1150530/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Wizard with a Gun is an online sandbox survival game for 1 - 4 players set in a magical wilderness wrought with dangerous creatures and arcane mysteries. Embark on a journey alone or with a friend to collect, craft, and outfit your wizard however you see fit as you explore the unknown.",
+        "source": "https://store.steampowered.com/app/1150530/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Sandbox",
+        "Action-Adventure",
+        "Dungeon Crawler",
+        "Exploration",
+        "Rogue-like",
+        "Hack and Slash",
+        "Rogue-lite",
+        "Top-Down Shooter",
+        "2.5D",
+        "Cartoon"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1150530"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wizard-with-a-gun?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/wizard-with-a-gun"
+        },
+        "steam": {
+          "positive_percent": 80.3,
+          "review_count": 2961,
+          "positive_count": 2378,
+          "negative_count": 583,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1150530",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 27,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1150530/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 21,
+          "completionist_hours": 23,
+          "source": "https://www.dekudeals.com/items/wizard-with-a-gun",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 185,
+        "steam_median_hours": 3.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1150530",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Don't Starve Together",
+        "The Survivalists",
+        "Noita"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative crafting and magical ranged combat.",
+      "media": {
+        "directory": "2025-07/Wizard With a Gun",
+        "images": [
+          {
+            "path": "2025-07/Wizard With a Gun/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/header.jpg?t=1788299649",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/capsule_231x87.jpg?t=1788299649",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/capsule_184x69.jpg?t=1788299649",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/ss_914f0f76d9b1db9495d763337e289341ffd1b1bb.1920x1080.jpg?t=1788299649",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/ss_30032adbee65e0740b3edf4ff876caca50db6c13.1920x1080.jpg?t=1788299649",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/ss_7771b939817af68d372cf4d2e8644df758d0d694.1920x1080.jpg?t=1788299649",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Wizard With a Gun/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150530/ss_d957b578158955e8d780143bd7267ca6ba3d3b8b.1920x1080.jpg?t=1788299649",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wizard with a Gun | Launch Trailer",
+          "video_id": "mYYaXW4Q6as",
+          "watch_url": "https://www.youtube.com/watch?v=mYYaXW4Q6as",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mYYaXW4Q6as"
+        },
+        "local_media_page": "2025-07/Wizard With a Gun/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256976267/movie.293x165.jpg?t=1697474700",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/619251/50b57fdb2be1241629a3c3393782278c1605fe56/1750628766/hls_264_master.m3u8?t=1697474700"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256966645/movie.293x165.jpg?t=1693497662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/602361/fe6a4e6c93bb224cd03cf7df49b82a498e8f8114/1750628706/hls_264_master.m3u8?t=1693497662"
+          },
+          {
+            "title": "Gunmancer's Diary - Ammo Craftwork",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969080/movie.293x165.jpg?t=1694493462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/606765/76296d7b065d86ddf2cb18aaced018e66c80521b/1750628752/hls_264_master.m3u8?t=1694493462"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256837789/movie.293x165.jpg?t=1697472003",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/375275/2e5c11db4cc3d605e1246bfcc4c19a1237b005ce/1750628675/hls_264_master.m3u8?t=1697472003"
+          },
+          {
+            "title": "Demo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951332/movie.293x165.jpg?t=1697472008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/575625/6c1778c0573acb067a9da6c55b7a156d19dca71b/1750628706/hls_264_master.m3u8?t=1697472008"
+          },
+          {
+            "title": "Gameplay Overview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838430/movie.293x165.jpg?t=1686262878",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150530/376377/4b5b7236b5787efdc5d78fb4ba43e882b33f720a/1750628703/hls_264_master.m3u8?t=1686262878"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1150530&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Neo Cab",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 794540,
+      "release": {
+        "pc_release_date": "Oct 3, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Chance Agency"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/794540/",
+        "steam_listing_url": "https://store.steampowered.com/app/794540/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.24,
+        "source": "https://store.steampowered.com/app/794540/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A visual novel about emotional survival in an automated world. Play as Lina, the last human cab driver. It’s your first night driving the lonely streets of Los Ojos, and your best friend has just disappeared. Stay on the road. Stay on the search. Stay human.",
+        "source": "https://store.steampowered.com/app/794540/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Cyberpunk",
+        "Interactive Fiction",
+        "Story Rich",
+        "Choices Matter",
+        "Atmospheric",
+        "Multiple Endings",
+        "Noir",
+        "Dialogue Heavy",
+        "Point & Click",
+        "Stylized",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=794540"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Captions available",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/neo-cab?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/neo-cab"
+        },
+        "steam": {
+          "positive_percent": 80.2,
+          "review_count": 2177,
+          "positive_count": 1747,
+          "negative_count": 430,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=794540",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 11,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/794540/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/neo-cab",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 191,
+        "steam_median_hours": 3.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=794540",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cloudpunk",
+        "Night Call",
+        "VA-11 Hall-A"
+      ],
+      "similar_games_source": "Editorial recommendations based on passenger conversations and narrative choices.",
+      "media": {
+        "directory": "2025-07/Neo Cab",
+        "images": [
+          {
+            "path": "2025-07/Neo Cab/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/49a19a9728c31c147540151a06e5f1398d29f776/header.jpg?t=1757056423",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/f0570c9ffd1afa4dde25eb6df09fba0d16274c6e/capsule_231x87.jpg?t=1757056423",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/f0570c9ffd1afa4dde25eb6df09fba0d16274c6e/capsule_184x69.jpg?t=1757056423",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/ss_0720a08608acecc2e80b17f3e4b6aed8e8d4c083.1920x1080.jpg?t=1757056423",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/ss_16e7292be6088c3cc1defa659665cc1c8f50ddec.1920x1080.jpg?t=1757056423",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/ss_e68793470527834bc96f05da651648e1dc2a0072.1920x1080.jpg?t=1757056423",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Neo Cab/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794540/ss_3bc11774a010091f19634819e974cd69ca713f39.1920x1080.jpg?t=1757056423",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Neo Cab - Launch Announce Trailer",
+          "video_id": "S40wdk03meg",
+          "watch_url": "https://www.youtube.com/watch?v=S40wdk03meg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/S40wdk03meg"
+        },
+        "local_media_page": "2025-07/Neo Cab/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Available Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763639/movie.293x165.jpg?t=1570085991",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/794540/246019/673580f2daa24fac174eb5425e4c5794b4f67663/1751145736/hls_264_master.m3u8?t=1570085991"
+          },
+          {
+            "title": "Feelgrid Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763009/movie.293x165.jpg?t=1570085998",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/794540/244859/c684dd1a4726c46dead61c51c7cb47834242a5ac/1751145736/hls_264_master.m3u8?t=1570085998"
+          },
+          {
+            "title": "Neo Cab — E3 Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256717497/movie.293x165.jpg?t=1528755305",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/794540/164138/5895e362eedc91b07e43858cf6c9b5ea147529c4/1751145719/hls_264_master.m3u8?t=1528755305"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=794540&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Everafter Falls",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1416960,
+      "release": {
+        "pc_release_date": "Jun 20, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SquareHusky"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1416960/",
+        "steam_listing_url": "https://store.steampowered.com/app/1416960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 12.99,
+        "source": "https://store.steampowered.com/app/1416960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Rediscover the simple life. Farm, fish, forge and fight to restore the peace in an all-new farming adventure. Features split-screen coop, a helpful pet, automated drones, resourceful pixies, a card-eating progression system, and dangerous dungeons to delve into!",
+        "source": "https://store.steampowered.com/app/1416960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Farming Sim",
+        "Simulation",
+        "Story Rich",
+        "Local Co-Op",
+        "Life Sim",
+        "RPG",
+        "Crafting",
+        "2D",
+        "Split Screen",
+        "Top-Down",
+        "Character Customization",
+        "Fishing"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1416960"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 441,
+          "positive_count": 382,
+          "negative_count": 59,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1416960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 53.5,
+          "main_plus_extras_hours": 98,
+          "completionist_hours": 100,
+          "source": "https://www.dekudeals.com/items/everafter-falls",
+          "scope": "Base game via Deku Deals"
+        },
+        "steam_median_minutes": 738,
+        "steam_median_hours": 12.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1416960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stardew Valley",
+        "Sun Haven",
+        "Rune Factory 4 Special"
+      ],
+      "similar_games_source": "Editorial recommendations based on village farming and dungeon exploration.",
+      "media": {
+        "directory": "2025-07/Everafter Falls",
+        "images": [
+          {
+            "path": "2025-07/Everafter Falls/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/3b1d7f63c4960ef993a7535f3d9774985eba1bb5/header.jpg?t=1787756689",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/57eadc89fca1215fd4b25735d8d30b774068cca6/capsule_231x87.jpg?t=1787756689",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/57eadc89fca1215fd4b25735d8d30b774068cca6/capsule_184x69.jpg?t=1787756689",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/ss_2042b1bf8f4fbb6bd0d263881bfe8e202ec679a9.1920x1080.jpg?t=1787756689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/ss_4a596f9f88dc3296648eebd45a6776d13f167e81.1920x1080.jpg?t=1787756689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/ss_b7bf7f353d54ca5b6f4ddb9071cb9b7b43e5a94f.1920x1080.jpg?t=1787756689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Everafter Falls/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416960/ss_77e335937f4920d89d447093550ee760143adb8a.1920x1080.jpg?t=1787756689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Everafter Falls - Official Launch Trailer",
+          "video_id": "s7PAb8fDDPA",
+          "watch_url": "https://www.youtube.com/watch?v=s7PAb8fDDPA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/s7PAb8fDDPA"
+        },
+        "local_media_page": "2025-07/Everafter Falls/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Everafter Falls | Launch Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257281613/ae337ea5a9feb4302e89076df7381d6d37d4be0f/movie_600x337.jpg?t=1770411139",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1416960/1006139705/3ea41ddf89179b46fdcc1d9fb9e3803c250e3749/1770410300/hls_264_master.m3u8?t=1770411139"
+          },
+          {
+            "title": "Everafter Falls | Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257032721/movie.293x165.jpg?t=1718905811",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1416960/716567/1b6899789d17543e3ec8b2347ae45a0b01154005/1750686407/hls_264_master.m3u8?t=1718905811"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1416960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Blanc",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1982340,
+      "release": {
+        "pc_release_date": "Feb 14, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Casus Ludi"
+        ],
+        "publishers": [
+          "Gearbox Publishing",
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1982340/",
+        "steam_listing_url": "https://store.steampowered.com/app/1982340/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1982340/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Blanc is an artistic cooperative adventure that follows the journey of a wolf cub and a fawn stranded in a vast, snowy wilderness. They must come together in an unlikely partnership to find their families.",
+        "source": "https://store.steampowered.com/app/1982340/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Emotional",
+        "Co-op",
+        "Atmospheric",
+        "Relaxing",
+        "Stylized",
+        "Hand-drawn",
+        "Multiplayer",
+        "Local Co-Op",
+        "Online Co-Op",
+        "Walking Simulator",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1982340"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/blanc/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/blanc-switch"
+        },
+        "steam": {
+          "positive_percent": 76.1,
+          "review_count": 944,
+          "positive_count": 718,
+          "negative_count": 226,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1982340",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 21,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1982340/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://tildes.net/~games/1ovg/humble_choice_july_2025"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 2,
+          "completionist_hours": 3,
+          "source": "https://isthereanydeal.com/game/blanc/history/",
+          "scope": "Base game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 192,
+        "steam_median_hours": 3.2,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1982340",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Unravel Two",
+        "Never Alone",
+        "Brothers: A Tale of Two Sons"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative environmental puzzles and animal companions.",
+      "media": {
+        "directory": "2025-07/Blanc",
+        "images": [
+          {
+            "path": "2025-07/Blanc/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/header.jpg?t=1781819382",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/capsule_231x87.jpg?t=1781819382",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/capsule_184x69.jpg?t=1781819382",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/ss_1f6a7f6393f2f60d57d6692a5f582c40d669c214.1920x1080.jpg?t=1781819382",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/ss_9edcf9e1e0c0c0ac15e913d72fccb2029f59c9e6.1920x1080.jpg?t=1781819382",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/ss_01bf98d91e13084fcc14e97e46303d08e83f5d06.1920x1080.jpg?t=1781819382",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2025-07/Blanc/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1982340/ss_5cfcbc36f319b824fc111da8bbc38db5dc492e2c.1920x1080.jpg?t=1781819382",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Blanc | Launch Trailer",
+          "video_id": "j4GOkNaEdVc",
+          "watch_url": "https://www.youtube.com/watch?v=j4GOkNaEdVc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/j4GOkNaEdVc"
+        },
+        "local_media_page": "2025-07/Blanc/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "CG Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890819/movie.293x165.jpg?t=1678470130",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1982340/470445/4e33730c77345f4d3e83c7c54401415a5d80ea7b/1750743539/hls_264_master.m3u8?t=1678470130"
+          },
+          {
+            "title": "Combo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890820/movie.293x165.jpg?t=1678470133",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1982340/470446/3d756b9fc3796180564bea1c7b059a29b29eb325/1750743542/hls_264_master.m3u8?t=1678470133"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2025/07/humble-choice-for-july-2025-has-warhammer-40k-rogue-trader-deaths-door-and-more-hits/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1982340&cc=us&l=en"
+      }
+    }
+  ]
+}
