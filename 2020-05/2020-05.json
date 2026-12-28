@@ -1,0 +1,2490 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-05",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/05/humble-choice-for-may-gives-out-xcom-2-rise-of-industry-and-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Jurassic World Evolution",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Jurassic World Evolution - Deluxe Dinosaur Pack",
+          "storefront_url": "https://store.steampowered.com/app/817550/",
+          "regular_price_usd": 10.99
+        }
+      ],
+      "steam_app_id": 648350,
+      "release": {
+        "pc_release_date": "Jun 11, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frontier Developments"
+        ],
+        "publishers": [
+          "Frontier Developments"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/648350/",
+        "steam_listing_url": "https://store.steampowered.com/app/648350/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/648350/",
+        "included_content_regular_price": 10.99
+      },
+      "description": {
+        "short": "Place yourself at the heart of the Jurassic franchise and build your own Jurassic World. Bioengineer dinosaurs that think, feel and react intelligently to the world around them and face threats posed by espionage, breakouts and devastating tropical storms in an uncertain world where life always finds a way.",
+        "source": "https://store.steampowered.com/app/648350/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Building",
+        "Dinosaurs",
+        "Simulation",
+        "Management",
+        "Strategy",
+        "Sandbox",
+        "Singleplayer",
+        "City Builder",
+        "Economy",
+        "Sci-fi",
+        "Resource Management",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=648350"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/jurassic-world-evolution?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/jurassic-world-evolution"
+        },
+        "steam": {
+          "positive_percent": 87.3,
+          "review_count": 48432,
+          "positive_count": 42258,
+          "negative_count": 6174,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=648350",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 91,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/648350/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25.5,
+          "main_plus_extras_hours": 42,
+          "completionist_hours": 71.5,
+          "source": "https://www.dekudeals.com/items/jurassic-world-evolution",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 484,
+        "steam_median_hours": 8.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=648350",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nebuchadnezzar",
+        "Age of Wonders: Planetfall",
+        "Rise of Industry"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Jurassic World Evolution",
+        "images": [
+          {
+            "path": "2020-05/Jurassic World Evolution/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/capsule_231x87.jpg?t=1750957705",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/capsule_184x69.jpg?t=1750957705",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/ss_0e5d96d2e970b62ab3df2ace87d772dffaa2bef8.1920x1080.jpg?t=1750957705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/ss_3104ffdbca844907f82a7d3d1706a9ca9bccd117.1920x1080.jpg?t=1750957705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/ss_1fb0d2006d3c28dac6a8ba8dab137cd8fb929c31.1920x1080.jpg?t=1750957705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Jurassic World Evolution/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/ss_5bb5b1548a5358c348bf09c40df436a1f6c12791.1920x1080.jpg?t=1750957705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Jurassic World Evolution - Launch Trailer",
+          "video_id": "FN8CdS-Wn94",
+          "watch_url": "https://www.youtube.com/watch?v=FN8CdS-Wn94",
+          "embed_url": "https://www.youtube-nocookie.com/embed/FN8CdS-Wn94",
+          "note": "Trailer published by Jurassic World Evolution 3."
+        },
+        "local_media_page": "2020-05/Jurassic World Evolution/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "JWE - Launch Accolade ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719789/movie.293x165.jpg?t=1709820405",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/648350/168189/798ae33e445c5d53e7e60d5bbe80f0fd4a9327c5/1750567095/hls_264_master.m3u8?t=1709820405"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=648350&cc=us&l=en"
+      }
+    },
+    {
+      "name": "XCOM® 2",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "XCOM 2: Reinforcement Pack",
+          "storefront_url": "https://store.steampowered.com/app/426321/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "XCOM 2: Resistance Warrior Pack",
+          "storefront_url": "https://store.steampowered.com/app/399620/",
+          "regular_price_usd": 4.99
+        }
+      ],
+      "steam_app_id": 268500,
+      "release": {
+        "pc_release_date": "Feb 4, 2016",
+        "publication_year": 2016,
+        "original_publication_year": 2016,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Firaxis Games",
+          "Feral Interactive (Mac)",
+          "Feral Interactive (Linux)"
+        ],
+        "publishers": [
+          "2K",
+          "Feral Interactive (Mac)",
+          "Feral Interactive (Linux)"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/268500/",
+        "steam_listing_url": "https://store.steampowered.com/app/268500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/268500/",
+        "included_content_regular_price": 14.98
+      },
+      "description": {
+        "short": "XCOM 2 is the sequel to XCOM: Enemy Unknown, the 2012 award-winning strategy game of the year. Earth has changed and is now under alien rule. Facing impossible odds you must rebuild XCOM, and ignite a global resistance to reclaim our world and save humanity.",
+        "source": "https://store.steampowered.com/app/268500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Combat",
+        "Tactical",
+        "Character Customization",
+        "RPG",
+        "Turn-Based Tactics",
+        "Singleplayer",
+        "Sci-fi",
+        "War",
+        "Military",
+        "PvE",
+        "Isometric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=268500"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 88,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/xcom-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/xcom-2"
+        },
+        "steam": {
+          "positive_percent": 85.0,
+          "review_count": 80869,
+          "positive_count": 68735,
+          "negative_count": 12134,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=268500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 249,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/268500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 33,
+          "main_plus_extras_hours": 48,
+          "completionist_hours": 90,
+          "source": "https://isthereanydeal.com/game/xcom-2/stats/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1545,
+        "steam_median_hours": 25.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=268500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Möbius Front '83",
+        "XCOM®: Chimera Squad",
+        "Battlestar Galactica Deadlock"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/XCOM® 2",
+        "images": [
+          {
+            "path": "2020-05/XCOM® 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1797629754",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/capsule_231x87.jpg?t=1797629754",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/capsule_184x69.jpg?t=1797629754",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_a95cdbe487dbabf6621962fc92f438e26c5fdfd3.1920x1080.jpg?t=1797629754",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_ca76303e136d2ea500b8e6546d4319502ae8862a.1920x1080.jpg?t=1797629754",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_200cb06b3ff1b9af8d445d349391554ac48635b4.1920x1080.jpg?t=1797629754",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/XCOM® 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/ss_b2694a32e6211c47b886ee76eabdbcc41cf4b408.1920x1080.jpg?t=1797629754",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Official XCOM 2 Launch Trailer",
+          "video_id": "VIRDb_O6qXA",
+          "watch_url": "https://www.youtube.com/watch?v=VIRDb_O6qXA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VIRDb_O6qXA",
+          "note": "Trailer published by XCOM."
+        },
+        "local_media_page": "2020-05/XCOM® 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "XCOM 2 - Launch Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660485/movie.293x165.jpg?t=1454648692",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/268500/51671/7f347059cb4a0a9fa2d45369a8391397e51fad67/1750499227/hls_264_master.m3u8?t=1454648692"
+          },
+          {
+            "title": "XCOM 2: Retaliation - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256658976/movie.293x165.jpg?t=1449857303",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/268500/48381/b67baf7771582d3e0e8cd4fe7410aad3caf5d3b3/1750499167/hls_264_master.m3u8?t=1449857303"
+          },
+          {
+            "title": "XCOM 2: Welcome to the Avenger Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256655819/movie.293x165.jpg?t=1449857366",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/268500/41497/41c88205655d337f0cd86cfec6a100bddd420b03/1750499162/hls_264_master.m3u8?t=1449857366"
+          },
+          {
+            "title": "XCOM 2 Announce ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2039862/movie.293x165.jpg?t=1447375820",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/268500/37105/7d7b9e7850763aa54e58e64b99ba147c6dfc6a2e/1750499155/hls_264_master.m3u8?t=1447375820"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=268500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Rise of Industry",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 671440,
+      "release": {
+        "pc_release_date": "May 2, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dapper Penguin Studios"
+        ],
+        "publishers": [
+          "Kasedo Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/671440/",
+        "steam_listing_url": "https://store.steampowered.com/app/671440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/671440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Put your entrepreneurial skills to the test in the first title in the ROI series as you create & optimise intricate production lines. As an early 20th-Century industrialist, grow your empire & adapt to an ever-changing business landscape with unexpected events that could lead to boom…or bust.",
+        "source": "https://store.steampowered.com/app/671440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Management",
+        "Strategy",
+        "Economy",
+        "Simulation",
+        "City Builder",
+        "Resource Management",
+        "Indie",
+        "Base Building",
+        "Trading",
+        "Building",
+        "Singleplayer",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=671440"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 62,
+          "platform": "PC",
+          "source": "https://gg.deals/game/rise-of-industry/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/rise-of-industry"
+        },
+        "steam": {
+          "positive_percent": 74.4,
+          "review_count": 3131,
+          "positive_count": 2331,
+          "negative_count": 800,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=671440",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19,
+          "main_plus_extras_hours": 48,
+          "completionist_hours": 54.5,
+          "source": "https://www.dekudeals.com/items/rise-of-industry",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 215,
+        "steam_median_hours": 3.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=671440",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nebuchadnezzar",
+        "Shoppe Keep 2",
+        "Jurassic World Evolution"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Rise of Industry",
+        "images": [
+          {
+            "path": "2020-05/Rise of Industry/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/header.jpg?t=1762525699",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/capsule_231x87.jpg?t=1762525699",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/capsule_184x69.jpg?t=1762525699",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/ss_e893563029cd3b5675a70c7e43907059e4b4e4e9.1920x1080.jpg?t=1762525699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/ss_2b769ca82a50bd798c9b5d67871f32f1a3d6bf2a.1920x1080.jpg?t=1762525699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/ss_c3ed94a170c1809e0a6c8894377ab5267ec4b16a.1920x1080.jpg?t=1762525699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Rise of Industry/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/ss_38f033d14c188e985f13d6155b8522d468393760.1920x1080.jpg?t=1762525699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Rise of Industry | Release Trailer",
+          "video_id": "DGUzlyYaruU",
+          "watch_url": "https://www.youtube.com/watch?v=DGUzlyYaruU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DGUzlyYaruU",
+          "note": "Trailer published by Kasedo Games."
+        },
+        "local_media_page": "2020-05/Rise of Industry/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749440/movie.293x165.jpg?t=1556786208",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671440/220837/462cc10cfd35b6c588b240064685dfd33ef0d13d/1750568219/hls_264_master.m3u8?t=1556786208"
+          },
+          {
+            "title": "1.2 Dev Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256754686/movie.293x165.jpg?t=1561654056",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671440/230314/629435e93c03f2a36779f2848fdee33c4d577bd3/1750568306/hls_264_master.m3u8?t=1561654056"
+          },
+          {
+            "title": "Full Release Dev Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749593/movie.293x165.jpg?t=1556808190",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671440/221102/a61fae7ad3b8bb9dcc0fed31c64741272dfb615c/1750568304/hls_264_master.m3u8?t=1556808190"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=671440&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Niche - a genetics survival game",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 440650,
+      "release": {
+        "pc_release_date": "Sep 21, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Stray Fawn Studio"
+        ],
+        "publishers": [
+          "Stray Fawn Publishing",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/440650/",
+        "steam_listing_url": "https://store.steampowered.com/app/440650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 3.59,
+        "source": "https://store.steampowered.com/app/440650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Niche - a genetics survival game is a turn-based strategy game combined with simulation and roguelike elements. Shape your own species of animals based on real genetics. Keep your species alive against all odds, such as predators, climate change and spreading sickness.",
+        "source": "https://store.steampowered.com/app/440650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Turn-Based Strategy",
+        "Adventure",
+        "Puzzle",
+        "Singleplayer",
+        "Nature",
+        "Turn-Based",
+        "RPG",
+        "Education",
+        "Sandbox",
+        "Survival",
+        "Simulation",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=440650"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 88.5,
+          "review_count": 4363,
+          "positive_count": 3862,
+          "negative_count": 501,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=440650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 15,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/440650/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/niche-a-genetics-survival-game",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 47,
+        "steam_median_hours": 0.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=440650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sigma Theory: Global Cold War",
+        "Wingspan",
+        "Planet Zoo"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Niche - a genetics survival game",
+        "images": [
+          {
+            "path": "2020-05/Niche - a genetics survival game/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/header.jpg?t=1750254505",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/capsule_231x87.jpg?t=1750254505",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/capsule_184x69.jpg?t=1750254505",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/ss_7f87c67384838379c565cf0322fff9ee5a01d32c.1920x1080.jpg?t=1750254505",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/ss_65043298e4c7f7fa4adc3b8317026849d1a6d49c.1920x1080.jpg?t=1750254505",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/ss_81380a85a9a32a5e4e6916689dc24e1b74c6da6c.1920x1080.jpg?t=1750254505",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Niche - a genetics survival game/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440650/ss_7a08272b38692e4ec9d46ec351bedaa6843bfad3.1920x1080.jpg?t=1750254505",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Niche - Original Trailer",
+          "video_id": "1yWzqe_WX9M",
+          "watch_url": "https://www.youtube.com/watch?v=1yWzqe_WX9M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1yWzqe_WX9M",
+          "note": "Trailer published by Stray Fawn Studio."
+        },
+        "local_media_page": "2020-05/Niche - a genetics survival game/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660324/movie.293x165.jpg?t=1464118209",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/440650/51324/f6ee1e48696426a05139e4e1ef85af31e76d14b0/1750530859/hls_264_master.m3u8?t=1464118209"
+          },
+          {
+            "title": "Release Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256696136/movie.293x165.jpg?t=1505997097",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/440650/124247/06eba27b9792f0a9db06415e28b923edcb6a5d7c/1750530876/hls_264_master.m3u8?t=1505997097"
+          },
+          {
+            "title": "Let's play Seri! Pixel Biologist!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256695569/movie.293x165.jpg?t=1505746275",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/440650/123251/9e27b74f375da45bf96d0b4f0278289f01998618/1750530875/hls_264_master.m3u8?t=1505746275"
+          },
+          {
+            "title": "Let's play by Blitz",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256696256/movie.293x165.jpg?t=1526026771",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/440650/124469/99fb5482a0a6b60d2307b3141f4fc4ffc2846b62/1750530888/hls_264_master.m3u8?t=1526026771"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=440650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Warhammer 40,000: Gladius - Relics of War",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 489630,
+      "release": {
+        "pc_release_date": "Jul 12, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Proxy Studios"
+        ],
+        "publishers": [
+          "Slitherine Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/489630/",
+        "steam_listing_url": "https://store.steampowered.com/app/489630/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/489630/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Warhammer 40,000: Gladius – Relics of War brings you to a world of terror and violence. Four factions will engage in a brutal war for dominance over the planet’s resources. In the first turn-based 4X strategy game set in Warhammer 40,000 you will lead one of four unique factions.",
+        "source": "https://store.steampowered.com/app/489630/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Strategy",
+        "4X",
+        "Multiplayer",
+        "Turn-Based",
+        "Hex Grid",
+        "Sci-fi",
+        "Turn-Based Tactics",
+        "Co-op",
+        "Wargame",
+        "War",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=489630"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "LAN PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/warhammer-40000-gladius---relics-of-war?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 82.2,
+          "review_count": 8202,
+          "positive_count": 6740,
+          "negative_count": 1462,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=489630",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 55,
+            "review_count": 38,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/489630/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 59,
+          "source": "https://isthereanydeal.com/game/warhammer-40000-gladius-relics-of-war/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 117,
+        "steam_median_hours": 1.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=489630",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Möbius Front '83",
+        "Age of Wonders: Planetfall",
+        "ENDLESS Space™ 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Warhammer 40,000- Gladius - Relics of War",
+        "images": [
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/3222d08a9992bd35d64d51cb308270af3c276428/header.jpg?t=1796915712",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/7db6a6cc6410a5d9e0c3c3b40a9ddb2b74bf575c/capsule_231x87.jpg?t=1796915712",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/7db6a6cc6410a5d9e0c3c3b40a9ddb2b74bf575c/capsule_184x69.jpg?t=1796915712",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/ss_a726f9da44e61603d43e26162de35ea74fc0287e.1920x1080.jpg?t=1796915712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/ss_36537eb0220c215add95de91d932e4d10e7bc675.1920x1080.jpg?t=1796915712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/ss_01bf986d6fea1cfb11d97ac67bc5bf1fb13e6955.1920x1080.jpg?t=1796915712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Warhammer 40,000- Gladius - Relics of War/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489630/ss_d9807e1391b0ac47dce4dba586cc0e39576eaeee.1920x1080.jpg?t=1796915712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer 40,000: Gladius - Relics of War | Announcement Trailer",
+          "video_id": "KyvxGl_hKf0",
+          "watch_url": "https://www.youtube.com/watch?v=KyvxGl_hKf0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/KyvxGl_hKf0",
+          "note": "Trailer published by SlitherineGames."
+        },
+        "local_media_page": "2020-05/Warhammer 40,000- Gladius - Relics of War/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Warhammer 40.000 Gladius - Relics of War in 2 minutes",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256814807/movie.293x165.jpg?t=1609751189",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/489630/335090/f74ffabbb3a7c75a62d3b6143ecf81d71c408049/1750536861/hls_264_master.m3u8?t=1609751189"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722502/movie.293x165.jpg?t=1531407032",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/489630/173012/c51bda7955155ea3d7bd914096a211e761a3819e/1750536859/hls_264_master.m3u8?t=1531407032"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=489630&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Swords of Ditto: Mormo's Curse",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 619780,
+      "release": {
+        "pc_release_date": "Apr 24, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "onebitbeyond"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/619780/",
+        "steam_listing_url": "https://store.steampowered.com/app/619780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/619780/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Now reimagined and expanded in the new Mormo's Curse update, The Swords of Ditto is a roguelite action RPG that creates a unique adventure for each new hero of legend in the relentless fight against the evil Mormo.",
+        "source": "https://store.steampowered.com/app/619780/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Action Roguelike",
+        "RPG",
+        "Co-op",
+        "Action",
+        "Local Co-Op",
+        "Indie",
+        "Roguelike",
+        "Roguelite",
+        "Cute",
+        "2D",
+        "Multiplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=619780"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-swords-of-ditto?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/the-swords-of-ditto-mormos-curse"
+        },
+        "steam": {
+          "positive_percent": 63.1,
+          "review_count": 1823,
+          "positive_count": 1151,
+          "negative_count": 672,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=619780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 58,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 30.5,
+          "source": "https://www.dekudeals.com/items/the-swords-of-ditto-mormos-curse",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 57,
+        "steam_median_hours": 0.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=619780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Black Future '88",
+        "Monster Train",
+        "Iris and the Giant"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/The Swords of Ditto- Mormo's Curse",
+        "images": [
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/header.jpg?t=1728690242",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/capsule_231x87.jpg?t=1728690242",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/capsule_184x69.jpg?t=1728690242",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/ss_a996cae2913589e0a919b835f468939c5c4e62ed.1920x1080.jpg?t=1728690242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/ss_83bd74eee6a7dc91eba5d2e325c96c451a8491da.1920x1080.jpg?t=1728690242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/ss_d81ec6b0f37b9cbc970e9ef813b14b2617d8d364.1920x1080.jpg?t=1728690242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/The Swords of Ditto- Mormo's Curse/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/619780/ss_f43d23d68cdeed74305969d106e60088a9bdb9aa.1920x1080.jpg?t=1728690242",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Swords of Ditto: Mormo's Curse - Launch Trailer",
+          "video_id": "tYKu7XVoThI",
+          "watch_url": "https://www.youtube.com/watch?v=tYKu7XVoThI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/tYKu7XVoThI",
+          "note": "Trailer published by DevolverDigital."
+        },
+        "local_media_page": "2020-05/The Swords of Ditto- Mormo's Curse/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mormo's Curse Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749633/movie.293x165.jpg?t=1556849887",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/619780/221166/0c970fe0d6efc544d9298ae0166c8572fbd0f389/1751110039/hls_264_master.m3u8?t=1556849887"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256714928/movie.293x165.jpg?t=1524488831",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/619780/159497/20f313e85643ca8931c95f56df49071b71a03dee/1751110039/hls_264_master.m3u8?t=1524488831"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256710560/movie.293x165.jpg?t=1524488837",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/619780/150215/a536c4ee17e4503a3508bd6a17cd5fd40d846ff8/1751110039/hls_264_master.m3u8?t=1524488837"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=619780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "WARSAW",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1026420,
+      "release": {
+        "pc_release_date": "Oct 2, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pixelated Milk",
+          "Retrovibe Games"
+        ],
+        "publishers": [
+          "Instytut Pamięci Narodowej"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1026420/",
+        "steam_listing_url": "https://store.steampowered.com/app/1026420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 0,
+        "current_base_game_price": 0,
+        "source": "https://store.steampowered.com/app/1026420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "WARSAW RISING: City of Heroes is a challenging turn-based tactical RPG set in an occupied capital during WWII. Pick your heroes. Navigate historic streets. Confront occupiers. And try to survive the 63 days of hell in this historically accurate portrayal of Poles fighting for their city.",
+        "source": "https://store.steampowered.com/app/1026420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Free To Play"
+      ],
+      "steam_tags": [
+        "Tactical RPG",
+        "Wargame",
+        "Turn-Based Strategy",
+        "Historical",
+        "Strategy RPG",
+        "Perma Death",
+        "RPG",
+        "Difficult",
+        "Turn-Based Combat",
+        "2D",
+        "Rogue-lite",
+        "Party-Based RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1026420"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/warsaw"
+        },
+        "steam": {
+          "positive_percent": 65.3,
+          "review_count": 1402,
+          "positive_count": 915,
+          "negative_count": 487,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1026420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 26.5,
+          "source": "https://www.dekudeals.com/items/warsaw",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 162,
+        "steam_median_hours": 2.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1026420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fort Triumph",
+        "Fell Seal: Arbiter's Mark",
+        "Bad North: Jotunn Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/WARSAW",
+        "images": [
+          {
+            "path": "2020-05/WARSAW/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/header.jpg?t=1734523174",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/13b7224f92e1989e314d84094db1af8930eeedd8/capsule_231x87.jpg?t=1734523174",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/13b7224f92e1989e314d84094db1af8930eeedd8/capsule_184x69.jpg?t=1734523174",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/ss_d15c3c4c2f0b363efaba9eb6273761e30733f826.1920x1080.jpg?t=1734523174",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/ss_ce2b820bd1bba9cb88f164e75b1496a43d44a849.1920x1080.jpg?t=1734523174",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/ss_9c1f6b1ab0c0988c59a29a74cba70f7a91bf4969.1920x1080.jpg?t=1734523174",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/WARSAW/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1026420/ss_6d8965881d5e9dc2cc2480d9fb1f391904a287fb.1920x1080.jpg?t=1734523174",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warsaw - Release Date Trailer | PS4",
+          "video_id": "ilf--YyzP94",
+          "watch_url": "https://www.youtube.com/watch?v=ilf--YyzP94",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ilf--YyzP94",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-05/WARSAW/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "WARSAW RISING Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256966600/movie.293x165.jpg?t=1718189037",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1026420/602298/6f9356eec11827dca028a19313e68a5730f46fbf/1751178252/hls_264_master.m3u8?t=1718189037"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1026420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Heave Ho",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 905340,
+      "release": {
+        "pc_release_date": "Aug 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Le Cartel Studio"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/905340/",
+        "steam_listing_url": "https://store.steampowered.com/app/905340/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/905340/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Heave Ho is a riotous multiplayer party game for up to four players in couch co-op and versus play, or online with Steam Remote Play. Reach out, get a grip, and swing to victory — or meet your messy end!",
+        "source": "https://store.steampowered.com/app/905340/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Indie",
+        "Co-op",
+        "Adventure",
+        "Local Co-Op",
+        "Funny",
+        "4 Player Local",
+        "Local Multiplayer",
+        "Platformer",
+        "Party Game",
+        "2D",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=905340"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/heave-ho?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/heave-ho"
+        },
+        "steam": {
+          "positive_percent": 91.5,
+          "review_count": 2024,
+          "positive_count": 1851,
+          "negative_count": 173,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=905340",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/heave-ho",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 180,
+        "steam_median_hours": 3.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=905340",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boomerang Fu",
+        "Levelhead",
+        "Tools Up!"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Heave Ho",
+        "images": [
+          {
+            "path": "2020-05/Heave Ho/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/header.jpg?t=1784605800",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/capsule_231x87.jpg?t=1784605800",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/capsule_184x69.jpg?t=1784605800",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/ss_4519c3bd6a12d7314a5997879e6370bdf6bfc6e7.1920x1080.jpg?t=1784605800",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/ss_89b298efd65d4ec95b26e3dbb3a1501c020bebab.1920x1080.jpg?t=1784605800",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/ss_1275d128ef2743bf542229cab1a696d8520ea4f6.1920x1080.jpg?t=1784605800",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Heave Ho/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/ss_98e9c8ce1ddd58b6c1d31ed0fb57c02b5806bc18.1920x1080.jpg?t=1784605800",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Heave Ho - Launch Trailer",
+          "video_id": "HP9JDUKTD94",
+          "watch_url": "https://www.youtube.com/watch?v=HP9JDUKTD94",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HP9JDUKTD94",
+          "note": "Trailer published by DevolverDigital."
+        },
+        "local_media_page": "2020-05/Heave Ho/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760783/movie.293x165.jpg?t=1567257082",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/905340/240983/238d9ebacbc1a981264461d409ae7a0f197e980f/1750595115/hls_264_master.m3u8?t=1567257082"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=905340&cc=us&l=en"
+      }
+    },
+    {
+      "name": "MO: Astray",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1104660,
+      "release": {
+        "pc_release_date": "Oct 24, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Archpray Inc."
+        ],
+        "publishers": [
+          "Rayark International Limited"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1104660/",
+        "steam_listing_url": "https://store.steampowered.com/app/1104660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1104660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "MO: Astray is a pixel art, side-scrolling, action-platformer. Lead MO through mind-bending puzzles using special abilities. Bizarre enemies, threatening traps and ingenious level designs await.",
+        "source": "https://store.steampowered.com/app/1104660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Action",
+        "Adventure",
+        "Pixel Graphics",
+        "Puzzle Platformer",
+        "Platformer",
+        "Sci-fi",
+        "Atmospheric",
+        "Singleplayer",
+        "Gore",
+        "Cute",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1104660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/moastray"
+        },
+        "steam": {
+          "positive_percent": 92.3,
+          "review_count": 4069,
+          "positive_count": 3757,
+          "negative_count": 312,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1104660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/moastray",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 225,
+        "steam_median_hours": 3.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1104660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wildfire",
+        "Ageless",
+        "Youropa"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/MO- Astray",
+        "images": [
+          {
+            "path": "2020-05/MO- Astray/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/header.jpg?t=1797827444",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/capsule_231x87.jpg?t=1797827444",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/capsule_184x69.jpg?t=1797827444",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/ss_09133f8ced250083f91c85aec80cd4c3b7f97bae.1920x1080.jpg?t=1797827444",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/ss_0c286c1b88965a020ebe748a80b0a6bba7e1f749.1920x1080.jpg?t=1797827444",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/ss_d7d8adc4c3417787d5bf8defc1b592dc80c6c01c.1920x1080.jpg?t=1797827444",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/MO- Astray/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104660/ss_1961361d4535923abf2d3864c5b22ef42d8a8d9d.1920x1080.jpg?t=1797827444",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "MO: Astray Official Trailer",
+          "video_id": "c5_SqCOFsnM",
+          "watch_url": "https://www.youtube.com/watch?v=c5_SqCOFsnM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/c5_SqCOFsnM",
+          "note": "Trailer published by 雷亞遊戲 Rayark Inc.."
+        },
+        "local_media_page": "2020-05/MO- Astray/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Award-Winning MO: Astray Receives Rave Reviews",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256766611/movie.293x165.jpg?t=1573177498",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1104660/251578/aadacfa71cd5c23246e97d4e1693b1c567482e93/1751189193/hls_264_master.m3u8?t=1573177498"
+          },
+          {
+            "title": "MO:Astray Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765038/movie.293x165.jpg?t=1571631096",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1104660/248785/147fe9b9473b31375dfc117f343b4bcacb90aaef/1751189192/hls_264_master.m3u8?t=1571631096"
+          },
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758301/movie.293x165.jpg?t=1566534047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1104660/236860/9ce13ed58e29aed976b3fc9dc7139993bf319891/1751189192/hls_264_master.m3u8?t=1566534047"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1104660&cc=us&l=en"
+      }
+    },
+    {
+      "name": "NEOVERSE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 994220,
+      "release": {
+        "pc_release_date": "Feb 18, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tinogames Inc."
+        ],
+        "publishers": [
+          "Tinogames Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/994220/",
+        "steam_listing_url": "https://store.steampowered.com/app/994220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/994220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Neoverse is a beautiful, fantastic game consisting of adventures with thrilling challenges. It is a strategic, action, rogue-lite, deck building game that will test the player’s skill. Start an adventure with unique heroes to save the world along various timelines.",
+        "source": "https://store.steampowered.com/app/994220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Card Battler",
+        "Deckbuilding",
+        "Female Protagonist",
+        "Rogue-lite",
+        "Turn-Based Strategy",
+        "Card Game",
+        "Indie",
+        "JRPG",
+        "Strategy",
+        "RPG",
+        "Turn-Based",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=994220"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/neoverse"
+        },
+        "steam": {
+          "positive_percent": 84.3,
+          "review_count": 2893,
+          "positive_count": 2438,
+          "negative_count": 455,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=994220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 56,
+          "source": "https://www.dekudeals.com/items/neoverse",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 255,
+        "steam_median_hours": 4.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=994220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Monster Train",
+        "Nowhere Prophet",
+        "Iris and the Giant"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/NEOVERSE",
+        "images": [
+          {
+            "path": "2020-05/NEOVERSE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/header.jpg?t=1796118839",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/capsule_231x87.jpg?t=1796118839",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/capsule_184x69.jpg?t=1796118839",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/ss_6141f748340512688bbbfb058a69cfa8adfd3e9c.1920x1080.jpg?t=1796118839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/ss_5c1c8a79682dd77728a0665f9dea6e011c118eec.1920x1080.jpg?t=1796118839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/ss_648707c07bf4a34c753570ef12d39fbf37170ac5.1920x1080.jpg?t=1796118839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/NEOVERSE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994220/ss_4ec75027fbfc16fd3e1e75d1fc9e246031c792d0.1920x1080.jpg?t=1796118839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Neoverse Launch Trailer",
+          "video_id": "_yBM-6Kg3RE",
+          "watch_url": "https://www.youtube.com/watch?v=_yBM-6Kg3RE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_yBM-6Kg3RE",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2020-05/NEOVERSE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Neoverse_Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818268/movie.293x165.jpg?t=1610682339",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/994220/340653/c82d92651d01bb72260761beae7745403f8cd65b/1751173654/hls_264_master.m3u8?t=1610682339"
+          },
+          {
+            "title": "Tutorial",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256739937/movie.293x165.jpg?t=1558981553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/994220/203626/ceb539c1ac28f359c510b9c9e24892b14c2b9131/1751173650/hls_264_master.m3u8?t=1558981553"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=994220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Chess Ultra",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 518060,
+      "release": {
+        "pc_release_date": "Jun 21, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ripstone"
+        ],
+        "publishers": [
+          "Ripstone"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/518060/",
+        "steam_listing_url": "https://store.steampowered.com/app/518060/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 3.89,
+        "source": "https://store.steampowered.com/app/518060/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Introducing Chess Ultra; the most breathtaking chess game ever made. Experience stunning 4K visuals, seamless online multiplayer, Grandmaster approved AI and full VR compatibility.",
+        "source": "https://store.steampowered.com/app/518060/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Sports",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Chess",
+        "Indie",
+        "Board Game",
+        "Tabletop",
+        "Simulation",
+        "Multiplayer",
+        "VR",
+        "Casual",
+        "Turn-Based Strategy",
+        "Sports",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=518060"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Tracked Controller Support",
+          "VR Supported",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Steam Turn Notifications",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/chess-ultra"
+        },
+        "steam": {
+          "positive_percent": 76.8,
+          "review_count": 1844,
+          "positive_count": 1416,
+          "negative_count": 428,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=518060",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/518060/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/chess-ultra",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 138,
+        "steam_median_hours": 2.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=518060",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tabletop Playground",
+        "Wingspan",
+        "Nowhere Prophet"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Chess Ultra",
+        "images": [
+          {
+            "path": "2020-05/Chess Ultra/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/header.jpg?t=1764082204",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/capsule_231x87.jpg?t=1764082204",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/capsule_184x69.jpg?t=1764082204",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/ss_7ac7c3f80e0a8055f61ef64362223f51085d8cb6.1920x1080.jpg?t=1764082204",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/ss_d4bea0368757ac237e9a54934abd42c8c71cf32b.1920x1080.jpg?t=1764082204",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/ss_9b62ac94aff0772124b669c3add7e14172a17257.1920x1080.jpg?t=1764082204",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Chess Ultra/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518060/ss_51493ac188d55870e0eb541cc820fa6930126d0e.1920x1080.jpg?t=1764082204",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Chess Ultra | Launch Trailer | PlayStation VR",
+          "video_id": "tsWeJolqTRA",
+          "watch_url": "https://www.youtube.com/watch?v=tsWeJolqTRA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/tsWeJolqTRA",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2020-05/Chess Ultra/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Chess Ultra launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256686653/0b25ee230c43c4cc4a8ea48a8895dd6f3e332ea2/movie_600x337.jpg?t=1764081795",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/518060/106360/dfc5d6afc3f2ac2540d731049173c11fef79c1d2/1750542494/hls_264_master.m3u8?t=1764081795"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=518060&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Horace",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 629090,
+      "release": {
+        "pc_release_date": "Jul 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Paul Helman",
+          "Sean Scaplehorn"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/629090/",
+        "steam_listing_url": "https://store.steampowered.com/app/629090/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/629090/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "\"The best platformer of 2019.\"Horace is a huge platforming adventure which pushes the boundaries of the genre with a profound story of a small robot learning of life, the universe and Douglas Adams. Made by videogame lovers for videogame lovers!",
+        "source": "https://store.steampowered.com/app/629090/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Story Rich",
+        "Adventure",
+        "Action",
+        "Platformer",
+        "Metroidvania",
+        "Pixel Graphics",
+        "Difficult",
+        "Cinematic",
+        "Puzzle-Platformer",
+        "2D",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=629090"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/horace?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/horace"
+        },
+        "steam": {
+          "positive_percent": 85.1,
+          "review_count": 350,
+          "positive_count": 298,
+          "negative_count": 52,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=629090",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 18,
+          "completionist_hours": 24,
+          "source": "https://www.dekudeals.com/items/horace",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 41,
+        "steam_median_hours": 0.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=629090",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Greak: Memories of Azur",
+        "Evan's Remains",
+        "The Messenger"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-05/Horace",
+        "images": [
+          {
+            "path": "2020-05/Horace/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/header.jpg?t=1591188599",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/capsule_231x87.jpg?t=1591188599",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/capsule_184x69.jpg?t=1591188599",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/ss_eb5d856a35b94f676e1ba8f95979a00b31ae6513.1920x1080.jpg?t=1591188599",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/ss_ac7e5280881d216ba7f7c6aef4dd63fca1f5b5d3.1920x1080.jpg?t=1591188599",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/ss_c507b4e4438e54a7cc000e5839d9d5eb8db96d2c.1920x1080.jpg?t=1591188599",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-05/Horace/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629090/ss_26bb4c9312235467423bbdc9ede1a7bd880ab0c9.1920x1080.jpg?t=1591188599",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Horace Launch Trailer - OUT NOW on PlayStation 4 and Xbox One [ESRB]",
+          "video_id": "mnjV4indCW8",
+          "watch_url": "https://www.youtube.com/watch?v=mnjV4indCW8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mnjV4indCW8",
+          "note": "Trailer published by 505 Games."
+        },
+        "local_media_page": "2020-05/Horace/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Horace - Accolades - PEGI",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762122/movie.293x165.jpg?t=1568656713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629090/243271/a4150289fa71dbdc9ddd407344f92835f38a1227/1751124866/hls_264_master.m3u8?t=1568656713"
+          },
+          {
+            "title": "Horace - Out Now - PEGI",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256756678/movie.293x165.jpg?t=1563550589",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629090/233971/ff056bb90caccd4db66583dc728440b27ff0a8c1/1751124860/hls_264_master.m3u8?t=1563550589"
+          },
+          {
+            "title": "Horace - Escapist Review",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758681/movie.293x165.jpg?t=1565367707",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629090/237525/87d217e2d007ec2b618e168ba58790aeeaa28457/1751124862/hls_264_master.m3u8?t=1565367707"
+          },
+          {
+            "title": "Horace - Launch Trailer PEGI",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256756241/movie.293x165.jpg?t=1563465511",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629090/233264/b9285d7c9cd4b44135cc1a2dc4d26de96d900a21/1751124860/hls_264_master.m3u8?t=1563465511"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/GgWFh/humble-bundle-may-2020-humble-choice-6-rise-of-industry-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=629090&cc=us&l=en"
+      }
+    }
+  ]
+}

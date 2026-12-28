@@ -1,0 +1,1647 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-02",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.indiegamebundles.com/humble-choice-february-2022/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Borderlands 3 and its Director’s Cut DLC offered Steam or Epic redemption.",
+    "Before We Leave PC launch: https://www.mobygames.com/game/145513/before-we-leave/"
+  ],
+  "games": [
+    {
+      "name": "Borderlands 3",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Borderlands 3: Director's Cut",
+          "storefront_url": "https://store.steampowered.com/app/1361831/",
+          "regular_price_usd": 14.99
+        }
+      ],
+      "steam_app_id": 397540,
+      "release": {
+        "pc_release_date": "Mar 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gearbox Software"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/397540/",
+        "steam_listing_url": "https://store.steampowered.com/app/397540/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/397540/",
+        "included_content_regular_price": 14.99
+      },
+      "description": {
+        "short": "The original shooter-looter returns, packing bazillions of guns and a mayhem-fueled adventure! Blast through new worlds and enemies as one of four new Vault Hunters.",
+        "source": "https://store.steampowered.com/app/397540/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Looter Shooter",
+        "Multiplayer",
+        "FPS",
+        "Online Co-Op",
+        "Loot",
+        "Open World",
+        "Co-op",
+        "Action",
+        "Shooter",
+        "Singleplayer",
+        "Co-op Campaign"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=397540"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/borderlands-3?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/borderlands-3"
+        },
+        "steam": {
+          "positive_percent": 81.4,
+          "review_count": 128762,
+          "positive_count": 104847,
+          "negative_count": 23915,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=397540",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 335,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/397540/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 46.5,
+          "completionist_hours": 85,
+          "source": "https://www.dekudeals.com/items/borderlands-3",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1419,
+        "steam_median_hours": 23.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=397540",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Roboquest",
+        "Deep Rock Galactic",
+        "Killsquad"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Borderlands 3",
+        "images": [
+          {
+            "path": "2022-02/Borderlands 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg?t=1795638441",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/capsule_231x87.jpg?t=1795638441",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/capsule_184x69.jpg?t=1795638441",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.1920x1080.jpg?t=1795638441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_f2053d688ec55f2269c47b24313539938bef9064.1920x1080.jpg?t=1795638441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_624638e46ed590d4bb1835558a5ab0981f7baadd.1920x1080.jpg?t=1795638441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Borderlands 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_3531d9f91265d94fc06f6587eba1ca49f2c423d1.1920x1080.jpg?t=1795638441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Borderlands 3 - Official Developer Trailer",
+          "video_id": "x4o5g_PGkiA",
+          "watch_url": "https://www.youtube.com/watch?v=x4o5g_PGkiA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/x4o5g_PGkiA",
+          "note": "Trailer published by Gearbox."
+        },
+        "local_media_page": "2022-02/Borderlands 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer - EN - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256871049/movie.293x165.jpg?t=1643331503",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/397540/435191/8e6ee7ba16b96004a7b685c465f461d586073a0e/1750525728/hls_264_master.m3u8?t=1643331503"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=397540&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Black Book",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1138660,
+      "release": {
+        "pc_release_date": "Aug 10, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Morteshka"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1138660/",
+        "steam_listing_url": "https://store.steampowered.com/app/1138660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1138660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "“Black Book” is a dark RPG Adventure, based on Slavic myths, in which you play as a young sorceress. Fight evil forces in card-based battles and explore the world, where humans live alongside mythological creatures.",
+        "source": "https://store.steampowered.com/app/1138660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Card Battler",
+        "Turn-Based Tactics",
+        "Female Protagonist",
+        "Card Game",
+        "Turn-Based",
+        "Dungeon Crawler",
+        "Mythology",
+        "Rogue-lite",
+        "RPG",
+        "Strategy RPG",
+        "Rogue-like",
+        "Choices Matter"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1138660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/black-book?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/black-book"
+        },
+        "steam": {
+          "positive_percent": 93.2,
+          "review_count": 5375,
+          "positive_count": 5009,
+          "negative_count": 366,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1138660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 37,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1138660/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 30.5,
+          "completionist_hours": 40,
+          "source": "https://www.dekudeals.com/items/black-book",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 172,
+        "steam_median_hours": 2.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1138660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "NEOVERSE",
+        "Banners of Ruin",
+        "Monster Train"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Black Book",
+        "images": [
+          {
+            "path": "2022-02/Black Book/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/header.jpg?t=1793820790",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/capsule_231x87.jpg?t=1793820790",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/capsule_184x69.jpg?t=1793820790",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_a3e13ed29db0551d6d1b35fe0fedfcbc101373a3.1920x1080.jpg?t=1793820790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_8bc6a5f3c8f3cfc6e93776f885a7e99cee251c65.1920x1080.jpg?t=1793820790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_f9d547ebd3b5705c16f7f59b2b33b2f938d2ba80.1920x1080.jpg?t=1793820790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Black Book/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138660/ss_d9ec486887fe872084fe009a613a1b18634c1539.1920x1080.jpg?t=1793820790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Black Book - Launch Trailer | PS4",
+          "video_id": "X1se7nMwHDY",
+          "watch_url": "https://www.youtube.com/watch?v=X1se7nMwHDY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/X1se7nMwHDY",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-02/Black Book/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Updated Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784339/movie.293x165.jpg?t=1588685958",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1138660/283416/d48b16fc56b817666c57ff9a6b713221c4005c68/1750626462/hls_264_master.m3u8?t=1588685958"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846211/movie.293x165.jpg?t=1628610567",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1138660/391624/dacffacd763c7a860bd622a940a9c82c0c26fdaa/1750626467/hls_264_master.m3u8?t=1628610567"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1138660&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Per Aspera",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 803050,
+      "release": {
+        "pc_release_date": "Dec 3, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tlön Industries"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/803050/",
+        "steam_listing_url": "https://store.steampowered.com/app/803050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/803050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Make Mars your own! Take control of the world’s most sophisticated AI (AMI) and terraform the surface of the Red Planet for a city-building experience on a planetary scale. Transform this barren world into a lush paradise and explore the surface for any ancient secrets that may be waiting.",
+        "source": "https://store.steampowered.com/app/803050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Online Co-Op",
+        "Real-Time",
+        "Management",
+        "Strategy",
+        "Base-Building",
+        "Automation",
+        "City Builder",
+        "Colony Sim",
+        "Moddable",
+        "Resource Management",
+        "Building",
+        "Robots"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=803050"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/per-aspera?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/per-aspera"
+        },
+        "steam": {
+          "positive_percent": 76.4,
+          "review_count": 4123,
+          "positive_count": 3148,
+          "negative_count": 975,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=803050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 24,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/803050/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20,
+          "main_plus_extras_hours": 25.5,
+          "completionist_hours": 55.5,
+          "source": "https://www.dekudeals.com/items/per-aspera",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 931,
+        "steam_median_hours": 15.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=803050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hammerting",
+        "shapez",
+        "Frostpunk"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Per Aspera",
+        "images": [
+          {
+            "path": "2022-02/Per Aspera/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/header.jpg?t=1776065690",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/capsule_231x87.jpg?t=1776065690",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/capsule_184x69.jpg?t=1776065690",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/ss_c98a64fe7904336dd4839b302ebef36a5526f329.1920x1080.jpg?t=1776065690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/ss_0982d8475dec20af12a812c0b938bd21afe53f08.1920x1080.jpg?t=1776065690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/ss_07ad9f09c9fdf29879aa688ec1653ded8c1743bd.1920x1080.jpg?t=1776065690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Per Aspera/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/ss_f9ef6053f923abe60d4503327800e16c597990ba.1920x1080.jpg?t=1776065690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Per Aspera - Release Trailer - OUT NOW on Steam and GOG.com!",
+          "video_id": "h0naJKWGp4c",
+          "watch_url": "https://www.youtube.com/watch?v=h0naJKWGp4c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/h0naJKWGp4c",
+          "note": "Trailer published by Raw Fury."
+        },
+        "local_media_page": "2022-02/Per Aspera/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Per Aspera - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812190/movie.293x165.jpg?t=1607008101",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803050/331236/7b9d04f56a6005f63a36196ecc10778bdf0085d3/1750585434/hls_264_master.m3u8?t=1607008101"
+          },
+          {
+            "title": "Green Mars Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856877/movie.293x165.jpg?t=1634832816",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803050/410844/68b99f0aba69d62e67ff7d7092a0ff05579e2bd4/1750585459/hls_264_master.m3u8?t=1634832816"
+          },
+          {
+            "title": "Per Aspera - Workshop update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256842182/movie.293x165.jpg?t=1625839120",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803050/383269/494581dedbe5f20eeb650e8dd1fda9430a6c1c61/1750585443/hls_264_master.m3u8?t=1625839120"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=803050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Just Die Already",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 979070,
+      "release": {
+        "pc_release_date": "May 20, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DoubleMoose Games"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/979070/",
+        "steam_listing_url": "https://store.steampowered.com/app/979070/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/979070/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Just Die Already is an old people mayhem sandbox game created by the designers of Goat Simulator. You are old and angry and you've just been kicked out of your retirement home. How will you survive in a world that wants you to Just Die Already?",
+        "source": "https://store.steampowered.com/app/979070/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Multiplayer",
+        "Sandbox",
+        "Adventure",
+        "Simulation",
+        "Gore",
+        "Funny",
+        "Indie",
+        "Comedy",
+        "Violent",
+        "Shooter",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=979070"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "DualShock Controller Support",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/just-die-already"
+        },
+        "steam": {
+          "positive_percent": 84.3,
+          "review_count": 2866,
+          "positive_count": 2415,
+          "negative_count": 451,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=979070",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 23,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/979070/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 12.5,
+          "source": "https://www.dekudeals.com/items/just-die-already",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 144,
+        "steam_median_hours": 2.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=979070",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Guts and Glory",
+        "Just Cause 4",
+        "Maneater"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Just Die Already",
+        "images": [
+          {
+            "path": "2022-02/Just Die Already/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/header.jpg?t=1763638082",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/capsule_231x87.jpg?t=1763638082",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/capsule_184x69.jpg?t=1763638082",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/ss_39bd852f817eacb977e8738695d549f2900d8b86.1920x1080.jpg?t=1763638082",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/ss_d60907296a6a080a6591ceb004f77cd576652a33.1920x1080.jpg?t=1763638082",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/ss_6a8963c02c96d9e2c5618f9a4c8ccdce56ff248d.1920x1080.jpg?t=1763638082",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Just Die Already/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979070/ss_e13d60de8b6f36b6f575128eaa0fdeb6dead6171.1920x1080.jpg?t=1763638082",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Just Die Already - Launch Trailer | PS4",
+          "video_id": "kgO2TE5X5h0",
+          "watch_url": "https://www.youtube.com/watch?v=kgO2TE5X5h0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kgO2TE5X5h0",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-02/Just Die Already/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "JDA_Launch_Steam_ESRB_store_V2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839590/movie.293x165.jpg?t=1624467691",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979070/378327/6511836a8ab78c3024c0bdd6bbd466fbcc4f6a58/1750603568/hls_264_master.m3u8?t=1624467691"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=979070&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Before We Leave",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1073910,
+      "release": {
+        "pc_release_date": "May 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Balancing Monkey Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1073910/",
+        "steam_listing_url": "https://store.steampowered.com/app/1073910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1073910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Before We Leave is a city building game set in a cozy corner of the universe. Nurture your Peeps and their surroundings while rebuilding and rediscovering civilisation. Settle new lands and planets while avoiding hungry Space Whales.",
+        "source": "https://store.steampowered.com/app/1073910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Casual",
+        "Economy",
+        "Relaxing",
+        "Hex Grid",
+        "Family Friendly",
+        "Resource Management",
+        "Atmospheric",
+        "Building",
+        "Singleplayer",
+        "Space",
+        "Post-apocalyptic"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1073910"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/before-we-leave?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/before-we-leave"
+        },
+        "steam": {
+          "positive_percent": 78.1,
+          "review_count": 1281,
+          "positive_count": 1001,
+          "negative_count": 280,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1073910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/before-we-leave",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 126,
+        "steam_median_hours": 2.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1073910",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "As Far As The Eye",
+        "Rise of Industry"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Before We Leave",
+        "images": [
+          {
+            "path": "2022-02/Before We Leave/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/header.jpg?t=1778529677",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/capsule_231x87.jpg?t=1778529677",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/capsule_184x69.jpg?t=1778529677",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_6de57193d5f037e8e1f11ef3566d1806a6af2122.1920x1080.jpg?t=1778529677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_48cf3bc5d9bc9788d061948857b740334a773653.1920x1080.jpg?t=1778529677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_1cbc6e860d05e57e7c4883e81a8fefa0d808870d.1920x1080.jpg?t=1778529677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Before We Leave/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_0df81f4ec14860beb2eff4106767895799e9fc05.1920x1080.jpg?t=1778529677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Before We Leave - Launch Trailer",
+          "video_id": "I1AzetTTcrw",
+          "watch_url": "https://www.youtube.com/watch?v=I1AzetTTcrw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/I1AzetTTcrw",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2022-02/Before We Leave/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Before We Leave: Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256834556/movie.293x165.jpg?t=1620921889",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1073910/369404/2b6686a001aad50a6429bdf94896ea52da061783/1750612692/hls_264_master.m3u8?t=1620921889"
+          },
+          {
+            "title": "Before We Leave: Wasteland Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877750/movie.293x165.jpg?t=1647256611",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1073910/446826/e2486e83b53b9b52879faa386e1a2fbd6a1b831a/1750612712/hls_264_master.m3u8?t=1647256611"
+          },
+          {
+            "title": "Before We Leave: Planet Editor Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850684/movie.293x165.jpg?t=1631117415",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1073910/399630/38d0c51740bf0200d80c77a0dd1dbf5c25c0d4f4/1750612694/hls_264_master.m3u8?t=1631117415"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1073910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Paradise Lost",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 982720,
+      "release": {
+        "pc_release_date": "Mar 24, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "PolyAmorous"
+        ],
+        "publishers": [
+          "Walkabout"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/982720/",
+        "steam_listing_url": "https://store.steampowered.com/app/982720/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/982720/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "It's winter, 1980. Szymon, a boy raised in a post-apocalyptic wasteland, finds an abandoned Nazi bunker. Will he find what he’s looking for? Play Paradise Lost and explore an underground world, where Slavic mythology mixes with retrofuturistic technology. Discover the last story on Earth.",
+        "source": "https://store.steampowered.com/app/982720/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Underground",
+        "Walking Simulator",
+        "Exploration",
+        "Alternate History",
+        "First-Person",
+        "Post-apocalyptic",
+        "Adventure",
+        "Choices Matter",
+        "Transhumanism",
+        "Story Rich",
+        "Atmospheric",
+        "Multiple Endings"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=982720"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 58,
+          "platform": "PC",
+          "source": "https://gg.deals/game/paradise-lost/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/paradise-lost"
+        },
+        "steam": {
+          "positive_percent": 67.8,
+          "review_count": 1485,
+          "positive_count": 1007,
+          "negative_count": 478,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=982720",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 11,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/982720/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/paradise-lost",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 64,
+        "steam_median_hours": 1.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=982720",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Suicide of Rachel Foster",
+        "Suzerain",
+        "Tales of the Neon Sea"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Paradise Lost",
+        "images": [
+          {
+            "path": "2022-02/Paradise Lost/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/header.jpg?t=1718140674",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/capsule_231x87.jpg?t=1718140674",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/capsule_184x69.jpg?t=1718140674",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/ss_16902f15cbfa933d9339b663ce6712bc6dbd953f.1920x1080.jpg?t=1718140674",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/ss_44629abf2e694514db44136deb91a6846c8b8888.1920x1080.jpg?t=1718140674",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/ss_02e3ef41bbc3496a52ce1dcf5bbac4ea65c487ea.1920x1080.jpg?t=1718140674",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Paradise Lost/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/982720/ss_6d6a877418add192c35bb4c7f713f86c91dd6541.1920x1080.jpg?t=1718140674",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Paradise Lost - Launch Trailer | PS4",
+          "video_id": "1m8uVWu7UCA",
+          "watch_url": "https://www.youtube.com/watch?v=1m8uVWu7UCA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1m8uVWu7UCA",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-02/Paradise Lost/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Paradise Lost - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838000/movie.293x165.jpg?t=1625065199",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/375664/bfce359d0d0984da229d23acbe05589b92562e3a/1751172007/hls_264_master.m3u8?t=1625065199"
+          },
+          {
+            "title": "Paradise Lost - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825556/movie.293x165.jpg?t=1615500740",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/353520/12554cfff6ed3cd70aa44eddd3c36c70ad96db41/1751172006/hls_264_master.m3u8?t=1615500740"
+          },
+          {
+            "title": "Paradise Lost - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788659/movie.293x165.jpg?t=1592086925",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/291546/8e64d288a2d22af11cb9cc956bbd78332ccb7141/1751172003/hls_264_master.m3u8?t=1592086925"
+          },
+          {
+            "title": "Paradise Lost - Gamescom Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799116/movie.293x165.jpg?t=1610721725",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/308927/c23257c7003947ae4d681985d58b739a0ce48b9a/1751172003/hls_264_master.m3u8?t=1610721725"
+          },
+          {
+            "title": "Paradise Lost - Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786352/movie.293x165.jpg?t=1610721755",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/287608/acf395765517d143ec3f2a7b569bd39b6f48659e/1751172002/hls_264_master.m3u8?t=1610721755"
+          },
+          {
+            "title": "Paradise Lost -  Alternate History Animation",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825561/movie.293x165.jpg?t=1615500733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/353525/7a2fb556fd28a0d5f8e913418e4bd001080eebaa/1751172006/hls_264_master.m3u8?t=1615500733"
+          },
+          {
+            "title": "Paradise Lost - Gameplay Commentary",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788892/movie.293x165.jpg?t=1598812727",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/982720/291877/1711341b2e2d71bd52a9d135582038723c479043/1751172003/hls_264_master.m3u8?t=1598812727"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=982720&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Everhood",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1229380,
+      "release": {
+        "pc_release_date": "Mar 4, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Chris Nordgren",
+          "Jordi Roca"
+        ],
+        "publishers": [
+          "Foreign Gnomes",
+          "Surefire.Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1229380/",
+        "steam_listing_url": "https://store.steampowered.com/app/1229380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1229380/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An UNCONVENTIONAL ADVENTURE RPG that takes place in an inexpressible world filled with amusing musical battles and strange delightful encounters. To put it simply: You are in for a ride.🍄",
+        "source": "https://store.steampowered.com/app/1229380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Great Soundtrack",
+        "Music",
+        "Story Rich",
+        "Psychedelic",
+        "Singleplayer",
+        "Bullet Hell",
+        "2D",
+        "Pixel Graphics",
+        "Surreal",
+        "RPG",
+        "Rhythm",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1229380"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/everhood?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/everhood"
+        },
+        "steam": {
+          "positive_percent": 95.6,
+          "review_count": 11490,
+          "positive_count": 10982,
+          "negative_count": 508,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1229380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 28,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1229380/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 22,
+          "source": "https://www.dekudeals.com/items/everhood",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 265,
+        "steam_median_hours": 4.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1229380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Beat Hazard 2",
+        "BPM: BULLETS PER MINUTE",
+        "Superliminal"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Everhood",
+        "images": [
+          {
+            "path": "2022-02/Everhood/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/header.jpg?t=1790790167",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/capsule_231x87.jpg?t=1790790167",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/capsule_184x69.jpg?t=1790790167",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/ss_2ccaf409fb4cf7252bfa3a8bab01bce7ad006a57.1920x1080.jpg?t=1790790167",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/ss_2320c97ecf245a4cf73b7d44b72cfa2e18d2a883.1920x1080.jpg?t=1790790167",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/ss_966b12d4227e9976f11ffe74bfcd42368129805e.1920x1080.jpg?t=1790790167",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Everhood/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229380/ss_f809bba93b1dc91ff39a091ed78d02102303623a.1920x1080.jpg?t=1790790167",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Everhood Launch Trailer",
+          "video_id": "BSqc4WA1Zpo",
+          "watch_url": "https://www.youtube.com/watch?v=BSqc4WA1Zpo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BSqc4WA1Zpo",
+          "note": "Trailer published by Everhood."
+        },
+        "local_media_page": "2022-02/Everhood/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824434/movie.293x165.jpg?t=1614912704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1229380/351530/5d6c643036c3f2998bc8f6305385ec3496a78e75/1750645829/hls_264_master.m3u8?t=1614912704"
+          },
+          {
+            "title": "Steam Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256772568/movie.293x165.jpg?t=1614842455",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1229380/262147/f71f4192686f515a3c37f88ee622d4e1472fae4d/1750645809/hls_264_master.m3u8?t=1614842455"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1229380&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Calico",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1112890,
+      "release": {
+        "pc_release_date": "Dec 15, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Peachy Keen Games"
+        ],
+        "publishers": [
+          "Whitethorn Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1112890/",
+        "steam_listing_url": "https://store.steampowered.com/app/1112890/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1112890/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Calico is a day-in-the-life community sim game where you are given an important and adorable task: rebuild the town’s cat café and fill it with cute and cuddly creatures! Build up your café by filling it with cute furniture, fun decorations, yummy pastries, and get it bustling with animals again!",
+        "source": "https://store.steampowered.com/app/1112890/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Cute",
+        "Casual",
+        "Cats",
+        "Indie",
+        "LGBTQ+",
+        "Simulation",
+        "Open World",
+        "Relaxing",
+        "Character Customization",
+        "Female Protagonist",
+        "Singleplayer",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1112890"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Gamepad Recommended",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 55,
+          "source": "https://www.dekudeals.com/items/calico"
+        },
+        "steam": {
+          "positive_percent": 88.3,
+          "review_count": 3247,
+          "positive_count": 2867,
+          "negative_count": 380,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1112890",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/calico",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 129,
+        "steam_median_hours": 2.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1112890",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Milky Way Prince – The Vampire Star",
+        "Chicken Police - Paint it RED!",
+        "Carto"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-02/Calico",
+        "images": [
+          {
+            "path": "2022-02/Calico/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/header.jpg?t=1765996920",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/capsule_231x87.jpg?t=1765996920",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/capsule_184x69.jpg?t=1765996920",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/ss_8573af7b6289000a8d61b9f3c9649359602eed26.1920x1080.jpg?t=1765996920",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/ss_5b8222dc7e5f9bbcbdd7475062db1a2728023764.1920x1080.jpg?t=1765996920",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/ss_3c5c14dba94e834e1fb29e858dc91148b1c7520f.1920x1080.jpg?t=1765996920",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-02/Calico/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1112890/ss_43b7689a1d3e919fa99b4e31d7c814621a21fbe3.1920x1080.jpg?t=1765996920",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Calico - Launch Trailer - Nintendo Switch",
+          "video_id": "kJJAcrcOcRs",
+          "watch_url": "https://www.youtube.com/watch?v=kJJAcrcOcRs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kJJAcrcOcRs",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2022-02/Calico/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Song trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256808969/movie.293x165.jpg?t=1605073088",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1112890/325747/5762706b46cb9567b4deb64bdaa277a22ee6ac80/1750620527/hls_264_master.m3u8?t=1605073088"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/AxpT4/humble-bundle-february-2022-humble-choice-27-calico-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1112890&cc=us&l=en"
+      }
+    }
+  ]
+}

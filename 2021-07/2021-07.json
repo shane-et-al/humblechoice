@@ -1,0 +1,2501 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-07",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2021/07/humble-choice-for-july-is-up-with-a-fresh-set-of-games-to-pick-from/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Yakuza 3 Remastered",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1088710,
+      "release": {
+        "pc_release_date": "Jan 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1088710/",
+        "steam_listing_url": "https://store.steampowered.com/app/1088710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Kazuma Kiryu has earned his retirement on the sandy beaches of Okinawa. But when a deadly power struggle arrives on his doorstep, he’ll have to walk the streets of Kamurocho to escape his past for good. Complete The Dragon of Dojima’s journey.",
+        "source": "https://store.steampowered.com/app/1088710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Beat 'em up",
+        "Open World",
+        "Story Rich",
+        "RPG",
+        "Action RPG",
+        "Third Person",
+        "Crime",
+        "JRPG",
+        "Violent",
+        "Drama"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1088710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "DualShock Controller Support",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/yakuza-3-remastered"
+        },
+        "steam": {
+          "positive_percent": 80.6,
+          "review_count": 9131,
+          "positive_count": 7364,
+          "negative_count": 1767,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1088710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 51,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1088710/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 31.5,
+          "completionist_hours": 102,
+          "source": "https://www.dekudeals.com/items/yakuza-3-remastered",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 890,
+        "steam_median_hours": 14.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1088710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yakuza Kiwami 2",
+        "Paw Paw Paw",
+        "Mafia: Definitive Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Yakuza 3 Remastered",
+        "images": [
+          {
+            "path": "2021-07/Yakuza 3 Remastered/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/header.jpg?t=1781264511",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/capsule_231x87.jpg?t=1781264511",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/capsule_184x69.jpg?t=1781264511",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/ss_b3fbe7af5777f8514ddcf3c28dd0da68d288f60d.1920x1080.jpg?t=1781264511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/ss_86446b48cd0915bc071f65ed314800e23779ea80.1920x1080.jpg?t=1781264511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/ss_690876bd4c1ab0b26773d1db521518ebab2db6b7.1920x1080.jpg?t=1781264511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Yakuza 3 Remastered/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/ss_42d70260ff1152d460c1f814a1edcc4060724e51.1920x1080.jpg?t=1781264511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yakuza Remastered Collection | Trailer [GOG]",
+          "video_id": "BfhPraAPKc0",
+          "watch_url": "https://www.youtube.com/watch?v=BfhPraAPKc0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BfhPraAPKc0",
+          "note": "Trailer published by GOG."
+        },
+        "local_media_page": "2021-07/Yakuza 3 Remastered/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Yakuza Bundle ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820043/movie.293x165.jpg?t=1611846179",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1088710/343894/2e7f8fab7c31360e4b031890c85b269c26f8cb33/1750615061/hls_264_master.m3u8?t=1611846179"
+          },
+          {
+            "title": "Yakuza 3 Rmstd Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813050/movie.293x165.jpg?t=1716552427",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1088710/332628/fc95ffdb00e46cf02b952d0baf9fbe1d0d8eb3bc/1750615051/hls_264_master.m3u8?t=1716552427"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1088710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Surge 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 644830,
+      "release": {
+        "pc_release_date": "Sep 23, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Deck13"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/644830/",
+        "steam_listing_url": "https://store.steampowered.com/app/644830/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/644830/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a bid to survive, explore the sprawling, devastated Jericho City. Fight ferocious threats in brutal, unforgiving combat, slashing and tearing the limbs off your opponents to steal their equipment.",
+        "source": "https://store.steampowered.com/app/644830/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "RPG",
+        "Action",
+        "Open World",
+        "Violent",
+        "Sci-fi",
+        "Singleplayer",
+        "Difficult",
+        "Third Person",
+        "Cyberpunk",
+        "Multiplayer",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=644830"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-surge-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/the-surge-2"
+        },
+        "steam": {
+          "positive_percent": 75.6,
+          "review_count": 7570,
+          "positive_count": 5720,
+          "negative_count": 1850,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=644830",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 60,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/644830/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 28,
+          "completionist_hours": 39.5,
+          "source": "https://www.dekudeals.com/items/the-surge-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 702,
+        "steam_median_hours": 11.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=644830",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hellpoint",
+        "Darksiders III",
+        "Death’s Gambit"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/The Surge 2",
+        "images": [
+          {
+            "path": "2021-07/The Surge 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/header.jpg?t=1727794351",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/capsule_231x87.jpg?t=1727794351",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/capsule_184x69.jpg?t=1727794351",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/ss_d257d25e52fde9e3f3cbb0fd0558b7d9ccecc308.1920x1080.jpg?t=1727794351",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/ss_1104031f37dbbbdba141992d2c8332eff2b4b08a.1920x1080.jpg?t=1727794351",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/ss_971c47227f1edd9c4d31da85a390d84d5cf5e3ef.1920x1080.jpg?t=1727794351",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/The Surge 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644830/ss_6355b68355fc997eebadb1b1e161457478a1c1cc.1920x1080.jpg?t=1727794351",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Surge 2 - Launch Trailer",
+          "video_id": "xezCII893aY",
+          "watch_url": "https://www.youtube.com/watch?v=xezCII893aY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/xezCII893aY",
+          "note": "Trailer published by Focus Entertainment."
+        },
+        "local_media_page": "2021-07/The Surge 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Surge 2 - Premium Edition - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256772546/movie.293x165.jpg?t=1579184125",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/644830/262107/6be81d13ff8b7bab45aa7902cab5ef269f433bd1/1751125827/hls_264_master.m3u8?t=1579184125"
+          },
+          {
+            "title": "The Surge 2 - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764220/movie.293x165.jpg?t=1570702439",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/644830/247094/c9fe13a1d010478bc4999a1bb9223abf072038a6/1751125826/hls_264_master.m3u8?t=1570702439"
+          },
+          {
+            "title": "The Surge 2 - Gameplay overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759462/movie.293x165.jpg?t=1566234039",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/644830/238926/d02a59efb9256e7d1414fd83a6d5cd919d341b54/1751125823/hls_264_master.m3u8?t=1566234039"
+          },
+          {
+            "title": "The Surge 2 - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762112/movie.293x165.jpg?t=1568638103",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/644830/243253/ffc30825fd95a1766cd7e477be948a3ce24dbf5a/1751125847/hls_264_master.m3u8?t=1568638103"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=644830&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DIRT 5",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1038250,
+      "release": {
+        "pc_release_date": "Nov 5, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Codemasters"
+        ],
+        "publishers": [
+          "Codemasters",
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1038250/",
+        "steam_listing_url": "https://store.steampowered.com/app/1038250/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1038250/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DIRT 5 is a fun, amplified, off-road arcade racing experience created by Codemasters. Blaze a trail on routes across the world, covering gravel, ice, snow and sand, with a roster of cars ranging from rally icons to trucks, to GT heroes.",
+        "source": "https://store.steampowered.com/app/1038250/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Racing",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Driving",
+        "4 Player Local",
+        "Offroad",
+        "Multiplayer",
+        "Arcade",
+        "Local Multiplayer",
+        "Casual",
+        "Action",
+        "Sports",
+        "Adventure",
+        "Automobile Sim"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1038250"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "In-App Purchases",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/dirt-5?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/dirt-5"
+        },
+        "steam": {
+          "positive_percent": 59.1,
+          "review_count": 3576,
+          "positive_count": 2112,
+          "negative_count": 1464,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1038250",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 61,
+            "review_count": 26,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1038250/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 59,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 24,
+          "source": "https://www.dekudeals.com/items/dirt-5",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 317,
+        "steam_median_hours": 5.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1038250",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DiRT Rally 2.0",
+        "F1® 2019",
+        "HOT WHEELS UNLEASHED™"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/DIRT 5",
+        "images": [
+          {
+            "path": "2021-07/DIRT 5/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/header.jpg?t=1777484267",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/capsule_231x87.jpg?t=1777484267",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/capsule_184x69.jpg?t=1777484267",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/ss_2c729458cc922e01c065b2943ba970b70a308a08.1920x1080.jpg?t=1777484267",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/ss_51b23d1162d8bb5ed997e8edad0267091fa53b9b.1920x1080.jpg?t=1777484267",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/ss_ae5158d1b7d161647e6210822c46841ccf5b3611.1920x1080.jpg?t=1777484267",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/DIRT 5/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/ss_4f3e32e8936bff0683e7f2966256e723a6387f56.1920x1080.jpg?t=1777484267",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DIRT 5 | Official Launch Trailer | Out Now",
+          "video_id": "9hAtOu9wxlY",
+          "watch_url": "https://www.youtube.com/watch?v=9hAtOu9wxlY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9hAtOu9wxlY",
+          "note": "Trailer published by EA SPORTS WRC."
+        },
+        "local_media_page": "2021-07/DIRT 5/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Super Size",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843570/movie.293x165.jpg?t=1626773558",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/386152/cff354f50715c909913e32e696c7cf4fe4c183c7/1750609035/hls_264_master.m3u8?t=1626773558"
+          },
+          {
+            "title": "RedBull REVOLUTION",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256834132/movie.293x165.jpg?t=1620723616",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/368556/4be9d9bb594fe88feab3b48168884db276183702/1750609034/hls_264_master.m3u8?t=1620723616"
+          },
+          {
+            "title": "Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256808398/movie.293x165.jpg?t=1604666768",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/324720/cea4827c3fd40481728f7ba4e8143f496a907296/1750608999/hls_264_master.m3u8?t=1604666768"
+          },
+          {
+            "title": "Uproar",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827893/movie.293x165.jpg?t=1617192735",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/357424/db33b81d3da69de1cf0c1df1b802158cfc4ade1d/1750609025/hls_264_master.m3u8?t=1617192735"
+          },
+          {
+            "title": "Junkyard",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825052/movie.293x165.jpg?t=1615302092",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/352615/8b28dbfe5ad7cd3ceddef8f613c0807e16b11c70/1750609014/hls_264_master.m3u8?t=1615302092"
+          },
+          {
+            "title": "Playgrounds",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798577/movie.293x165.jpg?t=1604666776",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/308056/ffb01f9243a5e1b6478365d1a9565f69b6403972/1750608997/hls_264_master.m3u8?t=1604666776"
+          },
+          {
+            "title": "Features",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793471/movie.293x165.jpg?t=1604666783",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/299628/3d9e196f1143e4ec13aff6aafa46c87fd4644067/1750608985/hls_264_master.m3u8?t=1604666783"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784338/movie.293x165.jpg?t=1604666791",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1038250/283414/e998c73ed31abc2fa497446d0996650b7ce0fa53/1750608981/hls_264_master.m3u8?t=1604666791"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1038250&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hammerting",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 760650,
+      "release": {
+        "pc_release_date": "Nov 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Warpzone Studios"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/760650/",
+        "steam_listing_url": "https://store.steampowered.com/app/760650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/760650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Manage a Dwarven mining colony in the unexplored mountains of Mara. As conflict rages in the Overworld, you will need to craft, explore and fight as you provide the allies of your choice with the finest weapons and gear to assist them in the battle for glory.",
+        "source": "https://store.steampowered.com/app/760650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Colony Sim",
+        "Base-Building",
+        "Simulation",
+        "Management",
+        "Automation",
+        "Mining",
+        "Building",
+        "Economy",
+        "Crafting",
+        "Inventory Management",
+        "Resource Management",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=760650"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 64,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hammerting?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/hammerting"
+        },
+        "steam": {
+          "positive_percent": 57.5,
+          "review_count": 1737,
+          "positive_count": 998,
+          "negative_count": 739,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=760650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 24,
+          "main_plus_extras_hours": 48.5,
+          "completionist_hours": 59,
+          "source": "https://www.dekudeals.com/items/hammerting",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 333,
+        "steam_median_hours": 5.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=760650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "CryoFall",
+        "shapez",
+        "Autonauts"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Hammerting",
+        "images": [
+          {
+            "path": "2021-07/Hammerting/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/header.jpg?t=1797952126",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/capsule_231x87.jpg?t=1797952126",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/capsule_184x69.jpg?t=1797952126",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/ss_44962d6a454c4cab5fa59a074c02e20c6648866b.1920x1080.jpg?t=1797952126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/ss_d9b753f0e670af3ac5aa95b92da5cda38001ffd5.1920x1080.jpg?t=1797952126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/ss_95e21fcba42bbe1dd8f482f845d47caa93519b69.1920x1080.jpg?t=1797952126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Hammerting/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760650/ss_3cabf6c10353e6594c2d1e51d369ea5484ad6ebd.1920x1080.jpg?t=1797952126",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hammerting Launch Trailer",
+          "video_id": "yYqKr0xuhCU",
+          "watch_url": "https://www.youtube.com/watch?v=yYqKr0xuhCU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/yYqKr0xuhCU",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2021-07/Hammerting/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860543/movie.293x165.jpg?t=1637082008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760650/417199/90b6385066bc443cd989a2c273e3dfbe0c273426/1751141249/hls_264_master.m3u8?t=1637082008"
+          },
+          {
+            "title": "Co-op trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860690/movie.293x165.jpg?t=1637082015",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760650/417439/261b350f8a931c64e007871bffddece848968117/1751141254/hls_264_master.m3u8?t=1637082015"
+          },
+          {
+            "title": "Farming & Fishing Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856586/movie.293x165.jpg?t=1634734747",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760650/410305/ed0713abe0edbb5afe5362b34ba563396afa49f3/1751141249/hls_264_master.m3u8?t=1634734747"
+          },
+          {
+            "title": "Dwarven Relations Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256852613/movie.293x165.jpg?t=1634734754",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760650/403197/27cea772ff6214cc61947395ebdc805dc542201f/1751141240/hls_264_master.m3u8?t=1634734754"
+          },
+          {
+            "title": "Epic Crafting Update + Launch Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847544/movie.293x165.jpg?t=1629470240",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760650/394213/73107a7d160171c48b8f96ba77f813d18958cd6f/1751141239/hls_264_master.m3u8?t=1629470240"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=760650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nimbatus - The Space Drone Constructor",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 383840,
+      "release": {
+        "pc_release_date": "May 14, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Stray Fawn Studio"
+        ],
+        "publishers": [
+          "Stray Fawn Publishing",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/383840/",
+        "steam_listing_url": "https://store.steampowered.com/app/383840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/383840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Command the Nimbatus and craft drones out of hundreds of different parts. Survive unknown threats in a fully destructible, procedural universe, compete against other players in different arenas or enjoy complete creative freedom in the sandbox.",
+        "source": "https://store.steampowered.com/app/383840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Singleplayer",
+        "Adventure",
+        "Sci-fi",
+        "Space Sim",
+        "Exploration",
+        "Robots",
+        "Space",
+        "Sports",
+        "Programming",
+        "Puzzle",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=383840"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/nimbatus-the-space-drone-constructor"
+        },
+        "steam": {
+          "positive_percent": 78.8,
+          "review_count": 1763,
+          "positive_count": 1390,
+          "negative_count": 373,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=383840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/nimbatus-the-space-drone-constructor",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 257,
+        "steam_median_hours": 4.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=383840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SimpleRockets 2 (Juno: New Origins)",
+        "Between the Stars",
+        "The Uncertain: Last Quiet Day"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Nimbatus - The Space Drone Constructor",
+        "images": [
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/header.jpg?t=1750253961",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/capsule_231x87.jpg?t=1750253961",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/capsule_184x69.jpg?t=1750253961",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/ss_76c8567ab57076276fcda06d4c6f3512a0107a45.1920x1080.jpg?t=1750253961",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/ss_47a9430325a431fb7dd133030db3b61e1ac653fd.1920x1080.jpg?t=1750253961",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/ss_fb2b341f468d33f96776d36c6994e256c39acb5d.1920x1080.jpg?t=1750253961",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Nimbatus - The Space Drone Constructor/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383840/ss_966e0233a367d21864d4def521f8433f3ff328f2.1920x1080.jpg?t=1750253961",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nimbatus Gameplay Overview",
+          "video_id": "l_SKPJFh6Qs",
+          "watch_url": "https://www.youtube.com/watch?v=l_SKPJFh6Qs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/l_SKPJFh6Qs",
+          "note": "Trailer published by Stray Fawn Studio."
+        },
+        "local_media_page": "2021-07/Nimbatus - The Space Drone Constructor/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256782461/movie.293x165.jpg?t=1589295692",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/383840/279865/0c66c1d5429015f175ab0d8d0c2cbfbe07eaf3c0/1751276073/hls_264_master.m3u8?t=1589295692"
+          },
+          {
+            "title": "Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256728124/movie.293x165.jpg?t=1589295701",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/383840/183364/abd9192502c1b033b9ad5cda5e304c6cb6185e3f/1751276073/hls_264_master.m3u8?t=1589295701"
+          },
+          {
+            "title": "Gameplay Overview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785121/movie.293x165.jpg?t=1589295709",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/383840/285165/3327328b4b62fdd37e14420b3a343f2e7536d00e/1751276073/hls_264_master.m3u8?t=1589295709"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=383840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Paradise Killer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1160220,
+      "release": {
+        "pc_release_date": "Sep 4, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Kaizen Game Works"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1160220/",
+        "steam_listing_url": "https://store.steampowered.com/app/1160220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1160220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Paradise Island, a world outside reality. There’s been a murder that only \"investigation freak\" Lady Love Dies can solve. Gather evidence and interrogate suspects in this open world adventure. You can accuse anyone, but you’ll have to prove your case in trial. It’s up to you to decide who’s guilty.",
+        "source": "https://store.steampowered.com/app/1160220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Investigation",
+        "Open World",
+        "Female Protagonist",
+        "Exploration",
+        "Detective",
+        "First-Person",
+        "Surreal",
+        "Point & Click",
+        "Choices Matter",
+        "Stylized",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1160220"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/paradise-killer?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/paradise-killer"
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 3339,
+          "positive_count": 3122,
+          "negative_count": 217,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1160220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 21,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1160220/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/paradise-killer",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 198,
+        "steam_median_hours": 3.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1160220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tales of the Neon Sea",
+        "A Case of Distrust",
+        "Backbone (Tails Noir)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Paradise Killer",
+        "images": [
+          {
+            "path": "2021-07/Paradise Killer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/header.jpg?t=1776963586",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/fc3c776a0db7a21a9314ccca36723728f943dae9/capsule_231x87.jpg?t=1776963586",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/fc3c776a0db7a21a9314ccca36723728f943dae9/capsule_184x69.jpg?t=1776963586",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_d9c9c4f0939b2d40a1d02f4fc3e2bf9c6b42a558.1920x1080.jpg?t=1776963586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_5a69d0b1e05df2d5b40aa85d78fb646a7753b026.1920x1080.jpg?t=1776963586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_0ee4deeaa33b45f96ac96499c4966577b3f2dd50.1920x1080.jpg?t=1776963586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Paradise Killer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1160220/ss_9e21741b9391a3430db34928ef1ca402ddf23ed4.1920x1080.jpg?t=1776963586",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Paradise Killer - Launch Trailer - Nintendo Switch",
+          "video_id": "CYUt9_Macns",
+          "watch_url": "https://www.youtube.com/watch?v=CYUt9_Macns",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CYUt9_Macns",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-07/Paradise Killer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Update Trailer - Available Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878159/movie.293x165.jpg?t=1683089838",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1160220/447545/dfb116e2d194a6ceff5fc19849fb4da0d485dec8/1750630877/hls_264_master.m3u8?t=1683089838"
+          },
+          {
+            "title": "Lady Love Dies catches up with Shinji.",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878435/movie.293x165.jpg?t=1683089845",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1160220/447994/4996b6e6d07fe01b2eeccd2aa3b4b699980050c3/1750630891/hls_264_master.m3u8?t=1683089845"
+          },
+          {
+            "title": "Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800958/movie.293x165.jpg?t=1683089873",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1160220/312196/4bf6f604c6ec5045d849bed834610e6880457a82/1750630859/hls_264_master.m3u8?t=1683089873"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1160220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Kill It With Fire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1179210,
+      "release": {
+        "pc_release_date": "Aug 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Casey Donnellan Games LLC"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1179210/",
+        "steam_listing_url": "https://store.steampowered.com/app/1179210/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 2.59,
+        "source": "https://store.steampowered.com/app/1179210/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Kill It With Fire is a first-person action game about hunting spiders and causing collateral damage.",
+        "source": "https://store.steampowered.com/app/1179210/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Action",
+        "Simulation",
+        "Comedy",
+        "Destruction",
+        "Family Friendly",
+        "Colorful",
+        "Funny",
+        "Physics",
+        "Horror",
+        "Cute",
+        "Casual",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1179210"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/kill-it-with-fire?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 4113,
+          "positive_count": 3941,
+          "negative_count": 172,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1179210",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 18,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1179210/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 7.5,
+          "source": "https://www.dekudeals.com/items/kill-it-with-fire",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 76,
+        "steam_median_hours": 1.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1179210",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Just Cause 4",
+        "Rock of Ages 3: Make & Break",
+        "Frog Detective 1: The Haunted Island"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Kill It With Fire",
+        "images": [
+          {
+            "path": "2021-07/Kill It With Fire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/header.jpg?t=1781543184",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/capsule_231x87.jpg?t=1781543184",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/capsule_184x69.jpg?t=1781543184",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/ss_4dfd92f41a6b59dcf6ffa78947e06712f4dae269.1920x1080.jpg?t=1781543184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/ss_7ebc6217e02bf73cc707a5bc203f7198015dc660.1920x1080.jpg?t=1781543184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/ss_5efb0bf025497da83cda4c63c2b676fdf5f5f61d.1920x1080.jpg?t=1781543184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Kill It With Fire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179210/ss_f0e43a85bc71ce49905ba1a1fef23672bb21cdd1.1920x1080.jpg?t=1781543184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Kill It With Fire - Launch Trailer | PS4",
+          "video_id": "VklZjNx3J_s",
+          "watch_url": "https://www.youtube.com/watch?v=VklZjNx3J_s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VklZjNx3J_s",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-07/Kill It With Fire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Halloween",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857720/movie.293x165.jpg?t=1635354191",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1179210/412415/9ce177f55202faf56540c1ab49265c7e9284af3a/1750634951/hls_264_master.m3u8?t=1635354191"
+          },
+          {
+            "title": "Kill It With Fire: Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256796252/movie.293x165.jpg?t=1597335816",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1179210/304244/e95b0f930d6b38f886dd71b870c5b1ed7cef0b9c/1750634945/hls_264_master.m3u8?t=1597335816"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1179210&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Bee Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 914750,
+      "release": {
+        "pc_release_date": "Nov 17, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "VARSAV Game Studios"
+        ],
+        "publishers": [
+          "Untold Tales"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/914750/",
+        "steam_listing_url": "https://store.steampowered.com/app/914750/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/914750/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Live the big adventure of a small bee! Explore a world brimming with life in which you collect pollen, defy dangerous wasps and save your hive! Play with others in three game modes, including four players co-op and PvP on split screen.",
+        "source": "https://store.steampowered.com/app/914750/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Flight",
+        "Family Friendly",
+        "Adventure",
+        "Relaxing",
+        "Arcade",
+        "Casual",
+        "Open World",
+        "Colorful",
+        "Co-op",
+        "Education",
+        "Local Multiplayer",
+        "Local Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=914750"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 58,
+          "source": "https://www.dekudeals.com/items/bee-simulator"
+        },
+        "steam": {
+          "positive_percent": 80.0,
+          "review_count": 761,
+          "positive_count": 609,
+          "negative_count": 152,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=914750",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/bee-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 40,
+        "steam_median_hours": 0.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=914750",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Wingman",
+        "STAR WARS™: Squadrons",
+        "SimpleRockets 2 (Juno: New Origins)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Bee Simulator",
+        "images": [
+          {
+            "path": "2021-07/Bee Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/header.jpg?t=1798189816",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/capsule_231x87.jpg?t=1798189816",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/capsule_184x69.jpg?t=1798189816",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/ss_4d5b856bbe27e4f0a54cfa0dedf32f965cc5f993.1920x1080.jpg?t=1798189816",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/ss_598185d73fdb841b3708fbf4ba9327a01228d209.1920x1080.jpg?t=1798189816",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/ss_59f7a2ed6b4471da4b2e2c945f9fb694d56597f5.1920x1080.jpg?t=1798189816",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Bee Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914750/ss_13797eaddc95437dcd2a4a2775b335a71675ee3a.1920x1080.jpg?t=1798189816",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bee Simulator - Launch Trailer | PS4",
+          "video_id": "73flbJSprCc",
+          "watch_url": "https://www.youtube.com/watch?v=73flbJSprCc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/73flbJSprCc",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-07/Bee Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Bee Simulator | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257077326/f9045c77c67963f60a69f911feaef79ea4308194/movie_600x337.jpg?t=1732782365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/914750/792280/986db17f01a65e4aa53045ff40b0cc6627af0d7e/1750596287/hls_264_master.m3u8?t=1732782365"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=914750&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ELDERBORN",
+      "edition": "Metal AF Edition",
+      "included_dlc": [
+        {
+          "name": "ELDERBORN Original Soundtrack",
+          "storefront_url": "https://store.steampowered.com/app/1176120/",
+          "regular_price_usd": 3.99
+        },
+        {
+          "name": "ELDERBORN - Digital Art Book",
+          "storefront_url": "https://store.steampowered.com/app/1176121/",
+          "regular_price_usd": 2.99
+        }
+      ],
+      "steam_app_id": 727850,
+      "release": {
+        "pc_release_date": "Jan 30, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hyperstrange"
+        ],
+        "publishers": [
+          "Hyperstrange"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/727850/",
+        "steam_listing_url": "https://store.steampowered.com/app/727850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/727850/",
+        "included_content_regular_price": 6.98
+      },
+      "description": {
+        "short": "ELDERBORN - a Metal AF* Slasher with brutal FPP melee combat and souls-like/RPG character progression. In the times of legend, barbarian tribes need a new dark messiah. Be that merciless slayer. Uncover ancient secrets in the city of doom. Forge your own destiny! *Action Fantasy.",
+        "source": "https://store.steampowered.com/app/727850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "First-Person",
+        "Dark Fantasy",
+        "Hack and Slash",
+        "Souls-like",
+        "Dark",
+        "Difficult",
+        "Swordplay",
+        "Action RPG",
+        "Dungeon Crawler",
+        "3D Fighter",
+        "Perma Death",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=727850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/elderborn"
+        },
+        "steam": {
+          "positive_percent": 87.6,
+          "review_count": 2266,
+          "positive_count": 1984,
+          "negative_count": 282,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=727850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 23,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/727850/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 15,
+          "source": "https://www.dekudeals.com/items/elderborn",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 67,
+        "steam_median_hours": 1.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=727850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Eldest Souls",
+        "Book of Demons",
+        "Going Under"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/ELDERBORN",
+        "images": [
+          {
+            "path": "2021-07/ELDERBORN/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/3d7d351f82a8fa4338286e88a36205a2ccdab608/header.jpg?t=1782453776",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/a6bf0923c700ed817c45b5400512188e74e85431/capsule_231x87.jpg?t=1782453776",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/a6bf0923c700ed817c45b5400512188e74e85431/capsule_184x69.jpg?t=1782453776",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/ss_c1bed0a8c1f76570c9b3e76f4f7619a90b13066c.1920x1080.jpg?t=1782453776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/ss_9c7cf98485185bf627ea72a0c110854b8a002d88.1920x1080.jpg?t=1782453776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/ss_5cfc6f7a3811f159ccedb0e4cd1052c2222a6613.1920x1080.jpg?t=1782453776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ELDERBORN/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727850/ss_be3e140535de5c4f94495c3eaacf73cb75f546c2.1920x1080.jpg?t=1782453776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ELDERBORN Early Access Gameplay Trailer",
+          "video_id": "40uS6oI10B0",
+          "watch_url": "https://www.youtube.com/watch?v=40uS6oI10B0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/40uS6oI10B0",
+          "note": "Trailer published by Hyperstrange."
+        },
+        "local_media_page": "2021-07/ELDERBORN/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ELDERBORN - Metal AF Slasher full release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256771961/movie.293x165.jpg?t=1578751154",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/727850/260929/b5cd19a11d048897a3a2963928d70b028887b143/1751136883/hls_264_master.m3u8?t=1578751154"
+          },
+          {
+            "title": "ELDERBORN - Metal AF Slasher Steam Reviews Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256776858/movie.293x165.jpg?t=1583243861",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/727850/269959/b51f33303167b06d3c291a9d96f8ca315e5cdbc1/1751136884/hls_264_master.m3u8?t=1583243861"
+          },
+          {
+            "title": "ELDERBORN - Metal AF Slasher story introduction",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773770/movie.293x165.jpg?t=1580421900",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/727850/264442/f571e02389f16252de3a1ffa4b7388873b33a6e7/1751136884/hls_264_master.m3u8?t=1580421900"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=727850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "S.W.I.N.E. HD Remaster",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 944010,
+      "release": {
+        "pc_release_date": "May 23, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Kite Games"
+        ],
+        "publishers": [
+          "Assemble Entertainment",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/944010/",
+        "steam_listing_url": "https://store.steampowered.com/app/944010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/944010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "S.W.I.N.E. HD Remaster is the new edition of the challenging classic strategy game S.W.I.N.E! The filthiest of all wars between the Rabbit and the Pig armies is a sophisticated real-time strategy with completely revised textures, detailed unit models, a 16:9 adapted interface.",
+        "source": "https://store.steampowered.com/app/944010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "RTS",
+        "Retro",
+        "Funny",
+        "Real Time Tactics",
+        "Tanks",
+        "War",
+        "Real-Time",
+        "Real-Time with Pause",
+        "Multiplayer",
+        "Classic",
+        "Remake"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=944010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 93.4,
+          "review_count": 1029,
+          "positive_count": 961,
+          "negative_count": 68,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=944010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 29,
+          "source": "https://isthereanydeal.com/game/swine-hd-remaster/stats/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 46,
+        "steam_median_hours": 0.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=944010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Men of War: Assault Squad 2",
+        "Command & Conquer™ Remastered Collection",
+        "Bad North: Jotunn Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/S.W.I.N.E. HD Remaster",
+        "images": [
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/header.jpg?t=1771588850",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/capsule_231x87.jpg?t=1771588850",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/capsule_184x69.jpg?t=1771588850",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/ss_0e789a3e39079715c60e81ab0309d3b6cdc6ee2c.1920x1080.jpg?t=1771588850",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/ss_c05ed3e8891e17ff8b28b6182eb7e6c2a7474916.1920x1080.jpg?t=1771588850",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/ss_61f56259c51e1ae309c7f81e8e8d5f5639755a42.1920x1080.jpg?t=1771588850",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/S.W.I.N.E. HD Remaster/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944010/ss_5c4897cb78d1fe57207fa1ad8399d443953fee10.1920x1080.jpg?t=1771588850",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "S.W.I.N.E. HD Remaster | Release Trailer",
+          "video_id": "SYmbU3-XYDA",
+          "watch_url": "https://www.youtube.com/watch?v=SYmbU3-XYDA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SYmbU3-XYDA",
+          "note": "Trailer published by Assemble Entertainment."
+        },
+        "local_media_page": "2021-07/S.W.I.N.E. HD Remaster/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751452/movie.293x165.jpg?t=1558605964",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/944010/224663/9576b88440bd47dda61c724bbc024c5e1efa2247/1751167046/hls_264_master.m3u8?t=1558605964"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748255/movie.293x165.jpg?t=1555496505",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/944010/218729/a32fdfac366d9461d52870ce64c7a072abc75bfa/1751167042/hls_264_master.m3u8?t=1555496505"
+          },
+          {
+            "title": "Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747835/movie.293x165.jpg?t=1555075249",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/944010/217961/c7608591d399c25ff4ed0d71d93ad36138ac3260/1751167038/hls_264_master.m3u8?t=1555075249"
+          },
+          {
+            "title": "Announcement trailer (EN_b)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741632/movie.293x165.jpg?t=1548841725",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/944010/206788/ddaf69983274b5f59784fde229c1db32fe374f54/1751167038/hls_264_master.m3u8?t=1548841725"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=944010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Deadly Days",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 740080,
+      "release": {
+        "pc_release_date": "Sep 19, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pixelsplit"
+        ],
+        "publishers": [
+          "Pixelsplit"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/740080/",
+        "steam_listing_url": "https://store.steampowered.com/app/740080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 1.19,
+        "source": "https://store.steampowered.com/app/740080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Deadly Days is a unique strategic rogue-lite in the zombie apocalypse. Manage and protect a group of survivors and help them to stop the catastrophe. Discover and use a large number of wild and crazy objects, even wilder and crazier survivors, special abilities, and deadly weapons.",
+        "source": "https://store.steampowered.com/app/740080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Action",
+        "Rogue-lite",
+        "Action Roguelike",
+        "Casual",
+        "Zombies",
+        "Strategy",
+        "Pixel Graphics",
+        "Survival",
+        "Post-apocalyptic",
+        "Difficult",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=740080"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.3,
+          "review_count": 1412,
+          "positive_count": 1219,
+          "negative_count": 193,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=740080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 61,
+          "source": "https://www.dekudeals.com/items/deadly-days",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 100,
+        "steam_median_hours": 1.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=740080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "One Step From Eden",
+        "West of Dead",
+        "Cepheus Protocol"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/Deadly Days",
+        "images": [
+          {
+            "path": "2021-07/Deadly Days/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/header.jpg?t=1739540868",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/807ecea615078aeb680ea5aa4aa6abb83d5e04b1/capsule_231x87.jpg?t=1739540868",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/807ecea615078aeb680ea5aa4aa6abb83d5e04b1/capsule_184x69.jpg?t=1739540868",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/ss_9a2bcc2606d63541aeb693106311acb249652dab.1920x1080.jpg?t=1739540868",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/ss_59741018364203a4d28ca02f9c202fcdea054eba.1920x1080.jpg?t=1739540868",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/ss_ac73755ed9e45ef398962b93b635dd01ef7a4cae.1920x1080.jpg?t=1739540868",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/Deadly Days/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/740080/ss_526ccb54b5d59d25f55e81245ae6bf21262bbee8.1920x1080.jpg?t=1739540868",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": null,
+        "local_media_page": "2021-07/Deadly Days/trailer.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762391/8e997c53b1cf9ee0b8ae73382c5d5b6e1da6958d/movie_600x337.jpg?t=1732385853",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/740080/243727/3c4e9e9c86e09976ed587674566ef04a9b951fae/1750576985/hls_264_master.m3u8?t=1732385853"
+          },
+          {
+            "title": "1.5 Deadly Days Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789536/b0274c174028e42f5d9cf5b6b4171d1ab1df490b/movie_600x337.jpg?t=1732385857",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/740080/292850/22272d7e73daadd773967dbed621e9fe7173073f/1750576991/hls_264_master.m3u8?t=1732385857"
+          },
+          {
+            "title": "Deadly Days - How to play Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761217/c37f3350ea41f0a1171bfc53fbbadb97c475c29f/movie_600x337.jpg?t=1732385861",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/740080/241693/a9a8ad705bbf05aae5f4dd0192a403750959e685/1750576977/hls_264_master.m3u8?t=1732385861"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=740080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ADOM (Ancient Domains Of Mystery)",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 333300,
+      "release": {
+        "pc_release_date": "Nov 16, 2015",
+        "publication_year": 2015,
+        "original_publication_year": 2015,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Thomas Biskup",
+          "Jochen Terstiege",
+          "Zeno Rogue",
+          "Krzysztof Dycha",
+          "Lucas Dieguez"
+        ],
+        "publishers": []
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/333300/",
+        "steam_listing_url": "https://store.steampowered.com/app/333300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/333300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ADOM (Ancient Domains Of Mystery) is one of the most successful roguelike games ever created, boasting a brilliant mix of story, RPG, exploration, and intensely strategic & flexible combat. The Steam version adds various features like achievements, difficulty level customization & play modes.",
+        "source": "https://store.steampowered.com/app/333300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Traditional Roguelike",
+        "CRPG",
+        "Dungeon Crawler",
+        "Perma Death",
+        "Turn-Based",
+        "Rogue-like",
+        "Difficult",
+        "Tabletop",
+        "2D",
+        "RPG",
+        "Strategy",
+        "Procedural Generation"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=333300"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.9,
+          "review_count": 1253,
+          "positive_count": 1089,
+          "negative_count": 164,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=333300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 78,
+          "main_plus_extras_hours": 100,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/adom-ancient-domains-of-mystery/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 182,
+        "steam_median_hours": 3.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=333300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Crown Trick",
+        "The Bard's Tale IV: Director's Cut",
+        "ATOM RPG Trudograd"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-07/ADOM (Ancient Domains Of Mystery)",
+        "images": [
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/header.jpg?t=1765877367",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/capsule_231x87.jpg?t=1765877367",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/capsule_184x69.jpg?t=1765877367",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/ss_8fd59f3fbd79b674c2ea37adefe97051505c7b68.1920x1080.jpg?t=1765877367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/ss_d5239741d857a9a1ed6ab35d4066e84d089702f4.1920x1080.jpg?t=1765877367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/ss_3b3361ab1213e9cd950e6175e5b426ac6abf5635.1920x1080.jpg?t=1765877367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-07/ADOM (Ancient Domains Of Mystery)/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333300/ss_47075f2af850f423f30c778ecd9f0bd132be15aa.1920x1080.jpg?t=1765877367",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ADOM (Ancient Domains of Mystery) - Steam Trailer 1",
+          "video_id": "XzLnW5gTyRY",
+          "watch_url": "https://www.youtube.com/watch?v=XzLnW5gTyRY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XzLnW5gTyRY",
+          "note": "Trailer published by Ancient Domains Of Mystery."
+        },
+        "local_media_page": "2021-07/ADOM (Ancient Domains Of Mystery)/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ADOM Introduction",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256700963/movie.293x165.jpg?t=1510593730",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/333300/133276/76f9113638cecefcb3fb7d3cbafe39e97fe87a4a/1751265215/hls_264_master.m3u8?t=1510593730"
+          },
+          {
+            "title": "ADOM @ Steam",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256658143/movie.293x165.jpg?t=1447378826",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/333300/46464/36b9a7ee0c0e67767edf89d48cbc0cda10a91edd/1751265212/hls_264_master.m3u8?t=1447378826"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/oX54u/humble-bundle-july-2021-humble-choice-20-swine-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=333300&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2503 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-05",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2021/05/humble-choice-for-may-is-up-now-with-metro-exodus-hellpoint-fury-unleashed-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Family Man originally offered Steam keys. Humble also offered Epic redemption after Steam keys ran out.",
+    "Metro Exodus PC launch: https://store.steampowered.com/news/posts/?appids=412020&enddate=1550325599"
+  ],
+  "games": [
+    {
+      "name": "Metro Exodus",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 412020,
+      "release": {
+        "pc_release_date": "Feb 15, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "4A Games"
+        ],
+        "publishers": [
+          "Deep Silver"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/412020/",
+        "steam_listing_url": "https://store.steampowered.com/app/412020/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/412020/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Flee the shattered ruins of the Moscow Metro and embark on an epic, continent-spanning journey across the post-apocalyptic Russian wilderness. Explore vast, non-linear levels, lose yourself in an immersive, sandbox survival experience, and follow a thrilling story-line that spans an entire year in the greatest Metro adventure yet.",
+        "source": "https://store.steampowered.com/app/412020/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Post-apocalyptic",
+        "FPS",
+        "Singleplayer",
+        "Open World",
+        "Story Rich",
+        "Atmospheric",
+        "Action",
+        "Horror",
+        "First-Person",
+        "Survival",
+        "Shooter",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=412020"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/metro-exodus-complete-edition?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/metro-exodus"
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 120495,
+          "positive_count": 108395,
+          "negative_count": 12100,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=412020",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 1228,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/412020/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 42,
+          "source": "https://www.dekudeals.com/items/metro-exodus",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 579,
+        "steam_median_hours": 9.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=412020",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Generation Zero®",
+        "ATOM RPG Trudograd",
+        "Genesis Alpha One Deluxe Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Metro Exodus",
+        "images": [
+          {
+            "path": "2021-05/Metro Exodus/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1796835825",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1796835825",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_184x69.jpg?t=1796835825",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.1920x1080.jpg?t=1796835825",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.1920x1080.jpg?t=1796835825",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.1920x1080.jpg?t=1796835825",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Metro Exodus/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.1920x1080.jpg?t=1796835825",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Metro Exodus - Launch Trailer (Official)",
+          "video_id": "hAuj2ExAMcw",
+          "watch_url": "https://www.youtube.com/watch?v=hAuj2ExAMcw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hAuj2ExAMcw",
+          "note": "Trailer published by metrovideogame."
+        },
+        "local_media_page": "2021-05/Metro Exodus/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Metro Enhanced Uncovered - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256833670/movie.293x165.jpg?t=1622105839",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/367730/d12ab0a984d079921fa2463d5ebfb0b65a65865e/1750530039/hls_264_master.m3u8?t=1622105839"
+          },
+          {
+            "title": "Weapons Trailer_US ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741048/movie.293x165.jpg?t=1548429092",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/205673/3b70e94423211c418fed9d0a94e3e2e4024d6a06/1750527435/hls_264_master.m3u8?t=1548429092"
+          },
+          {
+            "title": "Metro Story_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256739979/movie.293x165.jpg?t=1548170238",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/203720/7591b26f3c43d8b1eca07d54e72cfd6e6e710be4/1750527356/hls_264_master.m3u8?t=1548170238"
+          },
+          {
+            "title": "Title Sequence ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738280/movie.293x165.jpg?t=1548170251",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/200760/d78e78a7a33dc1a6b7c567cf833a618b67975552/1750527332/hls_264_master.m3u8?t=1548170251"
+          },
+          {
+            "title": "Announce Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256686919/movie.293x165.jpg?t=1534786964",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/106908/c36887c514f110becdbd3722d923a50ec1e16da2/1750529916/hls_264_master.m3u8?t=1534786964"
+          },
+          {
+            "title": "Aurora ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256703190/movie.293x165.jpg?t=1534786968",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/137076/b897288f50ae252edfb25796e27e5d7117f45a70/1750527153/hls_264_master.m3u8?t=1534786968"
+          },
+          {
+            "title": "GAMESCOM ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256726250/movie.293x165.jpg?t=1534786977",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/180041/870d530f9c2e91edcdbcb3501e3d125f3e6314bd/1750527271/hls_264_master.m3u8?t=1534786977"
+          },
+          {
+            "title": "Metro Exodus - E3 2018 Gameplay Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719544/movie.293x165.jpg?t=1528812184",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/412020/167780/22ea77cc64888fbe561b36c64f8cc3bdb942ef8f/1750527259/hls_264_master.m3u8?t=1528812184"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=412020&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Darksiders Genesis",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 710920,
+      "release": {
+        "pc_release_date": "Dec 5, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Airship Syndicate"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/710920/",
+        "steam_listing_url": "https://store.steampowered.com/app/710920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/710920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DARKSIDERS: GENESIS gives players their first look at the world of DARKSIDERS before the events of the original game. Furthermore, it introduces the fourth and last horseman STRIFE, as well as Co-op gameplay for the first time in the history of the franchise.",
+        "source": "https://store.steampowered.com/app/710920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Hack and Slash",
+        "Co-op",
+        "Local Co-Op",
+        "Multiplayer",
+        "Isometric",
+        "Action RPG",
+        "Top-Down",
+        "RPG",
+        "Dungeon Crawler",
+        "Loot"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=710920"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/darksiders-genesis?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/darksiders-genesis"
+        },
+        "steam": {
+          "positive_percent": 82.2,
+          "review_count": 10502,
+          "positive_count": 8630,
+          "negative_count": 1872,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=710920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 59,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/710920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 31.5,
+          "source": "https://www.dekudeals.com/items/darksiders-genesis",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 254,
+        "steam_median_hours": 4.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=710920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Killsquad",
+        "Vikings - Wolves of Midgard",
+        "Shadows: Awakening"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Darksiders Genesis",
+        "images": [
+          {
+            "path": "2021-05/Darksiders Genesis/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/header.jpg?t=1788545404",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/capsule_231x87.jpg?t=1788545404",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/capsule_184x69.jpg?t=1788545404",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_5f7f6499178c31a78d5aeacfcac85e9f98fd5010.1920x1080.jpg?t=1788545404",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_142f17a149aa76273f9193a57945a50dc054433b.1920x1080.jpg?t=1788545404",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_dab7bb377dbe69615a2f250f7a774d2f34d266dc.1920x1080.jpg?t=1788545404",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Darksiders Genesis/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_b9ebc7aa888cc88c73d234891abbbb47d5f4b5d4.1920x1080.jpg?t=1788545404",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Darksiders Genesis - Console Launch Trailer",
+          "video_id": "pzYO-jwTtbI",
+          "watch_url": "https://www.youtube.com/watch?v=pzYO-jwTtbI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pzYO-jwTtbI",
+          "note": "Trailer published by Darksiders."
+        },
+        "local_media_page": "2021-05/Darksiders Genesis/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Darksiders Genesis Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256752726/movie.293x165.jpg?t=1559840398",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/710920/226875/b13e7f321f0e531b0155ab88f98bad96a50161f2/1750573381/hls_264_master.m3u8?t=1559840398"
+          },
+          {
+            "title": "Darksiders Genesis Launch Coop Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769055/movie.293x165.jpg?t=1575556367",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/710920/255991/ef28282a220dacffebec34d66c03fc8e3448627c/1750573397/hls_264_master.m3u8?t=1575556367"
+          },
+          {
+            "title": "Strife Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256768457/movie.293x165.jpg?t=1574945974",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/710920/254920/6cad05502fd5ccb3a6cf05ae7dc0fa9e5b14f91b/1750573387/hls_264_master.m3u8?t=1574945974"
+          },
+          {
+            "title": "Darksiders Genesis Gameplay COOP",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767762/movie.293x165.jpg?t=1574261263",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/710920/253629/c21942c76c9debe398252baa9ef42bc35bcde037/1750573382/hls_264_master.m3u8?t=1574261263"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=710920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hellpoint",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 628670,
+      "release": {
+        "pc_release_date": "Jul 30, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cradle Games"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/628670/",
+        "steam_listing_url": "https://store.steampowered.com/app/628670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/628670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hellpoint is an intense action RPG taking place on Irid Novo, a derelict space station soaked in an intoxicating dark sci fi atmosphere. Fight dreadful creatures, face the Cosmic Gods and unravel their twisted story. Should the challenge be too great, play with a friend in local or online coop.",
+        "source": "https://store.steampowered.com/app/628670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Sci-fi",
+        "Action",
+        "RPG",
+        "Multiplayer",
+        "Indie",
+        "Adventure",
+        "Co-op",
+        "Action RPG",
+        "Dark",
+        "Horror",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=628670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 64,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hellpoint?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/hellpoint"
+        },
+        "steam": {
+          "positive_percent": 76.6,
+          "review_count": 2597,
+          "positive_count": 1989,
+          "negative_count": 608,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=628670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 24.5,
+          "completionist_hours": 38,
+          "source": "https://www.dekudeals.com/items/hellpoint",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 322,
+        "steam_median_hours": 5.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=628670",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Morbid: The Seven Acolytes",
+        "The Surge 2",
+        "ELDERBORN"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Hellpoint",
+        "images": [
+          {
+            "path": "2021-05/Hellpoint/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/header.jpg?t=1739397916",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/capsule_231x87.jpg?t=1739397916",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/capsule_184x69.jpg?t=1739397916",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/ss_0ed9a897ed42c4a24dad0f2a6dea3b07b6ead8c7.1920x1080.jpg?t=1739397916",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/ss_f9c6504566773210938717934ccfdd1339409438.1920x1080.jpg?t=1739397916",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/ss_69dcb4b10c151e6014fd5ad8df62d2296872ea18.1920x1080.jpg?t=1739397916",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Hellpoint/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628670/ss_de246df46370cdbd26d0e952df4dc045ff3e0b8c.1920x1080.jpg?t=1739397916",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hellpoint - LaunchTrailer | PS4",
+          "video_id": "SiPJ0SQfmB0",
+          "watch_url": "https://www.youtube.com/watch?v=SiPJ0SQfmB0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SiPJ0SQfmB0",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-05/Hellpoint/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794449/movie.293x165.jpg?t=1596119667",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/628670/301249/e8d71cab338e71fc6c4ae9281e30aead232c9979/1751124835/hls_264_master.m3u8?t=1596119667"
+          },
+          {
+            "title": "Hellpoint Arena Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256816110/movie.293x165.jpg?t=1630516434",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/628670/336624/4160735c62a1163c932aea5d2306f0c7d0223536/1751124839/hls_264_master.m3u8?t=1630516434"
+          },
+          {
+            "title": "Co-op Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791603/movie.293x165.jpg?t=1596119675",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/628670/296331/a64ffa0d98c309efd0a6a82876892f6d0b9a3ee1/1751124834/hls_264_master.m3u8?t=1596119675"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=628670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cook, Serve, Delicious! 3?!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1000030,
+      "release": {
+        "pc_release_date": "Oct 14, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Vertigo Gaming Inc."
+        ],
+        "publishers": [
+          "Vertigo Gaming Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1000030/",
+        "steam_listing_url": "https://store.steampowered.com/app/1000030/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1000030/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hit the road in this massive sequel to the million-selling Cook, Serve, Delicious series. Manage your food truck, cook delicious dishes and serve customers as you take the road trip of a lifetime across war-torn America.",
+        "source": "https://store.steampowered.com/app/1000030/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Typing",
+        "Management",
+        "Difficult",
+        "Casual",
+        "Arcade",
+        "Strategy",
+        "2D",
+        "Funny",
+        "Simulation",
+        "Co-op",
+        "Comedy",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1000030"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/cook-serve-delicious!-3!?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/cook-serve-delicious-3"
+        },
+        "steam": {
+          "positive_percent": 93.2,
+          "review_count": 1773,
+          "positive_count": 1652,
+          "negative_count": 121,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1000030",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 46,
+          "main_plus_extras_hours": 55.5,
+          "completionist_hours": 86.5,
+          "source": "https://www.dekudeals.com/items/cook-serve-delicious-3",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 178,
+        "steam_median_hours": 2.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1000030",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Textorcist: The Story of Ray Bibbia",
+        "Midnight Protocol",
+        "Two Point Hospital"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Cook, Serve, Delicious! 3-!",
+        "images": [
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/header.jpg?t=1756841213",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/96671a66567b407c383fe5e84ecb81f0960b1dbd/capsule_231x87.jpg?t=1756841213",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/96671a66567b407c383fe5e84ecb81f0960b1dbd/capsule_184x69.jpg?t=1756841213",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/ss_4c04d2da6897600dd635c49a60e9115134d580bf.1920x1080.jpg?t=1756841213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/ss_1c4edd13e9f7b0a9fc2953b43f280adc2304256e.1920x1080.jpg?t=1756841213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/ss_0b974918ba0068e4c7ce2c08776169aa9fb65109.1920x1080.jpg?t=1756841213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Cook, Serve, Delicious! 3-!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000030/ss_069b1b16b14f686ee0a414456bf62b39f09f6f56.1920x1080.jpg?t=1756841213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cook, Serve, Delicious! 3?! Launch Trailer",
+          "video_id": "JnQ_RC0xzR8",
+          "watch_url": "https://www.youtube.com/watch?v=JnQ_RC0xzR8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JnQ_RC0xzR8",
+          "note": "Trailer published by Vertigo Gaming Inc.."
+        },
+        "local_media_page": "2021-05/Cook, Serve, Delicious! 3-!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer ",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798821/d2f6e1f3103057879dd90e4eea4d1300822e89b8/movie_600x337.jpg?t=1754967092",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1000030/21061763/e67d6345fc0bbda3d51878a00af92f693fe65619/1753925051/hls_264_master.m3u8?t=1754967092"
+          },
+          {
+            "title": "Iron Cook Speedway Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794680/movie.293x165.jpg?t=1754967092",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1000030/301596/80adcf8580b8898be8cfc7bb66f5b9c98ff7cb4c/1750605466/hls_264_master.m3u8?t=1754967092"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1000030&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Levelhead",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 792710,
+      "release": {
+        "pc_release_date": "Apr 30, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Butterscotch Shenanigans"
+        ],
+        "publishers": [
+          "Butterscotch Shenanigans"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/792710/",
+        "steam_listing_url": "https://store.steampowered.com/app/792710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/792710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Deliver those goods, real good - or get turned into scrap trying! Chaotic co-op platforming, genre-bending power-ups, a challenging campaign, and endless community-built levels await, so grab a friend and GO!",
+        "source": "https://store.steampowered.com/app/792710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Massively Multiplayer",
+        "Simulation",
+        "Free To Play"
+      ],
+      "steam_tags": [
+        "Platformer",
+        "Co-op",
+        "Level Editor",
+        "Party Game",
+        "Local Co-Op",
+        "Casual",
+        "Multiplayer",
+        "2D Platformer",
+        "Funny",
+        "Action",
+        "Local Multiplayer",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=792710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Save Anytime",
+          "Stereo Sound",
+          "Includes level editor",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/levelhead"
+        },
+        "steam": {
+          "positive_percent": 96.0,
+          "review_count": 885,
+          "positive_count": 850,
+          "negative_count": 35,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=792710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 41,
+          "source": "https://www.dekudeals.com/items/levelhead",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 313,
+        "steam_median_hours": 5.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=792710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Heave Ho",
+        "Retimed",
+        "Boomerang Fu"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Levelhead",
+        "images": [
+          {
+            "path": "2021-05/Levelhead/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/d10dda70426f73a7c67e2c86311ac3c2bf896818/header.jpg?t=1776446467",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ffc7700a2a844dd4d6410deb0eec37aa37c50fda/capsule_231x87.jpg?t=1776446467",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ffc7700a2a844dd4d6410deb0eec37aa37c50fda/capsule_184x69.jpg?t=1776446467",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ss_884e4884894f3c048bb27d20faa7b752f35d7c9d.1920x1080.jpg?t=1776446467",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ss_cbdad0976344feb12a0d3e651c030edc67758d4b.1920x1080.jpg?t=1776446467",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ss_29fb09f642baab892b4619e4b4d3898865953278.1920x1080.jpg?t=1776446467",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Levelhead/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792710/ss_361f2ad467873ad70f4501998180d360eca16678.1920x1080.jpg?t=1776446467",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Levelhead - Launch Trailer - Nintendo Switch",
+          "video_id": "BjRaPK_3GFc",
+          "watch_url": "https://www.youtube.com/watch?v=BjRaPK_3GFc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BjRaPK_3GFc",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-05/Levelhead/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Can You Deliver?",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818804/movie.293x165.jpg?t=1611103428",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/792710/341672/ca98dcb6fc2273c4495cb50bf66c24ba3cb1811b/1751145468/hls_264_master.m3u8?t=1611103428"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186737/54f6cdde3431b43a5b3beb8bfeaa9f4f2f818763/movie_600x337.jpg?t=1755805699",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/792710/438607498/e7e00a653dbc36434a9b65060478a1a89888637a/1755793250/hls_264_master.m3u8?t=1755805699"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=792710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fury Unleashed",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 465200,
+      "release": {
+        "pc_release_date": "May 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Awesome Games Studio"
+        ],
+        "publishers": [
+          "Awesome Games Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/465200/",
+        "steam_listing_url": "https://store.steampowered.com/app/465200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/465200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Shoot your way through the pages of an ever-changing comic book in this fast-paced roguelike. Play solo, in local or online co-op, expand your weaponry, and upgrade your hero with each run. All that to find out why has your creator lost his faith in you and to prove him wrong.",
+        "source": "https://store.steampowered.com/app/465200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Local Co-Op",
+        "Combat",
+        "Multiplayer",
+        "Action",
+        "Replay Value",
+        "Rogue-like",
+        "Fast-Paced",
+        "Difficult",
+        "Online Co-Op",
+        "Old School",
+        "Platformer",
+        "Shooter"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=465200"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/fury-unleashed?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/fury-unleashed"
+        },
+        "steam": {
+          "positive_percent": 86.5,
+          "review_count": 2025,
+          "positive_count": 1752,
+          "negative_count": 273,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=465200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 29,
+          "source": "https://www.dekudeals.com/items/fury-unleashed",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 206,
+        "steam_median_hours": 3.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=465200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "West of Dead",
+        "Neon Abyss",
+        "Colt Canyon"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Fury Unleashed",
+        "images": [
+          {
+            "path": "2021-05/Fury Unleashed/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/header.jpg?t=1773911906",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/capsule_231x87.jpg?t=1773911906",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/capsule_184x69.jpg?t=1773911906",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/ss_04573f258929d6c7650716306e0683811c0c618d.1920x1080.jpg?t=1773911906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/ss_a481f886bfc840fb51d5638502de5723e430430a.1920x1080.jpg?t=1773911906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/ss_74027a41f34197dce2a2f0446684feb8819c0790.1920x1080.jpg?t=1773911906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Fury Unleashed/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465200/ss_f737de61afcc099159e574f5eee4fd320e7a28b6.1920x1080.jpg?t=1773911906",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fury Unleashed - Launch Trailer | PS4",
+          "video_id": "ZjtpcLmsrp4",
+          "watch_url": "https://www.youtube.com/watch?v=ZjtpcLmsrp4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ZjtpcLmsrp4",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-05/Fury Unleashed/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Fury Unleashed - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256852288/movie.293x165.jpg?t=1683211750",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/465200/402615/884d29779be8117a86a2ea39aca373aaaa756091/1751289613/hls_264_master.m3u8?t=1683211750"
+          },
+          {
+            "title": "Fury Unleashed - All You Need to Know",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787580/movie.293x165.jpg?t=1683211813",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/465200/289824/fa736c5306b6fb38ff0dcd50afb75add6a3439f1/1751289561/hls_264_master.m3u8?t=1683211813"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=465200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Size Matters",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 976700,
+      "release": {
+        "pc_release_date": "Mar 12, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mazen Games"
+        ],
+        "publishers": [
+          "GrabTheGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/976700/",
+        "steam_listing_url": "https://store.steampowered.com/app/976700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.79,
+        "source": "https://store.steampowered.com/app/976700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You play as a scientist who is shrinking every second in a race against time! Find all the ingredients and formulas scattered around the laboratory, which are necessary for producing the life-saving antidote. But beware, your time is very precious.",
+        "source": "https://store.steampowered.com/app/976700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Racing",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Casual",
+        "Science",
+        "Indie",
+        "Education",
+        "Sandbox",
+        "Funny",
+        "Management",
+        "Puzzle",
+        "First-Person",
+        "Action",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=976700"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.8,
+          "review_count": 158,
+          "positive_count": 145,
+          "negative_count": 13,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=976700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/size-matters",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 94,
+        "steam_median_hours": 1.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=976700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SimpleRockets 2 (Juno: New Origins)",
+        "PC Building Simulator",
+        "Rover Mechanic Simulator"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Size Matters",
+        "images": [
+          {
+            "path": "2021-05/Size Matters/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/header.jpg?t=1798038266",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/capsule_231x87.jpg?t=1798038266",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/capsule_184x69.jpg?t=1798038266",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/ss_246399d8472d7db7bc0bcc5fd3b6ff6c07e7d1fe.1920x1080.jpg?t=1798038266",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/ss_3554f5835a4e8027cd6151f665135317a5131adf.1920x1080.jpg?t=1798038266",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/ss_142d2cd2d479c508fb473ec990301e154d6b6f93.1920x1080.jpg?t=1798038266",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Size Matters/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976700/ss_fb45090f5ab608dababf4c6ebde7945cb25f6903.1920x1080.jpg?t=1798038266",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Size Matters Trailer",
+          "video_id": "1pgoSJ05UdM",
+          "watch_url": "https://www.youtube.com/watch?v=1pgoSJ05UdM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1pgoSJ05UdM",
+          "note": "Trailer published by ID@XBOX."
+        },
+        "local_media_page": "2021-05/Size Matters/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SM_2021_001",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256817954/movie.293x165.jpg?t=1610480636",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/976700/340048/aa0f8fcee591fd42f73f29e6e431bd6422ce7a96/1751171177/hls_264_master.m3u8?t=1610480636"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=976700&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Morkredd",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1331910,
+      "release": {
+        "pc_release_date": "Dec 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hyper Games"
+        ],
+        "publishers": [
+          "Hyper Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1331910/",
+        "steam_listing_url": "https://store.steampowered.com/app/1331910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1331910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Morkredd is a tense, physics-based co-op puzzle game for one to two players combining skill-based puzzle-solving, a challenging balance of light and shadow, and a dark world full of secrets to unlock.",
+        "source": "https://store.steampowered.com/app/1331910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Physics",
+        "Puzzle",
+        "Local Co-Op",
+        "Dark",
+        "Atmospheric",
+        "Lovecraftian",
+        "Exploration",
+        "Linear",
+        "Co-op",
+        "Dark Fantasy",
+        "Supernatural",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1331910"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 71.3,
+          "review_count": 164,
+          "positive_count": 117,
+          "negative_count": 47,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1331910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 5,
+          "source": "https://isthereanydeal.com/game/morkredd/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 175,
+        "steam_median_hours": 2.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1331910",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "We Were Here Together",
+        "SUNLESS SEA",
+        "Struggling"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Morkredd",
+        "images": [
+          {
+            "path": "2021-05/Morkredd/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/header.jpg?t=1778246784",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/capsule_231x87.jpg?t=1778246784",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/capsule_184x69.jpg?t=1778246784",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/ss_45fdcf91c8f0c9093362a2c5f903fe7c08f7434f.1920x1080.jpg?t=1778246784",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/ss_c5933585694fc56f0191e873609d22bd8bdccef7.1920x1080.jpg?t=1778246784",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/ss_77a0c92f923ff3a5fcdfb2b85c76618e019f3105.1920x1080.jpg?t=1778246784",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Morkredd/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1331910/ss_c964875424bb82516e363889e92b1901693e1a7e.1920x1080.jpg?t=1778246784",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Morkredd - Launch Trailer",
+          "video_id": "Ce2GFR2fcjQ",
+          "watch_url": "https://www.youtube.com/watch?v=Ce2GFR2fcjQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Ce2GFR2fcjQ",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-05/Morkredd/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Morkredd - Launch Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813184/movie.293x165.jpg?t=1607642899",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1331910/332814/cef83e3e6f143fa2fc9b42e174b740fca990ca8d/1751222643/hls_264_master.m3u8?t=1607642899"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1331910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Relicta",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 941570,
+      "release": {
+        "pc_release_date": "Aug 3, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mighty Polygon"
+        ],
+        "publishers": [
+          "Ravenscourt"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/941570/",
+        "steam_listing_url": "https://store.steampowered.com/app/941570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/941570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Relicta is a first-person physics-based puzzle game where you need to creatively combine magnetism and gravity to unravel the secrets of Chandra Base.",
+        "source": "https://store.steampowered.com/app/941570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Puzzle-Platformer",
+        "Casual",
+        "Exploration",
+        "Character Action Game",
+        "Female Protagonist",
+        "Action-Adventure",
+        "First-Person",
+        "Sci-fi",
+        "Story Rich",
+        "Puzzle",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=941570"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/relicta?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/relicta"
+        },
+        "steam": {
+          "positive_percent": 76.6,
+          "review_count": 235,
+          "positive_count": 180,
+          "negative_count": 55,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=941570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 25,
+          "source": "https://www.dekudeals.com/items/relicta",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 80,
+        "steam_median_hours": 1.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=941570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Supraland",
+        "Skully",
+        "Evan's Remains"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Relicta",
+        "images": [
+          {
+            "path": "2021-05/Relicta/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/header.jpg?t=1709556945",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/capsule_231x87.jpg?t=1709556945",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/capsule_184x69.jpg?t=1709556945",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/ss_871dc9c75c08569df8135d867c00743f0fac6014.1920x1080.jpg?t=1709556945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/ss_c84f76906a947c6408379555915975f70d47efe8.1920x1080.jpg?t=1709556945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/ss_cf2a20c76296d12224676072bdcc462264e332ab.1920x1080.jpg?t=1709556945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Relicta/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941570/ss_c54429f09a245dad56880b19e6aacabff118bdd0.1920x1080.jpg?t=1709556945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Relicta – Launch Trailer",
+          "video_id": "4sB4F0GPblk",
+          "watch_url": "https://www.youtube.com/watch?v=4sB4F0GPblk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/4sB4F0GPblk",
+          "note": "Trailer published by Ravenscourt."
+        },
+        "local_media_page": "2021-05/Relicta/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799688/movie.293x165.jpg?t=1599224949",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/941570/309894/bd83ba7f572164e03517f53bcb6a6a5c1b27bc13/1751166779/hls_264_master.m3u8?t=1599224949"
+          },
+          {
+            "title": "Launch Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794743/movie.293x165.jpg?t=1599222388",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/941570/301696/1fad5e24fb11d12c8470c4eb8079814d9e19918f/1751166774/hls_264_master.m3u8?t=1599222388"
+          },
+          {
+            "title": "Story Trailer_unrated",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789610/movie.293x165.jpg?t=1599222396",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/941570/292941/7d140a1caf9d7700a652a0cbc75287d80a7e7c6f/1751166772/hls_264_master.m3u8?t=1599222396"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=941570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Retimed",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 760810,
+      "release": {
+        "pc_release_date": "Dec 5, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Team Maniax"
+        ],
+        "publishers": [
+          "Stray Fawn Publishing",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/760810/",
+        "steam_listing_url": "https://store.steampowered.com/app/760810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/760810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Dash and dodge bullet clusters in nerve-wracking slow motion moments and challenge your friends online or offline to awesome and fast paced battles with up to 4 players!",
+        "source": "https://store.steampowered.com/app/760810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Online Co-Op",
+        "Comedy",
+        "Party Game",
+        "Casual",
+        "Shooter",
+        "Family Friendly",
+        "Local Co-Op",
+        "Sports",
+        "Co-op",
+        "Platformer",
+        "Local Multiplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=760810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Steam Cloud",
+          "Stats",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/retimed"
+        },
+        "steam": {
+          "positive_percent": 90.1,
+          "review_count": 142,
+          "positive_count": 128,
+          "negative_count": 14,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=760810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 128,
+        "steam_median_hours": 2.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=760810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fling to the Finish",
+        "Boomerang Fu",
+        "Levelhead"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Retimed",
+        "images": [
+          {
+            "path": "2021-05/Retimed/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/header.jpg?t=1750322220",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/capsule_231x87.jpg?t=1750322220",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/capsule_184x69.jpg?t=1750322220",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/ss_591d1f426f77e67dd1a2facf68edbe29f9d36d4d.1920x1080.jpg?t=1750322220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/ss_e88be3051c63f90c5e3975b8c4021545e92f08fb.1920x1080.jpg?t=1750322220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/ss_dfb5744e3bddb1c564be866e62aae3105409200f.1920x1080.jpg?t=1750322220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Retimed/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/760810/ss_687d39c825e39324fe901a3c81c53eec61b48fdf.1920x1080.jpg?t=1750322220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Retimed - Launch Trailer - Nintendo Switch",
+          "video_id": "hbMwkgli2Hw",
+          "watch_url": "https://www.youtube.com/watch?v=hbMwkgli2Hw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hbMwkgli2Hw",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-05/Retimed/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Retimed Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769081/movie.293x165.jpg?t=1576460310",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760810/256034/1132dd4a87d87010eff5bb744031f16fe3c58712/1751141265/hls_264_master.m3u8?t=1576460310"
+          },
+          {
+            "title": "Switch Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745844/movie.293x165.jpg?t=1576460318",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/760810/214326/827bbcfa65c4a4a3bbe88b4a5561062ae13ae2da/1751141265/hls_264_master.m3u8?t=1576460318"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=760810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Family Man",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 904360,
+      "release": {
+        "pc_release_date": "May 22, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Broken Bear Games"
+        ],
+        "publishers": [
+          "No More Robots"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/904360/",
+        "steam_listing_url": "https://store.steampowered.com/app/904360/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.19,
+        "source": "https://store.steampowered.com/app/904360/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You owe us money, Joe, and we plan to collect. We don't care where it comes from, but you'd better not skip town on us. Otherwise your family will be searching the river for your body.",
+        "source": "https://store.steampowered.com/app/904360/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "RPG",
+        "Violent",
+        "Choices Matter",
+        "FPS",
+        "Open World",
+        "First-Person",
+        "Sandbox",
+        "Exploration",
+        "Singleplayer",
+        "Action",
+        "Action RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=904360"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 76.5,
+          "review_count": 332,
+          "positive_count": 254,
+          "negative_count": 78,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=904360",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/family-man",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 310,
+        "steam_median_hours": 5.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=904360",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Shoppe Keep 2",
+        "Maneater",
+        "Supraland"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Family Man",
+        "images": [
+          {
+            "path": "2021-05/Family Man/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/header.jpg?t=1755249531",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/capsule_231x87.jpg?t=1755249531",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/capsule_184x69.jpg?t=1755249531",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/ss_c4f1ba45e139b77d6513c1de41b36c198285622b.1920x1080.jpg?t=1755249531",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/ss_836198ea0115ded80cb106600da54003768bf926.1920x1080.jpg?t=1755249531",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/ss_e3b47026e2d3c3b1a8b825b0edf334efc7ec72ee.1920x1080.jpg?t=1755249531",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Family Man/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904360/ss_dca4422158b625a14b54c456799d7b511d0f5e41.1920x1080.jpg?t=1755249531",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Family Man Launch Trailer",
+          "video_id": "3MwitSPFhNw",
+          "watch_url": "https://www.youtube.com/watch?v=3MwitSPFhNw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/3MwitSPFhNw",
+          "note": "Trailer published by No More Robots."
+        },
+        "local_media_page": "2021-05/Family Man/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786342/movie.293x165.jpg?t=1590160487",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/904360/287589/6c571c2493109c258b047a09dbdd53d5f19c43fe/1751160754/hls_264_master.m3u8?t=1590160487"
+          },
+          {
+            "title": "Launch Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783835/movie.293x165.jpg?t=1588345458",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/904360/282463/c0aa1ddd1911503044a600789eeae85312a5cc75/1751160753/hls_264_master.m3u8?t=1588345458"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=904360&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Vane",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1063310,
+      "release": {
+        "pc_release_date": "Jul 22, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Friend & Foe Games"
+        ],
+        "publishers": [
+          "Friend & Foe Games",
+          "Gamera Game"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1063310/",
+        "steam_listing_url": "https://store.steampowered.com/app/1063310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1063310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a ruined desert, a strange golden dust transforms a free-spirited bird into a determined young child, setting off a chain of events that will reshape the world itself.",
+        "source": "https://store.steampowered.com/app/1063310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Indie",
+        "Casual",
+        "Action",
+        "Exploration",
+        "Atmospheric",
+        "Puzzle",
+        "Flight"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1063310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 63,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/vane?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 51,
+          "source": "https://www.dekudeals.com/items/vane"
+        },
+        "steam": {
+          "positive_percent": 71.9,
+          "review_count": 171,
+          "positive_count": 123,
+          "negative_count": 48,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1063310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 69,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3.5,
+          "completionist_hours": 4.5,
+          "source": "https://www.dekudeals.com/items/vane",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 313,
+        "steam_median_hours": 5.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1063310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "STAR WARS™: Squadrons",
+        "Project Wingman",
+        "Bee Simulator"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-05/Vane",
+        "images": [
+          {
+            "path": "2021-05/Vane/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/header.jpg?t=1563834011",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/capsule_231x87.jpg?t=1563834011",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/capsule_184x69.jpg?t=1563834011",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/ss_2c055f3a01f961a5c4858caef257dceed02e3566.1920x1080.jpg?t=1563834011",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/ss_96cc51f0bbd0c04d2762eda489a7468bbcedd802.1920x1080.jpg?t=1563834011",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/ss_7cbe58b4a53cc6a7932ce5f131e57a65bb94ee34.1920x1080.jpg?t=1563834011",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-05/Vane/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063310/ss_6f9c0824e9d0eb4f31b23ee321015e33269c2062.1920x1080.jpg?t=1563834011",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Vane  - PlayStation Experience 2016: 2017 Reveal Trailer | PS4",
+          "video_id": "_d3bmmw7RWk",
+          "watch_url": "https://www.youtube.com/watch?v=_d3bmmw7RWk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_d3bmmw7RWk",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-05/Vane/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Vane Steam Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747986/movie.293x165.jpg?t=1555300397",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1063310/218250/42ccf28539a936b46751dec99b8befb03e453724/1751183381/hls_264_master.m3u8?t=1555300397"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/T9o8z/humble-bundle-may-2021-humble-choice-18-family-man-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1063310&cc=us&l=en"
+      }
+    }
+  ]
+}

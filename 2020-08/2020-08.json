@@ -1,0 +1,2663 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-08",
+  "retrieved_on": "2026-12-27",
+  "game_count": 13,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://barter.vg/bundle/5022/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "The two Hello Neighbor games counted as one choice.",
+    "Genesis Alpha One Deluxe Edition PC launch: https://www.team17.com/news/genesis-alpha-one-faq"
+  ],
+  "games": [
+    {
+      "name": "Vampyr",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 427290,
+      "release": {
+        "pc_release_date": "Jun 4, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DONTNOD Entertainment"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/427290/",
+        "steam_listing_url": "https://store.steampowered.com/app/427290/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/427290/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "London, 1918. You are newly-turned Vampyr Dr. Jonathan Reid. As a doctor, you must find a cure to save the city’s flu-ravaged citizens. As a Vampyr, you are cursed to feed on those you vowed to heal.",
+        "source": "https://store.steampowered.com/app/427290/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Vampires",
+        "RPG",
+        "Choices Matter",
+        "Story Rich",
+        "Open World",
+        "Singleplayer",
+        "Action",
+        "Atmospheric",
+        "Third Person",
+        "Dark Fantasy",
+        "Horror",
+        "Violent"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=427290"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/vampyr?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/vampyr"
+        },
+        "steam": {
+          "positive_percent": 77.7,
+          "review_count": 20551,
+          "positive_count": 15973,
+          "negative_count": 4578,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=427290",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 120,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/427290/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 74,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 29.5,
+          "completionist_hours": 41.5,
+          "source": "https://www.dekudeals.com/items/vampyr",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 467,
+        "steam_median_hours": 7.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=427290",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire: The Masquerade - Shadows of New York",
+        "Vampire: The Masquerade - Coteries of New York",
+        "GreedFall"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Vampyr",
+        "images": [
+          {
+            "path": "2020-08/Vampyr/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/header.jpg?t=1773669973",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/capsule_231x87.jpg?t=1773669973",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/capsule_184x69.jpg?t=1773669973",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/ss_740207e32d10ac52d02f2a6b19fdb1caa9f82998.1920x1080.jpg?t=1773669973",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/ss_ada32454cb4f959d341270f74ca6de70708abe5c.1920x1080.jpg?t=1773669973",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/ss_37c2e5c8466f86d3a7c6a31e67735f550a297e64.1920x1080.jpg?t=1773669973",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Vampyr/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427290/ss_8b37704b97ede8e0fa0cb8d32ed5bde6798cd2cc.1920x1080.jpg?t=1773669973",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Vampyr - Launch Trailer | PS4",
+          "video_id": "HgO7H932Vac",
+          "watch_url": "https://www.youtube.com/watch?v=HgO7H932Vac",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HgO7H932Vac",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-08/Vampyr/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Vampyr - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719980/movie.293x165.jpg?t=1529064778",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427290/168522/cd0d85fb437d37e9f122d26fc810a97312a68b61/1750529605/hls_264_master.m3u8?t=1529064778"
+          },
+          {
+            "title": "Vampyr - Launch Trailer (available)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719178/movie.293x165.jpg?t=1528369081",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427290/167187/5019544053db6e48d1558881cacbc06745160b93/1750529602/hls_264_master.m3u8?t=1528369081"
+          },
+          {
+            "title": "Vampyr - Becoming A Monster Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256715887/movie.293x165.jpg?t=1525342306",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427290/161165/18b78c53e68b47a9ae618bc2a324d4671c6b7eec/1750529581/hls_264_master.m3u8?t=1525342306"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=427290&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hello Neighbor",
+      "edition": "Hello Neighbor + Hide and Seek Collection",
+      "included_dlc": [],
+      "steam_app_id": 521890,
+      "release": {
+        "pc_release_date": "Dec 8, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dynamic Pixels"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/521890/",
+        "steam_listing_url": "https://store.steampowered.com/app/521890/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/521890/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hello Neighbor is a Stealth Horror Game about sneaking into your neighbor's house and figuring out what he's hiding in the basement. Play against an advanced AI that learns from your actions.",
+        "source": "https://store.steampowered.com/app/521890/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Sandbox",
+        "First-Person",
+        "Story Rich",
+        "Stealth",
+        "Survival Horror",
+        "Difficult",
+        "Action-Adventure",
+        "3D Platformer",
+        "Survival",
+        "3D",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=521890"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 42,
+          "source": "https://www.dekudeals.com/items/hello-neighbor"
+        },
+        "steam": {
+          "positive_percent": 88.2,
+          "review_count": 28369,
+          "positive_count": 25031,
+          "negative_count": 3338,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=521890",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 756,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/521890/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 18,
+          "source": "https://www.dekudeals.com/items/hello-neighbor",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 155,
+        "steam_median_hours": 2.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=521890",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Amnesia: Rebirth",
+        "Hello Neighbor: Hide and Seek",
+        "The Beast Inside"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Hello Neighbor",
+        "images": [
+          {
+            "path": "2020-08/Hello Neighbor/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/header.jpg?t=1789402399",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/308c93929a3f326131688936b7362074fa1548ec/capsule_231x87.jpg?t=1789402399",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/308c93929a3f326131688936b7362074fa1548ec/capsule_184x69.jpg?t=1789402399",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/ss_f4bf74bcbf51a0d3b5b7a0497018e824f2ec092c.1920x1080.jpg?t=1789402399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/ss_ac219a7c078de280a6ab21c39d925d3f1c8bb4a8.1920x1080.jpg?t=1789402399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/ss_462735bb24790570cadc9f6ed9fa5d456c2f8035.1920x1080.jpg?t=1789402399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521890/ss_dbd1c56e58f628d7978b2ef8f7f6b7106512366e.1920x1080.jpg?t=1789402399",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hello Neighbor Launch Trailer",
+          "video_id": "uXq6_0wUxi0",
+          "watch_url": "https://www.youtube.com/watch?v=uXq6_0wUxi0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uXq6_0wUxi0",
+          "note": "Trailer published by tinyBuildGAMES."
+        },
+        "local_media_page": "2020-08/Hello Neighbor/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hello Neighbor Halloween Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256699116/movie.293x165.jpg?t=1508938107",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/129868/c5f2c3129f2e3d136779776d37a330550c1c8003/1750543300/hls_264_master.m3u8?t=1508938107"
+          },
+          {
+            "title": "Hello Neighbor Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256671243/movie.293x165.jpg?t=1475167521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/73734/ac9d9d5f19c5794f47a22148c909e1bad649cf9f/1750543248/hls_264_master.m3u8?t=1475167521"
+          },
+          {
+            "title": "Hello Neighbor E3 2017 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256689508/movie.293x165.jpg?t=1499358305",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/112172/51e3922624f4dbee657bf62a936ad848df3ee880/1750543299/hls_264_master.m3u8?t=1499358305"
+          },
+          {
+            "title": "Hello Neighbor Trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256675207/movie.293x165.jpg?t=1479916672",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/81402/fc17f9f1bf7288fec35122534fdfeb241a54ebe5/1750543257/hls_264_master.m3u8?t=1479916672"
+          },
+          {
+            "title": "Hello Neighbor Trailer 3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256675206/movie.293x165.jpg?t=1479916682",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/81401/ae3c3583f9041086e29315beaa83955c22a67335/1750543254/hls_264_master.m3u8?t=1479916682"
+          },
+          {
+            "title": "Alone With You by Rockin Gaming",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256677140/movie.293x165.jpg?t=1482749989",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/521890/85002/c399d0b6370ab5eb78cb82c8d5e9fb120fa21bec/1750543261/hls_264_master.m3u8?t=1482749989"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=521890&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hello Neighbor: Hide and Seek",
+      "edition": "Hello Neighbor + Hide and Seek Collection",
+      "included_dlc": [],
+      "steam_app_id": 960420,
+      "release": {
+        "pc_release_date": "Dec 10, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dynamic Pixels"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/960420/",
+        "steam_listing_url": "https://store.steampowered.com/app/960420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/960420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hello Neighbor: Hide and Seek follows the tragic story of the Neighbor’s family in this dramatic prequel to Hello Neighbor. Experience playing a game of hide-and-seek with your brother as you both deal with the loss of a family member.",
+        "source": "https://store.steampowered.com/app/960420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Adventure",
+        "Singleplayer",
+        "First-Person",
+        "Puzzle",
+        "Stealth",
+        "Story Rich",
+        "Family Friendly",
+        "Difficult",
+        "Indie",
+        "Puzzle-Platformer",
+        "3D Platformer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=960420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 38,
+          "source": "https://www.dekudeals.com/items/hello-neighbor-hide-seek"
+        },
+        "steam": {
+          "positive_percent": 87.5,
+          "review_count": 1276,
+          "positive_count": 1117,
+          "negative_count": 159,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=960420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 33,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/960420/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 8.5,
+          "source": "https://www.dekudeals.com/items/hello-neighbor-hide-seek",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 3,
+        "steam_median_hours": 0.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=960420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hello Neighbor",
+        "Amnesia: Rebirth",
+        "In Sound Mind"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Hello Neighbor- Hide and Seek",
+        "images": [
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/header.jpg?t=1781539183",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/93294cf2a3a0320363ed0c343a160316ee087940/capsule_231x87.jpg?t=1781539183",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/93294cf2a3a0320363ed0c343a160316ee087940/capsule_184x69.jpg?t=1781539183",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/ss_d72ed24f6b12e5a4f35620e9b1afa1448a3f44e0.1920x1080.jpg?t=1781539183",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/ss_2274c9a18619ba43762876eb8d182726c467536e.1920x1080.jpg?t=1781539183",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/ss_ab0e8a295a5b8eae24659105e10ae3d114271c81.1920x1080.jpg?t=1781539183",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Hello Neighbor- Hide and Seek/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960420/ss_db1f3393312eefab5552cfd24c279e6e63551479.1920x1080.jpg?t=1781539183",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hello Neighbor: Hide and Seek - Out Now on Steam",
+          "video_id": "ukxvhmSdQOY",
+          "watch_url": "https://www.youtube.com/watch?v=ukxvhmSdQOY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ukxvhmSdQOY",
+          "note": "Trailer published by tinyBuildGAMES."
+        },
+        "local_media_page": "2020-08/Hello Neighbor- Hide and Seek/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hello Neighbor: Hide & Seek Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765490/movie.293x165.jpg?t=1572259829",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/960420/249558/443ffe48770021bd69052708cea8449e81733d78/1751169076/hls_264_master.m3u8?t=1572259829"
+          },
+          {
+            "title": "Hello Neighbor: Hide & Seek Coming Soon on Steam Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762754/movie.293x165.jpg?t=1569516839",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/960420/244360/95d6baa3d6dd367c7ed7665170c5fd63a26cbdc6/1751169075/hls_264_master.m3u8?t=1569516839"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=960420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Wargroove",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 607050,
+      "release": {
+        "pc_release_date": "Feb 1, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Chucklefish"
+        ],
+        "publishers": [
+          "Chucklefish"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/607050/",
+        "steam_listing_url": "https://store.steampowered.com/app/607050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/607050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Take to the battlefield with Wargroove, a strategy game for up to 4 players! Choose your Commander and wage turn-based war on battling factions. Design and share maps, cut-scenes and campaigns with easy-to-use editors and in-depth customization tools!",
+        "source": "https://store.steampowered.com/app/607050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Pixel Graphics",
+        "Turn-Based Strategy",
+        "Tactical RPG",
+        "Indie",
+        "Strategy RPG",
+        "Turn-Based",
+        "Tactical",
+        "Multiplayer",
+        "Singleplayer",
+        "Local Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=607050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Turn Notifications",
+          "Includes level editor",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wargroove?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/wargroove"
+        },
+        "steam": {
+          "positive_percent": 83.3,
+          "review_count": 4038,
+          "positive_count": 3363,
+          "negative_count": 675,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=607050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20,
+          "main_plus_extras_hours": 38,
+          "completionist_hours": 84.5,
+          "source": "https://www.dekudeals.com/items/wargroove",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 364,
+        "steam_median_hours": 6.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=607050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fae Tactics",
+        "Fell Seal: Arbiter's Mark",
+        "Fort Triumph"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Wargroove",
+        "images": [
+          {
+            "path": "2020-08/Wargroove/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ff97fb341a6cbe0c5fe1e41d781b958a76d7393a/header.jpg?t=1776764630",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/capsule_231x87.jpg?t=1776764630",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/capsule_184x69.jpg?t=1776764630",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_e457861ccc57d21b4ce6ee7a116bcfdab9b23cb9.1920x1080.jpg?t=1776764630",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_1c6b19b677aa872e6f3a7c4451076d630ca273d8.1920x1080.jpg?t=1776764630",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_6603b30a3e75cfe75c36d750fba8cb90a816f167.1920x1080.jpg?t=1776764630",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Wargroove/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_71e3e8395adecd013280c37e24d33197c3cb2223.1920x1080.jpg?t=1776764630",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wargroove - Launch Trailer",
+          "video_id": "dIsK2eHeL8A",
+          "watch_url": "https://www.youtube.com/watch?v=dIsK2eHeL8A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dIsK2eHeL8A",
+          "note": "Trailer published by Chucklefish."
+        },
+        "local_media_page": "2020-08/Wargroove/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256742194/movie.293x165.jpg?t=1550074683",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607050/207793/2071cee5f0aacc3d493c30b62659db06e68ef64c/1751123739/hls_264_master.m3u8?t=1550074683"
+          },
+          {
+            "title": "Gameplay Trailer - Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741680/movie.293x165.jpg?t=1549277435",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607050/206874/0ece70f01910181f9682fe9e817c1d75d589bd77/1751123739/hls_264_master.m3u8?t=1549277435"
+          },
+          {
+            "title": "Cinematic Trailer - Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741682/movie.293x165.jpg?t=1549277443",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/607050/206876/73f281ff9c6ab90c2dd412aad2763334a6b27709/1751123739/hls_264_master.m3u8?t=1549277443"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=607050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Call of Cthulhu®",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 399810,
+      "release": {
+        "pc_release_date": "Oct 29, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cyanide Studio"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/399810/",
+        "steam_listing_url": "https://store.steampowered.com/app/399810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/399810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "1924. Private Investigator Pierce is sent to look into the tragic death of the Hawkins family. Plunge into a world of creeping madness and cosmic horror. Cryptic clues, shadowy figures, and pure terror bar your way as you fight to retain your sanity and solve an otherworldly mystery.",
+        "source": "https://store.steampowered.com/app/399810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Lovecraftian",
+        "Horror",
+        "Psychological Horror",
+        "Detective",
+        "Adventure",
+        "Atmospheric",
+        "Story Rich",
+        "Singleplayer",
+        "Mystery",
+        "First-Person",
+        "RPG",
+        "Walking Simulator"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=399810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/call-of-cthulhu"
+        },
+        "steam": {
+          "positive_percent": 79.1,
+          "review_count": 11083,
+          "positive_count": 8762,
+          "negative_count": 2321,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=399810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 51,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/399810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 74,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/call-of-cthulhu",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 193,
+        "steam_median_hours": 3.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=399810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SIMULACRA",
+        "SONG OF HORROR COMPLETE EDITION",
+        "Stygian: Reign of the Old Ones"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Call of Cthulhu®",
+        "images": [
+          {
+            "path": "2020-08/Call of Cthulhu®/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/header.jpg?t=1728650289",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/capsule_231x87.jpg?t=1728650289",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/capsule_184x69.jpg?t=1728650289",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/ss_311e70919dec6a8bcb4300ea4f31984d3443ab98.1920x1080.jpg?t=1728650289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/ss_eb66f65a7d87eb744b68924251e581a757af0d4f.1920x1080.jpg?t=1728650289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/ss_b729a3321b8876be9e3640af0d9ae0237b672657.1920x1080.jpg?t=1728650289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Call of Cthulhu®/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/399810/ss_fa8c8ff47ff2faab40fa91fd0b65324f96af6422.1920x1080.jpg?t=1728650289",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Call of Cthulhu - Launch Trailer",
+          "video_id": "hjarh35CEYM",
+          "watch_url": "https://www.youtube.com/watch?v=hjarh35CEYM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hjarh35CEYM",
+          "note": "Trailer published by Focus Entertainment."
+        },
+        "local_media_page": "2020-08/Call of Cthulhu®/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Call of Cthulhu - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735054/movie.293x165.jpg?t=1541772039",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/399810/195161/22c8c6d0b1cd5dbc4bd252dc8659c9db5ded6fd4/1751278103/hls_264_master.m3u8?t=1541772039"
+          },
+          {
+            "title": "Call of Cthulhu - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256733255/movie.293x165.jpg?t=1540548134",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/399810/192230/baf96defd0803f2c830b6832cd204d03bd3a4869/1751278102/hls_264_master.m3u8?t=1540548134"
+          },
+          {
+            "title": "Call of Cthulhu - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256729749/movie.293x165.jpg?t=1537439930",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/399810/186063/707f6bcec9327182b8570cf8ff7c1f9e332b4605/1751278102/hls_264_master.m3u8?t=1537439930"
+          },
+          {
+            "title": "Call of Cthulhu - Gamescom Trailer 2018",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256726642/movie.293x165.jpg?t=1535018938",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/399810/180764/4b3f6a36331e8d5c5558574e395b6dbd11f4c3a8/1751278101/hls_264_master.m3u8?t=1535018938"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=399810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Little Big Workshop",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 574720,
+      "release": {
+        "pc_release_date": "Oct 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mirage Game Studios"
+        ],
+        "publishers": [
+          "THQ Nordic Mobile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/574720/",
+        "steam_listing_url": "https://store.steampowered.com/app/574720/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/574720/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Manage your workers, stations, machines and create awesome stuff as your little big workshop grows into your dream factory!",
+        "source": "https://store.steampowered.com/app/574720/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Strategy",
+        "Management",
+        "Building",
+        "Resource Management",
+        "Economy",
+        "Automation",
+        "Sandbox",
+        "Singleplayer",
+        "Crafting",
+        "Cute",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=574720"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/little-big-workshop?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/little-big-workshop"
+        },
+        "steam": {
+          "positive_percent": 84.8,
+          "review_count": 2528,
+          "positive_count": 2145,
+          "negative_count": 383,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=574720",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 26.5,
+          "source": "https://www.dekudeals.com/items/little-big-workshop",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 222,
+        "steam_median_hours": 3.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=574720",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "shapez",
+        "Hammerting",
+        "Autonauts"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Little Big Workshop",
+        "images": [
+          {
+            "path": "2020-08/Little Big Workshop/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/4ff5560c7503df436fd54fc6c28296e2c56df826/header.jpg?t=1793707977",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/96be68f62a4fcf87dee30f6e41744648352910ec/capsule_231x87.jpg?t=1793707977",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/96be68f62a4fcf87dee30f6e41744648352910ec/capsule_184x69.jpg?t=1793707977",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/ss_f6b9ae50ddab14e5c03132c322ba02c42917fb64.1920x1080.jpg?t=1793707977",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/ss_c0c5519875f1d04daeab2bd57ca86a59e258e2c6.1920x1080.jpg?t=1793707977",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/ss_a44944f54126e056efc1953063f23b13c1ce5b41.1920x1080.jpg?t=1793707977",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Little Big Workshop/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/ss_63ff33b6a81193fdf1f6227889d57738a650b815.1920x1080.jpg?t=1793707977",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Little Big Workshop | Release Trailer",
+          "video_id": "1IjACT5dh7A",
+          "watch_url": "https://www.youtube.com/watch?v=1IjACT5dh7A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1IjACT5dh7A",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2020-08/Little Big Workshop/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734652/movie.293x165.jpg?t=1683894207",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/574720/194449/7a70ea4db9dff035c03c4ed214edfab71e859d62/1751303783/hls_264_master.m3u8?t=1683894207"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=574720&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Genesis Alpha One Deluxe Edition",
+      "edition": "Deluxe Edition",
+      "included_dlc": [],
+      "steam_app_id": 712190,
+      "release": {
+        "pc_release_date": "Jan 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Radiation Blue"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/712190/",
+        "steam_listing_url": "https://store.steampowered.com/app/712190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/712190/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hyperjump into the dark recesses of space with Genesis Alpha One - a roguelike FPS where you must build, maintain and navigate your ship through a galaxy filled with hostile alien and human threats. Explore, create and survive the militarized space race in order to secure humanity’s future.",
+        "source": "https://store.steampowered.com/app/712190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Sci-fi",
+        "Action Roguelike",
+        "FPS",
+        "Base-Building",
+        "Open World",
+        "Rogue-lite",
+        "Management",
+        "Horror",
+        "Building",
+        "Space Sim",
+        "Survival",
+        "First-Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=712190"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 67,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/genesis-alpha-one?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/genesis-alpha-one"
+        },
+        "steam": {
+          "positive_percent": 73.3,
+          "review_count": 1572,
+          "positive_count": 1153,
+          "negative_count": 419,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=712190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 58.5,
+          "completionist_hours": 106.5,
+          "source": "https://www.dekudeals.com/items/genesis-alpha-one",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 530,
+        "steam_median_hours": 8.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=712190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SimpleRockets 2 (Juno: New Origins)",
+        "Roboquest",
+        "Generation Zero®"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Genesis Alpha One Deluxe Edition",
+        "images": [
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/header.jpg?t=1797948168",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/capsule_231x87.jpg?t=1797948168",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/capsule_184x69.jpg?t=1797948168",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/ss_34dff15799aca49e367dc37efc12861362f3295a.1920x1080.jpg?t=1797948168",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/ss_1ad69c05220842de4307ea644383de10513db2a1.1920x1080.jpg?t=1797948168",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/ss_73ced7def34b5d1f973d89f442d8f92cfc04fd0d.1920x1080.jpg?t=1797948168",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Genesis Alpha One Deluxe Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/712190/ss_9e7f2d88b53a6cf94535c1b3f96dfb114e5d3c18.1920x1080.jpg?t=1797948168",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Genesis Alpha One - Launch Trailer | PS4",
+          "video_id": "DaspPjO1b9g",
+          "watch_url": "https://www.youtube.com/watch?v=DaspPjO1b9g",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DaspPjO1b9g",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-08/Genesis Alpha One Deluxe Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Genesis Alpha One - Ship Assault Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798698/movie.293x165.jpg?t=1598534683",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/712190/308269/62530ad0b86a99a7b1a15ffc831777cabc69eb6d/1750574803/hls_264_master.m3u8?t=1598534683"
+          },
+          {
+            "title": "Genesis Alpha One Deluxe Edition - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256776186/movie.293x165.jpg?t=1582639059",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/712190/268750/be407a29196be792f90597cc70ab137ad8d14a26/1750574344/hls_264_master.m3u8?t=1582639059"
+          },
+          {
+            "title": "Genesis Alpha One - Deluxe Edition",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256774160/movie.293x165.jpg?t=1580997300",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/712190/265173/e1eb1585e3bf12f08b20a20ac63379a2fb687468/1750574232/hls_264_master.m3u8?t=1580997300"
+          },
+          {
+            "title": "Landing trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256711651/movie.293x165.jpg?t=1521130319",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/712190/152189/848844828fafa9e7f34e753d6ac16e74f4fbb82a/1750574221/hls_264_master.m3u8?t=1521130319"
+          },
+          {
+            "title": "E3 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256705930/movie.293x165.jpg?t=1517833937",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/712190/141959/a3fc6736b03bb9a902e11b548e8f51b746b60f9e/1750574220/hls_264_master.m3u8?t=1517833937"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=712190&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Automachef",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 984800,
+      "release": {
+        "pc_release_date": "Jul 23, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rhombico Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/984800/",
+        "steam_listing_url": "https://store.steampowered.com/app/984800/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.24,
+        "source": "https://store.steampowered.com/app/984800/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to Automachef, a resource management puzzler where you design kitchens, program machinery and watch your genius come to life! It’s time to engineer tomorrow’s kitchen, today!",
+        "source": "https://store.steampowered.com/app/984800/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Indie",
+        "Automation",
+        "Puzzle",
+        "Resource Management",
+        "Funny",
+        "Programming",
+        "Cooking",
+        "Management",
+        "Strategy",
+        "Singleplayer",
+        "Tactical"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=984800"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/automachef?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/automachef"
+        },
+        "steam": {
+          "positive_percent": 75.2,
+          "review_count": 529,
+          "positive_count": 398,
+          "negative_count": 131,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=984800",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 35.5,
+          "completionist_hours": 44.5,
+          "source": "https://www.dekudeals.com/items/automachef",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 194,
+        "steam_median_hours": 3.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=984800",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SHENZHEN I/O",
+        "Autonauts",
+        "Opus Magnum"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Automachef",
+        "images": [
+          {
+            "path": "2020-08/Automachef/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/header.jpg?t=1797862899",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/capsule_231x87.jpg?t=1797862899",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/capsule_184x69.jpg?t=1797862899",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/ss_33500c8ab3e6b68fcabdbf4dfb09bbce7ab54b53.1920x1080.jpg?t=1797862899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/ss_076a5e23ae57c96295b895953e7546d7eafb6e97.1920x1080.jpg?t=1797862899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/ss_a681e4b1906a8092f3ad07121c8b194905ddf83b.1920x1080.jpg?t=1797862899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Automachef/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/984800/ss_5e29a7908a67936775087e4e860644baab8bd345.1920x1080.jpg?t=1797862899",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Automachef - Launch Trailer - Nintendo Switch",
+          "video_id": "I3GrbdVA1rA",
+          "watch_url": "https://www.youtube.com/watch?v=I3GrbdVA1rA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/I3GrbdVA1rA",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2020-08/Automachef/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908115/movie.293x165.jpg?t=1666605657",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/984800/500197/4f2178c0e84d50ee09c7d7eaecad2be8d5b84f99/1751172299/hls_264_master.m3u8?t=1666605657"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=984800&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Through the Darkest of Times",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1003090,
+      "release": {
+        "pc_release_date": "Jan 30, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Paintbucket Games"
+        ],
+        "publishers": [
+          "THQ Nordic Mobile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1003090/",
+        "steam_listing_url": "https://store.steampowered.com/app/1003090/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1003090/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Berlin 1933. “Adolf Hitler is chancellor!” We all know the consequences this message bore. Unspeakable horrors and suffering would sweep across the world. Few would stand and fight the monstrosity that was the German Reich. Will you? Lead an underground resistance group Through the Darkest of Times.",
+        "source": "https://store.steampowered.com/app/1003090/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Indie",
+        "Adventure",
+        "World War II",
+        "Historical",
+        "Choices Matter",
+        "Story Rich",
+        "Management",
+        "Atmospheric",
+        "Multiple Endings",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1003090"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/through-the-darkest-of-times"
+        },
+        "steam": {
+          "positive_percent": 85.4,
+          "review_count": 787,
+          "positive_count": 672,
+          "negative_count": 115,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1003090",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/through-the-darkest-of-times",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 250,
+        "steam_median_hours": 4.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1003090",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Partisans 1941",
+        "Men of War: Assault Squad 2",
+        "Hell Let Loose"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/Through the Darkest of Times",
+        "images": [
+          {
+            "path": "2020-08/Through the Darkest of Times/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/c24b54da117e331be6537d624dc3fb9df96070ca/header.jpg?t=1793712485",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/56e51a2a9fd0c91ee01bb47e08577be6caf3e8a6/capsule_231x87.jpg?t=1793712485",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/56e51a2a9fd0c91ee01bb47e08577be6caf3e8a6/capsule_184x69.jpg?t=1793712485",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/ss_bbbf159d2c000ef64180bee92bcdc17d3b653e02.1920x1080.jpg?t=1793712485",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/ss_ddd0841f9e8ec6465dc3f2d3bf2f51c18d072e4c.1920x1080.jpg?t=1793712485",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/ss_0eb22a1b528c6eb721f4efdacbda07ac1d606f2f.1920x1080.jpg?t=1793712485",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/Through the Darkest of Times/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003090/ss_6f147249303d733a727b56478ca6377368434464.1920x1080.jpg?t=1793712485",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Through The Darkest Of Times // Official Cinematic Trailer",
+          "video_id": "PATk-zo1RGM",
+          "watch_url": "https://www.youtube.com/watch?v=PATk-zo1RGM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/PATk-zo1RGM",
+          "note": "Trailer published by THQ Nordic Mobile."
+        },
+        "local_media_page": "2020-08/Through the Darkest of Times/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Through the Darkest of Times - Release Trailer // EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773722/movie.293x165.jpg?t=1684232968",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1003090/264341/77b572a10b132754b5e44dba8fef8b79fff57479/1751174882/hls_264_master.m3u8?t=1684232968"
+          },
+          {
+            "title": "Through the Darkest of Times - Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750487/movie.293x165.jpg?t=1684232972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1003090/222761/3a11857e3f28c9857c3498ed5b2eb57b97aef25d/1751174880/hls_264_master.m3u8?t=1684232972"
+          },
+          {
+            "title": "Through the Darkest of Times // EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741855/movie.293x165.jpg?t=1684232976",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1003090/207184/acad727bb6d07acbdf17d5b682ab54e21b652fc8/1751174878/hls_264_master.m3u8?t=1684232976"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1003090&cc=us&l=en"
+      }
+    },
+    {
+      "name": "American Fugitive",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 934780,
+      "release": {
+        "pc_release_date": "May 21, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fallen Tree Games Ltd"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/934780/",
+        "steam_listing_url": "https://store.steampowered.com/app/934780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/934780/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "FREE UPDATE; STATE OF EMERGENCY, OUT NOW! Framed for your father’s murder, you’ll need to do whatever it takes to unveil the real culprit. Tackle thrilling missions for the criminal underworld - just don’t let the cops track you down!",
+        "source": "https://store.steampowered.com/app/934780/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Open World",
+        "Adventure",
+        "Top-Down",
+        "Indie",
+        "Sandbox",
+        "Crime",
+        "Top-Down Shooter",
+        "Driving",
+        "Isometric",
+        "Singleplayer",
+        "Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=934780"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Save Anytime",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 66,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/american-fugitive?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/american-fugitive"
+        },
+        "steam": {
+          "positive_percent": 77.0,
+          "review_count": 1983,
+          "positive_count": 1527,
+          "negative_count": 456,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=934780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 24,
+          "source": "https://www.dekudeals.com/items/american-fugitive",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 238,
+        "steam_median_hours": 3.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=934780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Rustler (Grand Theft Horse)",
+        "The Ascent",
+        "GARAGE: Bad Trip"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/American Fugitive",
+        "images": [
+          {
+            "path": "2020-08/American Fugitive/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/header.jpg?t=1747737241",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/capsule_231x87.jpg?t=1747737241",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/capsule_184x69.jpg?t=1747737241",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/ss_876f45b92cea71606ab5aeb7fa5f42771cbdf9b0.1920x1080.jpg?t=1747737241",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/ss_b3cc70eb7fdb4c82f17ae0b5fc44a77ac122471b.1920x1080.jpg?t=1747737241",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/ss_6667268134ec950569a866d0f3ac949b56954ceb.1920x1080.jpg?t=1747737241",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/American Fugitive/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934780/ss_ca475f1c53e477e5cb1efe11ba72f4cfd727c540.1920x1080.jpg?t=1747737241",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "American Fugitive - Official Gameplay Trailer | PS4",
+          "video_id": "tXUqCIr9uo4",
+          "watch_url": "https://www.youtube.com/watch?v=tXUqCIr9uo4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/tXUqCIr9uo4",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-08/American Fugitive/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "American Fugitive: State of Emergency Update - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767175/movie.293x165.jpg?t=1574690415",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/934780/252552/14747f4428d3e09742b501da7dd2758bd288a25b/1750597985/hls_264_master.m3u8?t=1574690415"
+          },
+          {
+            "title": "American Fugitive - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748888/movie.293x165.jpg?t=1558533565",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/934780/219905/057ccc41529e35c837c5784d53fa78e93769c73f/1750597971/hls_264_master.m3u8?t=1558533565"
+          },
+          {
+            "title": "American Fugitive - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751236/movie.293x165.jpg?t=1558443640",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/934780/224290/a9a4ac59c83701c26e7fca6ebcaf38e9d3bb7b08/1750597979/hls_264_master.m3u8?t=1558443640"
+          },
+          {
+            "title": "American Fugitive - Official Announcement Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256743983/movie.293x165.jpg?t=1551797639",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/934780/210973/d7c48722b8d9d22c365d8ae8b061bb9ab7c539bb/1750597950/hls_264_master.m3u8?t=1551797639"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=934780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Coma 2: Vicious Sisters",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1045720,
+      "release": {
+        "pc_release_date": "Jan 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dvora Studio Co., Ltd."
+        ],
+        "publishers": [
+          "Headup"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1045720/",
+        "steam_listing_url": "https://store.steampowered.com/app/1045720/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/1045720/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Coma 2: Vicious Sisters is a Korean survival horror-adventure. Venture from your deserted school to survive the horrors of the night. Explore the surrounding Sehwa district and uncover the shadow realm's dark secrets. Use everything at your disposal to avoid a demoness hellbent on killing you!",
+        "source": "https://store.steampowered.com/app/1045720/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Adventure",
+        "Indie",
+        "Singleplayer",
+        "Survival Horror",
+        "Action",
+        "Female Protagonist",
+        "2D",
+        "Anime",
+        "Story Rich",
+        "Survival",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1045720"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-coma-2-vicious-sisters?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/the-coma-2-vicious-sisters"
+        },
+        "steam": {
+          "positive_percent": 95.8,
+          "review_count": 2835,
+          "positive_count": 2717,
+          "negative_count": 118,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1045720",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 25,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1045720/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/the-coma-2-vicious-sisters",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 244,
+        "steam_median_hours": 4.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1045720",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darkwood",
+        "The Dark Pictures Anthology: Little Hope",
+        "The Beast Inside"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/The Coma 2- Vicious Sisters",
+        "images": [
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/header.jpg?t=1783989609",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/capsule_231x87.jpg?t=1783989609",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/capsule_184x69.jpg?t=1783989609",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/ss_5551af82ac74626f4c605981207397eda5f4ea81.1920x1080.jpg?t=1783989609",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/ss_e08890d9389018803eb91b1fb308c1f71f09ca75.1920x1080.jpg?t=1783989609",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/ss_ef88b35eb69ebb2eb082c0b58e5d93501fe43f48.1920x1080.jpg?t=1783989609",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/The Coma 2- Vicious Sisters/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045720/ss_5f9517c6912d5882e5ed10428e733eecbb1d9ee6.1920x1080.jpg?t=1783989609",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Coma 2: Vicious Sisters | Launch Trailer [GOG]",
+          "video_id": "OU6HCqRCkk0",
+          "watch_url": "https://www.youtube.com/watch?v=OU6HCqRCkk0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OU6HCqRCkk0",
+          "note": "Trailer published by GOG."
+        },
+        "local_media_page": "2020-08/The Coma 2- Vicious Sisters/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Coma 2: Vicious Sisters - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758732/movie.293x165.jpg?t=1565675568",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1045720/237625/02eb358ebf746bab59bf9cd7e8736811065e19ee/1751180912/hls_264_master.m3u8?t=1565675568"
+          },
+          {
+            "title": "The Coma 2: Vicious Sisters - Live Action",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256766372/movie.293x165.jpg?t=1572937837",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1045720/251180/9655244db092cb05147f96f704ebbbd6dcf30973/1751180913/hls_264_master.m3u8?t=1572937837"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1045720&cc=us&l=en"
+      }
+    },
+    {
+      "name": "We Were Here Together",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 865360,
+      "release": {
+        "pc_release_date": "Oct 10, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Total Mayhem Games"
+        ],
+        "publishers": [
+          "Total Mayhem Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/865360/",
+        "steam_listing_url": "https://store.steampowered.com/app/865360/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 4.93,
+        "source": "https://store.steampowered.com/app/865360/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "As we explore these frozen wastes, misfortune strikes once again. Through the fierce blizzard, a flare lights the sky, followed by a cry for help over the radio - broken, dying... No one else can come to their rescue. Can we make it back - together?",
+        "source": "https://store.steampowered.com/app/865360/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Online Co-Op",
+        "Co-op Campaign",
+        "Escape Room",
+        "Story Rich",
+        "Co-op",
+        "Exploration",
+        "Multiplayer",
+        "Adventure",
+        "Linear",
+        "Action-Adventure",
+        "Horror"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=865360"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/we-were-here-together?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/we-were-here-together"
+        },
+        "steam": {
+          "positive_percent": 81.9,
+          "review_count": 14677,
+          "positive_count": 12024,
+          "negative_count": 2653,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=865360",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 71,
+            "review_count": 52,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/865360/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 9,
+          "source": "https://isthereanydeal.com/game/we-were-here-together/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 311,
+        "steam_median_hours": 5.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=865360",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Trine 4: The Nightmare Prince",
+        "Morkredd",
+        "Amnesia: Rebirth"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/We Were Here Together",
+        "images": [
+          {
+            "path": "2020-08/We Were Here Together/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/header.jpg?t=1792420725",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ddf36724716bf8b6f3b09104ca412e49da6dbce4/capsule_231x87.jpg?t=1792420725",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ddf36724716bf8b6f3b09104ca412e49da6dbce4/capsule_184x69.jpg?t=1792420725",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ss_541cc35fb93e274f24adfb10dcaacaf42401ce28.1920x1080.jpg?t=1792420725",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ss_b12a02e1bf0409d21edb8b95095121f87cc9e1b7.1920x1080.jpg?t=1792420725",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ss_fd4fcc012edd05b4ff45e2ec8b14bfd494ae5db4.1920x1080.jpg?t=1792420725",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/We Were Here Together/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/ss_312322e8fe0a012d62566e8f7013ddd7a3defcd3.1920x1080.jpg?t=1792420725",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "We Were Here Together | Official Release Trailer",
+          "video_id": "XhE5mPCHdY4",
+          "watch_url": "https://www.youtube.com/watch?v=XhE5mPCHdY4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XhE5mPCHdY4",
+          "note": "Trailer published by Total Mayhem Games."
+        },
+        "local_media_page": "2020-08/We Were Here Together/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Official Release Trailer (new)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764238/movie.293x165.jpg?t=1570718634",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/865360/247122/8d4283e3a67ba07f14bd8767aa54953b18f1c489/1750591002/hls_264_master.m3u8?t=1570718634"
+          },
+          {
+            "title": "Official Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256728372/movie.293x165.jpg?t=1570712581",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/865360/183829/f178c9311eab90181b000703b3e734803b0f6d02/1750590987/hls_264_master.m3u8?t=1570712581"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=865360&cc=us&l=en"
+      }
+    },
+    {
+      "name": "A Case of Distrust",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 717610,
+      "release": {
+        "pc_release_date": "Feb 8, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "An Open Ben"
+        ],
+        "publishers": [
+          "An Open Ben"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/717610/",
+        "steam_listing_url": "https://store.steampowered.com/app/717610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/717610/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A Case of Distrust is a narrative mystery from 1924 San Francisco. Play as private investigator Phyllis Cadence Malone in this historical 2D adventure game.",
+        "source": "https://store.steampowered.com/app/717610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Choose Your Own Adventure",
+        "Interactive Fiction",
+        "Visual Novel",
+        "Detective",
+        "Mystery",
+        "Investigation",
+        "Point & Click",
+        "Female Protagonist",
+        "Noir",
+        "Historical",
+        "Choices Matter",
+        "Dynamic Narration"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=717610"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/a-case-of-distrust/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/a-case-of-distrust"
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 305,
+          "positive_count": 264,
+          "negative_count": 41,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=717610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 3.5,
+          "source": "https://www.dekudeals.com/items/a-case-of-distrust",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 133,
+        "steam_median_hours": 2.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=717610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Suzerain",
+        "Werewolf: The Apocalypse — Heart of the Forest",
+        "Backbone (Tails Noir)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-08/A Case of Distrust",
+        "images": [
+          {
+            "path": "2020-08/A Case of Distrust/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/header.jpg?t=1748877225",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/capsule_231x87.jpg?t=1748877225",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/capsule_184x69.jpg?t=1748877225",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/ss_fcdb060d759ed7efbff411150748f47aad2e727d.1920x1080.jpg?t=1748877225",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/ss_9c8b18365064899b5071135695d798bffcd3f3d8.1920x1080.jpg?t=1748877225",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/ss_7216d163bf538bde7988f17990d9708030c9762e.1920x1080.jpg?t=1748877225",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-08/A Case of Distrust/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717610/ss_9f33805bae72bc8972f5c60316cbd6fc6eb947f0.1920x1080.jpg?t=1748877225",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "A Case of Distrust - Launch Trailer",
+          "video_id": "qPaSwKGiJcg",
+          "watch_url": "https://www.youtube.com/watch?v=qPaSwKGiJcg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qPaSwKGiJcg",
+          "note": "Trailer published by Serenity Forge."
+        },
+        "local_media_page": "2020-08/A Case of Distrust/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256706723/movie.293x165.jpg?t=1748709002",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/717610/143340/98506f33679d1dbfa69134007e886daa27efb09a/1751135441/hls_264_master.m3u8?t=1748709002"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256696887/movie.293x165.jpg?t=1748709005",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/717610/125766/4637a8bbcccb16539eb6016444bf7705f7b4a15c/1751135439/hls_264_master.m3u8?t=1748709005"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/i19I3/humble-bundle-august-2020-humble-choice-9-call-of-cthulhu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=717610&cc=us&l=en"
+      }
+    }
+  ]
+}

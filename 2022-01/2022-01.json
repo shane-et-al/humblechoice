@@ -1,0 +1,2070 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-01",
+  "retrieved_on": "2026-12-27",
+  "game_count": 10,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/01/humble-choice-gets-iron-harvest-and-mafia-definitive-edition/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Mafia: Definitive Edition",
+      "edition": "Definitive Edition",
+      "included_dlc": [],
+      "steam_app_id": 1030840,
+      "release": {
+        "pc_release_date": "Sep 24, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hangar 13"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1030840/",
+        "steam_listing_url": "https://store.steampowered.com/app/1030840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1030840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An inadvertent brush with the mob thrusts cabdriver Tommy Angelo into the world of organized crime. Initially uneasy about falling in with the Salieri family, the rewards become too big to ignore.",
+        "source": "https://store.steampowered.com/app/1030840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Crime",
+        "Story Rich",
+        "Action",
+        "Singleplayer",
+        "Adventure",
+        "Sexual Content",
+        "Multiplayer",
+        "Third-Person Shooter",
+        "Remake",
+        "Violent",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1030840"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/mafia-definitive-edition?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/mafia-definitive-edition"
+        },
+        "steam": {
+          "positive_percent": 86.9,
+          "review_count": 90946,
+          "positive_count": 79023,
+          "negative_count": 11923,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1030840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 88,
+            "review_count": 857,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1030840/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 24.5,
+          "source": "https://www.dekudeals.com/items/mafia-definitive-edition",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 637,
+        "steam_median_hours": 10.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1030840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yakuza Kiwami 2",
+        "Rustler (Grand Theft Horse)",
+        "Yakuza 3 Remastered"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Mafia- Definitive Edition",
+        "images": [
+          {
+            "path": "2022-01/Mafia- Definitive Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/capsule_231x87.jpg?t=1786727529",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/capsule_184x69.jpg?t=1786727529",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_f531c551d9794deafc1e45421b70e8d4c254aaca.1920x1080.jpg?t=1786727529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_c767fdc53c38f3a33214d27157aff6025bf38e58.1920x1080.jpg?t=1786727529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_53523304d2d0f9846c9c27059334629e8a83144e.1920x1080.jpg?t=1786727529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Mafia- Definitive Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_010d8fc827531edf76010106acb78a75188db373.1920x1080.jpg?t=1786727529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mafia: Definitive Edition - Coming September 25",
+          "video_id": "lbVLoi-WPsI",
+          "watch_url": "https://www.youtube.com/watch?v=lbVLoi-WPsI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lbVLoi-WPsI",
+          "note": "Trailer published by Mafia Game."
+        },
+        "local_media_page": "2022-01/Mafia- Definitive Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mafia DE Accolades - ESRB - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257047947/movie.293x165.jpg?t=1724260130",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1030840/743333/7baa5ff2102429fa367827c39da2fcce1cb1c134/1750608657/hls_264_master.m3u8?t=1724260130"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1030840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Iron Harvest",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 826630,
+      "release": {
+        "pc_release_date": "Aug 31, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KING Art"
+        ],
+        "publishers": [
+          "Prime Matter",
+          "Deep Silver"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/826630/",
+        "steam_listing_url": "https://store.steampowered.com/app/826630/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/826630/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A classic real-time strategy game with an epic single player campaign, multiplayer & coop, set in the alternate reality of 1920+",
+        "source": "https://store.steampowered.com/app/826630/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RTS",
+        "Strategy",
+        "Base Building",
+        "Mechs",
+        "War",
+        "Alternate History",
+        "World War I",
+        "Multiplayer",
+        "Steampunk",
+        "Co-op",
+        "Online Co-Op",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=826630"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/iron-harvest?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/iron-harvest"
+        },
+        "steam": {
+          "positive_percent": 74.0,
+          "review_count": 11760,
+          "positive_count": 8706,
+          "negative_count": 3054,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=826630",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 67,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/826630/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20,
+          "main_plus_extras_hours": 31,
+          "completionist_hours": 42,
+          "source": "https://isthereanydeal.com/game/iron-harvest/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 580,
+        "steam_median_hours": 9.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=826630",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Beyond The Wire",
+        "Rise of Industry",
+        "Panzer Paladin"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Iron Harvest",
+        "images": [
+          {
+            "path": "2022-01/Iron Harvest/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/header.jpg?t=1771496696",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/capsule_231x87.jpg?t=1771496696",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/capsule_184x69.jpg?t=1771496696",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/ss_be949635c259194fdc77a90ddc64155c678512cf.1920x1080.jpg?t=1771496696",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/ss_c1f78f1bd6235ad93e6cef4f29ab5eae9381b4be.1920x1080.jpg?t=1771496696",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/ss_a2728deaa2555c354c7dbe440ab066186c6c8275.1920x1080.jpg?t=1771496696",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Iron Harvest/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826630/ss_f14dbddcedec0f0cbaf2ab268e194349c551491f.1920x1080.jpg?t=1771496696",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Iron Harvest - Launch Trailer",
+          "video_id": "vbUDvr27P98",
+          "watch_url": "https://www.youtube.com/watch?v=vbUDvr27P98",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vbUDvr27P98",
+          "note": "Trailer published by Deep Silver."
+        },
+        "local_media_page": "2022-01/Iron Harvest/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "World Map Update ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256890753/movie.293x165.jpg?t=1654772521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/470351/7e8c20f5b8e53275b70d0fe65e9e6dc7421f5b5f/1750587333/hls_264_master.m3u8?t=1654772521"
+          },
+          {
+            "title": "Operation Eagle Announce PEGI",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836794/movie.293x165.jpg?t=1622531898",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/373544/2ff567da3b2705cc9aaff6f9e55c8d431d79584f/1750587325/hls_264_master.m3u8?t=1622531898"
+          },
+          {
+            "title": "Accolade ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800570/movie.293x165.jpg?t=1599823405",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/311526/498a8fd3db84a3c02b81a4fbdef8482c9fc579d1/1750587310/hls_264_master.m3u8?t=1599823405"
+          },
+          {
+            "title": "Launch trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799295/movie.293x165.jpg?t=1599221944",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/309219/e9076a9a269e32e74af2dea4c306a311c1d05f86/1750587262/hls_264_master.m3u8?t=1599221944"
+          },
+          {
+            "title": "CGI Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794757/movie.293x165.jpg?t=1596544418",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/301717/0ee96b108de997808f3f1e7a6566345cc4a1482f/1750587258/hls_264_master.m3u8?t=1596544418"
+          },
+          {
+            "title": "Pre order Teaser - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788732/movie.293x165.jpg?t=1596723498",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/291657/d2ae1fd7460c60150d8fb1f0127c7bb9754647b3/1750587254/hls_264_master.m3u8?t=1596723498"
+          },
+          {
+            "title": "Gamescom Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759084/movie.293x165.jpg?t=1596723513",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/238266/08988cc552b06409cb91252013cde13f237b3d40/1750587206/hls_264_master.m3u8?t=1596723513"
+          },
+          {
+            "title": "Beginner guide ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799654/movie.293x165.jpg?t=1599141035",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/309842/ac7babf0310f8a41949e88c3c61dd38171d363df/1750587295/hls_264_master.m3u8?t=1599141035"
+          },
+          {
+            "title": "Iron Harvest May 2019 Trailer ILM",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759446/movie.293x165.jpg?t=1596723521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826630/238892/fb874bb49491f96120f096142d501abfa14b0277/1750587250/hls_264_master.m3u8?t=1596723521"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=826630&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Project Winter",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 774861,
+      "release": {
+        "pc_release_date": "May 23, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Other Ocean Interactive"
+        ],
+        "publishers": [
+          "Other Ocean Group"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/774861/",
+        "steam_listing_url": "https://store.steampowered.com/app/774861/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/774861/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Project Winter 2.0: Cabin Fever is an 8-player survival and social deception game where teamwork is vital, but betrayal is inevitable. Face the wilderness, uncover traitors, and survive paranoia in this streamlined yet chaotic multiplayer experience.",
+        "source": "https://store.steampowered.com/app/774861/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Social Deduction",
+        "Team-Based",
+        "Survival",
+        "Snow",
+        "PvP",
+        "Exploration",
+        "Adventure",
+        "Crafting",
+        "Stylized",
+        "Multiplayer",
+        "Controller",
+        "PvE"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=774861"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "In-App Purchases",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/project-winter"
+        },
+        "steam": {
+          "positive_percent": 84.5,
+          "review_count": 13664,
+          "positive_count": 11548,
+          "negative_count": 2116,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=774861",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 20,
+          "completionist_hours": 124,
+          "source": "https://isthereanydeal.com/game/project-winter/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 282,
+        "steam_median_hours": 4.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=774861",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "First Class Trouble",
+        "Path of Giants",
+        "CryoFall"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Project Winter",
+        "images": [
+          {
+            "path": "2022-01/Project Winter/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/6f25285a73c7aa9c652ee701f8080dca790c1961/header.jpg?t=1759330361",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/c635cf54c2a54561d61fca578115b2295f0478bc/capsule_231x87.jpg?t=1759330361",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/c635cf54c2a54561d61fca578115b2295f0478bc/capsule_184x69.jpg?t=1759330361",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/7bd556a50bc2588b5c0827dfd20fc1b57b8797a6/ss_7bd556a50bc2588b5c0827dfd20fc1b57b8797a6.1920x1080.jpg?t=1759330361",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/2007fbac369a5ded32db12921bea1f195c0db6a5/ss_2007fbac369a5ded32db12921bea1f195c0db6a5.1920x1080.jpg?t=1759330361",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/916f4a8786363588351c08be174b113daba3eebe/ss_916f4a8786363588351c08be174b113daba3eebe.1920x1080.jpg?t=1759330361",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Project Winter/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/7d1c310cb17034ca7249ed30d73db9a207fae8c0/ss_7d1c310cb17034ca7249ed30d73db9a207fae8c0.1920x1080.jpg?t=1759330361",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Project Winter Trailer - Available Now!!",
+          "video_id": "9HaIsKy6KPc",
+          "watch_url": "https://www.youtube.com/watch?v=9HaIsKy6KPc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9HaIsKy6KPc",
+          "note": "Trailer published by Other Ocean Interactive."
+        },
+        "local_media_page": "2022-01/Project Winter/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Project Winter 2.0 Cabin Fever: Full Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257201167/ef5703ece2a3b7c5f76f696b6fb0bf9d0adc6a5c/movie_600x337.jpg?t=1758220176",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774861/848119267/420b9168af50044987ee81c189a8e673541731f9/1758198736/hls_264_master.m3u8?t=1758220176"
+          },
+          {
+            "title": "Project Winter 2.0: Cabin Fever",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186184/77e6d36161dbc90bfa9804ddbfb185feeb72edb8/movie_600x337.jpg?t=1755796480",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774861/94030745/c116b17f55ab111d0325767a7cbf5519f8439784/1755711166/hls_264_master.m3u8?t=1755796480"
+          },
+          {
+            "title": "Project Winter 1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749016/movie.293x165.jpg?t=1556290263",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774861/220126/f303ea5ca9e473e99851dc25cde1c44f153cfe2e/1750582464/hls_264_master.m3u8?t=1556290263"
+          },
+          {
+            "title": "Project Winter Overview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736987/movie.293x165.jpg?t=1547128994",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774861/198330/de839733ab2af5ae8e03ac0ceb42ae699b2b6973/1750582442/hls_264_master.m3u8?t=1547128994"
+          },
+          {
+            "title": "Project Winter Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256740580/movie.293x165.jpg?t=1547656561",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774861/204825/bb4bd1fd12420fead8bc15e452f45c6f50d98154/1750582449/hls_264_master.m3u8?t=1547656561"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=774861&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Rebel Cops",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 970960,
+      "release": {
+        "pc_release_date": "Sep 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Weappy Studio"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/970960/",
+        "steam_listing_url": "https://store.steampowered.com/app/970960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/970960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lead a ragtag squad of cops in rebellion against their town's new criminal power and see how long you can hold out in this unforgiving turn-based spin-off game from This Is the Police. You'll be desperately short on supplies, and a single shot can cost a cop their life.",
+        "source": "https://store.steampowered.com/app/970960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based",
+        "Turn-Based Tactics",
+        "Singleplayer",
+        "Violent",
+        "Indie",
+        "Great Soundtrack",
+        "Tactical",
+        "Isometric",
+        "Crime"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=970960"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/rebel-cops/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/rebel-cops"
+        },
+        "steam": {
+          "positive_percent": 75.7,
+          "review_count": 1579,
+          "positive_count": 1196,
+          "negative_count": 383,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=970960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 10,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/970960/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 27.5,
+          "source": "https://www.dekudeals.com/items/rebel-cops",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 344,
+        "steam_median_hours": 5.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=970960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fae Tactics",
+        "XCOM®: Chimera Squad",
+        "Wargroove"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Rebel Cops",
+        "images": [
+          {
+            "path": "2022-01/Rebel Cops/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/header.jpg?t=1725011134",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/capsule_231x87.jpg?t=1725011134",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/capsule_184x69.jpg?t=1725011134",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/ss_f0fa30e7dc0926dbb0fb0105fed039641ca2daee.1920x1080.jpg?t=1725011134",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/ss_16663e3ac055c2b638c66c52a15e5ca60d1b5f1a.1920x1080.jpg?t=1725011134",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/ss_1be488ba382feb46c8f71508fbce9ed35df2ab04.1920x1080.jpg?t=1725011134",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rebel Cops/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/970960/ss_88e06ea78d27c1466684b25fdf0591ee69f93d11.1920x1080.jpg?t=1725011134",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Rebel Cops - Announcement Trailer | PS4",
+          "video_id": "WtvX2FOk8Ew",
+          "watch_url": "https://www.youtube.com/watch?v=WtvX2FOk8Ew",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WtvX2FOk8Ew",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-01/Rebel Cops/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Explanation trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761033/movie.293x165.jpg?t=1567770357",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/970960/241378/7396c378ae17cbf22aa74bae5d7cdcc54e2567d5/1750602389/hls_264_master.m3u8?t=1567770357"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=970960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Rustler (Grand Theft Horse)",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 844260,
+      "release": {
+        "pc_release_date": "Aug 31, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Jutsu Games"
+        ],
+        "publishers": [
+          "Games Operators",
+          "Modus Games",
+          "PlayWay S.A."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/844260/",
+        "steam_listing_url": "https://store.steampowered.com/app/844260/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/844260/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become a medieval thug in a crazy open-world action game, full of pop-culture references. Complete insane quests, kill heroes, steal horses, fight guards, rob peasants, listen to some bard music, and much more! All packed in old-school gameplay style!",
+        "source": "https://store.steampowered.com/app/844260/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Racing",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Crime",
+        "Funny",
+        "Medieval",
+        "Top-Down Shooter",
+        "Indie",
+        "Sandbox",
+        "Top-Down",
+        "Adventure",
+        "Action",
+        "Horses",
+        "Combat Racing"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=844260"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 65,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/rustler?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/rustler"
+        },
+        "steam": {
+          "positive_percent": 78.8,
+          "review_count": 1240,
+          "positive_count": 977,
+          "negative_count": 263,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=844260",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/rustler",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 228,
+        "steam_median_hours": 3.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=844260",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "American Fugitive",
+        "Mafia: Definitive Edition",
+        "The Ascent"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Rustler (Grand Theft Horse)",
+        "images": [
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/header.jpg?t=1794824198",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/capsule_231x87.jpg?t=1794824198",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/capsule_184x69.jpg?t=1794824198",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/ss_ceff594c36f013c3256ff9f7f4a61873b68be6ce.1920x1080.jpg?t=1794824198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/ss_260670947882ce09b5be05a37897ab1152b2d2e1.1920x1080.jpg?t=1794824198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/ss_20d047cc56d4d7966bbe73f12dfaed5bd219ce36.1920x1080.jpg?t=1794824198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Rustler (Grand Theft Horse)/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844260/ss_07d384a96b6627e5898d02ae35edac1090682793.1920x1080.jpg?t=1794824198",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Rustler - Launch Trailer | PS5, PS4",
+          "video_id": "CvwKyh3HGa4",
+          "watch_url": "https://www.youtube.com/watch?v=CvwKyh3HGa4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CvwKyh3HGa4",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-01/Rustler (Grand Theft Horse)/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "trailer v Alpha",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769168/movie.293x165.jpg?t=1683637325",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/256198/0a5741bd034477e95bfa06172b6664f9fc3a0c9e/1751151802/hls_264_master.m3u8?t=1683637325"
+          },
+          {
+            "title": "Rustler release 1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849689/movie.293x165.jpg?t=1683637329",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/397657/f38f535bcd5323082ff02c14362b6759a3702080/1751151836/hls_264_master.m3u8?t=1683637329"
+          },
+          {
+            "title": "Teaser Marleny",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787596/movie.293x165.jpg?t=1683637333",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/289853/15db2c9c92cd1a9b2b28bbf006c557a6bfc97b1e/1751151803/hls_264_master.m3u8?t=1683637333"
+          },
+          {
+            "title": "EA release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822940/movie.293x165.jpg?t=1683637337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/348805/7f818933fdf07a615d9c23c5870e0917ab59efb6/1751151833/hls_264_master.m3u8?t=1683637337"
+          },
+          {
+            "title": "Live Action",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818611/movie.293x165.jpg?t=1683637341",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/341251/54b8d2575ac8afd4700ebe57249160a595a23430/1751151832/hls_264_master.m3u8?t=1683637341"
+          },
+          {
+            "title": "Intro",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256717263/movie.293x165.jpg?t=1683637345",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/163629/8262a35df3924230722fc6c55ceb6b6aa8bf5acf/1751151800/hls_264_master.m3u8?t=1683637345"
+          },
+          {
+            "title": "Gameplay Intro",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757391/movie.293x165.jpg?t=1683637349",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/844260/235147/f3c760533b6c852846b7d86f2118ac6cad3a9f1e/1751152399/hls_264_master.m3u8?t=1683637349"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=844260&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Henry Stickmin Collection",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1089980,
+      "release": {
+        "pc_release_date": "Aug 7, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "PuffballsUnited"
+        ],
+        "publishers": [
+          "Innersloth"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1089980/",
+        "steam_listing_url": "https://store.steampowered.com/app/1089980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1089980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A choose-your-own-path where failing is more fun than succeeding.",
+        "source": "https://store.steampowered.com/app/1089980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Funny",
+        "Multiple Endings",
+        "Choose Your Own Adventure",
+        "Memes",
+        "Comedy",
+        "Choices Matter",
+        "Singleplayer",
+        "Classic",
+        "Point & Click",
+        "2D",
+        "Epic",
+        "Hand-drawn"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1089980"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Captions available",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 98.8,
+          "review_count": 57137,
+          "positive_count": 56455,
+          "negative_count": 682,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1089980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 98,
+            "review_count": 601,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1089980/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/the-henry-stickmin-collection",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 259,
+        "steam_median_hours": 4.32,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1089980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Suzerain",
+        "Mind Scanners",
+        "A Case of Distrust"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/The Henry Stickmin Collection",
+        "images": [
+          {
+            "path": "2022-01/The Henry Stickmin Collection/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/header.jpg?t=1781289354",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/capsule_231x87.jpg?t=1781289354",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/capsule_184x69.jpg?t=1781289354",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/ss_e8448c971d2cd9cac91e6f4e451b2886a40fcc69.1920x1080.jpg?t=1781289354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/ss_9692cdda55dde547314f583905deb2099275d967.1920x1080.jpg?t=1781289354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/ss_2cc710236e5a3f9beb9f7ec53bc9129d86f6e36b.1920x1080.jpg?t=1781289354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/The Henry Stickmin Collection/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089980/ss_feebecca4b7aa568e2ac2c3d0aa0a60795addf56.1920x1080.jpg?t=1781289354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Henry Stickmin Collection Launch Trailer",
+          "video_id": "M0JtUImSEzU",
+          "watch_url": "https://www.youtube.com/watch?v=M0JtUImSEzU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/M0JtUImSEzU",
+          "note": "Trailer published by PuffballsUnited."
+        },
+        "local_media_page": "2022-01/The Henry Stickmin Collection/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Henry Stickmin Collection Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795589/movie.293x165.jpg?t=1596760000",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1089980/303088/11f62e45b3d1c075d8af74d45ca8453cb1cd6fa2/1750616048/hls_264_master.m3u8?t=1596760000"
+          },
+          {
+            "title": "The Henry Stickmin Collection Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757352/movie.293x165.jpg?t=1564103008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1089980/235045/884c94fae5ead9a07d1e082f5539e24f09449fe0/1750616045/hls_264_master.m3u8?t=1564103008"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1089980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Farmer’s Dynasty",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 678900,
+      "release": {
+        "pc_release_date": "Nov 21, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "UMEO Studios"
+        ],
+        "publishers": [
+          "Toplitz Productions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/678900/",
+        "steam_listing_url": "https://store.steampowered.com/app/678900/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/678900/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Live – Build – Farm: Enjoy a unique mix of farming, constructing and life simulation that takes you to the countryside and holds plenty of challenging gameplay in stock!",
+        "source": "https://store.steampowered.com/app/678900/",
+        "source_storefront": "Steam",
+        "note": "Current Steam listing for the same app. The edition and name reflect the historical offer."
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Farming Sim",
+        "Life Sim",
+        "RPG",
+        "Agriculture",
+        "Singleplayer",
+        "Building",
+        "Open World",
+        "Early Access",
+        "Casual",
+        "Realistic",
+        "Management"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=678900"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 47,
+          "source": "https://www.dekudeals.com/items/farmers-dynasty"
+        },
+        "steam": {
+          "positive_percent": 77.1,
+          "review_count": 3504,
+          "positive_count": 2703,
+          "negative_count": 801,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=678900",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": 26.5,
+          "completionist_hours": 301,
+          "source": "https://www.dekudeals.com/items/farmers-dynasty",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1036,
+        "steam_median_hours": 17.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=678900",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Lawn Mowing Simulator",
+        "Epic Chef",
+        "PC Building Simulator"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Farmer’s Dynasty",
+        "images": [
+          {
+            "path": "2022-01/Farmer’s Dynasty/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/bf37ce14ffe4383a5a884a1a3c976f20db23d2c6/header.jpg?t=1776247402",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/794e360cb5b3cb88e0332a58c3ca56633bd9cf23/capsule_231x87.jpg?t=1776247402",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/794e360cb5b3cb88e0332a58c3ca56633bd9cf23/capsule_184x69.jpg?t=1776247402",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/ss_d3cc7dbb9f683550260e32069f8ace3e332a4349.1920x1080.jpg?t=1776247402",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/ss_f7dc3d24548d3d0f07fff599951a9e4473aa80c5.1920x1080.jpg?t=1776247402",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/ss_c4632c95df6e6a40f217b7611960fd4fb2749d90.1920x1080.jpg?t=1776247402",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Farmer’s Dynasty/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678900/ss_2573f2f2ac551548ba7c2c766e67a99e8385ba09.1920x1080.jpg?t=1776247402",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Farmer's Dynasty | Launch Trailer | PS4",
+          "video_id": "aVNalhO9Udo",
+          "watch_url": "https://www.youtube.com/watch?v=aVNalhO9Udo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aVNalhO9Udo",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2022-01/Farmer’s Dynasty/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Farmer's Dynasty - Release Trailer - English (Unrated)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256808706/movie.293x165.jpg?t=1604997153",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/678900/325258/222e09f329589ee3654864cd3cd0a086a5e52ca8/1750570129/hls_264_master.m3u8?t=1604997153"
+          },
+          {
+            "title": "Farmer's Dynasty - Release Trailer - Bigben Interactive - English (PEGI)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767846/movie.293x165.jpg?t=1574346556",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/678900/253787/41002f3f0cedcb3afb6830da82e84447aa992c1f/1750570035/hls_264_master.m3u8?t=1574346556"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=678900&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Between the Stars",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 727130,
+      "release": {
+        "pc_release_date": "Mar 7, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Isolated Games"
+        ],
+        "publishers": [
+          "Isolated Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/727130/",
+        "steam_listing_url": "https://store.steampowered.com/app/727130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/727130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become the Captain of an interstellar cruiser and journey across the galaxy to save the Republic. During your journey you will have to make important decisions, improve the weaponry of your ship and fight against numerous enemies.",
+        "source": "https://store.steampowered.com/app/727130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Space",
+        "RPG",
+        "Action",
+        "Simulation",
+        "Indie",
+        "Strategy",
+        "Adventure",
+        "Space Sim",
+        "Singleplayer",
+        "Sci-fi",
+        "Sandbox",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=727130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 75.4,
+          "review_count": 1983,
+          "positive_count": 1495,
+          "negative_count": 488,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=727130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18,
+          "main_plus_extras_hours": 36.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/between-the-stars",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 534,
+        "steam_median_hours": 8.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=727130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nimbatus - The Space Drone Constructor",
+        "SimpleRockets 2 (Juno: New Origins)",
+        "ENDLESS Space™ 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Between the Stars",
+        "images": [
+          {
+            "path": "2022-01/Between the Stars/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/header.jpg?t=1762955708",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/capsule_231x87.jpg?t=1762955708",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/capsule_184x69.jpg?t=1762955708",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/ss_bf4c9c83fe85a34cb2729103c323e30f7c78a512.1920x1080.jpg?t=1762955708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/ss_17962b5c44035ea428182e3357d1790679ce4c21.1920x1080.jpg?t=1762955708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/ss_cb52cb1d660731158c3e13e4abf179c55318a073.1920x1080.jpg?t=1762955708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Between the Stars/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727130/ss_18a73eb712bdeec8fe7e09b408e5045744336b1a.1920x1080.jpg?t=1762955708",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Between the Stars - Launch Trailer",
+          "video_id": "KpvAD_Of0k0",
+          "watch_url": "https://www.youtube.com/watch?v=KpvAD_Of0k0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/KpvAD_Of0k0",
+          "note": "Trailer published by Isolated Games."
+        },
+        "local_media_page": "2022-01/Between the Stars/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750393/movie.293x165.jpg?t=1709841007",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/727130/222601/6e58e4a8c22bdf7d1fabb35348666091cdc77af3/1751136710/hls_264_master.m3u8?t=1709841007"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=727130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Retrowave",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1239690,
+      "release": {
+        "pc_release_date": "May 6, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RewindApp"
+        ],
+        "publishers": [
+          "RewindApp"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1239690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1239690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 2.99,
+        "current_base_game_price": 1.79,
+        "source": "https://store.steampowered.com/app/1239690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Neon lights, palm trees, synthwave, '80s supercars speeding down an endless highway... Welcome to the world of Retrowave!",
+        "source": "https://store.steampowered.com/app/1239690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Racing",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Racing",
+        "1980s",
+        "Indie",
+        "Retro",
+        "Casual",
+        "Simulation",
+        "Action",
+        "Music",
+        "Relaxing",
+        "Cyberpunk",
+        "1990's",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1239690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 96.1,
+          "review_count": 13730,
+          "positive_count": 13188,
+          "negative_count": 542,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1239690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 26,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1239690/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 46,
+          "source": "https://www.dekudeals.com/items/retrowave",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 82,
+        "steam_median_hours": 1.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1239690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "198X",
+        "Narita Boy",
+        "Black Future '88"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Retrowave",
+        "images": [
+          {
+            "path": "2022-01/Retrowave/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/header.jpg?t=1787874112",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/capsule_231x87.jpg?t=1787874112",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/capsule_184x69.jpg?t=1787874112",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/ss_8abf9b6f76615b87a54f801f81e6a7a736b85c1c.1920x1080.jpg?t=1787874112",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/ss_0619513fe6be79e9413ed37fdc2b640ccdd74d6a.1920x1080.jpg?t=1787874112",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/ss_0650c6eb08733cf2ea38a927f1f85242f146e194.1920x1080.jpg?t=1787874112",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Retrowave/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239690/ss_0885383fd64c9ba6994f117bf51d932b71ffa149.1920x1080.jpg?t=1787874112",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Steam Early Access - RETROWAVE",
+          "video_id": "m9T3oJ0AbMo",
+          "watch_url": "https://www.youtube.com/watch?v=m9T3oJ0AbMo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/m9T3oJ0AbMo",
+          "note": "Trailer published by Rewindapp Studio."
+        },
+        "local_media_page": "2022-01/Retrowave/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "bamulti",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964319/movie.293x165.jpg?t=1692357673",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1239690/598361/8a40d002b967ee35bb145fb0d96ca3bc00c7f998/1751208513/hls_264_master.m3u8?t=1692357673"
+          },
+          {
+            "title": "ba7",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256811287/movie.293x165.jpg?t=1606456192",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1239690/329690/3e8d62a2a105e98429aacccc794056464b6df5e0/1751208512/hls_264_master.m3u8?t=1606456192"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1239690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Midnight Protocol",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1162700,
+      "release": {
+        "pc_release_date": "Oct 13, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "LuGus Studios"
+        ],
+        "publishers": [
+          "Iceberg Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1162700/",
+        "steam_listing_url": "https://store.steampowered.com/app/1162700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1162700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Midnight Protocol is a tactical narrative-driven RPG with unique keyboard-only controls. Hack into servers, beat security systems and discover encrypted secrets while you try to find answers to why and how you got doxxed.",
+        "source": "https://store.steampowered.com/app/1162700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Hacking",
+        "Typing",
+        "Story Rich",
+        "Atmospheric",
+        "Turn-Based Strategy",
+        "Strategy RPG",
+        "Minimalist",
+        "Strategy",
+        "Crime",
+        "Indie",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1162700"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/midnight-protocol?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 87.5,
+          "review_count": 240,
+          "positive_count": 210,
+          "negative_count": 30,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1162700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 21,
+          "completionist_hours": 40,
+          "source": "https://www.dekudeals.com/items/midnight-protocol",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 114,
+        "steam_median_hours": 1.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1162700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cook, Serve, Delicious! 3?!",
+        "The Textorcist: The Story of Ray Bibbia",
+        "EXAPUNKS"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-01/Midnight Protocol",
+        "images": [
+          {
+            "path": "2022-01/Midnight Protocol/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/header.jpg?t=1794396571",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/capsule_231x87.jpg?t=1794396571",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/capsule_184x69.jpg?t=1794396571",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/ss_38112872d533e8469ddc1b1f73160d8d09d25eb2.1920x1080.jpg?t=1794396571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/ss_e40d8857e1e9f1026614ff8374f9d77d9ca45562.1920x1080.jpg?t=1794396571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/ss_0b7077b948f7a9842074be173cc4617803e3dc3b.1920x1080.jpg?t=1794396571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-01/Midnight Protocol/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162700/ss_089c1d3424b612434b9ac0be589506814e1f3131.1920x1080.jpg?t=1794396571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Midnight Protocol - Announcement Trailer",
+          "video_id": "wEDUfoQIHBk",
+          "watch_url": "https://www.youtube.com/watch?v=wEDUfoQIHBk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/wEDUfoQIHBk",
+          "note": "Trailer published by Iceberg Interactive."
+        },
+        "local_media_page": "2022-01/Midnight Protocol/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Midnight Protocol - Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853675/movie.293x165.jpg?t=1634159661",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1162700/405199/d9a0dcab5dc20fa74a530ab32197de1ac5362aa7/1751197485/hls_264_master.m3u8?t=1634159661"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/tc61y/humble-bundle-january-2022-humble-choice-26-mafia-definitive-edition-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1162700&cc=us&l=en"
+      }
+    }
+  ]
+}

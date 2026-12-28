@@ -1,0 +1,1619 @@
+{
+  "schema_version": "1.0",
+  "month": "2023-07",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://tildes.net/~games/17j7/humble_choice_july_2023",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "The Outer Worlds includes both expansions in the standalone Spacer’s Choice Edition. https://store.steampowered.com/app/1920490/",
+    "Yakuza 4 Remastered was available on PS4 in 2019. https://store.playstation.com/en-us/concept/205421"
+  ],
+  "games": [
+    {
+      "name": "The Outer Worlds: Spacer's Choice Edition",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Peril on Gorgon",
+          "storefront_url": "https://store.steampowered.com/app/1920490/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Murder on Eridanos",
+          "storefront_url": "https://store.steampowered.com/app/1920490/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 1920490,
+      "release": {
+        "pc_release_date": "Mar 7, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Obsidian Entertainment",
+          "Virtuos Games"
+        ],
+        "publishers": [
+          "Xbox Game Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1920490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1920490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1920490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Outer Worlds: Spacer’s Choice Edition is the ultimate way to play the award-winning RPG from Obsidian Entertainment and Private Division. Including the base game and all DLC, this remastered masterpiece is the absolute best version of The Outer Worlds.",
+        "source": "https://store.steampowered.com/app/1920490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Action",
+        "Adventure",
+        "Action RPG",
+        "Shooter",
+        "Exploration",
+        "FPS",
+        "3D",
+        "First-Person",
+        "Colorful",
+        "Comedy",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1920490"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/the-outer-worlds-spacers-choice-edition?platform=all"
+        },
+        "steam": {
+          "positive_percent": 75.0,
+          "review_count": 3706,
+          "positive_count": 2778,
+          "negative_count": 928,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1920490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 79,
+            "review_count": 78,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1920490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 43,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 37,
+          "completionist_hours": 61,
+          "source": "https://www.dekudeals.com/items/the-outer-worlds-spacers-choice-edition?platform=all",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 382,
+        "steam_median_hours": 6.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1920490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fallout: New Vegas",
+        "Mass Effect",
+        "Starfield"
+      ],
+      "similar_games_source": "Editorial recommendations based on science-fiction role-playing and faction choices.",
+      "media": {
+        "directory": "2023-07/The Outer Worlds- Spacer's Choice Edition",
+        "images": [
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/header.jpg?t=1794362429",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/capsule_231x87.jpg?t=1794362429",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/capsule_184x69.jpg?t=1794362429",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/f0db58830def89fe30fb8433f17515fe07d01113/ss_f0db58830def89fe30fb8433f17515fe07d01113.1920x1080.jpg?t=1794362429",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/ss_e67c523d2b3542758f2c7166279dcb9613e57ae9.1920x1080.jpg?t=1794362429",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/ss_a5322c37077c9c86f13b86a4243a53f727a6a02a.1920x1080.jpg?t=1794362429",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/The Outer Worlds- Spacer's Choice Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1920490/ss_ff37376c8050ae3b180f30aa3b2a67347697200c.1920x1080.jpg?t=1794362429",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Outer Worlds: Spacer’s Choice Edition – Official Trailer",
+          "video_id": "E2dnCAurJcQ",
+          "watch_url": "https://www.youtube.com/watch?v=E2dnCAurJcQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/E2dnCAurJcQ"
+        },
+        "local_media_page": "2023-07/The Outer Worlds- Spacer's Choice Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TOWSCE Announce Trailer ESRB - ENGLISH",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256931259/movie.293x165.jpg?t=1677694053",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1920490/540262/f15d066ba392c14691677a9857f06ab9de9a553e/1750741079/hls_264_master.m3u8?t=1677694053"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1920490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Temtem",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 745920,
+      "release": {
+        "pc_release_date": "Sep 6, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Crema"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/745920/",
+        "steam_listing_url": "https://store.steampowered.com/app/745920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/745920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Temtem is an online creature-collection adventure. Tame 165 unique creatures across 7 vibrant islands, battle other tamers, tackle mythical Lairs, chase Luma & Umbra variants, and breed your favorite Tems - with friends by your side! Dive into a colorful monster catching adventure, so Temtem up!",
+        "source": "https://store.steampowered.com/app/745920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "Multiplayer",
+        "Creature Collector",
+        "Turn-Based Combat",
+        "RPG",
+        "Story Rich",
+        "Adventure",
+        "PvE",
+        "PvP",
+        "Turn-Based Tactics",
+        "MMORPG",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=745920"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "MMO",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/temtem?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/temtem"
+        },
+        "steam": {
+          "positive_percent": 82.0,
+          "review_count": 31283,
+          "positive_count": 25643,
+          "negative_count": 5640,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=745920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 50,
+            "review_count": 12,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/745920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 58,
+          "main_plus_extras_hours": 80,
+          "completionist_hours": 206,
+          "source": "https://isthereanydeal.com/game/temtem/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 690,
+        "steam_median_hours": 11.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=745920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Coromon",
+        "Cassette Beasts",
+        "Monster Sanctuary"
+      ],
+      "similar_games_source": "Editorial recommendations based on creature collecting and team battles.",
+      "media": {
+        "directory": "2023-07/Temtem",
+        "images": [
+          {
+            "path": "2023-07/Temtem/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/header.jpg?t=1797492290",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/6cfcb78ce8fe8448e6afb94e1aa6890445608ca0/capsule_231x87.jpg?t=1797492290",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/6cfcb78ce8fe8448e6afb94e1aa6890445608ca0/capsule_184x69.jpg?t=1797492290",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/ss_6a9217dbdd588ad47f719d72c37e924e3e2aa6b6.1920x1080.jpg?t=1797492290",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/ss_053909ef657ef86e75beafa86519d453ff6140ed.1920x1080.jpg?t=1797492290",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/ss_6297792d4e9b9afcfbba884069e1f1b47042293e.1920x1080.jpg?t=1797492290",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Temtem/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/745920/ss_c2e2bf8810fac129ca95c81e09e9c75a6904a546.1920x1080.jpg?t=1797492290",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Temtem - 1.0 Launch Trailer | Humble Games",
+          "video_id": "7ShYndfMt0o",
+          "watch_url": "https://www.youtube.com/watch?v=7ShYndfMt0o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7ShYndfMt0o"
+        },
+        "local_media_page": "2023-07/Temtem/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Temtem - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903835/movie.293x165.jpg?t=1683181231",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/745920/492814/3be7e76824370c4a805bd130ecee6beb09c3a188/1750577698/hls_264_master.m3u8?t=1683181231"
+          },
+          {
+            "title": "Temtem - Season 5",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256969033/movie.293x165.jpg?t=1743529447",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/745920/606657/966ad78f8e1a9e344164f0a85a8e2a95465fc528/1750577711/hls_264_master.m3u8?t=1743529447"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=745920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yakuza 4 Remastered",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1105500,
+      "release": {
+        "pc_release_date": "Jan 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RGG Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1105500/",
+        "steam_listing_url": "https://store.steampowered.com/app/1105500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1105500/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "When a dark secret brings a loan shark, a death-row inmate, a corrupt cop and the legendary yakuza Kazuma Kiryu together the resulting war in Kamurocho might level the district to the ground.",
+        "source": "https://store.steampowered.com/app/1105500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Beat 'em up",
+        "Open World",
+        "RPG",
+        "Action RPG",
+        "Third Person",
+        "Story Rich",
+        "Crime",
+        "Comedy",
+        "Violent",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1105500"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/yakuza-4-remastered"
+        },
+        "steam": {
+          "positive_percent": 90.9,
+          "review_count": 5756,
+          "positive_count": 5232,
+          "negative_count": 524,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1105500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 57,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1105500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 39.5,
+          "completionist_hours": 89.5,
+          "source": "https://www.dekudeals.com/items/yakuza-4-remastered",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 894,
+        "steam_median_hours": 14.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1105500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yakuza 5 Remastered",
+        "Judgment",
+        "Sleeping Dogs"
+      ],
+      "similar_games_source": "Editorial recommendations based on urban brawling and intertwined crime stories.",
+      "media": {
+        "directory": "2023-07/Yakuza 4 Remastered",
+        "images": [
+          {
+            "path": "2023-07/Yakuza 4 Remastered/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/header.jpg?t=1781264394",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/capsule_231x87.jpg?t=1781264394",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/capsule_184x69.jpg?t=1781264394",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/ss_c42a9361e867fdab12d2eec8592ebb09a70a813d.1920x1080.jpg?t=1781264394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/ss_7a8d6d26b33e07354ba7d386fcd5906e19696b36.1920x1080.jpg?t=1781264394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/ss_e550d9df4d17bda46542d07ddfe63d29dc47b4c2.1920x1080.jpg?t=1781264394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Yakuza 4 Remastered/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105500/ss_d52ee44975136131e29e40db1a40128f7dc30a65.1920x1080.jpg?t=1781264394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yakuza 4 Remastered: Launch Trailer",
+          "video_id": "RpbO2ObsK4o",
+          "watch_url": "https://www.youtube.com/watch?v=RpbO2ObsK4o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RpbO2ObsK4o"
+        },
+        "local_media_page": "2023-07/Yakuza 4 Remastered/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Yakuza Bundle ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820041/movie.293x165.jpg?t=1611846179",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1105500/343892/2e7f8fab7c31360e4b031890c85b269c26f8cb33/1750619967/hls_264_master.m3u8?t=1611846179"
+          },
+          {
+            "title": "Yakuza 4 Rmstd Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813051/movie.293x165.jpg?t=1716552497",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1105500/332629/ee85f4ea7cdd29c8c49034f84e24c46456e64c6e/1750619948/hls_264_master.m3u8?t=1716552497"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1105500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Roadwarden",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1155970,
+      "release": {
+        "pc_release_date": "Sep 12, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Moral Anxiety Studio"
+        ],
+        "publishers": [
+          "Assemble Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1155970/",
+        "steam_listing_url": "https://store.steampowered.com/app/1155970/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 10.99,
+        "current_base_game_price": 2.74,
+        "source": "https://store.steampowered.com/app/1155970/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Roadwarden is an illustrated text-based RPG that uses isometric pixel art and combines mechanics borrowed from RPGs, Visual Novels, adventure games and interactive fiction.",
+        "source": "https://store.steampowered.com/app/1155970/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Text-Based",
+        "Adventure",
+        "Indie",
+        "Pixel Graphics",
+        "Interactive Fiction",
+        "Story Rich",
+        "Choose Your Own Adventure",
+        "Choices Matter",
+        "Fantasy",
+        "Visual Novel",
+        "Multiple Endings"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1155970"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/roadwarden?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/roadwarden"
+        },
+        "steam": {
+          "positive_percent": 94.4,
+          "review_count": 4568,
+          "positive_count": 4313,
+          "negative_count": 255,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1155970",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 35,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1155970/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/roadwarden",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 317,
+        "steam_median_hours": 5.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1155970",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sorcery!",
+        "80 Days",
+        "The Life and Suffering of Sir Brante"
+      ],
+      "similar_games_source": "Editorial recommendations based on text-based exploration and branching choices.",
+      "media": {
+        "directory": "2023-07/Roadwarden",
+        "images": [
+          {
+            "path": "2023-07/Roadwarden/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/header.jpg?t=1796389383",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/capsule_231x87.jpg?t=1796389383",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/capsule_184x69.jpg?t=1796389383",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/ss_69b9728311fca16893c916d49230824ab05ff390.1920x1080.jpg?t=1796389383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/ss_ea20ca59e6c57abea7e3f72a50a40772e98000bf.1920x1080.jpg?t=1796389383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/ss_3f7b5544f9970070f6fae15bb940d21416484cef.1920x1080.jpg?t=1796389383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Roadwarden/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/ss_999eb09c051e59b3802f95eecca0eaa75d4519a4.1920x1080.jpg?t=1796389383",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Roadwarden - Official Release Trailer",
+          "video_id": "r3PSlTZmMD8",
+          "watch_url": "https://www.youtube.com/watch?v=r3PSlTZmMD8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/r3PSlTZmMD8"
+        },
+        "local_media_page": "2023-07/Roadwarden/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256905510/movie.293x165.jpg?t=1662990530",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1155970/495685/b3cdcedfe9493d4cd9fc13ed4760f7e936aa8129/1750629913/hls_264_master.m3u8?t=1662990530"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1155970&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Kraken Academy!!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1158220,
+      "release": {
+        "pc_release_date": "Sep 10, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Happy Broccoli Games"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1158220/",
+        "steam_listing_url": "https://store.steampowered.com/app/1158220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1158220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Make friends, free spirits and make sure that the world doesn’t end! Welcome to Kraken Academy, a technicolor fever dream that for legal reasons can only be described as \"technically a school.\" Join forces with a magical kraken to save the world!",
+        "source": "https://store.steampowered.com/app/1158220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Funny",
+        "Adventure",
+        "Comedy",
+        "Dark Humor",
+        "Time Travel",
+        "Indie",
+        "Anime",
+        "Story Rich",
+        "Pixel Graphics",
+        "Dark Comedy",
+        "Interactive Fiction",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1158220"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/kraken-academy"
+        },
+        "steam": {
+          "positive_percent": 91.7,
+          "review_count": 748,
+          "positive_count": 686,
+          "negative_count": 62,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1158220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1158220/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 7.5,
+          "source": "https://www.dekudeals.com/items/kraken-academy",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 60,
+        "steam_median_hours": 1.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1158220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Oxenfree",
+        "The Sexy Brutale",
+        "Persona 4 Golden"
+      ],
+      "similar_games_source": "Editorial recommendations based on time loops and school mysteries.",
+      "media": {
+        "directory": "2023-07/Kraken Academy!!",
+        "images": [
+          {
+            "path": "2023-07/Kraken Academy!!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/header.jpg?t=1796234613",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/4b0a4dc636ea486cdd06e2102f82404c9f20d64c/capsule_231x87.jpg?t=1796234613",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/4b0a4dc636ea486cdd06e2102f82404c9f20d64c/capsule_184x69.jpg?t=1796234613",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/ss_049e6eec1eee512cf42a9595544853938b662493.1920x1080.jpg?t=1796234613",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/ss_2562faa4a7eda196005555529a770aad5387ca42.1920x1080.jpg?t=1796234613",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/ss_61c4be3d95b5b2ef823eda235885db1e07051dff.1920x1080.jpg?t=1796234613",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Kraken Academy!!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158220/ss_73443bd3d4f52c2e8528b45ba194975f9bc8f237.1920x1080.jpg?t=1796234613",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Kraken Academy - Official Launch Trailer",
+          "video_id": "6me49FfS4Aw",
+          "watch_url": "https://www.youtube.com/watch?v=6me49FfS4Aw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6me49FfS4Aw"
+        },
+        "local_media_page": "2023-07/Kraken Academy!!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846322/movie.293x165.jpg?t=1631284843",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158220/391832/56f262f4dd5959e39f121824bdd1377c1b080030/1750630255/hls_264_master.m3u8?t=1631284843"
+          },
+          {
+            "title": "Anime Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256837478/movie.293x165.jpg?t=1622908366",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1158220/374723/ddc7b5ce2cb621ecb9a48f6d74c73344cca2fb93/1750630235/hls_264_master.m3u8?t=1622908366"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1158220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Merchant of the Skies",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1040070,
+      "release": {
+        "pc_release_date": "Apr 17, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Coldwild Games"
+        ],
+        "publishers": [
+          "Coldwild Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1040070/",
+        "steam_listing_url": "https://store.steampowered.com/app/1040070/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1040070/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become the captain of a flying ship! Sell items, gather resources and build your own trade company in the clouds!",
+        "source": "https://store.steampowered.com/app/1040070/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Trading",
+        "Base-Building",
+        "Management",
+        "Casual",
+        "Exploration",
+        "Economy",
+        "Sandbox",
+        "Building",
+        "Strategy",
+        "2D",
+        "Experimental",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1040070"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 87.8,
+          "review_count": 1446,
+          "positive_count": 1269,
+          "negative_count": 177,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1040070",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/merchant-of-the-skies",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 202,
+        "steam_median_hours": 3.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1040070",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sunless Skies",
+        "Airborne Kingdom",
+        "Port Royale 4"
+      ],
+      "similar_games_source": "Editorial recommendations based on airship trading and resource management.",
+      "media": {
+        "directory": "2023-07/Merchant of the Skies",
+        "images": [
+          {
+            "path": "2023-07/Merchant of the Skies/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/header.jpg?t=1708453499",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/capsule_231x87.jpg?t=1708453499",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/capsule_184x69.jpg?t=1708453499",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/ss_ad734abe0a39574c78c0e6962d52dfd73a0e1a65.1920x1080.jpg?t=1708453499",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/ss_2576be3cb481aba0f6b86c9bd09ac1db952af911.1920x1080.jpg?t=1708453499",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/ss_e0dfcd8ff9a8e9a71dc6b9314789238aea424552.1920x1080.jpg?t=1708453499",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Merchant of the Skies/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1040070/ss_889d13cee42369062af4b1e411c9580f253549f3.1920x1080.jpg?t=1708453499",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Merchant of the Skies - Launch Trailer - Nintendo Switch",
+          "video_id": "gp3N6apxWeQ",
+          "watch_url": "https://www.youtube.com/watch?v=gp3N6apxWeQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gp3N6apxWeQ"
+        },
+        "local_media_page": "2023-07/Merchant of the Skies/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781867/movie.293x165.jpg?t=1596218363",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1040070/278881/88c23d0b0735fbba823835a2ed61c0bb1f769402/1751180245/hls_264_master.m3u8?t=1596218363"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1040070&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ozymandias: Bronze Age Empire Sim",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1768280,
+      "release": {
+        "pc_release_date": "Oct 11, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Secret Games Company"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "IndieArk"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1768280/",
+        "steam_listing_url": "https://store.steampowered.com/app/1768280/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1768280/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build an empire in a single sitting. All the strategy of a classic 4X in a faster format, which also shines in multiplayer.",
+        "source": "https://store.steampowered.com/app/1768280/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Grand Strategy",
+        "Turn-Based Strategy",
+        "4X",
+        "Strategy",
+        "Historical",
+        "Management",
+        "Economy",
+        "City Builder",
+        "Hex Grid",
+        "Turn-Based Tactics",
+        "Simulation",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1768280"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Steam Turn Notifications",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 89.3,
+          "review_count": 1339,
+          "positive_count": 1196,
+          "negative_count": 143,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1768280",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1768280/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 42,
+          "main_plus_extras_hours": 57,
+          "completionist_hours": 76,
+          "source": "https://isthereanydeal.com/game/ozymandias-bronze-age-empire-sim/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 97,
+        "steam_median_hours": 1.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1768280",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Battle of Polytopia",
+        "Hexarchy",
+        "Civilization VI"
+      ],
+      "similar_games_source": "Editorial recommendations based on streamlined historical empire building.",
+      "media": {
+        "directory": "2023-07/Ozymandias- Bronze Age Empire Sim",
+        "images": [
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/header.jpg?t=1778621005",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/capsule_231x87.jpg?t=1778621005",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/capsule_184x69.jpg?t=1778621005",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/ss_e6b2c6243119ad5b30379b8303667ed633ce398b.1920x1080.jpg?t=1778621005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/ss_18e18c0ebfe5413852a782c5bfeec4daa5072fbc.1920x1080.jpg?t=1778621005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/ss_87ee578b3141dafcf0d38cc75c78630fa16c6825.1920x1080.jpg?t=1778621005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Ozymandias- Bronze Age Empire Sim/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1768280/ss_3081c6f53d90333f9cbf9935c292e7452c89280a.1920x1080.jpg?t=1778621005",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ozymandias - Official Trailer | Fast-paced 4X Bronze Age Sim",
+          "video_id": "jyuUalfIi5E",
+          "watch_url": "https://www.youtube.com/watch?v=jyuUalfIi5E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jyuUalfIi5E"
+        },
+        "local_media_page": "2023-07/Ozymandias- Bronze Age Empire Sim/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907897/movie.293x165.jpg?t=1664273661",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1768280/499819/0354f4a6c04c5498ae366963a3a0ed42a50de06a/1750733921/hls_264_master.m3u8?t=1664273661"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1768280&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shotgun King: The Final Checkmate",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1972440,
+      "release": {
+        "pc_release_date": "May 12, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "PUNKCAKE Delicieux"
+        ],
+        "publishers": [
+          "PUNKCAKE Delicieux"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1972440/",
+        "steam_listing_url": "https://store.steampowered.com/app/1972440/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1972440/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Chess, but you replace your entire army with a royal shotgun. A unique strategy roguelike based on the timeless checkboard classic.",
+        "source": "https://store.steampowered.com/app/1972440/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Chess",
+        "Turn-Based Strategy",
+        "Strategy",
+        "Rogue-like",
+        "Action Roguelike",
+        "Arcade",
+        "Tabletop",
+        "Pixel Graphics",
+        "Choices Matter",
+        "Retro",
+        "Atmospheric",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1972440"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/shotgun-king-the-final-checkmate"
+        },
+        "steam": {
+          "positive_percent": 91.6,
+          "review_count": 6420,
+          "positive_count": 5883,
+          "negative_count": 537,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1972440",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 62,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1972440/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://tildes.net/~games/17j7/humble_choice_july_2023"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 47.5,
+          "source": "https://www.dekudeals.com/items/shotgun-king-the-final-checkmate",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 273,
+        "steam_median_hours": 4.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1972440",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pawnbarian",
+        "Into the Breach",
+        "Baba Is You"
+      ],
+      "similar_games_source": "Editorial recommendations based on chess tactics and roguelike upgrades.",
+      "media": {
+        "directory": "2023-07/Shotgun King- The Final Checkmate",
+        "images": [
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/header.jpg?t=1796911930",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/2a0e3105097770c33f8a7167a4a9a08e9d826bc5/capsule_231x87.jpg?t=1796911930",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/2a0e3105097770c33f8a7167a4a9a08e9d826bc5/capsule_184x69.jpg?t=1796911930",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/ss_4511fa422f9cff295082d2e1aadde139f381fbc5.1920x1080.jpg?t=1796911930",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/ss_59feb4bf13433055b9dfdfd33f1603f53e8d3e30.1920x1080.jpg?t=1796911930",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/ss_518fd0291cdae2d9ea23773274228588b22b68c5.1920x1080.jpg?t=1796911930",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-07/Shotgun King- The Final Checkmate/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972440/ss_fe61bfd5bbe954b5ae1edeb2a77d88ca7f30c1d3.1920x1080.jpg?t=1796911930",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shotgun King: The Final Checkmate - Release Date Trailer | PS5 & PS4 Games",
+          "video_id": "7ajHkodrpW0",
+          "watch_url": "https://www.youtube.com/watch?v=7ajHkodrpW0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7ajHkodrpW0"
+        },
+        "local_media_page": "2023-07/Shotgun King- The Final Checkmate/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "v1.6 Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257318077/cc92fb44cc73c17f3f7569f66c4b37312ce4b023/movie_600x337.jpg?t=1775929388",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1972440/1771294905/3528e050f2759e897083702df8910f580228a942/1775928597/hls_264_master.m3u8?t=1775929388"
+          },
+          {
+            "title": "v1.5 Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257060458/210d57eb7026c0225f331ac23de2cada5f78eb69/movie_600x337.jpg?t=1727726345",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1972440/764228/f2c7614db78a99c5371331e6427bda1d67422333/1750743322/hls_264_master.m3u8?t=1727726345"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256886304/movie.293x165.jpg?t=1727726349",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1972440/462530/3b7c060f9d50fc4b1a62367416326c801f2dfed5/1750743321/hls_264_master.m3u8?t=1727726349"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-july-2023/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1972440&cc=us&l=en"
+      }
+    }
+  ]
+}

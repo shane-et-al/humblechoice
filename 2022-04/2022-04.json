@@ -1,0 +1,1737 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-04",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/04/humble-choice-for-april-gives-ghostrunner-destroy-all-humans/page%3D1/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Some Asian regions received SPACE ACCIDENT in place of NARUTO TO BORUTO: SHINOBI STRIKER.",
+    "NARUTO TO BORUTO: SHINOBI STRIKER PC launch: https://www.youtube.com/watch?v=E378VST5ysY"
+  ],
+  "games": [
+    {
+      "name": "Ghostrunner",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1139900,
+      "release": {
+        "pc_release_date": "Oct 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "One More Level",
+          "3D Realms",
+          "Slipgate Ironworks™",
+          "All in! Games"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1139900/",
+        "steam_listing_url": "https://store.steampowered.com/app/1139900/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1139900/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Ghostrunner offers a unique single-player experience: fast-paced, violent combat, and an original setting that blends science fiction with post-apocalyptic themes. It tells the story of a world that has already ended and its inhabitants who fight to survive.",
+        "source": "https://store.steampowered.com/app/1139900/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "Cyberpunk",
+        "Fast-Paced",
+        "First-Person",
+        "Difficult",
+        "Swordplay",
+        "Singleplayer",
+        "Hack and Slash",
+        "Futuristic",
+        "Violent",
+        "Sci-fi",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1139900"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ghostrunner?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/ghostrunner"
+        },
+        "steam": {
+          "positive_percent": 91.6,
+          "review_count": 47301,
+          "positive_count": 43310,
+          "negative_count": 3991,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1139900",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 219,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1139900/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/ghostrunner",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 298,
+        "steam_median_hours": 4.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1139900",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "ELDERBORN",
+        "MORDHAU",
+        "Katana ZERO"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Ghostrunner",
+        "images": [
+          {
+            "path": "2022-04/Ghostrunner/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/header.jpg?t=1793370755",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/928964a6c20e9d889f76bad0508e81d9b6ac4a5a/capsule_231x87.jpg?t=1793370755",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/928964a6c20e9d889f76bad0508e81d9b6ac4a5a/capsule_184x69.jpg?t=1793370755",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/ss_6f7ea1399cdf74cfafb0ddbf397ccb1f04f2bb04.1920x1080.jpg?t=1793370755",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/ss_b3685fcab4d6f60c9fd54ffe8757ccaaef803d9e.1920x1080.jpg?t=1793370755",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/ss_8f6b985f8568ccca30ddfe28b9b26fcf4468eaa5.1920x1080.jpg?t=1793370755",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Ghostrunner/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139900/ss_4df66f282c6aed12f941b3f7eb4c6fc3de3a8ea8.1920x1080.jpg?t=1793370755",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ghostrunner - Launch Trailer | PS4",
+          "video_id": "Vt8yOLn8vmo",
+          "watch_url": "https://www.youtube.com/watch?v=Vt8yOLn8vmo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Vt8yOLn8vmo",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-04/Ghostrunner/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256814625/movie.293x165.jpg?t=1610688020",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/334841/31d2fefd7d00202173bb40ebb1ff0ad798ad5f71/1750626657/hls_264_master.m3u8?t=1610688020"
+          },
+          {
+            "title": "Ghostrunner - Project_Hel (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876380/movie.293x165.jpg?t=1649349496",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/444413/b5ed1704af2eb22354079f1bfd8d80856746ea84/1750626740/hls_264_master.m3u8?t=1649349496"
+          },
+          {
+            "title": "Ghostrunner - Halloween Pack (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857998/movie.293x165.jpg?t=1635452803",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/412820/037a0ff288652e7b26b119d486ec65a2e2b1fc56/1750626736/hls_264_master.m3u8?t=1635452803"
+          },
+          {
+            "title": "Ghostrunner - Neon Pack (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849892/movie.293x165.jpg?t=1630537559",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/398004/00d2fe00b328532eb6868b1f533506c937d4e043/1750626677/hls_264_master.m3u8?t=1630537559"
+          },
+          {
+            "title": "Ghostrunner - Metal OX (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830137/movie.293x165.jpg?t=1618991789",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/361407/3467653198aacd8db89601c15bd4af25dbd6b38d/1750626658/hls_264_master.m3u8?t=1618991789"
+          },
+          {
+            "title": "Launch Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806919/movie.293x165.jpg?t=1603924551",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/322427/08dbbd6c2d22dd5b861e51d18127c99c93623394/1750626594/hls_264_master.m3u8?t=1603924551"
+          },
+          {
+            "title": "PAX and EGX Online Trailer - Announcement Release Date (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256801081/movie.293x165.jpg?t=1600186187",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/312379/3efb9b1fd433efc2e280a2dd0d2b908c282eb927/1750626583/hls_264_master.m3u8?t=1600186187"
+          },
+          {
+            "title": "Gamescom 2020 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799166/movie.293x165.jpg?t=1598828177",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/309011/b3abbc353892d1f49afc9edbef00b8f5214e9106/1750626563/hls_264_master.m3u8?t=1598828177"
+          },
+          {
+            "title": "Future Games Show Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789122/movie.293x165.jpg?t=1592082854",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/292208/d3097914c472360256e067288384ae0586ba6361/1750626551/hls_264_master.m3u8?t=1592082854"
+          },
+          {
+            "title": "Ghostrunner - Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784470/movie.293x165.jpg?t=1589904614",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/283671/aa81bf93821ffad040fae1c04695a3c045645ecf/1750626547/hls_264_master.m3u8?t=1589904614"
+          },
+          {
+            "title": "GHOSTRUNNER | Official Trailer 2019",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759435/movie.293x165.jpg?t=1598813297",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139900/238868/2a24c7e73b82fb7fa560c9173c7e842c69d1be2e/1750626545/hls_264_master.m3u8?t=1598813297"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1139900&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Destroy All Humans!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 803330,
+      "release": {
+        "pc_release_date": "Jul 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Forest Games",
+          "Pandemic Studios"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/803330/",
+        "steam_listing_url": "https://store.steampowered.com/app/803330/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/803330/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The cult-classic returns! Terrorize the people of 1950's Earth in the role of the evil alien Crypto-137. Harvest their DNA and bring down the US government in the faithful remake of the legendary alien invasion action adventure. Annihilate puny humans using an assortment of alien weaponry and psychic abilities.",
+        "source": "https://store.steampowered.com/app/803330/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Villain Protagonist",
+        "Aliens",
+        "Open World",
+        "Remake",
+        "Singleplayer",
+        "Funny",
+        "Sci-fi",
+        "Comedy",
+        "Third Person",
+        "Third-Person Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=803330"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/destroy-all-humans"
+        },
+        "steam": {
+          "positive_percent": 92.7,
+          "review_count": 9106,
+          "positive_count": 8443,
+          "negative_count": 663,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=803330",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 39,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/803330/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/destroy-all-humans",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 244,
+        "steam_median_hours": 4.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=803330",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stubbs the Zombie in Rebel Without a Pulse",
+        "Mafia: Definitive Edition",
+        "Red Solstice 2: Survivors"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Destroy All Humans!",
+        "images": [
+          {
+            "path": "2022-04/Destroy All Humans!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg?t=1696424223",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/capsule_231x87.jpg?t=1696424223",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/capsule_184x69.jpg?t=1696424223",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_7da9673923fbe10147ab48c9e2d39e4ce2868c7d.1920x1080.jpg?t=1696424223",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_394f931e0d2487158840e77b6093c2510b30453d.1920x1080.jpg?t=1696424223",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_292d9dff014f3ace5e32619ffcd2c6c3b1d67061.1920x1080.jpg?t=1696424223",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Destroy All Humans!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_33f79b636bbc33fc2465c83a4c391ac0ee23bd81.1920x1080.jpg?t=1696424223",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Destroy All Humans! - Release Trailer",
+          "video_id": "83SFXWajae8",
+          "watch_url": "https://www.youtube.com/watch?v=83SFXWajae8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/83SFXWajae8",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2022-04/Destroy All Humans!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256823764/movie.293x165.jpg?t=1614345669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803330/350268/6e83d1f0e37a2f6a41b5d07cebb8f08724653d9e/1750585524/hls_264_master.m3u8?t=1614345669"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794248/movie.293x165.jpg?t=1595953548",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803330/300963/52742c625a459463c47fcc6bd2fb268e03f76460/1750585501/hls_264_master.m3u8?t=1595953548"
+          },
+          {
+            "title": "Free Skin Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824260/movie.293x165.jpg?t=1614872401",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803330/351201/391bc3f2fdbbfdc2dea24f8c266a3741fd5089d7/1750585529/hls_264_master.m3u8?t=1614872401"
+          },
+          {
+            "title": "Preorder Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783513/movie.293x165.jpg?t=1595953564",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803330/281882/89af1cb7bd564ac370503bdc2755bd2c53a91015/1750585491/hls_264_master.m3u8?t=1595953564"
+          },
+          {
+            "title": "Ich will replacement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256752869/movie.293x165.jpg?t=1596804125",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/803330/227111/597e0a698ff532ceac8b334eee637993f75cf687/1750585478/hls_264_master.m3u8?t=1596804125"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=803330&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Monster Sanctuary",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 814370,
+      "release": {
+        "pc_release_date": "Dec 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "moi rai games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/814370/",
+        "steam_listing_url": "https://store.steampowered.com/app/814370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/814370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Monster taming meets metroidvania. Collect, train and battle monsters in a lovely side-scroller pixel world.",
+        "source": "https://store.steampowered.com/app/814370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Creature Collector",
+        "Pixel Graphics",
+        "Metroidvania",
+        "Turn-Based Tactics",
+        "Singleplayer",
+        "Turn-Based Combat",
+        "Exploration",
+        "Fantasy",
+        "Adventure",
+        "JRPG",
+        "RPG",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=814370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/monster-sanctuary?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/monster-sanctuary"
+        },
+        "steam": {
+          "positive_percent": 91.4,
+          "review_count": 10494,
+          "positive_count": 9593,
+          "negative_count": 901,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=814370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 48,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/814370/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 30.5,
+          "main_plus_extras_hours": 37,
+          "completionist_hours": 48,
+          "source": "https://www.dekudeals.com/items/monster-sanctuary",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 189,
+        "steam_median_hours": 3.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=814370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fae Tactics",
+        "Legend of Keepers: Career of a Dungeon Manager",
+        "EARTHLOCK"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Monster Sanctuary",
+        "images": [
+          {
+            "path": "2022-04/Monster Sanctuary/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/header.jpg?t=1796050478",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/capsule_231x87.jpg?t=1796050478",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/capsule_184x69.jpg?t=1796050478",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_e3ab1f39569cd006a30b6b2d42167fbe82fe1366.1920x1080.jpg?t=1796050478",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_88390afe7108c67c2693c0cf11fd601d1e619c46.1920x1080.jpg?t=1796050478",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_4e67fbd67b2de4618855521d5e92a04abe3e5587.1920x1080.jpg?t=1796050478",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Monster Sanctuary/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_d50027f09c2187eff9f8876b16b0a6a0c6d340eb.1920x1080.jpg?t=1796050478",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Monster Sanctuary | Launch Trailer",
+          "video_id": "iVvpXtrjl5c",
+          "watch_url": "https://www.youtube.com/watch?v=iVvpXtrjl5c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iVvpXtrjl5c",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2022-04/Monster Sanctuary/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812806/movie.293x165.jpg?t=1607436210",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/814370/332256/8d29f267964d6984ad87b83961e45ed545fc14dd/1750586300/hls_264_master.m3u8?t=1607436210"
+          },
+          {
+            "title": "Relics of Chaos update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953022/movie.293x165.jpg?t=1686822305",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/814370/578450/f11c007cff7e2fbd4859768fdf4f29a3455fc5b3/1750586337/hls_264_master.m3u8?t=1686822305"
+          },
+          {
+            "title": "Forgotten World",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894157/movie.293x165.jpg?t=1656583645",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/814370/475953/50dff9762b69754adc037d0c5a5ff56634fce14b/1750586326/hls_264_master.m3u8?t=1656583645"
+          },
+          {
+            "title": "Legendary Keeper Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847431/movie.293x165.jpg?t=1629377456",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/814370/393958/7daa2d0a67ca13d0f38055625bd56e599d0ca875/1750586314/hls_264_master.m3u8?t=1629377456"
+          },
+          {
+            "title": "Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805681/movie.293x165.jpg?t=1629377463",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/814370/320418/4a6305b7988e33f9dbc96d1f110c0177a1b257fa/1750586293/hls_264_master.m3u8?t=1629377463"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=814370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Killsquad",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 910490,
+      "release": {
+        "pc_release_date": "Oct 21, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Novarama"
+        ],
+        "publishers": [
+          "Novarama"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/910490/",
+        "steam_listing_url": "https://store.steampowered.com/app/910490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 29.99,
+        "source": "https://store.steampowered.com/app/910490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hack and slash? Check. Twin-stick-shooter? Check. 4 player coop to slay hordes of aliens & bosses with your friends? Check. Skills, upgrades, weapons, gears, talismans and more to make you stronger? Check. Wake up, bounty hunter. We have a mission for you. Time to clean up the scum of the galaxy.",
+        "source": "https://store.steampowered.com/app/910490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Hack and Slash",
+        "Top-Down Shooter",
+        "Co-op",
+        "Online Co-Op",
+        "RPG",
+        "Loot",
+        "Twin Stick Shooter",
+        "Action RPG",
+        "Indie",
+        "Top-Down",
+        "Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=910490"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/killsquad?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/killsquad"
+        },
+        "steam": {
+          "positive_percent": 71.7,
+          "review_count": 2838,
+          "positive_count": 2035,
+          "negative_count": 803,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=910490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/killsquad",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 664,
+        "steam_median_hours": 11.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=910490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Ascent",
+        "Darksiders Genesis",
+        "Vikings - Wolves of Midgard"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Killsquad",
+        "images": [
+          {
+            "path": "2022-04/Killsquad/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/header.jpg?t=1678348175",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/capsule_231x87.jpg?t=1678348175",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/capsule_184x69.jpg?t=1678348175",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/ss_4f00c3d3317bb85711bac7ccd909a4d1ac3ad0f4.1920x1080.jpg?t=1678348175",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/ss_30f4aa63d3ea2c727967e4fc240fae4f8ccbe770.1920x1080.jpg?t=1678348175",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/ss_5f9047136747c9418ee9461e1b62b198901a9696.1920x1080.jpg?t=1678348175",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Killsquad/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/910490/ss_a6929deaccb46ef07bbc524d7cf73d24ef032933.1920x1080.jpg?t=1678348175",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Killsquad - Gameplay Trailer | PS5 & PS4 Games",
+          "video_id": "7HtWl_emNGc",
+          "watch_url": "https://www.youtube.com/watch?v=7HtWl_emNGc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7HtWl_emNGc",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-04/Killsquad/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856798/movie.293x165.jpg?t=1634810933",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/910490/410705/ae8d38453a83c321cab3b64aa8173b9a41edcf51/1751162863/hls_264_master.m3u8?t=1634810933"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856796/movie.293x165.jpg?t=1634808914",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/910490/410701/7ba52db80ef1c49614cf6a81757b4152d97f96eb/1751162863/hls_264_master.m3u8?t=1634808914"
+          },
+          {
+            "title": "Killsquad Opening Cinematic",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838406/movie.293x165.jpg?t=1623412799",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/910490/376339/32c7a4ac6ba3e39be6c9c7ee5ceb9a8df46b371d/1751163032/hls_264_master.m3u8?t=1623412799"
+          },
+          {
+            "title": "Ekkar Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844546/movie.293x165.jpg?t=1627548418",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/910490/388519/f226e4b15bbb76edf6953eead7a52bb60f1b4192/1751162861/hls_264_master.m3u8?t=1627548418"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=910490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Rogue Heroes: Ruins of Tasos",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 787810,
+      "release": {
+        "pc_release_date": "Feb 23, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Heliocentric Studios"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/787810/",
+        "steam_listing_url": "https://store.steampowered.com/app/787810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/787810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Rogue Heroes is a topdown, roguelite adventure game inspired by the Zelda franchise. Play solo or team up with your friends to combat procedurally generated dungeons and take down the evil Titans that threaten to overwhelm the land of Tasos!",
+        "source": "https://store.steampowered.com/app/787810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "RPG",
+        "Adventure",
+        "Pixel Graphics",
+        "Action",
+        "Rogue-like",
+        "Rogue-lite",
+        "Indie",
+        "2D",
+        "Online Co-Op",
+        "Local Multiplayer",
+        "Action Roguelike"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=787810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/rogue-heroes-ruins-of-tasos"
+        },
+        "steam": {
+          "positive_percent": 77.1,
+          "review_count": 2722,
+          "positive_count": 2100,
+          "negative_count": 622,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=787810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 36.5,
+          "source": "https://www.dekudeals.com/items/rogue-heroes-ruins-of-tasos",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 555,
+        "steam_median_hours": 9.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=787810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Children of Morta",
+        "Roboquest",
+        "Voidigo"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Rogue Heroes- Ruins of Tasos",
+        "images": [
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/header.jpg?t=1798026006",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/capsule_231x87.jpg?t=1798026006",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/capsule_184x69.jpg?t=1798026006",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/ss_399ebea48960dd2abf302668d2ffde6f164c0cec.1920x1080.jpg?t=1798026006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/ss_2e28d151c613503fecf2aa7355de886b78f1ad1a.1920x1080.jpg?t=1798026006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/ss_506348f8d909cecae408273990e30cbef1a0c457.1920x1080.jpg?t=1798026006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Rogue Heroes- Ruins of Tasos/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787810/ss_ced1c3b90c9c66ea2f000e18c043a5d20caf54c6.1920x1080.jpg?t=1798026006",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Rogue Heroes: Ruins of Tasos - Launch Trailer",
+          "video_id": "gU-qcV9R1p0",
+          "watch_url": "https://www.youtube.com/watch?v=gU-qcV9R1p0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gU-qcV9R1p0",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2022-04/Rogue Heroes- Ruins of Tasos/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Druids and Dungeons Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256880296/movie.293x165.jpg?t=1648729914",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/787810/451407/d7c967facc5cf7a0711e7b6fd332aa6a95b2d3ba/1750584195/hls_264_master.m3u8?t=1648729914"
+          },
+          {
+            "title": "Rogue Heroes Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256823760/movie.293x165.jpg?t=1614252579",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/787810/350262/094361a77b8b198430d72e510eef736b982945e9/1750584194/hls_264_master.m3u8?t=1614252579"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818330/movie.293x165.jpg?t=1647518795",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/787810/340767/dc022b072d1022672d6284b7e70f2bacceba14c0/1750584189/hls_264_master.m3u8?t=1647518795"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=787810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Suzerain",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1207650,
+      "release": {
+        "pc_release_date": "Dec 4, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Torpor Games"
+        ],
+        "publishers": [
+          "Torpor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1207650/",
+        "steam_listing_url": "https://store.steampowered.com/app/1207650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1207650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Assume the role of President Anton Rayne and guide the nation of Sordland. Amidst brewing international conflicts, need for reform, deep-seated corruption, and economic recession, you must make the decisions in this political drama. How will you lead?",
+        "source": "https://store.steampowered.com/app/1207650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Choose Your Own Adventure",
+        "Political Sim",
+        "Choices Matter",
+        "Interactive Fiction",
+        "Story Rich",
+        "Text-Based",
+        "Multiple Endings",
+        "RPG",
+        "Strategy RPG",
+        "Alternate History",
+        "Point & Click"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1207650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/suzerain?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/suzerain"
+        },
+        "steam": {
+          "positive_percent": 91.0,
+          "review_count": 10955,
+          "positive_count": 9971,
+          "negative_count": 984,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1207650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 34,
+            "review_count": 381,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1207650/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 36,
+          "source": "https://www.dekudeals.com/items/suzerain",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 388,
+        "steam_median_hours": 6.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1207650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "A Case of Distrust",
+        "Werewolf: The Apocalypse — Heart of the Forest",
+        "The Henry Stickmin Collection"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Suzerain",
+        "images": [
+          {
+            "path": "2022-04/Suzerain/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/header.jpg?t=1796382980",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/capsule_231x87.jpg?t=1796382980",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/capsule_184x69.jpg?t=1796382980",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/62d537e066cd46a0a37e8a56f26fd0dd0f07b042/ss_62d537e066cd46a0a37e8a56f26fd0dd0f07b042.1920x1080.jpg?t=1796382980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/70f4f58cd7814f4acf6e6bcf9839d3bc9720d99f/ss_70f4f58cd7814f4acf6e6bcf9839d3bc9720d99f.1920x1080.jpg?t=1796382980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/6b0128309ffeca8ce112990b35e0e1300e9fa7fe/ss_6b0128309ffeca8ce112990b35e0e1300e9fa7fe.1920x1080.jpg?t=1796382980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Suzerain/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1207650/407b096728a93c3afc66cf0ae152c1c9f6ab71ea/ss_407b096728a93c3afc66cf0ae152c1c9f6ab71ea.1920x1080.jpg?t=1796382980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Suzerain | Official Nintendo Switch Trailer 2025",
+          "video_id": "dnKr0lpMqWI",
+          "watch_url": "https://www.youtube.com/watch?v=dnKr0lpMqWI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dnKr0lpMqWI",
+          "note": "Trailer published by Torpor Games."
+        },
+        "local_media_page": "2022-04/Suzerain/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "3.1 OUT NOW!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257136447/7b5b9dd4b9639b2195968f8d9918abd71f3ea45e/movie_600x337.jpg?t=1746634209",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1207650/875546850/9b4f1d6983ac598fbc6d2664bd1b0c1b9626c152/1750642500/hls_264_master.m3u8?t=1746634209"
+          },
+          {
+            "title": "Suzerain Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812365/movie.293x165.jpg?t=1746635069",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1207650/331526/464da473882b413cd57b74b6c07836ed802f1a58/1750642465/hls_264_master.m3u8?t=1746635069"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1207650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Chicken Police - Paint it RED!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1084640,
+      "release": {
+        "pc_release_date": "Nov 5, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Wild Gentlemen"
+        ],
+        "publishers": [
+          "THQ Nordic Mobile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1084640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1084640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1084640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A wild tale of love, death, chickens, and redemption! Chicken Police is a buddy-cop noir adventure with a carefully crafted world, a gritty story, and absurd humor. The game mixes classic adventure games with visual novel-style storytelling, presented in a beak-droppingly unique art style.",
+        "source": "https://store.steampowered.com/app/1084640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Detective",
+        "Noir",
+        "Story Rich",
+        "Adventure",
+        "Point & Click",
+        "Crime",
+        "Atmospheric",
+        "Singleplayer",
+        "Dialogue Heavy",
+        "Dark Humor",
+        "Cats"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1084640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/chicken-police?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/chicken-police-paint-it-red"
+        },
+        "steam": {
+          "positive_percent": 94.5,
+          "review_count": 1642,
+          "positive_count": 1552,
+          "negative_count": 90,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1084640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/chicken-police-paint-it-red",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 257,
+        "steam_median_hours": 4.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1084640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Backbone (Tails Noir)",
+        "Lacuna – A Sci-Fi Noir Adventure",
+        "Night Call"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/Chicken Police - Paint it RED!",
+        "images": [
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/header.jpg?t=1793707212",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/745988f0a477589b3b7e0ed07e2393a7abc42726/capsule_231x87.jpg?t=1793707212",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/745988f0a477589b3b7e0ed07e2393a7abc42726/capsule_184x69.jpg?t=1793707212",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/ss_184d1e276f33e053315622b86696ef6f921f51bd.1920x1080.jpg?t=1793707212",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/ss_229c6d0dc66dc20ae87a24917abb0a0fb49b5073.1920x1080.jpg?t=1793707212",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/ss_cd78740266bc83e822abe34f9b0267b25f7884e0.1920x1080.jpg?t=1793707212",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/Chicken Police - Paint it RED!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084640/ss_d726e03af0cb7453eeaa7930f729e92ee2ce3fa5.1920x1080.jpg?t=1793707212",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Chicken Police // Announcement Trailer",
+          "video_id": "rC1eX_Jfb4o",
+          "watch_url": "https://www.youtube.com/watch?v=rC1eX_Jfb4o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rC1eX_Jfb4o",
+          "note": "Trailer published by THQ Nordic Mobile."
+        },
+        "local_media_page": "2022-04/Chicken Police - Paint it RED!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Chicken Police Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757514/movie.293x165.jpg?t=1683888308",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084640/235355/97c7ece724ab293c63587c8fc366011005822209/1751186255/hls_264_master.m3u8?t=1683888308"
+          },
+          {
+            "title": "Chicken Police Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806766/movie.293x165.jpg?t=1683888313",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084640/322226/5da944fa302cdcd8c75fc12b7a2422fc834dab2a/1751186257/hls_264_master.m3u8?t=1683888313"
+          },
+          {
+            "title": "Chicken Police Teaser Trailer HG",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256770338/movie.293x165.jpg?t=1683888316",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1084640/258026/5d7cf57f74f46a49126a11d57955cb7de4082d98/1751186256/hls_264_master.m3u8?t=1683888316"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1084640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "NARUTO TO BORUTO: SHINOBI STRIKER",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 633230,
+      "release": {
+        "pc_release_date": "Aug 31, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Soleil Ltd."
+        ],
+        "publishers": [
+          "Bandai Namco Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/633230/",
+        "steam_listing_url": "https://store.steampowered.com/app/633230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/633230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Battle as a team of 4 to compete against other teams online! Graphically, SHINOBI STRIKER is also built from the ground up in a completely new graphic style. Lead your team and fight online to see who the best ninjas are!",
+        "source": "https://store.steampowered.com/app/633230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Anime",
+        "Character Customization",
+        "Multiplayer",
+        "Action",
+        "Fighting",
+        "Ninja",
+        "Co-op",
+        "PvP",
+        "Open World",
+        "Third Person",
+        "RPG",
+        "Massively Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=633230"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/naruto-to-boruto-shinobi-striker"
+        },
+        "steam": {
+          "positive_percent": 84.1,
+          "review_count": 42627,
+          "positive_count": 35842,
+          "negative_count": 6785,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=633230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 67,
+            "review_count": 52,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/633230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 29,
+          "completionist_hours": 163,
+          "source": "https://www.dekudeals.com/items/naruto-to-boruto-shinobi-striker",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 483,
+        "steam_median_hours": 8.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=633230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Street Fighter V",
+        "MORDHAU",
+        "Boomerang Fu"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER",
+        "images": [
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/header.jpg?t=1794524689",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/capsule_231x87.jpg?t=1794524689",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/capsule_184x69.jpg?t=1794524689",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/ss_c4db8eb9899c7e9a652e3121b89e4a5d5fb0a3d6.1920x1080.jpg?t=1794524689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/ss_aee57b82c12b83f5a0e11c774c1ae5bc9fea235f.1920x1080.jpg?t=1794524689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/ss_8ff5d5db6682e51f5542026f457fa63619e57ab1.1920x1080.jpg?t=1794524689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/ss_433acea463c9491570812c3f89b779f8ce5e3a0e.1920x1080.jpg?t=1794524689",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Naruto to Boruto: Shinobi Striker – Launch Trailer | PS4",
+          "video_id": "yoFEamm_pQQ",
+          "watch_url": "https://www.youtube.com/watch?v=yoFEamm_pQQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/yoFEamm_pQQ",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-04/NARUTO TO BORUTO- SHINOBI STRIKER/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "NARUTO TO BORUTO: SHINOBI STRIKER - 5th Anniversary Opening Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256965043/movie.293x165.jpg?t=1692663146",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/633230/599567/e938e15a000cc7374548de4ca7ef3f78c5107e85/1750564445/hls_264_master.m3u8?t=1692663146"
+          },
+          {
+            "title": "NBSS_Launch2 (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827151/movie.293x165.jpg?t=1616549468",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/633230/356190/fbb793e46913de3348c9ed7698c342690151c2b7/1750564418/hls_264_master.m3u8?t=1616549468"
+          },
+          {
+            "title": "Spotlight_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256855236/movie.293x165.jpg?t=1633823558",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/633230/407946/5416f52db84d438e424419961e6e179d7de6f1e3/1750564428/hls_264_master.m3u8?t=1633823558"
+          },
+          {
+            "title": "NARUTO TO BORUTO: SHINOBI STRIKER - Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721785/movie.293x165.jpg?t=1531785502",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/633230/171492/7c49bb0ff33a6ba62de8edad72d6236878c6fc48/1750564405/hls_264_master.m3u8?t=1531785502"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/m9VdV/humble-bundle-april-2022-humble-choice-29-may-bundle-leaked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=633230&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2679 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-07",
+  "retrieved_on": "2026-12-27",
+  "game_count": 13,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/07/humble-choice-for-july-is-up-with-railway-empire-earthlock-and-mor/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Vikings - Wolves of Midgard was the July bonus. Battlestar Galactica Deadlock includes Season One."
+  ],
+  "games": [
+    {
+      "name": "Age of Wonders: Planetfall",
+      "edition": "Deluxe Edition",
+      "included_dlc": [
+        {
+          "name": "Age of Wonders: Planetfall Deluxe Edition Content Pack",
+          "storefront_url": "https://store.steampowered.com/app/1078840/",
+          "regular_price_usd": 9.99
+        }
+      ],
+      "steam_app_id": 718850,
+      "release": {
+        "pc_release_date": "Aug 6, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Triumph Studios"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/718850/",
+        "steam_listing_url": "https://store.steampowered.com/app/718850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/718850/",
+        "included_content_regular_price": 9.99
+      },
+      "description": {
+        "short": "Age of Wonders: Planetfall is the new strategy game from Triumph Studios, creators of the critically acclaimed Age of Wonders series, bringing all the exciting tactical turn-based combat and in-depth empire building of its predecessors to space in an all-new, sci-fi setting.",
+        "source": "https://store.steampowered.com/app/718850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Strategy",
+        "4X",
+        "Sci-fi",
+        "Character Customization",
+        "Turn-Based",
+        "Economy",
+        "Management",
+        "Dinosaurs",
+        "Tactical",
+        "Futuristic",
+        "City Builder"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=718850"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/age-of-wonders-planetfall?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/age-of-wonders-planetfall"
+        },
+        "steam": {
+          "positive_percent": 79.9,
+          "review_count": 4790,
+          "positive_count": 3825,
+          "negative_count": 965,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=718850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 50,
+            "review_count": 16,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/718850/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/hkljed"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 52.5,
+          "main_plus_extras_hours": 102.5,
+          "completionist_hours": 2000,
+          "source": "https://www.dekudeals.com/items/age-of-wonders-planetfall",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 642,
+        "steam_median_hours": 10.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=718850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warhammer 40,000: Gladius - Relics of War",
+        "ENDLESS Space™ 2",
+        "Sid Meier’s Civilization® VI"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Age of Wonders- Planetfall",
+        "images": [
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/header.jpg?t=1726491706",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/capsule_231x87.jpg?t=1726491706",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/capsule_184x69.jpg?t=1726491706",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/ss_21bb32165d83f4fc30d2b53c1f8f2ab4549a44d4.1920x1080.jpg?t=1726491706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/ss_cda76a2621cf139b503509b235dc2a524015754e.1920x1080.jpg?t=1726491706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/ss_2e8238432d0b11ad700e76d0fd5a68b28d668a38.1920x1080.jpg?t=1726491706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Age of Wonders- Planetfall/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718850/ss_79dc76a6b40c3efc92ba1025d10825af16e6cabb.1920x1080.jpg?t=1726491706",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Age of Wonders: Planetfall Release Trailer",
+          "video_id": "5WunILw84QY",
+          "watch_url": "https://www.youtube.com/watch?v=5WunILw84QY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5WunILw84QY",
+          "note": "Trailer published by Paradox Interactive."
+        },
+        "local_media_page": "2020-07/Age of Wonders- Planetfall/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Age of Wonders: Planetfall - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758354/movie.293x165.jpg?t=1565107229",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718850/236956/941fe75650f35b1b1f55e7ab2f642c0b5f7fdaf2/1750575262/hls_264_master.m3u8?t=1565107229"
+          },
+          {
+            "title": "Age of Wonders: Planetfall - Tyrannosaurus Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775248/movie.293x165.jpg?t=1582034944",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718850/267059/05b2d10dfec3009b02d41ac2e75655aaea0f9476/1750575262/hls_264_master.m3u8?t=1582034944"
+          },
+          {
+            "title": "Age of Wonders: Planetfall - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753055/movie.293x165.jpg?t=1560188600",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718850/227428/ee3fe05c1cabfa1c5c9f68336f0f246ed5dd80ac/1750575262/hls_264_master.m3u8?t=1560188600"
+          },
+          {
+            "title": "Age of Wonders: Planetfall - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256716891/movie.293x165.jpg?t=1526721146",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718850/162929/0f531f5fef646eb4fa0e4711dafd7463ae5489e7/1750575262/hls_264_master.m3u8?t=1526721146"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=718850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Void Bastards",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 857980,
+      "release": {
+        "pc_release_date": "May 28, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Blue Manchu"
+        ],
+        "publishers": [
+          "Blue Manchu"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/857980/",
+        "steam_listing_url": "https://store.steampowered.com/app/857980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/857980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Inspired by BioShock and System Shock 2, Void Bastards is a revolutionary new strategy-shooter that will test your wits as well as exercise your aim. Can you lead the misfit prisoners of the Void Ark through the derelict spaceships and myriad dangers of the Sargasso Nebula?",
+        "source": "https://store.steampowered.com/app/857980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Action Roguelike",
+        "Singleplayer",
+        "Shooter",
+        "Extraction Shooter",
+        "Rogue-like",
+        "Immersive Sim",
+        "Stealth",
+        "First-Person",
+        "Comic Book",
+        "Procedural Generation",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=857980"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/void-bastards?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/void-bastards"
+        },
+        "steam": {
+          "positive_percent": 86.8,
+          "review_count": 3900,
+          "positive_count": 3385,
+          "negative_count": 515,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=857980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 31.5,
+          "source": "https://www.dekudeals.com/items/void-bastards",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 625,
+        "steam_median_hours": 10.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=857980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DEATHLOOP",
+        "BPM: BULLETS PER MINUTE",
+        "SUPERHOT: MIND CONTROL DELETE"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Void Bastards",
+        "images": [
+          {
+            "path": "2020-07/Void Bastards/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/header.jpg?t=1760415502",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/capsule_231x87.jpg?t=1760415502",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/capsule_184x69.jpg?t=1760415502",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/ss_0b7e57e1a6c195d0c921a88d73e312222eeca24d.1920x1080.jpg?t=1760415502",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/ss_8acea8cdb33ffca532ac68444c546ccf221a7f3b.1920x1080.jpg?t=1760415502",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/ss_47fd21b1dacf02e37b11bd6729dc45195d85de6a.1920x1080.jpg?t=1760415502",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Void Bastards/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/ss_b156dba5bb92c63727b5be8bad2ea06b42f4d13a.1920x1080.jpg?t=1760415502",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Void Bastards - Launch Trailer | PS4",
+          "video_id": "9v5UFFZlVlE",
+          "watch_url": "https://www.youtube.com/watch?v=9v5UFFZlVlE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9v5UFFZlVlE",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-07/Void Bastards/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735003/movie.293x165.jpg?t=1541884140",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/857980/195056/b88ed71691b384c5225250a47acc501ca628516b/1750589537/hls_264_master.m3u8?t=1541884140"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=857980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Railway Empire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 503940,
+      "release": {
+        "pc_release_date": "Jan 26, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gaming Minds Studios"
+        ],
+        "publishers": [
+          "Kalypso Media"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/503940/",
+        "steam_listing_url": "https://store.steampowered.com/app/503940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/503940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In Railway Empire, you will create an elaborate and wide-ranging rail network, purchase over 40 different trains modelled in extraordinary detail, and buy or build railway stations, maintenance buildings, factories and tourist attractions to keep your travel network ahead of the competition.",
+        "source": "https://store.steampowered.com/app/503940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Management",
+        "Trains",
+        "Economy",
+        "Building",
+        "Historical",
+        "Trading",
+        "Singleplayer",
+        "Western",
+        "Real-Time",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=503940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/railway-empire?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/railway-empire-2"
+        },
+        "steam": {
+          "positive_percent": 82.6,
+          "review_count": 7244,
+          "positive_count": 5980,
+          "negative_count": 1264,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=503940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/503940/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 47,
+          "main_plus_extras_hours": 87.5,
+          "completionist_hours": 176.5,
+          "source": "https://www.dekudeals.com/items/railway-empire-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 475,
+        "steam_median_hours": 7.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=503940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Railroad Corporation",
+        "Nebuchadnezzar",
+        "Shoppe Keep 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Railway Empire",
+        "images": [
+          {
+            "path": "2020-07/Railway Empire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/header.jpg?t=1738668541",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/capsule_231x87.jpg?t=1738668541",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/capsule_184x69.jpg?t=1738668541",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/ss_457ecfdafa8632f6ddc033d995be53f21a4564f4.1920x1080.jpg?t=1738668541",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/ss_dceec52b30d2c90873bf8cdb3470f72559faa398.1920x1080.jpg?t=1738668541",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/ss_fdbca2a26c6a28857c7501ce4804ab22b55443b9.1920x1080.jpg?t=1738668541",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Railway Empire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503940/ss_474a61688249f490965cdb54bc46a43cd25b20f1.1920x1080.jpg?t=1738668541",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Railway Empire | Gameplay Trailer | PS4",
+          "video_id": "hkxXHtVDjsI",
+          "watch_url": "https://www.youtube.com/watch?v=hkxXHtVDjsI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hkxXHtVDjsI",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2020-07/Railway Empire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Railway Empire Release Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256706922/movie.293x165.jpg?t=1516989899",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/503940/143801/fec6c5aeeaff8a7180ea5c9e933209856c9d6b75/1750539024/hls_264_master.m3u8?t=1516989899"
+          },
+          {
+            "title": "Railway Empire How To Play US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256696735/movie.293x165.jpg?t=1506607345",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/503940/125516/a6cd32066e9849bf6df048aabd6344a65e7221ee/1750538971/hls_264_master.m3u8?t=1506607345"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=503940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Battlestar Galactica Deadlock",
+      "edition": "Season One",
+      "included_dlc": [
+        {
+          "name": "Battlestar Galactica Deadlock: Reinforcement Pack",
+          "storefront_url": "https://store.steampowered.com/app/692080/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Battlestar Galactica Deadlock: The Broken Alliance",
+          "storefront_url": "https://store.steampowered.com/app/726560/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Battlestar Galactica Deadlock: Anabasis",
+          "storefront_url": "https://store.steampowered.com/app/879240/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Battlestar Galactica Deadlock: Sin and Sacrifice",
+          "storefront_url": "https://store.steampowered.com/app/1001150/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 544610,
+      "release": {
+        "pc_release_date": "Aug 31, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Lab Games"
+        ],
+        "publishers": [
+          "Slitherine Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/544610/",
+        "steam_listing_url": "https://store.steampowered.com/app/544610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In Battlestar Galactica Deadlock™ you’ll take command of the Colonial Fleet in defense of the Twelve Colonies during the First Cylon War. Lead many different types of ships in this 3D tactical game. Every decision counts, your strategy will be vital – can you ensure mankind’s survival?",
+        "source": "https://store.steampowered.com/app/544610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Space",
+        "Sci-fi",
+        "Turn-Based",
+        "Turn-Based Strategy",
+        "Turn-Based Tactics",
+        "Singleplayer",
+        "War",
+        "Simulation",
+        "Turn-Based Combat",
+        "Multiplayer",
+        "Tactical"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=544610"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/battlestar-galactica-deadlock?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/battlestar-galactica-deadlock"
+        },
+        "steam": {
+          "positive_percent": 84.0,
+          "review_count": 3460,
+          "positive_count": 2906,
+          "negative_count": 554,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=544610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 58,
+            "review_count": 17,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/544610/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19,
+          "main_plus_extras_hours": 28.5,
+          "completionist_hours": 44.5,
+          "source": "https://www.dekudeals.com/items/battlestar-galactica-deadlock",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 82,
+        "steam_median_hours": 1.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=544610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM®: Chimera Squad",
+        "ENDLESS Space™ 2",
+        "Warhammer 40,000: Gladius - Relics of War"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Battlestar Galactica Deadlock",
+        "images": [
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/0ac8c3c9455c6d6de0749d8d99ad3329ecfada99/header.jpg?t=1763401354",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/capsule_231x87.jpg?t=1763401354",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/capsule_184x69.jpg?t=1763401354",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/ss_140a34a0a5c5c4b378680ee43d5295ad224605f8.1920x1080.jpg?t=1763401354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/ss_35a85f18410b021af15c72b168e7bc3c6aeb5a7d.1920x1080.jpg?t=1763401354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/ss_13fca1174ca2a10364cca5570fd033121559af8d.1920x1080.jpg?t=1763401354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Battlestar Galactica Deadlock/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544610/ss_f38ab2886f071515e5e54b584e9c62200823c573.1920x1080.jpg?t=1763401354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Battlestar Galactica Deadlock || Gameplay Trailer",
+          "video_id": "h8iiaky4UN4",
+          "watch_url": "https://www.youtube.com/watch?v=h8iiaky4UN4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/h8iiaky4UN4",
+          "note": "Trailer published by SlitherineGames."
+        },
+        "local_media_page": "2020-07/Battlestar Galactica Deadlock/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Battlestar Galactica Deadlock Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256684699/movie.293x165.jpg?t=1494934321",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/544610/101852/483075532439ef0f08016972d8563e750b447c89/1750548428/hls_264_master.m3u8?t=1494934321"
+          },
+          {
+            "title": "Battlestar Galactica Deadlock Season One Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745714/movie.293x165.jpg?t=1553014477",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/544610/214104/0e171e021a89bb136565941b4e30267fa44c0f8d/1750548127/hls_264_master.m3u8?t=1553014477"
+          },
+          {
+            "title": "Battlestar Galactica Deadlock Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256694176/movie.293x165.jpg?t=1504184710",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/544610/120782/c985b9aa8a6b3b67665e084f24f2a1d166c01d58/1750548122/hls_264_master.m3u8?t=1504184710"
+          },
+          {
+            "title": "Battlestar Galactica Deadlock Battle Trailer II",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693550/movie.293x165.jpg?t=1504174204",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/544610/119631/6b9046599e86bacec0aa4e0fb55d20da7499ba7c/1750548076/hls_264_master.m3u8?t=1504174204"
+          },
+          {
+            "title": "Battlestar Galactica Deadlock Battle Trailer I",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256694165/movie.293x165.jpg?t=1504174216",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/544610/120763/7b685ef7937838dbf9d66eeb8842d0d1dae5fe77/1750548111/hls_264_master.m3u8?t=1504174216"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=544610&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yuppie Psycho",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 597760,
+      "release": {
+        "pc_release_date": "Apr 25, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Baroque Decay"
+        ],
+        "publishers": [
+          "Baroque Decay"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/597760/",
+        "steam_listing_url": "https://store.steampowered.com/app/597760/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 5.94,
+        "source": "https://store.steampowered.com/app/597760/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Join Brian Pasternack on his first working day at Sintracorp. Uncertain, unprepared, and massively unqualified, will Pasternack have what it takes to shine in Sintracorp’s hierarchy? It all depends on how he performs on his first assignment… and whether he survives it.",
+        "source": "https://store.steampowered.com/app/597760/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Pixel Graphics",
+        "Psychological Horror",
+        "Story Rich",
+        "2D",
+        "Horror",
+        "Exploration",
+        "Multiple Endings",
+        "Anime",
+        "Top-Down",
+        "Choices Matter",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=597760"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/yuppie-psycho?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.2,
+          "review_count": 8098,
+          "positive_count": 7706,
+          "negative_count": 392,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=597760",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 43,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/597760/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/yuppie-psycho-executive-edition",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 201,
+        "steam_median_hours": 3.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=597760",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Turnip Boy Commits Tax Evasion",
+        "Catherine Classic",
+        "SIMULACRA"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Yuppie Psycho",
+        "images": [
+          {
+            "path": "2020-07/Yuppie Psycho/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/header.jpg?t=1790939549",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/capsule_231x87.jpg?t=1790939549",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/capsule_184x69.jpg?t=1790939549",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/ss_5d357e88b78bea85106c4f3e6d085fe5dd706574.1920x1080.jpg?t=1790939549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/ss_4370de62201d6f15b17e5104c7848f8731dc817e.1920x1080.jpg?t=1790939549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/ss_130926f667c4c61c8ac7f4bb3dfc0d13d0342c44.1920x1080.jpg?t=1790939549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Yuppie Psycho/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/597760/ss_3e5c3e0d271aa352a6e32ad926415dbbf803aef4.1920x1080.jpg?t=1790939549",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yuppie Psycho - Release Trailer",
+          "video_id": "9aUESdHCOIA",
+          "watch_url": "https://www.youtube.com/watch?v=9aUESdHCOIA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9aUESdHCOIA",
+          "note": "Trailer published by Baroque Decay."
+        },
+        "local_media_page": "2020-07/Yuppie Psycho/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Executive Edition",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256807372/movie.293x165.jpg?t=1603990337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/597760/323042/c6ef9d32cc2dc0e38ac1931ae08d335ba375fa68/1750559483/hls_264_master.m3u8?t=1603990337"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745097/movie.293x165.jpg?t=1559544178",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/597760/213010/8e060501a05586bdc61f2a2a00f449218f8f66d4/1750559439/hls_264_master.m3u8?t=1559544178"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256705912/movie.293x165.jpg?t=1519649312",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/597760/141930/2bc2608d780362fa608f5dcbd60e3f75ee290a52/1750559421/hls_264_master.m3u8?t=1519649312"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=597760&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Beat Hazard 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 618740,
+      "release": {
+        "pc_release_date": "Oct 16, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cold Beam Games"
+        ],
+        "publishers": [
+          "Cold Beam Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/618740/",
+        "steam_listing_url": "https://store.steampowered.com/app/618740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 18.99,
+        "current_base_game_price": 5.69,
+        "source": "https://store.steampowered.com/app/618740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience your music collection as never before with this intense music driven arcade shooter. Each of your songs will have its own unique ebb and flow based on the music.",
+        "source": "https://store.steampowered.com/app/618740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Rhythm",
+        "Music-Based Procedural Generation",
+        "Procedural Generation",
+        "Twin Stick Shooter",
+        "Music",
+        "Indie",
+        "Top-Down Shooter",
+        "Bullet Hell",
+        "Arcade",
+        "Space",
+        "Shoot 'Em Up",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=618740"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "VR Supported",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 89.3,
+          "review_count": 1397,
+          "positive_count": 1247,
+          "negative_count": 150,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=618740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 23,
+          "source": "https://isthereanydeal.com/game/beat-hazard-2/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 114,
+        "steam_median_hours": 1.9,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=618740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "BPM: BULLETS PER MINUTE",
+        "Everhood",
+        "Voidigo"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Beat Hazard 2",
+        "images": [
+          {
+            "path": "2020-07/Beat Hazard 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/header.jpg?t=1745498287",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/capsule_231x87.jpg?t=1745498287",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/capsule_184x69.jpg?t=1745498287",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/ss_84c64bc33913c6643506b41064814312a5bda67e.1920x1080.jpg?t=1745498287",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/ss_bc4e421446c123cae242eeb26c3fc6250d34b2a3.1920x1080.jpg?t=1745498287",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/ss_f63fb71dd43ccbdbc4c53ef56a74d00499090cdb.1920x1080.jpg?t=1745498287",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Beat Hazard 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/618740/ss_e5c1179b36cb34dd560b7206c5398f0a2b7dc2f7.1920x1080.jpg?t=1745498287",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Beat Hazard 2 Trailer",
+          "video_id": "giXLQa7ULH8",
+          "watch_url": "https://www.youtube.com/watch?v=giXLQa7ULH8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/giXLQa7ULH8",
+          "note": "Trailer published by Cold Beam Games."
+        },
+        "local_media_page": "2020-07/Beat Hazard 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Beat Hazard 2 Trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764530/movie.293x165.jpg?t=1571068295",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/618740/247857/9dfb6e460a77d90373726feb8fd31c47018af65c/1751162328/hls_264_master.m3u8?t=1571068295"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=618740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Sigma Theory: Global Cold War",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 716640,
+      "release": {
+        "pc_release_date": "Nov 21, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mi-Clos Studio",
+          "Goblinz Studio",
+          "FibreTigre"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Fractale"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/716640/",
+        "steam_listing_url": "https://store.steampowered.com/app/716640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/716640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A Turn-based Strategy game in a futuristic global cold war from the award-winning creators of Out There. Recruit a squad of special agents and run your intel agency to secure the control of the singularity.",
+        "source": "https://store.steampowered.com/app/716640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Political Sim",
+        "Turn-Based",
+        "Management",
+        "Turn-Based Strategy",
+        "Grand Strategy",
+        "Sandbox",
+        "Strategy",
+        "Economy",
+        "3D",
+        "War",
+        "Difficult",
+        "Simulation"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=716640"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 77.6,
+          "review_count": 894,
+          "positive_count": 694,
+          "negative_count": 200,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=716640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 15,
+          "source": "https://www.dekudeals.com/items/sigma-theory",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 224,
+        "steam_median_hours": 3.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=716640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Imperator: Rome",
+        "Tropico 6",
+        "Sid Meier’s Civilization® VI"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Sigma Theory- Global Cold War",
+        "images": [
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/header.jpg?t=1615826756",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/capsule_231x87.jpg?t=1615826756",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/capsule_184x69.jpg?t=1615826756",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/ss_a174a2dac17aab21c298be4e0f8bfe11995024c2.1920x1080.jpg?t=1615826756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/ss_458b36afc8c8869d01b4c5c458901673872637d4.1920x1080.jpg?t=1615826756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/ss_e3951cb2d3c6bc201698d5e0f736c3816d28f1e2.1920x1080.jpg?t=1615826756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Sigma Theory- Global Cold War/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716640/ss_fdba19886c2f19ce1b43b086fe84e61e6e43034a.1920x1080.jpg?t=1615826756",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Sigma Theory: Global Cold War - 1.0 Launch Trailer",
+          "video_id": "bqDXSo7RdoA",
+          "watch_url": "https://www.youtube.com/watch?v=bqDXSo7RdoA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bqDXSo7RdoA",
+          "note": "Trailer published by Mi-Clos Studio."
+        },
+        "local_media_page": "2020-07/Sigma Theory- Global Cold War/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767759/movie.293x165.jpg?t=1574340163",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/716640/253618/1f5eebe4c7b298ddd62703fd835dfdfe972fecfc/1751135311/hls_264_master.m3u8?t=1574340163"
+          },
+          {
+            "title": "Teaser trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697631/movie.293x165.jpg?t=1521006014",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/716640/127199/7b41aedad7af9362b63e144acc9dc55faf27f47f/1751135301/hls_264_master.m3u8?t=1521006014"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=716640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Metal Unit",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1173200,
+      "release": {
+        "pc_release_date": "Jan 27, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "JellySnow Studio"
+        ],
+        "publishers": [
+          "NEOWIZ"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1173200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1173200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1173200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Metal Unit is a sprawling side-scrolling platformer with roguelite features. Play as Joanna, a soldier on a mission to capture her treasonous sister. Wear the M-Unit 11 suit and battle against monsters and aliens while uncovering the truth about humanity.",
+        "source": "https://store.steampowered.com/app/1173200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Adventure",
+        "Female Protagonist",
+        "Pixel Graphics",
+        "Rogue-lite",
+        "Anime",
+        "Side Scroller",
+        "Action Roguelike",
+        "2D",
+        "Mechs"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1173200"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/metal-unit"
+        },
+        "steam": {
+          "positive_percent": 82.2,
+          "review_count": 2075,
+          "positive_count": 1706,
+          "negative_count": 369,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1173200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/metal-unit",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 373,
+        "steam_median_hours": 6.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1173200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Panzer Paladin",
+        "Bloodstained: Ritual of the Night",
+        "Blade Assault"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Metal Unit",
+        "images": [
+          {
+            "path": "2020-07/Metal Unit/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/header.jpg?t=1723791275",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/capsule_231x87.jpg?t=1723791275",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/capsule_184x69.jpg?t=1723791275",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/ss_ae66916d9105c06ed0a40c6975e5da638ab71acc.1920x1080.jpg?t=1723791275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/ss_5e94fb8c6b2079e0bca37bee007264642258e56b.1920x1080.jpg?t=1723791275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/ss_95e1e4743ac60a5fcf28a797f166f38bbf296dbe.1920x1080.jpg?t=1723791275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Metal Unit/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173200/ss_dbbc5fbb0bf7e60ea0e7b6b369d533e001368b0b.1920x1080.jpg?t=1723791275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Metal Unit - Nintendo Switch Launch Announcement Trailer",
+          "video_id": "udH5jJy_DAo",
+          "watch_url": "https://www.youtube.com/watch?v=udH5jJy_DAo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/udH5jJy_DAo",
+          "note": "Trailer published by NEOWIZ."
+        },
+        "local_media_page": "2020-07/Metal Unit/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Official Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773939/movie.293x165.jpg?t=1611819812",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1173200/264743/e096555ea6972193f39222380a53eeafe2a2b74b/1751198851/hls_264_master.m3u8?t=1611819812"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1173200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Don't Escape: 4 Days to Survive",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 611760,
+      "release": {
+        "pc_release_date": "Mar 11, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "scriptwelder"
+        ],
+        "publishers": [
+          "Armor Games Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/611760/",
+        "steam_listing_url": "https://store.steampowered.com/app/611760/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/611760/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Survive through four days at the end of the world in this post-apocalyptic point-and-click thriller where your choices could keep you alive... or not.",
+        "source": "https://store.steampowered.com/app/611760/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Adventure",
+        "Point & Click",
+        "Post-apocalyptic",
+        "Indie",
+        "Singleplayer",
+        "Story Rich",
+        "Choices Matter",
+        "Survival",
+        "2D",
+        "Atmospheric",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=611760"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 98.7,
+          "review_count": 2232,
+          "positive_count": 2202,
+          "negative_count": 30,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=611760",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 25,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/611760/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 12,
+          "source": "https://www.dekudeals.com/items/dont-escape-4-days-to-survive",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 290,
+        "steam_median_hours": 4.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=611760",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Whispers of a Machine",
+        "Tales of the Neon Sea",
+        "ENCODYA"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Don't Escape- 4 Days to Survive",
+        "images": [
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/header.jpg?t=1726580887",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/capsule_231x87.jpg?t=1726580887",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/capsule_184x69.jpg?t=1726580887",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/ss_24d6bfdb7d9e323b6658f70f83c409271d0b0bc9.1920x1080.jpg?t=1726580887",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/ss_4a510d4090c5402547071e150534f18ad30eca9a.1920x1080.jpg?t=1726580887",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/ss_2295e3e8a97aa23f0b3d6673fdee864c11351cfc.1920x1080.jpg?t=1726580887",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Don't Escape- 4 Days to Survive/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/ss_3d78f1d354b29d30c42475a063a7a1d5bdec19f4.1920x1080.jpg?t=1726580887",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Don't Escape: 4 Days in a Wasteland Launch Trailer",
+          "video_id": "DppBqZ_LrCg",
+          "watch_url": "https://www.youtube.com/watch?v=DppBqZ_LrCg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DppBqZ_LrCg",
+          "note": "Trailer published by Armor Games Studios."
+        },
+        "local_media_page": "2020-07/Don't Escape- 4 Days to Survive/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Don't Escape: 4 Days to Survive Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749317/movie.293x165.jpg?t=1556559749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/611760/220608/f03735b7208345963ff7494ccd20c96f289cd6f8/1750562424/hls_264_master.m3u8?t=1556559749"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=611760&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Verlet Swing",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 811870,
+      "release": {
+        "pc_release_date": "Sep 18, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Flamebait Games"
+        ],
+        "publishers": [
+          "Flamebait Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/811870/",
+        "steam_listing_url": "https://store.steampowered.com/app/811870/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/811870/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Verlet Swing brings you energetic swinging in a world that would be best described as a fever dream. Swing fast, don't crash and reach the goal as fast as possible!",
+        "source": "https://store.steampowered.com/app/811870/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Action",
+        "Fast-Paced",
+        "3D Platformer",
+        "Level Editor",
+        "Surreal",
+        "Great Soundtrack",
+        "First-Person",
+        "Platformer",
+        "Parkour",
+        "1980s",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=811870"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Leaderboards",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.4,
+          "review_count": 337,
+          "positive_count": 308,
+          "negative_count": 29,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=811870",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/verlet-swing",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 242,
+        "steam_median_hours": 4.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=811870",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cyber Hook",
+        "Youropa",
+        "Remnants of Naezith"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Verlet Swing",
+        "images": [
+          {
+            "path": "2020-07/Verlet Swing/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/header.jpg?t=1726216295",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/capsule_231x87.jpg?t=1726216295",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/capsule_184x69.jpg?t=1726216295",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/ss_b23c9e3596677ed73aa035e3c21042cc674d3fc2.1920x1080.jpg?t=1726216295",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/ss_600d196a070bc92cffe0ec3b10344738bf3eb505.1920x1080.jpg?t=1726216295",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/ss_d04a507fe28f97c8a5042964b1172a61e7591f30.1920x1080.jpg?t=1726216295",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Verlet Swing/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/811870/ss_9b6ab343f0ef64ca553e90f3a1a42b8e1838f55a.1920x1080.jpg?t=1726216295",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Verlet Swing - Announce Trailer | PS4",
+          "video_id": "ka9U59Yb7Ms",
+          "watch_url": "https://www.youtube.com/watch?v=ka9U59Yb7Ms",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ka9U59Yb7Ms",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-07/Verlet Swing/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Verlet Swing Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256729530/movie.293x165.jpg?t=1537282856",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/811870/185635/09d7e95827209fccf1f6cee10c31327438a353ce/1751147658/hls_264_master.m3u8?t=1537282856"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=811870&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Basingstoke",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 336940,
+      "release": {
+        "pc_release_date": "Apr 27, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Puppygames"
+        ],
+        "publishers": [
+          "Puppygames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/336940/",
+        "steam_listing_url": "https://store.steampowered.com/app/336940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/336940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Basingstoke is a tense rogue-like that mixes stealth and arcade action. Explore the smouldering ruins of Basingstoke, a world of reanimated undead and ferocious alien monsters. Scavenge as you go, crafting equipment to help you in your mission: escape Basingstoke!",
+        "source": "https://store.steampowered.com/app/336940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Action Roguelike",
+        "Roguelite",
+        "Survival",
+        "Stealth",
+        "Zombies",
+        "Crafting",
+        "Singleplayer",
+        "Survival Horror",
+        "Difficult"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=336940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Stats",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 80.9,
+          "review_count": 251,
+          "positive_count": 203,
+          "negative_count": 48,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=336940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 12,
+          "source": "https://www.dekudeals.com/items/basingstoke",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 179,
+        "steam_median_hours": 2.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=336940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Black Future '88",
+        "DESOLATE",
+        "Monster Train"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Basingstoke",
+        "images": [
+          {
+            "path": "2020-07/Basingstoke/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/3e0894e29c3503edd5574469d4ddb7a70da4bb38/header.jpg?t=1761774901",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/24c2b32182e4b1efb4edae72ba9864dfc860a6ca/capsule_231x87.jpg?t=1761774901",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/24c2b32182e4b1efb4edae72ba9864dfc860a6ca/capsule_184x69.jpg?t=1761774901",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/ss_c751004aad9c78c2e34bf576b0051287d7405a4d.1920x1080.jpg?t=1761774901",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/ss_9bde3ad15a6a7dc036250d11e4b87aaa649ee91c.1920x1080.jpg?t=1761774901",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/ss_5be0734dbf33e262b03ae3dc3d92c605e9430527.1920x1080.jpg?t=1761774901",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Basingstoke/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/336940/ss_4aeaa21b0429acb2cdab441793a76bf6fe654a72.1920x1080.jpg?t=1761774901",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Welcome to Basingstoke - PS5 Reveal Trailer",
+          "video_id": "qw9Zt9hXsM4",
+          "watch_url": "https://www.youtube.com/watch?v=qw9Zt9hXsM4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qw9Zt9hXsM4",
+          "note": "Trailer published by Thalamus Digital."
+        },
+        "local_media_page": "2020-07/Basingstoke/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256715468/2ebb6aa29e05b820955b61b4e5c373a688e418f1/movie_600x337.jpg?t=1761684591",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/336940/804922934/75ea96be59930bb678614767da7454974038bcf7/1761669831/hls_264_master.m3u8?t=1761684591"
+          },
+          {
+            "title": "Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257224358/a05531242567f4bf3e8508cdb32a89658030561b/movie_600x337.jpg?t=1761774899",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/336940/164070399/645a3256a3f50cbbda9e6ba60fce52da5f9fa2e9/1761773654/hls_264_master.m3u8?t=1761774899"
+          },
+          {
+            "title": "The Disaster",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223824/dc4568c7fb6a345aa0f0e7aad6667f3d4345e695/movie_600x337.jpg?t=1761684593",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/336940/745435614/4afd1189ac4d45d77a7fa665d403439a1d55fa26/1761681728/hls_264_master.m3u8?t=1761684593"
+          },
+          {
+            "title": "Gameplay Level 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223830/cd1ef0f67680f25594bcdc4fd506831d9fdd119c/movie_600x337.jpg?t=1761684591",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/336940/1144537047/adb0765c1f79e0a90e69b494e7b2ba6e66b68610/1761682657/hls_264_master.m3u8?t=1761684591"
+          },
+          {
+            "title": "Gameplay Level 3 Police Station",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223835/1b757e68b8354922dc9ea27d57422dee24d08162/movie_600x337.jpg?t=1761684595",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/336940/1481310030/184596401187a8fc891efd2fef12bf4915078ce5/1761683768/hls_264_master.m3u8?t=1761684595"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=336940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "EARTHLOCK",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 761030,
+      "release": {
+        "pc_release_date": "Mar 8, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Snowcastle Games"
+        ],
+        "publishers": [
+          "Snowcastle Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/761030/",
+        "steam_listing_url": "https://store.steampowered.com/app/761030/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/761030/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Earthlock is an indie developed, adventure RPG inspired by the classic 3D RPGs of the late 90's, with a fresh take on turn based combat and character progression.",
+        "source": "https://store.steampowered.com/app/761030/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Adventure",
+        "Strategy",
+        "Indie",
+        "Turn-Based Combat",
+        "JRPG",
+        "Turn-Based",
+        "Fantasy",
+        "Singleplayer",
+        "Exploration",
+        "Story Rich",
+        "Party-Based RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=761030"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/earthlock"
+        },
+        "steam": {
+          "positive_percent": 77.0,
+          "review_count": 382,
+          "positive_count": 294,
+          "negative_count": 88,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=761030",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22,
+          "main_plus_extras_hours": 29.5,
+          "completionist_hours": 33,
+          "source": "https://www.dekudeals.com/items/earthlock",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 422,
+        "steam_median_hours": 7.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=761030",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Battle Chasers: Nightwar",
+        "The Bard's Tale IV: Director's Cut",
+        "Monster Sanctuary"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/EARTHLOCK",
+        "images": [
+          {
+            "path": "2020-07/EARTHLOCK/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/header.jpg?t=1783347968",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/capsule_231x87.jpg?t=1783347968",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/capsule_184x69.jpg?t=1783347968",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/ss_178b70d2b1621f693944811775f3850c6fd16cb3.1920x1080.jpg?t=1783347968",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/ss_fd58c4bf837548fd55d9b2531dbe63a22dae628e.1920x1080.jpg?t=1783347968",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/ss_dcdeb8ce700044b644103f557008eda8a7368d7c.1920x1080.jpg?t=1783347968",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/EARTHLOCK/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761030/ss_b838ec57c36e4a64c1762c12ed40e9fcdccfbd55.1920x1080.jpg?t=1783347968",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "EARTHLOCK Launch Trailer",
+          "video_id": "j1rB5pKSxfk",
+          "watch_url": "https://www.youtube.com/watch?v=j1rB5pKSxfk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/j1rB5pKSxfk",
+          "note": "Trailer published by Snowcastle Games."
+        },
+        "local_media_page": "2020-07/EARTHLOCK/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256710564/movie.293x165.jpg?t=1520268396",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/761030/150222/83f166b079377a4c79e82e3e2fed85ec03989343/1751141316/hls_264_master.m3u8?t=1520268396"
+          },
+          {
+            "title": "Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256703016/movie.293x165.jpg?t=1513864519",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/761030/136801/3b87ea5a24d573257abb1585d6e86bcab2f355ea/1751141315/hls_264_master.m3u8?t=1513864519"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=761030&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Vikings - Wolves of Midgard",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 404590,
+      "release": {
+        "pc_release_date": "Mar 24, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Games Farm"
+        ],
+        "publishers": [
+          "Kalypso Media Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/404590/",
+        "steam_listing_url": "https://store.steampowered.com/app/404590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/404590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Vikings – Wolves of Midgard takes you to the Shores of Midgard, a world based upon the mythology and history of the Vikings, but with a fantasy twist. Battle the fearsome Jotan, hordes of terrifying undead monstrosities and the beasts of Ragnarok, as you strive to survive the growing cold of Fimbulwinter.",
+        "source": "https://store.steampowered.com/app/404590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Hack and Slash",
+        "Action",
+        "Mythology",
+        "Action RPG",
+        "Vikings",
+        "Isometric",
+        "Co-op",
+        "Multiplayer",
+        "Loot",
+        "Singleplayer",
+        "Gore"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=404590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/vikings-wolves-of-midgard"
+        },
+        "steam": {
+          "positive_percent": 58.9,
+          "review_count": 2810,
+          "positive_count": 1654,
+          "negative_count": 1156,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=404590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 26,
+          "completionist_hours": 35.5,
+          "source": "https://www.dekudeals.com/items/vikings-wolves-of-midgard",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 133,
+        "steam_median_hours": 2.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=404590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Bad North: Jotunn Edition",
+        "Darksiders Genesis",
+        "Shadows: Awakening"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-07/Vikings - Wolves of Midgard",
+        "images": [
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/header.jpg?t=1730815839",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/capsule_231x87.jpg?t=1730815839",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/capsule_184x69.jpg?t=1730815839",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/ss_a50e841b5fa6239d0672a8d9e293a69ff6fb2e04.1920x1080.jpg?t=1730815839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/ss_a5ef71457d1dbf63dc015cdfbad0b9cf940b90f3.1920x1080.jpg?t=1730815839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/ss_d246bf5180420ac6adcc9f825367e561735be807.1920x1080.jpg?t=1730815839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-07/Vikings - Wolves of Midgard/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404590/ss_12417067cb2542f6a8cc1049d028ad19112df0fe.1920x1080.jpg?t=1730815839",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Vikings: Wolves of Midgard Launch Trailer",
+          "video_id": "qFfMCeOkx60",
+          "watch_url": "https://www.youtube.com/watch?v=qFfMCeOkx60",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qFfMCeOkx60",
+          "note": "Trailer published by GAME Trailers."
+        },
+        "local_media_page": "2020-07/Vikings - Wolves of Midgard/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Vikings Release Featurette US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256681892/movie.293x165.jpg?t=1490371650",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/404590/95638/22e6d742d149f220df372c739e5b306d7d1d47bf/1751277800/hls_264_master.m3u8?t=1490371650"
+          },
+          {
+            "title": "Announcement Teaser US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256667280/movie.293x165.jpg?t=1470119134",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/404590/65464/dcd75bd7c900c50ed569279de389458c42832296/1751277784/hls_264_master.m3u8?t=1470119134"
+          },
+          {
+            "title": "Action Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256678432/movie.293x165.jpg?t=1485328791",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/404590/87852/0cfca89c50619241965b155c6239f994bd29273f/1751277788/hls_264_master.m3u8?t=1485328791"
+          },
+          {
+            "title": "Feature Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256679634/movie.293x165.jpg?t=1487234256",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/404590/90585/0f77cc193be5bbfb3a7eb3a3fb68b5e18f282344/1751277791/hls_264_master.m3u8?t=1487234256"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/FdGy7/humble-bundle-july-2020-humble-choice-8-bonus-vikings-wolves-of-midgard",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=404590&cc=us&l=en"
+      }
+    }
+  ]
+}

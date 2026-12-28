@@ -1,0 +1,1634 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-11",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/11/humble-choice-for-november-2022-has-some-good-looking-picks/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Hell Let Loose",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 686810,
+      "release": {
+        "pc_release_date": "Jul 27, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Expression Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/686810/",
+        "steam_listing_url": "https://store.steampowered.com/app/686810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/686810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Join the ever expanding experience of Hell Let Loose - a hardcore World War Two first person shooter with epic battles of 100 players with infantry, tanks, artillery, a dynamically shifting front line and a unique resource based RTS-inspired meta-game.",
+        "source": "https://store.steampowered.com/app/686810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Massively Multiplayer",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Shooter",
+        "Realistic",
+        "World War II",
+        "Singleplayer",
+        "Multiplayer",
+        "FPS",
+        "War",
+        "Military",
+        "Action",
+        "Tactical",
+        "First-Person",
+        "Simulation"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=686810"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hell-let-loose?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/hell-let-loose"
+        },
+        "steam": {
+          "positive_percent": 83.8,
+          "review_count": 100637,
+          "positive_count": 84358,
+          "negative_count": 16279,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=686810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 74,
+            "review_count": 394,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/686810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 36,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/hell-let-loose/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 987,
+        "steam_median_hours": 16.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=686810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Men of War: Assault Squad 2",
+        "Beyond The Wire",
+        "Total Tank Simulator"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Hell Let Loose",
+        "images": [
+          {
+            "path": "2022-11/Hell Let Loose/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/e6ed2c89de329524797fb1d7c6c711eb1a26f857/header_alt_assets_7.jpg?t=1797604699",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/60007987d8c092697ad592d95b0debdf66257761/capsule_231x87_alt_assets_7.jpg?t=1797604699",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/60007987d8c092697ad592d95b0debdf66257761/capsule_184x69_alt_assets_7.jpg?t=1797604699",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/ss_f0fa9e773551614a2fe2439f29ad6f74e0937120.1920x1080.jpg?t=1797604699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/ss_9b0d65c3c557fe8de37faed89582a6ddad90895e.1920x1080.jpg?t=1797604699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/ss_883861c13f66ad21f92cbb1374cca638aba7ff37.1920x1080.jpg?t=1797604699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Hell Let Loose/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/ss_7e4c1216a340eed4905124ef2b7fc07506ad677b.1920x1080.jpg?t=1797604699",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hell Let Loose - Launch Trailer | PS5",
+          "video_id": "zn2zFeQNeIQ",
+          "watch_url": "https://www.youtube.com/watch?v=zn2zFeQNeIQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zn2zFeQNeIQ",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-11/Hell Let Loose/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Update 15",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257017963/movie.293x165.jpg?t=1714039340",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/686810/691006/f8254a7cd01cfdadd581fcf3bb72ce6e40ef1f3e/1750571043/hls_264_master.m3u8?t=1714039340"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844006/movie.293x165.jpg?t=1627402052",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/686810/387558/54cec101d05ce1c3564214398f4afdfc790b198a/1750571033/hls_264_master.m3u8?t=1627402052"
+          },
+          {
+            "title": "Battle Of Carentan",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792706/movie.293x165.jpg?t=1594723625",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/686810/298291/c3132a7e9fd3939e499b85599ae5dbd9ed4f5ca4/1750571009/hls_264_master.m3u8?t=1594723625"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=686810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Kingdoms of Amalur: Re-Reckoning",
+      "edition": "FATE Edition",
+      "included_dlc": [
+        {
+          "name": "Kingdoms of Amalur: Re-Reckoning - Fatesworn",
+          "storefront_url": "https://store.steampowered.com/app/1278260/",
+          "regular_price_usd": 19.99
+        }
+      ],
+      "steam_app_id": 1041720,
+      "release": {
+        "pc_release_date": "Sep 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KAIKO",
+          "Big Huge Games",
+          "38 Studios"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1041720/",
+        "steam_listing_url": "https://store.steampowered.com/app/1041720/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1041720/",
+        "included_content_regular_price": 19.99
+      },
+      "description": {
+        "short": "The hit RPG returns! Remastered with stunning visuals and refined gameplay Re-Reckoning delivers intense, customizable RPG combat inside a sprawling game world.",
+        "source": "https://store.steampowered.com/app/1041720/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Action",
+        "Action RPG",
+        "Fantasy",
+        "Open World",
+        "Singleplayer",
+        "Character Customization",
+        "Hack and Slash",
+        "Combat",
+        "Third Person",
+        "Atmospheric",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1041720"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/kingdoms-of-amalur-re-reckoning"
+        },
+        "steam": {
+          "positive_percent": 78.3,
+          "review_count": 6416,
+          "positive_count": 5022,
+          "negative_count": 1394,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1041720",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 77,
+            "review_count": 36,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1041720/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 54.5,
+          "completionist_hours": 102,
+          "source": "https://www.dekudeals.com/items/kingdoms-of-amalur-re-reckoning",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 931,
+        "steam_median_hours": 15.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1041720",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "GreedFall",
+        "Paw Paw Paw",
+        "Boreal Blade"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Kingdoms of Amalur- Re-Reckoning",
+        "images": [
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/header.jpg?t=1725013769",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/capsule_231x87.jpg?t=1725013769",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/capsule_184x69.jpg?t=1725013769",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/ss_7244931448df8fd54052a5e34e8bd7421f0133c6.1920x1080.jpg?t=1725013769",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/ss_4d92a13b4e0ab51049b0fba04e30a868fa00f1ba.1920x1080.jpg?t=1725013769",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/ss_b05715ceafb77d4bd38bbca75f30619d293b77af.1920x1080.jpg?t=1725013769",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Kingdoms of Amalur- Re-Reckoning/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041720/ss_17a5f25767c164a5da44dca4695f32eaebcdef10.1920x1080.jpg?t=1725013769",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Kingdoms of Amalur: Re-Reckoning - Release Trailer",
+          "video_id": "TosFIlkDSCo",
+          "watch_url": "https://www.youtube.com/watch?v=TosFIlkDSCo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/TosFIlkDSCo",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2022-11/Kingdoms of Amalur- Re-Reckoning/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797110/movie.293x165.jpg?t=1597755327",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1041720/305593/74f7be1807da7256e37095ab6b7a015795a67e71/1750609138/hls_264_master.m3u8?t=1597755327"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1041720&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shadow Tactics: Aiko's Choice",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1579380,
+      "release": {
+        "pc_release_date": "Dec 6, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mimimi Games"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1579380/",
+        "steam_listing_url": "https://store.steampowered.com/app/1579380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1579380/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Aiko's Choice is the anticipated standalone expansion to the acclaimed stealth strategy game Shadow Tactics. Set in Edo Japan, you take control of the skillful kunoichi adept Aiko and her deadly assassin friends to hunt down the ghosts of her past.",
+        "source": "https://store.steampowered.com/app/1579380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Real Time Tactics",
+        "Strategy",
+        "Isometric",
+        "Stealth",
+        "Action",
+        "Adventure",
+        "RTS",
+        "Assassins",
+        "Puzzle",
+        "Ninja",
+        "Atmospheric",
+        "Historical"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1579380"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/shadow-tactics-blades-of-the-shogun---aikos-choice?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/shadow-tactics-aiko-s-choice"
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 4019,
+          "positive_count": 3756,
+          "negative_count": 263,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1579380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 25,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1579380/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/shadow-tactics-aiko-s-choice",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 205,
+        "steam_median_hours": 3.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1579380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Desperados III",
+        "Partisans 1941",
+        "S.W.I.N.E. HD Remaster"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Shadow Tactics- Aiko's Choice",
+        "images": [
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/header.jpg?t=1793983342",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/capsule_231x87.jpg?t=1793983342",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/capsule_184x69.jpg?t=1793983342",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/ss_56c90cced4129bc98ed9e1b4e46e356f3745e4b4.1920x1080.jpg?t=1793983342",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/ss_9e8f093c69f43331d025d56e8ba0c00a8df5edfa.1920x1080.jpg?t=1793983342",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/ss_cc2228fadb8a4db52a8d93051c89c97e27620524.1920x1080.jpg?t=1793983342",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Shadow Tactics- Aiko's Choice/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579380/ss_49568f55667077be9232e8629a576d8ceac2d45a.1920x1080.jpg?t=1793983342",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "[EN] Shadow Tactics: Blades of the Shogun - Aiko's Choice | The Story So Far",
+          "video_id": "GPxtAQxgpJo",
+          "watch_url": "https://www.youtube.com/watch?v=GPxtAQxgpJo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/GPxtAQxgpJo",
+          "note": "Trailer published by Daedalic Entertainment."
+        },
+        "local_media_page": "2022-11/Shadow Tactics- Aiko's Choice/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256863611/movie.293x165.jpg?t=1638891654",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1579380/422530/df1e3abbd5c06757861599db7b6ed698ad6c2653/1751005745/hls_264_master.m3u8?t=1638891654"
+          },
+          {
+            "title": "Story Recap Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256858449/movie.293x165.jpg?t=1635866110",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1579380/413616/e92021343f0213d0a7ea74c049f95375b8c48ade/1751005738/hls_264_master.m3u8?t=1635866110"
+          },
+          {
+            "title": "Gameplay Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849318/movie.293x165.jpg?t=1636391897",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1579380/396970/eef29ed2c1d559a088cb097cb12c186e69dbc753/1751005735/hls_264_master.m3u8?t=1636391897"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1579380&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Roboquest",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 692890,
+      "release": {
+        "pc_release_date": "Nov 7, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "RyseUp Studios"
+        ],
+        "publishers": [
+          "RyseUp Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/692890/",
+        "steam_listing_url": "https://store.steampowered.com/app/692890/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/692890/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Roboquest is a fast FPS Roguelite in a scorched futureworld. You're a rebooted Guardian, ready to kick some metal ass! Fight with your buddy or by yourself and annihilate hordes of deadly bots in ever-changing environments.",
+        "source": "https://store.steampowered.com/app/692890/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Action Roguelike",
+        "Rogue-lite",
+        "Co-op",
+        "Online Co-Op",
+        "Shooter",
+        "Fast-Paced",
+        "Looter Shooter",
+        "Bullet Hell",
+        "Action",
+        "Post-apocalyptic",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=692890"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/roboquest?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/roboquest"
+        },
+        "steam": {
+          "positive_percent": 95.3,
+          "review_count": 19428,
+          "positive_count": 18508,
+          "negative_count": 920,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=692890",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 79,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/692890/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 43,
+          "source": "https://www.dekudeals.com/items/roboquest",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 393,
+        "steam_median_hours": 6.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=692890",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Borderlands 3",
+        "Void Bastards",
+        "Genesis Alpha One Deluxe Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Roboquest",
+        "images": [
+          {
+            "path": "2022-11/Roboquest/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/6a58a633941af70c3813702c55fa23d11b964d7d/header.jpg?t=1780581844",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/3e677700745a91b73793c4c0279e6ba85325ab99/capsule_231x87.jpg?t=1780581844",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/3e677700745a91b73793c4c0279e6ba85325ab99/capsule_184x69.jpg?t=1780581844",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/ss_0b34034d8b95672f3b7a61a7e96b1050a750539a.1920x1080.jpg?t=1780581844",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/ss_b32ae626ffecd9fe70f7ea4ddbf34485662bb71d.1920x1080.jpg?t=1780581844",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/ss_a41a7c356ef81024a61e89ed877b755a2dc6757a.1920x1080.jpg?t=1780581844",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Roboquest/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692890/ss_d99bbce5c5a4da01cb54dc95e7885aa3f1c59d85.1920x1080.jpg?t=1780581844",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Roboquest - 1.0 Launch Trailer",
+          "video_id": "hOvt9-EO24M",
+          "watch_url": "https://www.youtube.com/watch?v=hOvt9-EO24M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hOvt9-EO24M",
+          "note": "Trailer published by Roboquest."
+        },
+        "local_media_page": "2022-11/Roboquest/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Roboquest Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256979928/movie.293x165.jpg?t=1699363950",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/692890/625583/a70ec35f7866ac38c1126afdb5753289c8204c47/1750571617/hls_264_master.m3u8?t=1699363950"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=692890&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Eldest Souls",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1108590,
+      "release": {
+        "pc_release_date": "Jul 29, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fallen Flag Studio"
+        ],
+        "publishers": [
+          "United Label",
+          "CI Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1108590/",
+        "steam_listing_url": "https://store.steampowered.com/app/1108590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1108590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Fast-paced and brutally challenging, Eldest Souls is a unique Soulslike experience. In a final act of vengeance, the Old Gods have unleashed a great Desolation upon the world. Mankind's only hope lies with a lone warrior… and his greatsword of pure Obsydian.",
+        "source": "https://store.steampowered.com/app/1108590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Souls-like",
+        "Dark Fantasy",
+        "Action RPG",
+        "Singleplayer",
+        "Difficult",
+        "Indie",
+        "Hack and Slash",
+        "Isometric",
+        "Action",
+        "Lore-Rich",
+        "Boss Rush"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1108590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/eldest-souls?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/eldest-souls"
+        },
+        "steam": {
+          "positive_percent": 76.4,
+          "review_count": 3189,
+          "positive_count": 2436,
+          "negative_count": 753,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1108590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 60,
+            "review_count": 50,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1108590/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 15,
+          "source": "https://www.dekudeals.com/items/eldest-souls",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 197,
+        "steam_median_hours": 3.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1108590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Death’s Gambit",
+        "ELDERBORN",
+        "Morbid: The Seven Acolytes"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Eldest Souls",
+        "images": [
+          {
+            "path": "2022-11/Eldest Souls/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/header.jpg?t=1728376679",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_231x87.jpg?t=1728376679",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_184x69.jpg?t=1728376679",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/ss_95a8a9992908ac28e33c80cefd2c05e729c9001b.1920x1080.jpg?t=1728376679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/ss_6d3cb97e6b936683a36bc3e8d027a506092ae37b.1920x1080.jpg?t=1728376679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/ss_574600ed980c6b3235e0d8c1229a5a4df79b84cb.1920x1080.jpg?t=1728376679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Eldest Souls/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1108590/ss_ae4132473ace846d4334587a85147ef9e2ce7283.1920x1080.jpg?t=1728376679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Eldest Souls - Gameplay Launch Trailer (PS5, PS4, Xbox Series X|S, Xbox One, Nintendo Switch, PC)",
+          "video_id": "v31r2jgyRSE",
+          "watch_url": "https://www.youtube.com/watch?v=v31r2jgyRSE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/v31r2jgyRSE",
+          "note": "Trailer published by United Label Games."
+        },
+        "local_media_page": "2022-11/Eldest Souls/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch_Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844682/movie.293x165.jpg?t=1627568046",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108590/388755/450d3bcfddedbb6d059da67e0f179f389c6957b1/1750620422/hls_264_master.m3u8?t=1627568046"
+          },
+          {
+            "title": "Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846535/movie.293x165.jpg?t=1628773201",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108590/392240/609ef818ad0998bca1a3c1e607ce356d4e276c7a/1750620434/hls_264_master.m3u8?t=1628773201"
+          },
+          {
+            "title": "Depths of the Forgotten",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883252/movie.293x165.jpg?t=1651504338",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108590/457089/3c814e382f86f826b25060a1bc10e16a1eefc47a/1750620445/hls_264_master.m3u8?t=1651504338"
+          },
+          {
+            "title": "Eldest Souls - Announcement Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256778457/movie.293x165.jpg?t=1665409598",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108590/272800/8678c90b685b6af41b020427d4f356ab4d5ae4e0/1750620361/hls_264_master.m3u8?t=1665409598"
+          },
+          {
+            "title": "Eldest Souls Story Trailer E3 2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838760/movie.293x165.jpg?t=1623661032",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1108590/376938/32734832550c9520f3b10ddf3a6b4c17ae995e0f/1750620402/hls_264_master.m3u8?t=1623661032"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1108590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "UnMetal",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1203710,
+      "release": {
+        "pc_release_date": "Sep 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "@unepic_fran"
+        ],
+        "publishers": [
+          "Versus Evil",
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1203710/",
+        "steam_listing_url": "https://store.steampowered.com/app/1203710/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1203710/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "UnMetal is a 2D stealth action-adventure that pays homage to the classics with a healthy dose of humor and satire. You play as Jesse Fox, who is definitely NOT an elite commando, under arrest for a crime he didn't commit, and must escape a covert military base using his wits and fists.",
+        "source": "https://store.steampowered.com/app/1203710/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "2D",
+        "Pixel Graphics",
+        "Action",
+        "Old School",
+        "Comedy",
+        "Indie",
+        "Adventure",
+        "Retro",
+        "Funny",
+        "1980s",
+        "Military",
+        "Action-Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1203710"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/unmetal?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/unmetal"
+        },
+        "steam": {
+          "positive_percent": 94.3,
+          "review_count": 2520,
+          "positive_count": 2376,
+          "negative_count": 144,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1203710",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 30,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1203710/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/unmetal",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 218,
+        "steam_median_hours": 3.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1203710",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Warlock",
+        "Panzer Paladin",
+        "198X"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/UnMetal",
+        "images": [
+          {
+            "path": "2022-11/UnMetal/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/header.jpg?t=1773309345",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/capsule_231x87.jpg?t=1773309345",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/capsule_184x69.jpg?t=1773309345",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/ss_db4bed94d06811572f5f3cf5e3913eb638254de0.1920x1080.jpg?t=1773309345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/ss_1c5ee93cad7d2bbe4b8b327ad98a34ce10851599.1920x1080.jpg?t=1773309345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/ss_aa4bd5ec95dd8b2709ed5d11525517d85bc273fe.1920x1080.jpg?t=1773309345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/UnMetal/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203710/ss_ee9a4358c41fc1be0420be30881bd23f60e1b368.1920x1080.jpg?t=1773309345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "UnMetal - Official Trailer",
+          "video_id": "7X4x_VBwtN0",
+          "watch_url": "https://www.youtube.com/watch?v=7X4x_VBwtN0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7X4x_VBwtN0",
+          "note": "Trailer published by IGN."
+        },
+        "local_media_page": "2022-11/UnMetal/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850749/movie.293x165.jpg?t=1631212254",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1203710/399747/a05b007aae23b99a5f06ac34861012ecd59ebc92/1751203596/hls_264_master.m3u8?t=1631212254"
+          },
+          {
+            "title": "Guerrilla Collective Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838559/movie.293x165.jpg?t=1623512398",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1203710/376578/d1c47f43f8b62ed537bc19f325ca227869a26ba6/1751203596/hls_264_master.m3u8?t=1623512398"
+          },
+          {
+            "title": "Official game intro en",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787794/movie.293x165.jpg?t=1623686384",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1203710/290171/640246f0d649f2a869765c9c55e1a77f4ec37d72/1751203594/hls_264_master.m3u8?t=1623686384"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1203710&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Raji: An Ancient Epic",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 730390,
+      "release": {
+        "pc_release_date": "Oct 15, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nodding Heads Games"
+        ],
+        "publishers": [
+          "Nodding Heads Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/730390/",
+        "steam_listing_url": "https://store.steampowered.com/app/730390/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/730390/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Raji: An Ancient Epic is an action-adventure game set in ancient India. A young girl named Raji has been chosen by the gods to stand against the demonic invasion of the human realm. Her destiny? To rescue her younger brother and face the demon lord Mahabalasura.",
+        "source": "https://store.steampowered.com/app/730390/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Relaxing",
+        "Mythology",
+        "Female Protagonist",
+        "Hand-drawn",
+        "Adventure",
+        "Action-Adventure",
+        "Action",
+        "Exploration",
+        "Atmospheric",
+        "Singleplayer",
+        "Emotional",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=730390"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/raji-an-ancient-epic?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/raji-an-ancient-epic"
+        },
+        "steam": {
+          "positive_percent": 86.3,
+          "review_count": 2228,
+          "positive_count": 1923,
+          "negative_count": 305,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=730390",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 12,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/730390/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/raji-an-ancient-epic",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 94,
+        "steam_median_hours": 1.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=730390",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Carto",
+        "Röki",
+        "Okami HD"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Raji- An Ancient Epic",
+        "images": [
+          {
+            "path": "2022-11/Raji- An Ancient Epic/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/763ed2196c07a1ed6348f0f4b97a5aff990b3d14/header.jpg?t=1763663874",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/3974ff4215c1c6d9aa6fc570711ad7dce87f1c04/capsule_231x87.jpg?t=1763663874",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/3974ff4215c1c6d9aa6fc570711ad7dce87f1c04/capsule_184x69.jpg?t=1763663874",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/ss_b9ed0b12005654bcc8868aa3ab255ebf8e99c392.1920x1080.jpg?t=1763663874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/ss_f486f542cc04bfbdf1933c08c66c667f2830e1b4.1920x1080.jpg?t=1763663874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/ss_3f2ebc7a51c6344042013126317f7c990a745cf4.1920x1080.jpg?t=1763663874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Raji- An Ancient Epic/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730390/ss_4895f3eed1e755196c3c057810f0c8abcc3edc69.1920x1080.jpg?t=1763663874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Raji: An Ancient Epic | Official Game Trailer | Netflix",
+          "video_id": "s6GWknvdAvk",
+          "watch_url": "https://www.youtube.com/watch?v=s6GWknvdAvk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/s6GWknvdAvk",
+          "note": "Trailer published by Netflix Games."
+        },
+        "local_media_page": "2022-11/Raji- An Ancient Epic/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "EE Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256888147/movie.293x165.jpg?t=1710324195",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/730390/465787/0e0bbb12f34443b35ad0f0552dc4371982a9abc4/1751137186/hls_264_master.m3u8?t=1710324195"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=730390&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Morbid: The Seven Acolytes",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1140890,
+      "release": {
+        "pc_release_date": "Dec 3, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Still Running"
+        ],
+        "publishers": [
+          "Silver Lining Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1140890/",
+        "steam_listing_url": "https://store.steampowered.com/app/1140890/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1140890/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Morbid: The Seven Acolytes is a Horrorpunk Action RPG filled with Lovecraftian horrors and Cronenbergian gore, making it the most gruesome take on the isometric Souls-like genre yet!",
+        "source": "https://store.steampowered.com/app/1140890/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Action",
+        "Adventure",
+        "Lovecraftian",
+        "RPG",
+        "Pixel Graphics",
+        "Action RPG",
+        "Dark Fantasy",
+        "Indie",
+        "Horror",
+        "Gore",
+        "Female Protagonist"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1140890"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://gg.deals/game/morbid-the-seven-acolytes/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/morbid-the-seven-acolytes"
+        },
+        "steam": {
+          "positive_percent": 74.9,
+          "review_count": 985,
+          "positive_count": 738,
+          "negative_count": 247,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1140890",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 64,
+            "review_count": 17,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1140890/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/morbid-the-seven-acolytes",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 55,
+        "steam_median_hours": 0.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1140890",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Eldest Souls",
+        "Death’s Gambit",
+        "Hellpoint"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-11/Morbid- The Seven Acolytes",
+        "images": [
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/header.jpg?t=1738068071",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/capsule_231x87.jpg?t=1738068071",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/capsule_184x69.jpg?t=1738068071",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/ss_20e54b52a82d79efe89ed5218cea38fac836dcd7.1920x1080.jpg?t=1738068071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/ss_10a622a283edc12075ef1f8ae8101f9c8de3e24c.1920x1080.jpg?t=1738068071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/ss_6abb17a60b19d7d523177b6f86fcb86691417574.1920x1080.jpg?t=1738068071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-11/Morbid- The Seven Acolytes/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140890/ss_fc2263ee2d1985f7cb69d9eb2a3ad5c5eb8b8ddb.1920x1080.jpg?t=1738068071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Morbid: The Seven Acolytes - Launch Trailer",
+          "video_id": "9Q9ZwFthVtQ",
+          "watch_url": "https://www.youtube.com/watch?v=9Q9ZwFthVtQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9Q9ZwFthVtQ",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2022-11/Morbid- The Seven Acolytes/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Morbid: The Seven Acolytes - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812027/movie.293x165.jpg?t=1606939990",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1140890/330939/bc81fb3ff5635e3197d34270fcf2a7a14aefd6c4/1751194278/hls_264_master.m3u8?t=1606939990"
+          },
+          {
+            "title": "Morbid: The Seven Acolytes - Developer Commentary",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800730/movie.293x165.jpg?t=1599945917",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1140890/311780/fee14f7c598fa9cb9a9b312c4d78f9b0b1aa0e7d/1751194274/hls_264_master.m3u8?t=1599945917"
+          },
+          {
+            "title": "Morbid: The Seven Acolytes Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786851/movie.293x165.jpg?t=1592083191",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1140890/288500/19fff6a51f14fc6e750707ce64294a3dea061f4a/1751194271/hls_264_master.m3u8?t=1592083191"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YaixG/humble-bundle-november-2022-humble-choice-36-roboquest-morbid-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1140890&cc=us&l=en"
+      }
+    }
+  ]
+}

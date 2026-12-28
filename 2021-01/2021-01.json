@@ -1,0 +1,2443 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-01",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.indiegamebundles.com/humble-choice-january-2021/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Ancestors: The Humankind Odyssey PC launch: https://ir.take2games.com/node/26321/pdf#page=1"
+  ],
+  "games": [
+    {
+      "name": "PC Building Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 621060,
+      "release": {
+        "pc_release_date": "Jan 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Claudiu Kiss",
+          "The Irregular Corporation"
+        ],
+        "publishers": [
+          "The Irregular Corporation"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/621060/",
+        "steam_listing_url": "https://store.steampowered.com/app/621060/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/621060/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build and grow your very own computer repair enterprise as you learn to diagnose, fix and build PCs. With real-world licensed components and comprehensive hardware and software simulation, you can plan and bring your ultimate PC to life.",
+        "source": "https://store.steampowered.com/app/621060/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Education",
+        "Immersive Sim",
+        "Building",
+        "Management",
+        "Sandbox",
+        "First-Person",
+        "3D",
+        "Realistic",
+        "Life Sim",
+        "Singleplayer",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=621060"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/pc-building-simulator"
+        },
+        "steam": {
+          "positive_percent": 93.6,
+          "review_count": 42243,
+          "positive_count": 39547,
+          "negative_count": 2696,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=621060",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 66,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/621060/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22.5,
+          "main_plus_extras_hours": 60,
+          "completionist_hours": 100,
+          "source": "https://www.dekudeals.com/items/pc-building-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 342,
+        "steam_median_hours": 5.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=621060",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Gas Station Simulator",
+        "SimpleRockets 2 (Juno: New Origins)",
+        "112 Operator"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/PC Building Simulator",
+        "images": [
+          {
+            "path": "2021-01/PC Building Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/header.jpg?t=1653555111",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/capsule_231x87.jpg?t=1653555111",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/capsule_184x69.jpg?t=1653555111",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/ss_1892565852a14a83465ff6032226b2ecba85eaf0.1920x1080.jpg?t=1653555111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/ss_20744bfd39bbb259a4b1da3a64f0adaff112c9de.1920x1080.jpg?t=1653555111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/ss_cf5069fc35b3e8b45b6bf75e2ea0d65cc2a21fe5.1920x1080.jpg?t=1653555111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/PC Building Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/621060/ss_d663a3ff5b14ba7f2afc2290c542fa8b14dc80bd.1920x1080.jpg?t=1653555111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "PC Building Simulator - Official Trailer | PS4",
+          "video_id": "suxYHwm3Wus",
+          "watch_url": "https://www.youtube.com/watch?v=suxYHwm3Wus",
+          "embed_url": "https://www.youtube-nocookie.com/embed/suxYHwm3Wus",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-01/PC Building Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "v1 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741664/movie.293x165.jpg?t=1559904538",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/621060/206846/ff92aa6f1d68f5cdf8fe1600d66bd0c814ec81f1/1750563482/hls_264_master.m3u8?t=1559904538"
+          },
+          {
+            "title": "IT Expansion Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857379/movie.293x165.jpg?t=1635412621",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/621060/411809/4f6deed7bebe6ecff70ac16e2150e918d3102ae8/1750563490/hls_264_master.m3u8?t=1635412621"
+          },
+          {
+            "title": "Community Builds",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256740151/movie.293x165.jpg?t=1548076040",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/621060/204031/e4ae3cc78d92e9c030571be51efc1adb777cf153/1750563476/hls_264_master.m3u8?t=1548076040"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=621060&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ancestors: The Humankind Odyssey",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 536270,
+      "release": {
+        "pc_release_date": "Aug 27, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Panache Digital Games"
+        ],
+        "publishers": [
+          "Fictions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/536270/",
+        "steam_listing_url": "https://store.steampowered.com/app/536270/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/536270/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Survive your evolution in Neogene Africa starting 10 million years ago. Ancestors: The Humankind Odyssey is a third-person open world survival game where you Explore, Expand, and Evolve to advance your clan to the next generation in the exciting new adventure from Panache Digital Games.",
+        "source": "https://store.steampowered.com/app/536270/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Open World Survival Craft",
+        "Survival",
+        "Open World",
+        "Exploration",
+        "Singleplayer",
+        "Adventure",
+        "Crafting",
+        "Simulation",
+        "Nature",
+        "Atmospheric",
+        "Third Person",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=536270"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/ancestors-the-humankind-odyssey"
+        },
+        "steam": {
+          "positive_percent": 81.1,
+          "review_count": 9916,
+          "positive_count": 8044,
+          "negative_count": 1872,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=536270",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 116,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/536270/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19,
+          "main_plus_extras_hours": 38,
+          "completionist_hours": 51,
+          "source": "https://www.dekudeals.com/items/ancestors-the-humankind-odyssey",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 148,
+        "steam_median_hours": 2.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=536270",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Wild Eight",
+        "Boundless",
+        "Forager"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Ancestors- The Humankind Odyssey",
+        "images": [
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg?t=1797301694",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/capsule_231x87.jpg?t=1797301694",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/capsule_184x69.jpg?t=1797301694",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/1e16a5313144219dacd67c3dc17359d223a27658/ss_1e16a5313144219dacd67c3dc17359d223a27658.1920x1080.jpg?t=1797301694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/2ae00b3be96f2616a2f363b92bbc539bea3e64ef/ss_2ae00b3be96f2616a2f363b92bbc539bea3e64ef.1920x1080.jpg?t=1797301694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/b716fee611bbf7b8f6c7ac5cd5bb99cf43feb2c1/ss_b716fee611bbf7b8f6c7ac5cd5bb99cf43feb2c1.1920x1080.jpg?t=1797301694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Ancestors- The Humankind Odyssey/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/c0fb927d6ded9e149b996831b833d9771a956f07/ss_c0fb927d6ded9e149b996831b833d9771a956f07.1920x1080.jpg?t=1797301694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ancestors: The Humankind Odyssey - Steam Launch Trailer",
+          "video_id": "7O3ntCGKaHI",
+          "watch_url": "https://www.youtube.com/watch?v=7O3ntCGKaHI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7O3ntCGKaHI",
+          "note": "Trailer published by Panache Digital Games."
+        },
+        "local_media_page": "2021-01/Ancestors- The Humankind Odyssey/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257545069/21a4ed45a6dc7dc857668e6ddd08fe9b070b1a58/movie_600x337.jpg?t=1796772808",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/536270/1655591672/cdb5a03c26739abeda8cc910208e9aeea9cda6c0/1796771730/hls_264_master.m3u8?t=1796772808"
+          },
+          {
+            "title": "Explore",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798817/movie.293x165.jpg?t=1598563718",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/536270/308456/80ff9ae1f46affc823c6bb29e2c0b4e199dcdbf3/1750547594/hls_264_master.m3u8?t=1598563718"
+          },
+          {
+            "title": "Expand",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798816/movie.293x165.jpg?t=1598563727",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/536270/308455/ca549b1892bb9eaf1f37985279d5702899984a4e/1750547585/hls_264_master.m3u8?t=1598563727"
+          },
+          {
+            "title": "Evolve",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798815/movie.293x165.jpg?t=1598563736",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/536270/308454/7a8a6c6f299b043166da4c0bc8e56d7d19b23f4a/1750548944/hls_264_master.m3u8?t=1598563736"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=536270&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Pathologic 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 505230,
+      "release": {
+        "pc_release_date": "May 23, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ice-Pick Lodge"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/505230/",
+        "steam_listing_url": "https://store.steampowered.com/app/505230/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/505230/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Pathologic 2 is a groundbreaking open-world horror RPG. Resist the plague. Make medicine. Heal people. Perform an autopsy. Trade to get what you need. Fight and kill if necessary. Survive. Struggle with an outbreak in a secluded rural town that is rapidly turning into hell.",
+        "source": "https://store.steampowered.com/app/505230/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Atmospheric",
+        "Choices Matter",
+        "Difficult",
+        "RPG",
+        "Survival",
+        "Immersive Sim",
+        "Detective",
+        "Psychological Horror",
+        "Singleplayer",
+        "Surreal",
+        "Survival Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=505230"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/pathologic-2"
+        },
+        "steam": {
+          "positive_percent": 92.1,
+          "review_count": 9653,
+          "positive_count": 8890,
+          "negative_count": 763,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=505230",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 51,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/505230/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 28,
+          "main_plus_extras_hours": 34.5,
+          "completionist_hours": 51.5,
+          "source": "https://www.dekudeals.com/items/pathologic-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 180,
+        "steam_median_hours": 3.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=505230",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SIMULACRA",
+        "The Occupation",
+        "Paradise Killer"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Pathologic 2",
+        "images": [
+          {
+            "path": "2021-01/Pathologic 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/header.jpg?t=1793205340",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/capsule_231x87.jpg?t=1793205340",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/capsule_184x69.jpg?t=1793205340",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/ss_311a12f71b4530981ba89c32769ebe7bf02f557c.1920x1080.jpg?t=1793205340",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/ss_072c820ef96365d9f333f7e67be4ba660186bf54.1920x1080.jpg?t=1793205340",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/ss_36c8652875ccb554ef54f86111712d7a74c28881.1920x1080.jpg?t=1793205340",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Pathologic 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505230/ss_bc3a6f6fe79fe5999f58d2fd624af02b6c1a98ad.1920x1080.jpg?t=1793205340",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pathologic 2 - Launch Trailer | OᑌT ᑎOᗯ! 🔥",
+          "video_id": "n2fAbqT5GWg",
+          "watch_url": "https://www.youtube.com/watch?v=n2fAbqT5GWg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/n2fAbqT5GWg",
+          "note": "Trailer published by tinyBuildGAMES."
+        },
+        "local_media_page": "2021-01/Pathologic 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Overview Trailer1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750811/movie.293x165.jpg?t=1605799520",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/505230/223507/d74e694be42786af4cad880c15c67c0b06c6d00b/1750539187/hls_264_master.m3u8?t=1605799520"
+          },
+          {
+            "title": "Pathologic 2 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751662/movie.293x165.jpg?t=1568383879",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/505230/225058/8697c2c5e9069340fb15ff8d61b64f034dbef36d/1750539195/hls_264_master.m3u8?t=1568383879"
+          },
+          {
+            "title": "Theater of Gorkhon Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750202/movie.293x165.jpg?t=1557424344",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/505230/222237/ef43e44703322e1da65fcc76c6be39b7dd51b328/1750539185/hls_264_master.m3u8?t=1557424344"
+          },
+          {
+            "title": "Children of Gorkhon Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746502/movie.293x165.jpg?t=1553797029",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/505230/215511/2db07545b1d79904e5a006483aedb3c992d8cba4/1750837071/hls_264_master.m3u8?t=1553797029"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=505230&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Warhammer: Chaosbane",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 774241,
+      "release": {
+        "pc_release_date": "May 31, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eko Software"
+        ],
+        "publishers": [
+          "Nacon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/774241/",
+        "steam_listing_url": "https://store.steampowered.com/app/774241/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/774241/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a world ravaged by war and dominated by magic, you must rise up to face the Chaos hordes. Playing solo or with up to four players in local or online co-op, choose a hero from four character classes and prepare for epic battles wielding some of the most powerful artefacts of the Old World.",
+        "source": "https://store.steampowered.com/app/774241/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "PvE",
+        "RPG",
+        "Co-op Campaign",
+        "Hack and Slash",
+        "Action",
+        "Action RPG",
+        "Adventure",
+        "Isometric",
+        "Multiplayer",
+        "Dark Fantasy",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=774241"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/warhammer-chaosbane?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/warhammer-chaosbane"
+        },
+        "steam": {
+          "positive_percent": 60.6,
+          "review_count": 3331,
+          "positive_count": 2019,
+          "negative_count": 1312,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=774241",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 20,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/774241/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 52,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": 39,
+          "source": "https://www.dekudeals.com/items/warhammer-chaosbane",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 523,
+        "steam_median_hours": 8.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=774241",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Shadows: Awakening",
+        "Vikings - Wolves of Midgard",
+        "Eldest Souls"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Warhammer- Chaosbane",
+        "images": [
+          {
+            "path": "2021-01/Warhammer- Chaosbane/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/header.jpg?t=1778175102",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/capsule_231x87.jpg?t=1778175102",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/capsule_184x69.jpg?t=1778175102",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/ss_f6507954d4339b0d5009b6aafec478a47e73a906.1920x1080.jpg?t=1778175102",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/ss_03609a3195206e404ce6e282cad49f03e00bdfdc.1920x1080.jpg?t=1778175102",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/ss_4890dea8f121460d30dfc051491c34780352e5d1.1920x1080.jpg?t=1778175102",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Warhammer- Chaosbane/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774241/ss_51d8487402fd7a8db7f3171a6633cbbc6ba5e50b.1920x1080.jpg?t=1778175102",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Warhammer: Chaosbane | Launch Trailer",
+          "video_id": "pm35lKuNxXc",
+          "watch_url": "https://www.youtube.com/watch?v=pm35lKuNxXc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pm35lKuNxXc",
+          "note": "Trailer published by Nacon."
+        },
+        "local_media_page": "2021-01/Warhammer- Chaosbane/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Keela Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256777587/movie.293x165.jpg?t=1599144300",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774241/271294/6f7e9421856add2048d3e8339410cbbc826a2716/1750582352/hls_264_master.m3u8?t=1599144300"
+          },
+          {
+            "title": "Tomb Kings Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256771080/movie.293x165.jpg?t=1599144308",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774241/259278/aa847ba5ee1902c9a7338228dfc6c8a327d9b7bf/1750582350/hls_264_master.m3u8?t=1599144308"
+          },
+          {
+            "title": "Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256755724/movie.293x165.jpg?t=1562860246",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774241/232311/5504670cc8d3a236a1a1977fe23eb5dbcdd8445a/1750582347/hls_264_master.m3u8?t=1562860246"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256755737/movie.293x165.jpg?t=1599144316",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/774241/232327/d408d7ff403ad8e26f3e2fadde9f8a2814638824/1750582350/hls_264_master.m3u8?t=1599144316"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=774241&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Total Tank Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 674500,
+      "release": {
+        "pc_release_date": "May 20, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Noobz from Poland"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/674500/",
+        "steam_listing_url": "https://store.steampowered.com/app/674500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/674500/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Commander in the ranks. Soldier at heart. Choose a faction and deploy and command your army into massive physics-driven WWII battles to the last man standing. Destroy everything on sight with an insane amount of units that will behave tactically.",
+        "source": "https://store.steampowered.com/app/674500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Action",
+        "Sandbox",
+        "World War II",
+        "Indie",
+        "War",
+        "Tanks",
+        "Singleplayer",
+        "Physics",
+        "Realistic",
+        "FPS"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=674500"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/total-tank-simulator"
+        },
+        "steam": {
+          "positive_percent": 81.3,
+          "review_count": 7639,
+          "positive_count": 6211,
+          "negative_count": 1428,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=674500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 29,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/674500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/total-tank-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 324,
+        "steam_median_hours": 5.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=674500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Men of War: Assault Squad 2",
+        "Hell Let Loose",
+        "Beyond The Wire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Total Tank Simulator",
+        "images": [
+          {
+            "path": "2021-01/Total Tank Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/header.jpg?t=1696602077",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/capsule_231x87.jpg?t=1696602077",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/capsule_184x69.jpg?t=1696602077",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/ss_89ef6ddb35d836f0c93d006d5edf18bb05cc5950.1920x1080.jpg?t=1696602077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/ss_988bf9ee64d0bc271e41c95e2c0ec35d2c25b33d.1920x1080.jpg?t=1696602077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/ss_2651655bf01b33eb70bc8a8a13e8c4251eec2423.1920x1080.jpg?t=1696602077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Total Tank Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674500/ss_a0a0d3b334d46c4bb028920b7360e67bdda27b64.1920x1080.jpg?t=1696602077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Total Tank Simulator - Out Now! [PEGI]",
+          "video_id": "0L6jC0ZLqkU",
+          "watch_url": "https://www.youtube.com/watch?v=0L6jC0ZLqkU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/0L6jC0ZLqkU",
+          "note": "Trailer published by 505 Games."
+        },
+        "local_media_page": "2021-01/Total Tank Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TTS Japan Update Video - March 2023",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256936932/movie.293x165.jpg?t=1679412239",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/674500/550342/469d2f913d74939698ec438b1c180a7f462fcd5b/1750569529/hls_264_master.m3u8?t=1679412239"
+          },
+          {
+            "title": "TTS Launch Trailer May 2020 ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785897/movie.293x165.jpg?t=1589986928",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/674500/286822/2467557652620596ab69f558fcca04961f94a75d/1750569436/hls_264_master.m3u8?t=1589986928"
+          },
+          {
+            "title": "TTS Launch Trailer May 2020 PEGI EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785896/movie.293x165.jpg?t=1589986937",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/674500/286821/d9b4f231f55e02fa782619296a55076b1017a447/1750569362/hls_264_master.m3u8?t=1589986937"
+          },
+          {
+            "title": "Total Tank Simulator Date Reveal April 2020 PEGI EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256782798/movie.293x165.jpg?t=1588001700",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/674500/280467/a0cb2d85d090ac8047d3d1a9aeb988653cfaf5e5/1750569180/hls_264_master.m3u8?t=1588001700"
+          },
+          {
+            "title": "Total Tank Simulator Announcement Dec 2019 ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256768889/movie.293x165.jpg?t=1575896916",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/674500/255739/a97c3b5a464ee2353c9822c63f88a7cdafe5d618/1750568949/hls_264_master.m3u8?t=1575896916"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=674500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SONG OF HORROR COMPLETE EDITION",
+      "edition": "Complete Edition",
+      "included_dlc": [
+        {
+          "name": "SONG OF HORROR - Episode 2",
+          "storefront_url": "https://store.steampowered.com/app/1151730/",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "SONG OF HORROR - Episode 3",
+          "storefront_url": "https://store.steampowered.com/app/1157230/",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "SONG OF HORROR - Episode 4",
+          "storefront_url": "https://store.steampowered.com/app/1158110/",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "SONG OF HORROR - Episode 5",
+          "storefront_url": "https://store.steampowered.com/app/1158111/",
+          "regular_price_usd": 7.99
+        }
+      ],
+      "steam_app_id": 1096570,
+      "release": {
+        "pc_release_date": "Oct 31, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Protocol Games"
+        ],
+        "publishers": [
+          "Protocol Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1096570/",
+        "steam_listing_url": "https://store.steampowered.com/app/1096570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1096570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A 3rd person, fixed-camera survival horror adventure. Fear the Presence, a mysterious entity you cannot fight: stay alert, hide, breathe slowly... Explore cursed places where unseen spirits and lost souls linger in a true horror story for the ages.",
+        "source": "https://store.steampowered.com/app/1096570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Free To Play"
+      ],
+      "steam_tags": [
+        "Third Person",
+        "Action-Adventure",
+        "Singleplayer",
+        "Story Rich",
+        "Horror",
+        "Psychological Horror",
+        "Dark",
+        "Psychological",
+        "Lovecraftian",
+        "Cinematic",
+        "Exploration",
+        "Investigation"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1096570"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/song-of-horror-complete-edition"
+        },
+        "steam": {
+          "positive_percent": 80.3,
+          "review_count": 1973,
+          "positive_count": 1585,
+          "negative_count": 388,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1096570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 11,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1096570/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 22.5,
+          "completionist_hours": 23,
+          "source": "https://www.dekudeals.com/items/song-of-horror-complete-edition",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 61,
+        "steam_median_hours": 1.02,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1096570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hellblade: Senua's Sacrifice",
+        "Amnesia: Rebirth",
+        "SUNLESS SEA"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/SONG OF HORROR COMPLETE EDITION",
+        "images": [
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/header.jpg?t=1788345845",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/capsule_231x87.jpg?t=1788345845",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/capsule_184x69.jpg?t=1788345845",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/ss_9d7f7b286706576fa5abdd8c0c6e81e86c5b011c.1920x1080.jpg?t=1788345845",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/ss_74699b621b57adbf2973084477415ecaf1e31d57.1920x1080.jpg?t=1788345845",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/ss_357a9c1fb2d12d59e48c8fa009ec41836e45a0ec.1920x1080.jpg?t=1788345845",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/SONG OF HORROR COMPLETE EDITION/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096570/ss_0c3d5e58c827a0cef9ab2c550ffd1f9e0ec88150.1920x1080.jpg?t=1788345845",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Song of Horror - Launch Trailer | PS4",
+          "video_id": "HhQoRJlb9-A",
+          "watch_url": "https://www.youtube.com/watch?v=HhQoRJlb9-A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HhQoRJlb9-A",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-01/SONG OF HORROR COMPLETE EDITION/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Song of Horror Official Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824578/movie.293x165.jpg?t=1614883020",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1096570/351788/59680b1ed7e2b40066d06bf8a9de09875834af87/1750618368/hls_264_master.m3u8?t=1614883020"
+          },
+          {
+            "title": "Song of Horror Video Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824598/movie.293x165.jpg?t=1614883053",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1096570/351816/1faf69dd69f8aed50c43c8376d8a3cf50806bab2/1750618431/hls_264_master.m3u8?t=1614883053"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1096570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Not Tonight",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 733790,
+      "release": {
+        "pc_release_date": "Aug 17, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "PanicBarn"
+        ],
+        "publishers": [
+          "No More Robots"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/733790/",
+        "steam_listing_url": "https://store.steampowered.com/app/733790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/733790/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Person of European Heritage #112: Welcome to Relocation Block B, your new home. Your designated role is 'Bouncer'. Work hard, stay out of trouble, and we might let you stay in the UK.",
+        "source": "https://store.steampowered.com/app/733790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Life Sim",
+        "Pixel Graphics",
+        "RPG",
+        "Alternate History",
+        "Dystopian ",
+        "Indie",
+        "Singleplayer",
+        "2D",
+        "Adventure",
+        "Great Soundtrack",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=733790"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/not-tonight?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/not-tonight-2"
+        },
+        "steam": {
+          "positive_percent": 84.5,
+          "review_count": 2247,
+          "positive_count": 1899,
+          "negative_count": 348,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=733790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 46,
+            "review_count": 13,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/733790/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 12.5,
+          "source": "https://www.dekudeals.com/items/not-tonight-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 240,
+        "steam_median_hours": 4.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=733790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yes, Your Grace",
+        "Farmer’s Dynasty",
+        "Tales of the Neon Sea"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Not Tonight",
+        "images": [
+          {
+            "path": "2021-01/Not Tonight/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/header.jpg?t=1781879000",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/capsule_231x87.jpg?t=1781879000",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/capsule_184x69.jpg?t=1781879000",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/ss_548f3f776766763c943a0370c2af42d1a63e47a6.1920x1080.jpg?t=1781879000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/ss_b4368d78dd2c22c0ff6bffb1266cea17580c945e.1920x1080.jpg?t=1781879000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/ss_831c8f224471ff615a8d75dcc05160ac8c911e61.1920x1080.jpg?t=1781879000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Not Tonight/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/733790/ss_e2619521be0b85f8375713d4a5f011cb16aac000.1920x1080.jpg?t=1781879000",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Not Tonight Launch Trailer",
+          "video_id": "wWNmuoJnPRc",
+          "watch_url": "https://www.youtube.com/watch?v=wWNmuoJnPRc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/wWNmuoJnPRc",
+          "note": "Trailer published by No More Robots."
+        },
+        "local_media_page": "2021-01/Not Tonight/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256725671/movie.293x165.jpg?t=1534521518",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/733790/179071/647fda9f8b19a663a8c87c2a1103115a73dd076f/1751137685/hls_264_master.m3u8?t=1534521518"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=733790&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Vampire: The Masquerade - Shadows of New York",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1279630,
+      "release": {
+        "pc_release_date": "Sep 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Draw Distance"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1279630/",
+        "steam_listing_url": "https://store.steampowered.com/app/1279630/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 1.94,
+        "source": "https://store.steampowered.com/app/1279630/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Your old life is dead and buried. You have no afterlife to look forward to, and your vampiric unlife is about to fall apart unless you solve an unsolvable crime. Welcome to New York City... and welcome to the Lasombra clan, where failure is not an option.",
+        "source": "https://store.steampowered.com/app/1279630/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Vampires",
+        "Indie",
+        "Female Protagonist",
+        "Story Rich",
+        "Choices Matter",
+        "LGBTQ+",
+        "Great Soundtrack",
+        "Singleplayer",
+        "Sexual Content",
+        "Horror",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1279630"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/vampire-the-masquerade-shadows-of-new-york"
+        },
+        "steam": {
+          "positive_percent": 78.5,
+          "review_count": 1263,
+          "positive_count": 992,
+          "negative_count": 271,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1279630",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1279630/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/vampire-the-masquerade-shadows-of-new-york",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 104,
+        "steam_median_hours": 1.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1279630",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire: The Masquerade - Coteries of New York",
+        "Vampyr",
+        "Milky Way Prince – The Vampire Star"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Vampire- The Masquerade - Shadows of New York",
+        "images": [
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/header.jpg?t=1750429428",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/capsule_231x87.jpg?t=1750429428",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/capsule_184x69.jpg?t=1750429428",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/ss_4b795f56e138bd3093326d141c1101b1bf661807.1920x1080.jpg?t=1750429428",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/ss_2f8213433c528324dcb00f7e2d948f50c8d2bdfb.1920x1080.jpg?t=1750429428",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/ss_3f2c55cb3e48d9529a122a553460790e9659194a.1920x1080.jpg?t=1750429428",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Vampire- The Masquerade - Shadows of New York/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1279630/ss_df66d8cc467abce72fdcea81d3b5329af613e04f.1920x1080.jpg?t=1750429428",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Vampire: The Masquerade - Shadows of New York Launch Trailer",
+          "video_id": "XqhQhFWuU-I",
+          "watch_url": "https://www.youtube.com/watch?v=XqhQhFWuU-I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XqhQhFWuU-I",
+          "note": "Trailer published by Draw Distance."
+        },
+        "local_media_page": "2021-01/Vampire- The Masquerade - Shadows of New York/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Vampire: The Masquerade - Shadows of New York gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794455/movie.293x165.jpg?t=1596026320",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1279630/301259/ac13629b00a573929e036cb60a0bcd253939f773/1751214091/hls_264_master.m3u8?t=1596026320"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1279630&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Tales of the Neon Sea",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 828740,
+      "release": {
+        "pc_release_date": "Apr 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "YiTi Games"
+        ],
+        "publishers": [
+          "Thermite Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/828740/",
+        "steam_listing_url": "https://store.steampowered.com/app/828740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 1.69,
+        "source": "https://store.steampowered.com/app/828740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to a world of intrigue and suspicion. Where humans and robots contend with escalating tensions and mutual distrust. And where gangster felines scheme their way to the top of the food chain. Welcome to the Tales of the Neon Sea!",
+        "source": "https://store.steampowered.com/app/828740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Cyberpunk",
+        "Story Rich",
+        "Point & Click",
+        "Investigation",
+        "Detective",
+        "Surreal",
+        "Dystopian ",
+        "Walking Simulator",
+        "Puzzle",
+        "Parody ",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=828740"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/tales-of-the-neon-sea"
+        },
+        "steam": {
+          "positive_percent": 84.7,
+          "review_count": 3926,
+          "positive_count": 3325,
+          "negative_count": 601,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=828740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 45,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/828740/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/tales-of-the-neon-sea",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 135,
+        "steam_median_hours": 2.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=828740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Paradise Killer",
+        "Backbone (Tails Noir)",
+        "Whispers of a Machine"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Tales of the Neon Sea",
+        "images": [
+          {
+            "path": "2021-01/Tales of the Neon Sea/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/header.jpg?t=1726281872",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/36850338e50a68a54ddb1733d72dc63948b871fe/capsule_231x87.jpg?t=1726281872",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/36850338e50a68a54ddb1733d72dc63948b871fe/capsule_184x69.jpg?t=1726281872",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/ss_4173bc69384d296fb4e5afe7c6daf5a84597fa67.1920x1080.jpg?t=1726281872",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/ss_65f579dc159a2b3be508e5637f0b562a88390fcc.1920x1080.jpg?t=1726281872",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/ss_d73523eb4b006f3e64f422b376cf7255da6f2509.1920x1080.jpg?t=1726281872",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Tales of the Neon Sea/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/828740/ss_411fc2fbfd19d36005efe777df2503d3878003bc.1920x1080.jpg?t=1726281872",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tales of the Neon Sea - Official Trailer 1",
+          "video_id": "B7eUqYb1tkI",
+          "watch_url": "https://www.youtube.com/watch?v=B7eUqYb1tkI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B7eUqYb1tkI",
+          "note": "Trailer published by Zodiac Interactive."
+        },
+        "local_media_page": "2021-01/Tales of the Neon Sea/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Final Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824977/movie.293x165.jpg?t=1704784575",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/828740/352480/3cbfaac029f9762e91d457c14ea6d5228b24f216/1751149854/hls_264_master.m3u8?t=1704784575"
+          },
+          {
+            "title": "Official Trailer 1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824979/movie.293x165.jpg?t=1704784580",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/828740/352482/feac9ad747bd66fed0a330429afa67d02c8615ad/1751149855/hls_264_master.m3u8?t=1704784580"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=828740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Minoria",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 940910,
+      "release": {
+        "pc_release_date": "Aug 27, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bombservice"
+        ],
+        "publishers": [
+          "DANGEN Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/940910/",
+        "steam_listing_url": "https://store.steampowered.com/app/940910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/940910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Ink and blood stain the streets of Ramezia. Witches must burn and sins must be judged. Venture forth as Sister Semilla to burn down the pillars of heresy in Minoria, an action-platformer by Bombservice, creators of Momodora.",
+        "source": "https://store.steampowered.com/app/940910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Female Protagonist",
+        "Metroidvania",
+        "Indie",
+        "Anime",
+        "Souls-like",
+        "2D",
+        "Difficult",
+        "Singleplayer",
+        "Adventure",
+        "Dark Fantasy",
+        "Hack and Slash"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=940910"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/minoria?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/minoria"
+        },
+        "steam": {
+          "positive_percent": 82.7,
+          "review_count": 1845,
+          "positive_count": 1525,
+          "negative_count": 320,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=940910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/minoria",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 94,
+        "steam_median_hours": 1.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=940910",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Death’s Gambit",
+        "Bloodstained: Ritual of the Night",
+        "Blue Fire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Minoria",
+        "images": [
+          {
+            "path": "2021-01/Minoria/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/header.jpg?t=1772598261",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/capsule_231x87.jpg?t=1772598261",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/capsule_184x69.jpg?t=1772598261",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/ss_62063af8489f9d9dc0cbb57e7f5daa5b12ea8747.1920x1080.jpg?t=1772598261",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/ss_61bd630a41647cae2ef393ed5d09a296192e3898.1920x1080.jpg?t=1772598261",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/ss_8c981550eb35a55f78a798f194244079572a3fbb.1920x1080.jpg?t=1772598261",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Minoria/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/940910/ss_bb25c4374e885d47545ff82368c50ca03061fcaf.1920x1080.jpg?t=1772598261",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Minoria - Launch Trailer | PS4",
+          "video_id": "etrguRpTP9k",
+          "watch_url": "https://www.youtube.com/watch?v=etrguRpTP9k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/etrguRpTP9k",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-01/Minoria/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Minoria Trailer 3 - EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757916/movie.293x165.jpg?t=1564651150",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/940910/236081/86e2488ab6b06e1e666c3fd77a6a4e8f3c6027e4/1751166708/hls_264_master.m3u8?t=1564651150"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=940910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Deleveled",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1045580,
+      "release": {
+        "pc_release_date": "Sep 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ToasterFuel"
+        ],
+        "publishers": [
+          "The Quantum Astrophysicists Guild",
+          "ToasterFuel"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1045580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1045580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/1045580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Master momentum in this unique jumping game that features no jump button! Preserve your potential energy and fall to new heights as you solve these clever puzzles and maneuver your way to victory.",
+        "source": "https://store.steampowered.com/app/1045580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Precision Platformer",
+        "Puzzle-Platformer",
+        "Physics",
+        "2D",
+        "Indie",
+        "Platformer",
+        "Difficult",
+        "Arcade",
+        "Casual",
+        "Family Friendly",
+        "Pixel Graphics",
+        "2D Platformer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1045580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 94.4,
+          "review_count": 71,
+          "positive_count": 67,
+          "negative_count": 4,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1045580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 100,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/deleveled",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 95,
+        "steam_median_hours": 1.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1045580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Super Magbot",
+        "Skully",
+        "Remnants of Naezith"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/Deleveled",
+        "images": [
+          {
+            "path": "2021-01/Deleveled/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/header.jpg?t=1753118353",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/capsule_231x87.jpg?t=1753118353",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/capsule_184x69.jpg?t=1753118353",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/ss_ea80f08e5aeabb54d57cd2fdc6c04786fc0f0205.1920x1080.jpg?t=1753118353",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/ss_af3aaaf36188867ec881a0684b79c17e48f1e787.1920x1080.jpg?t=1753118353",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/ss_830e1b077a0e4319af02f66bd8d9f947358a4f0a.1920x1080.jpg?t=1753118353",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/Deleveled/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045580/ss_865fc062df63f837010aeb5163efe99bb6f82dec.1920x1080.jpg?t=1753118353",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Deleveled | OUT NOW!",
+          "video_id": "Dvq6kNn0Y9M",
+          "watch_url": "https://www.youtube.com/watch?v=Dvq6kNn0Y9M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Dvq6kNn0Y9M",
+          "note": "Trailer published by The Quantum Astrophysicists Guild."
+        },
+        "local_media_page": "2021-01/Deleveled/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799275/movie.293x165.jpg?t=1598914138",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1045580/309190/6334c0281b6c76495550feeee6c52d7a442a238b/1751180897/hls_264_master.m3u8?t=1598914138"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788719/movie.293x165.jpg?t=1591923296",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1045580/291627/09ba6439b139a4e5b10cc993cb724902756ecd42/1751180897/hls_264_master.m3u8?t=1591923296"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1045580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Ambassador: Fractured Timelines",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1171660,
+      "release": {
+        "pc_release_date": "Aug 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "tinyDino Games"
+        ],
+        "publishers": [
+          "The Quantum Astrophysicists Guild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1171660/",
+        "steam_listing_url": "https://store.steampowered.com/app/1171660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1171660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Freeze time, outsmart your enemies and reverse the annihilation of your home in The Ambassador: Fractured timelines, a twin-stick fantasy shooter.",
+        "source": "https://store.steampowered.com/app/1171660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Twin Stick Shooter",
+        "Fantasy",
+        "Pixel Graphics",
+        "Time Manipulation",
+        "Action",
+        "Adventure",
+        "Singleplayer",
+        "Top-Down",
+        "Indie",
+        "Dark Fantasy",
+        "2D",
+        "Retro"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1171660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 59,
+          "source": "https://www.dekudeals.com/items/the-ambassador-fractured-timelines"
+        },
+        "steam": {
+          "positive_percent": 87.0,
+          "review_count": 23,
+          "positive_count": 20,
+          "negative_count": 3,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1171660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 100,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/the-ambassador-fractured-timelines",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 8,
+        "steam_median_hours": 0.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1171660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Voidigo",
+        "GARAGE: Bad Trip",
+        "Killsquad"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-01/The Ambassador- Fractured Timelines",
+        "images": [
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/header.jpg?t=1753119713",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/capsule_231x87.jpg?t=1753119713",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/capsule_184x69.jpg?t=1753119713",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/ss_3aed6580176f15defbc1df3f94fde7e504562861.1920x1080.jpg?t=1753119713",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/ss_22b36b1d119d01d82595f7c4b364ce832102f0b3.1920x1080.jpg?t=1753119713",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/ss_dbef2d9eb13b20bd6521f8e6c301e8c749228003.1920x1080.jpg?t=1753119713",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-01/The Ambassador- Fractured Timelines/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1171660/ss_8b199d806bdf8506234fa12c2e68ed43ef088e94.1920x1080.jpg?t=1753119713",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Ambassador: Fractured Timelines | Gameplay Trailer [Playable at PAX East 2020]",
+          "video_id": "MvyEbC1R1gY",
+          "watch_url": "https://www.youtube.com/watch?v=MvyEbC1R1gY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MvyEbC1R1gY",
+          "note": "Trailer published by The Quantum Astrophysicists Guild."
+        },
+        "local_media_page": "2021-01/The Ambassador- Fractured Timelines/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794529/movie.293x165.jpg?t=1597688669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1171660/301376/2e6b9845cfcb98522252df6032cb77bcb56063a5/1751198624/hls_264_master.m3u8?t=1597688669"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/Bqykz/humble-bundle-january-2021-humble-choice-14-warhammer-chaosbane-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1171660&cc=us&l=en"
+      }
+    }
+  ]
+}

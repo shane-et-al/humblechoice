@@ -1,0 +1,1679 @@
+{
+  "schema_version": "1.0",
+  "month": "2023-01",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "OlliOlli World Rad Edition includes the two expansions and skate deck. The pass is not counted again. https://store.steampowered.com/bundle/54424/"
+  ],
+  "games": [
+    {
+      "name": "DOOM Eternal",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 782330,
+      "release": {
+        "pc_release_date": "Mar 19, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "id Software"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/782330/",
+        "steam_listing_url": "https://store.steampowered.com/app/782330/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/782330/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hell’s armies have invaded Earth. Become the Slayer in an epic single-player campaign to conquer demons across dimensions and stop the final destruction of humanity. The only thing they fear... is you.",
+        "source": "https://store.steampowered.com/app/782330/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Gore",
+        "FPS",
+        "Action",
+        "Great Soundtrack",
+        "Fast-Paced",
+        "Violent",
+        "Demons",
+        "Shooter",
+        "First-Person",
+        "Singleplayer",
+        "Multiplayer",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=782330"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "Adjustable Difficulty",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 88,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/doom-eternal?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 89,
+          "source": "https://www.dekudeals.com/items/doom-eternal"
+        },
+        "steam": {
+          "positive_percent": 91.5,
+          "review_count": 188635,
+          "positive_count": 172589,
+          "negative_count": 16046,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=782330",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 635,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/782330/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 30,
+          "source": "https://www.dekudeals.com/items/doom-eternal",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 655,
+        "steam_median_hours": 10.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=782330",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DOOM",
+        "Ultrakill",
+        "Shadow Warrior 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on fast arena shooting and resource management.",
+      "media": {
+        "directory": "2023-01/DOOM Eternal",
+        "images": [
+          {
+            "path": "2023-01/DOOM Eternal/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/be02ce48d58d1eae221b25096a54771764238af9/capsule_231x87.jpg?t=1783432602",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/be02ce48d58d1eae221b25096a54771764238af9/capsule_184x69.jpg?t=1783432602",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_4f93a7c5003d49cb32f6c0c6e547452b284580a0.1920x1080.jpg?t=1783432602",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_7e6a2148321c8024285e3924903d8897cac95358.1920x1080.jpg?t=1783432602",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_af3b43c4be0029b52ceefaf55ebe1918e2cb3471.1920x1080.jpg?t=1783432602",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/DOOM Eternal/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_ebd31ded4723e991446ededa9e65c980f988567d.1920x1080.jpg?t=1783432602",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DOOM Eternal – Official Launch Trailer",
+          "video_id": "_UuktemkCFI",
+          "watch_url": "https://www.youtube.com/watch?v=_UuktemkCFI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_UuktemkCFI"
+        },
+        "local_media_page": "2023-01/DOOM Eternal/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mods Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257182101/842d4f0e002d40b68833ca2db0137044ba1c04bc/movie_600x337.jpg?t=1755109909",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/782330/1058653592/9f0464e095deedf33609b7717ae0390d6fa20ffb/1755007462/hls_264_master.m3u8?t=1755109909"
+          },
+          {
+            "title": "Update 6.66 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857551/movie.293x165.jpg?t=1635282017",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/782330/412133/b97ddfc8328609c79a7087b876f47fd735d012c3/1750583508/hls_264_master.m3u8?t=1635282017"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256778598/movie.293x165.jpg?t=1586386363",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/782330/273075/6b52a62c4573149e559d270cbe6b62f1df917914/1750583414/hls_264_master.m3u8?t=1586386363"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=782330&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Tribes of Midgard",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 858820,
+      "release": {
+        "pc_release_date": "Jul 27, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Norsfell"
+        ],
+        "publishers": [
+          "Gearbox Publishing",
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/858820/",
+        "steam_listing_url": "https://store.steampowered.com/app/858820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/858820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A vibrant blend of survival and action RPG for 1-10 players! Craft legendary items, grow your home base and embark on an epic journey through procedural realms to face towering creatures hel-bent on unleashing Ragnarök. Valhalla can wait, Einherjar!  ",
+        "source": "https://store.steampowered.com/app/858820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World Survival Craft",
+        "Online Co-Op",
+        "Multiplayer",
+        "Action RPG",
+        "PvE",
+        "Base-Building",
+        "Vikings",
+        "Survival",
+        "Rogue-lite",
+        "Co-op",
+        "Action",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=858820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "In-App Purchases",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Save Anytime",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/tribes-of-midgard"
+        },
+        "steam": {
+          "positive_percent": 76.4,
+          "review_count": 17537,
+          "positive_count": 13403,
+          "negative_count": 4134,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=858820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 30,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/858820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 28.5,
+          "completionist_hours": 55.5,
+          "source": "https://www.dekudeals.com/items/tribes-of-midgard",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 420,
+        "steam_median_hours": 7.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=858820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Valheim",
+        "Don't Starve Together",
+        "The Last Stand: Aftermath"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative survival and settlement defense.",
+      "media": {
+        "directory": "2023-01/Tribes of Midgard",
+        "images": [
+          {
+            "path": "2023-01/Tribes of Midgard/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/header.jpg?t=1781819055",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/capsule_231x87.jpg?t=1781819055",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/capsule_184x69.jpg?t=1781819055",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/ss_5a881cb047b0416ab83eee11b8564918e47d5e12.1920x1080.jpg?t=1781819055",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/ss_6d2deb823f6128f0e6286b23247d59e7c6c95e79.1920x1080.jpg?t=1781819055",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/ss_a7dc1bc7938668a9701e030e9c0fc9700913ca56.1920x1080.jpg?t=1781819055",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Tribes of Midgard/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/ss_50f684bf46fcbf077e71286c6c3222e827667422.1920x1080.jpg?t=1781819055",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Tribes of Midgard - Launch Trailer | PS5, PS4",
+          "video_id": "zuAEq0jS8Go",
+          "watch_url": "https://www.youtube.com/watch?v=zuAEq0jS8Go",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zuAEq0jS8Go"
+        },
+        "local_media_page": "2023-01/Tribes of Midgard/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Valhalla Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256941087/movie.293x165.jpg?t=1710433619",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858820/557807/36d50fc24ad2bab5960069dd83224556f5418d5c/1750590005/hls_264_master.m3u8?t=1710433619"
+          },
+          {
+            "title": "4 Million Thank Yous!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257007340/movie.293x165.jpg?t=1712147677",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858820/673807/3022d8eafbfd5a7f33bd3c99e70fa0681807661a/1750590023/hls_264_master.m3u8?t=1712147677"
+          },
+          {
+            "title": "T4 Accolades",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256925135/movie.293x165.jpg?t=1696267047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858820/529388/ae8b412f6a8ca158c108a14a25b69bab3bdc789d/1750589987/hls_264_master.m3u8?t=1696267047"
+          },
+          {
+            "title": "Season 3 Relaunch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913280/movie.293x165.jpg?t=1683642947",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858820/508875/a752a13dc8932cc35cfe13cd6a5944a5a3b2cda4/1750589980/hls_264_master.m3u8?t=1683642947"
+          },
+          {
+            "title": "Survival Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901144/movie.293x165.jpg?t=1683642951",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/858820/488260/fffa63c430826e3a35131c9aeba547d46a04fded/1750589919/hls_264_master.m3u8?t=1683642951"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=858820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Encased: A Sci-Fi Post-Apocalyptic RPG",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 921800,
+      "release": {
+        "pc_release_date": "Sep 7, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dark Crystal Games"
+        ],
+        "publishers": [
+          "Prime Matter"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/921800/",
+        "steam_listing_url": "https://store.steampowered.com/app/921800/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 29.99,
+        "source": "https://store.steampowered.com/app/921800/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A tactical sci-fi RPG set in an alternative 1970's, where an enormous and inexplicable artifact –the Dome– is discovered in a remote desert. Fight enemies, explore the anomalous wasteland, level up your character, join one of the forces in the ruined world.",
+        "source": "https://store.steampowered.com/app/921800/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "CRPG",
+        "Turn-Based Combat",
+        "RPG",
+        "Post-apocalyptic",
+        "Strategy",
+        "Isometric",
+        "Sci-fi",
+        "Adventure",
+        "Exploration",
+        "Story Rich",
+        "Choices Matter",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=921800"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/encased-a-sci-fi-post-apocalyptic-rpg/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/encased-a-sci-fi-post-apocalyptic-rpg"
+        },
+        "steam": {
+          "positive_percent": 76.9,
+          "review_count": 4213,
+          "positive_count": 3241,
+          "negative_count": 972,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=921800",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 15,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/921800/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 28,
+          "main_plus_extras_hours": 39.5,
+          "completionist_hours": 70.5,
+          "source": "https://www.dekudeals.com/items/encased-a-sci-fi-post-apocalyptic-rpg",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 351,
+        "steam_median_hours": 5.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=921800",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fallout 2",
+        "Wasteland 3",
+        "Underrail"
+      ],
+      "similar_games_source": "Editorial recommendations based on post-apocalyptic role-playing and tactical combat.",
+      "media": {
+        "directory": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG",
+        "images": [
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/header.jpg?t=1669389314",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/capsule_231x87.jpg?t=1669389314",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/capsule_184x69.jpg?t=1669389314",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/ss_ac366931abebebeae20d6c6dd72e7cdf0ac6902b.1920x1080.jpg?t=1669389314",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/ss_94545be88af0f820a5657773312fa1dc8111538e.1920x1080.jpg?t=1669389314",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/ss_99f7e3f9e4fbc1ead66e199c008cc20aa3e5be1b.1920x1080.jpg?t=1669389314",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921800/ss_a95b3395988f3bb52de67a15d0693624c4f96ecf.1920x1080.jpg?t=1669389314",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Encased - Launch Trailer",
+          "video_id": "Ou6MElt_sig",
+          "watch_url": "https://www.youtube.com/watch?v=Ou6MElt_sig",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Ou6MElt_sig"
+        },
+        "local_media_page": "2023-01/Encased- A Sci-Fi Post-Apocalyptic RPG/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "4 Types",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849506/movie.293x165.jpg?t=1630329152",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/921800/397298/abf92be48ff4d627f02120d21b45daae91c05c06/1751164306/hls_264_master.m3u8?t=1630329152"
+          },
+          {
+            "title": "17 June 2021 - Recruitment Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839551/movie.293x165.jpg?t=1624010733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/921800/378267/e5bf04ac08f56eb30d062ae95052a67995805d6f/1751164305/hls_264_master.m3u8?t=1624010733"
+          },
+          {
+            "title": "11 June 2021 - Trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838426/movie.293x165.jpg?t=1623420586",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/921800/376371/21153624a6b2bc3174cd5654bfc645eb57e7a9fe/1751164304/hls_264_master.m3u8?t=1623420586"
+          },
+          {
+            "title": "11 June 2021 - Trailer 1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838425/movie.293x165.jpg?t=1623420594",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/921800/376370/c53c6774cbd57f8fa14634bd40e247c9f39ea65d/1751164304/hls_264_master.m3u8?t=1623420594"
+          },
+          {
+            "title": "Encased - BackStory Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256726469/movie.293x165.jpg?t=1536695256",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/921800/180388/5b8e673076cdfcdfe649598fc5f82d38ecf6a990/1751164296/hls_264_master.m3u8?t=1536695256"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=921800&cc=us&l=en"
+      }
+    },
+    {
+      "name": "OlliOlli World",
+      "edition": "Rad Edition",
+      "included_dlc": [
+        {
+          "name": "VOID Riders",
+          "storefront_url": "https://store.steampowered.com/app/1829830/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Finding the Flowzone",
+          "storefront_url": "https://store.steampowered.com/app/1829831/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Close Encounter Skate Deck",
+          "storefront_url": "https://store.steampowered.com/app/1759190/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 1190170,
+      "release": {
+        "pc_release_date": "Feb 7, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Roll7"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1190170/",
+        "steam_listing_url": "https://store.steampowered.com/app/1190170/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/1190170/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "OlliOlli World is a bold new skateboarding action-platformer that’s bursting with personality. Flip and flow through the vivid and vibrant world of Radlandia, meeting colorful characters as you grind, trick, and air your way to discover the mystical skate gods on your quest for Gnarvana.",
+        "source": "https://store.steampowered.com/app/1190170/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Sports",
+        "Precision Platformer",
+        "Skateboarding",
+        "2D Platformer",
+        "3D Platformer",
+        "Competitive",
+        "Difficult",
+        "Platformer",
+        "Character Customization",
+        "2D",
+        "3D",
+        "2.5D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1190170"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/olliolli-world?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/olliolli-world"
+        },
+        "steam": {
+          "positive_percent": 93.4,
+          "review_count": 905,
+          "positive_count": 845,
+          "negative_count": 60,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1190170",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 56,
+          "source": "https://www.dekudeals.com/items/olliolli-world",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 78,
+        "steam_median_hours": 1.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1190170",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "OlliOlli2",
+        "Skate City",
+        "The Ramp"
+      ],
+      "similar_games_source": "Editorial recommendations based on side-scrolling skateboarding and trick chains.",
+      "media": {
+        "directory": "2023-01/OlliOlli World",
+        "images": [
+          {
+            "path": "2023-01/OlliOlli World/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/header.jpg?t=1749136439",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/capsule_231x87.jpg?t=1749136439",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/capsule_184x69.jpg?t=1749136439",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/ss_dff8e742c638c3484f3362d256cbf5b0e2213a7f.1920x1080.jpg?t=1749136439",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/ss_1be7b63593451bdb708c4e1419a2c6f017b54f49.1920x1080.jpg?t=1749136439",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/ss_a3ab0cef2050ab2f4500170925727a231a09f3a7.1920x1080.jpg?t=1749136439",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/OlliOlli World/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190170/ss_9b32fc1a3386c3c66468827c011a39338f6dd60e.1920x1080.jpg?t=1749136439",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "OlliOlli World - Launch Trailer | PS5, PS4",
+          "video_id": "Lcvtk9YSTwk",
+          "watch_url": "https://www.youtube.com/watch?v=Lcvtk9YSTwk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Lcvtk9YSTwk"
+        },
+        "local_media_page": "2023-01/OlliOlli World/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": []
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1190170&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Grow: Song of the Evertree",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1380420,
+      "release": {
+        "pc_release_date": "Nov 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Prideful Sloth"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1380420/",
+        "steam_listing_url": "https://store.steampowered.com/app/1380420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1380420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Grow your own worlds and nurture a deep natural connection with everything they hold. See your actions change the world for better! Bring the Evertree back to life in this breathtaking world-crafting sandbox, with life management and adventure elements.",
+        "source": "https://store.steampowered.com/app/1380420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Adventure",
+        "Casual",
+        "Wholesome",
+        "Farming Sim",
+        "Simulation",
+        "Exploration",
+        "Open World",
+        "Sandbox",
+        "City Builder",
+        "Cute",
+        "Life Sim"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1380420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/grow-song-of-the-evertree?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/grow-song-of-the-evertree"
+        },
+        "steam": {
+          "positive_percent": 83.3,
+          "review_count": 1801,
+          "positive_count": 1501,
+          "negative_count": 300,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1380420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 25,
+          "main_plus_extras_hours": 35,
+          "completionist_hours": 37.5,
+          "source": "https://www.dekudeals.com/items/grow-song-of-the-evertree",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 544,
+        "steam_median_hours": 9.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1380420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yonder: The Cloud Catcher Chronicles",
+        "My Time at Portia",
+        "Littlewood"
+      ],
+      "similar_games_source": "Editorial recommendations based on relaxed world restoration and town building.",
+      "media": {
+        "directory": "2023-01/Grow- Song of the Evertree",
+        "images": [
+          {
+            "path": "2023-01/Grow- Song of the Evertree/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/header.jpg?t=1720000796",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/capsule_231x87.jpg?t=1720000796",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/capsule_184x69.jpg?t=1720000796",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/ss_4387c2303df7d7e87a79c641f1b54260cce5a534.1920x1080.jpg?t=1720000796",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/ss_d7d80b1fa8cd6de26e94a34767482b9f95ed0fd6.1920x1080.jpg?t=1720000796",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/ss_19c25f672898adb130b348d68ddf79dd735f7698.1920x1080.jpg?t=1720000796",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Grow- Song of the Evertree/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1380420/ss_a41ef5c6ed4211edc330fe97bd6758518dfb3ffd.1920x1080.jpg?t=1720000796",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GROW: Song of the Evertree Launch Trailer (ESRB)",
+          "video_id": "Sytd0UjREP4",
+          "watch_url": "https://www.youtube.com/watch?v=Sytd0UjREP4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Sytd0UjREP4"
+        },
+        "local_media_page": "2023-01/Grow- Song of the Evertree/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "GROW: SotE Launch EN_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256859894/movie.293x165.jpg?t=1637021386",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1380420/416130/ed537b29beb6a706c4c155c8e8107c20680add35/1750681803/hls_264_master.m3u8?t=1637021386"
+          },
+          {
+            "title": "What is Grow: SotE EN ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847137/movie.293x165.jpg?t=1630669468",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1380420/393302/9f32fc79649bcd24d57aa948c2f13f0455e0da8e/1750681747/hls_264_master.m3u8?t=1630669468"
+          },
+          {
+            "title": "Kevin Penkin Interview ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256855747/movie.293x165.jpg?t=1634204581",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1380420/408863/d2b74c1c15b76a06696bd83debdeb82c4290182c/1750681801/hls_264_master.m3u8?t=1634204581"
+          },
+          {
+            "title": "Song of the Evertree Announcement No Rating English",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256837061/movie.293x165.jpg?t=1622874123",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1380420/374008/4d5effba58f9d46c22d6951d05ca88adf9c91c0f/1750681700/hls_264_master.m3u8?t=1622874123"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1380420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Conan Chop Chop",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1061880,
+      "release": {
+        "pc_release_date": "Mar 1, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mighty Kingdom"
+        ],
+        "publishers": [
+          "Funcom"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1061880/",
+        "steam_listing_url": "https://store.steampowered.com/app/1061880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1061880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Conan Chop Chop is a party roguelite for 1-4 players full of mayhem, loot, and adventure. In this outrageous take on Conan the Barbarian, you are the muscle-bound hero foolish enough to try and stop the evil wizard Thoth-Amon!",
+        "source": "https://store.steampowered.com/app/1061880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Rogue-lite",
+        "Action Roguelike",
+        "Action",
+        "Adventure",
+        "Rogue-like",
+        "Local Co-Op",
+        "Loot",
+        "Online Co-Op",
+        "Hack and Slash",
+        "Cartoony",
+        "Character Customization",
+        "Dungeon Crawler"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1061880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/conan-chop-chop?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/conan-chop-chop"
+        },
+        "steam": {
+          "positive_percent": 65.2,
+          "review_count": 428,
+          "positive_count": 279,
+          "negative_count": 149,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1061880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 68,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 34,
+          "source": "https://www.dekudeals.com/items/conan-chop-chop",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 320,
+        "steam_median_hours": 5.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1061880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Castle Crashers",
+        "Bravery and Greed",
+        "Full Metal Furies"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative roguelike brawls.",
+      "media": {
+        "directory": "2023-01/Conan Chop Chop",
+        "images": [
+          {
+            "path": "2023-01/Conan Chop Chop/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/header.jpg?t=1737450369",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/capsule_231x87.jpg?t=1737450369",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/capsule_184x69.jpg?t=1737450369",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/ss_8fc5dd853cc3b963a3e9d72760effe1e6aee2701.1920x1080.jpg?t=1737450369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/ss_0ead9f49e376e91f933e25dd4d12ad11111fd500.1920x1080.jpg?t=1737450369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/ss_1278c757ce38d75c990c5cdbfdfa968c61b59d12.1920x1080.jpg?t=1737450369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Conan Chop Chop/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1061880/ss_cc89293b30c1717995f87b604f62d6bca8155446.1920x1080.jpg?t=1737450369",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Conan Chop Chop - Launch Trailer",
+          "video_id": "wRghKxSi5h0",
+          "watch_url": "https://www.youtube.com/watch?v=wRghKxSi5h0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/wRghKxSi5h0"
+        },
+        "local_media_page": "2023-01/Conan Chop Chop/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Conan Chop Chop - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256876069/movie.293x165.jpg?t=1646139854",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1061880/443847/dfa861d6fffafaa50e950e65a9f7d791ece2aaa6/1751183163/hls_264_master.m3u8?t=1646139854"
+          },
+          {
+            "title": "Conan Chop Chop - Multiplayer Mayhem Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256869201/movie.293x165.jpg?t=1644415616",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1061880/431817/930c7856fb61b07eb1baadfae7907135be335543/1751183162/hls_264_master.m3u8?t=1644415616"
+          },
+          {
+            "title": "Conan Chop Chop - Demo Sizzle Reel",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256867461/movie.293x165.jpg?t=1641227283",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1061880/428798/2f343f77bd437550b3b981c81464c0fff74e6aa8/1751183162/hls_264_master.m3u8?t=1641227283"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1061880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hokko Life",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 824000,
+      "release": {
+        "pc_release_date": "Sep 27, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Wonderscope Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/824000/",
+        "steam_listing_url": "https://store.steampowered.com/app/824000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/824000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hop off the train and into your new life in the village of Hokko! Take over the old workshop and get creative; use crafted materials and design everything in town! With complete creative freedom, what type of town will you build?",
+        "source": "https://store.steampowered.com/app/824000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Life Sim",
+        "Farming Sim",
+        "Casual",
+        "Simulation",
+        "Farming",
+        "Adventure",
+        "Fishing",
+        "Agriculture",
+        "RPG",
+        "Indie",
+        "Cozy",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=824000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 54,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hokko-life?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/hokko-life"
+        },
+        "steam": {
+          "positive_percent": 68.0,
+          "review_count": 1862,
+          "positive_count": 1267,
+          "negative_count": 595,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=824000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/hokko-life",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 59,
+        "steam_median_hours": 0.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=824000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Animal Crossing: New Horizons",
+        "Dinkum",
+        "My Time at Portia"
+      ],
+      "similar_games_source": "Editorial recommendations based on village customization and crafting.",
+      "media": {
+        "directory": "2023-01/Hokko Life",
+        "images": [
+          {
+            "path": "2023-01/Hokko Life/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/header.jpg?t=1793294445",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/capsule_231x87.jpg?t=1793294445",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/capsule_184x69.jpg?t=1793294445",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/ss_b87ab07f55ceaeda5c666b8e77f344d4be28a0eb.1920x1080.jpg?t=1793294445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/ss_d6fe77e1bca51e3b29435b51720c25c8b44dd603.1920x1080.jpg?t=1793294445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/ss_96a3a2b027131521bf51890e8560750f5c1984c2.1920x1080.jpg?t=1793294445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/Hokko Life/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/824000/ss_84c598011104500e5970ca6998c029c14a5ff42a.1920x1080.jpg?t=1793294445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hokko Life | Launch Trailer | OUT NOW!",
+          "video_id": "DQvSmwI0ZW4",
+          "watch_url": "https://www.youtube.com/watch?v=DQvSmwI0ZW4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DQvSmwI0ZW4"
+        },
+        "local_media_page": "2023-01/Hokko Life/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hokko Life - Version 1.0/Full Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907603/movie.293x165.jpg?t=1664285736",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/499270/15d56a0b18f99e4466a3ebaa8ee7ff016f8816d9/1750586973/hls_264_master.m3u8?t=1664285736"
+          },
+          {
+            "title": "Hokko Life - Console Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907562/movie.293x165.jpg?t=1664100740",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/499201/0bbece3e3e30a3eeebea1abe9e6fad32b0910692/1750586971/hls_264_master.m3u8?t=1664100740"
+          },
+          {
+            "title": "Narrative Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256875445/movie.293x165.jpg?t=1645721696",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/442768/c3641fdbe6d43e365bad0a7cc08ba9dd50aba19b/1750586971/hls_264_master.m3u8?t=1645721696"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836973/movie.293x165.jpg?t=1622649593",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/373831/84bd150627dfa839eed79d058311a4ba5601a1f5/1750586912/hls_264_master.m3u8?t=1622649593"
+          },
+          {
+            "title": "Village Chic Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853496/movie.293x165.jpg?t=1632838721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/404876/a30871d06c349fd1341748452a001ac4f8a1ccc8/1750586954/hls_264_master.m3u8?t=1632838721"
+          },
+          {
+            "title": "Shopping Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857959/movie.293x165.jpg?t=1635439739",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/824000/412768/876a7d6714d7e151a4308a15c5f2f0eee8dfbabd/1750586957/hls_264_master.m3u8?t=1635439739"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=824000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Serpent Rogue",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1453790,
+      "release": {
+        "pc_release_date": "Apr 26, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sengi Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1453790/",
+        "steam_listing_url": "https://store.steampowered.com/app/1453790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1453790/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Serpent Rogue is a botanical action-adventure game set in a medieval fantasy world. Master the art of alchemy, explore forgotten lands, tame wild beasts and protect the realm from impending disaster. You will craft, brew, boil, & concoct potions all in your stead to defeat an ominous danger!",
+        "source": "https://store.steampowered.com/app/1453790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Crafting",
+        "Adventure",
+        "Action-Adventure",
+        "Singleplayer",
+        "Open World",
+        "Sandbox",
+        "Exploration",
+        "RPG",
+        "Action",
+        "Action RPG",
+        "Fantasy",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1453790"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-serpent-rogue/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/the-serpent-rogue"
+        },
+        "steam": {
+          "positive_percent": 65.3,
+          "review_count": 144,
+          "positive_count": 94,
+          "negative_count": 50,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1453790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/102g75s/january_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/the-serpent-rogue",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 273,
+        "steam_median_hours": 4.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1453790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Potion Craft",
+        "Graveyard Keeper",
+        "Wytchwood"
+      ],
+      "similar_games_source": "Editorial recommendations based on alchemy and dark fantasy exploration.",
+      "media": {
+        "directory": "2023-01/The Serpent Rogue",
+        "images": [
+          {
+            "path": "2023-01/The Serpent Rogue/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/header.jpg?t=1778534987",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/capsule_231x87.jpg?t=1778534987",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/capsule_184x69.jpg?t=1778534987",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/ss_e2047059c96596c0eb98db6f092b59e6827d46f9.1920x1080.jpg?t=1778534987",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/ss_ca8972b040a8b0308a768bd22e56df5456b87428.1920x1080.jpg?t=1778534987",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/ss_3a0c52979d75027c2f5fb22e985cb7dcb7d48cfb.1920x1080.jpg?t=1778534987",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-01/The Serpent Rogue/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1453790/ss_a4422abe2a9e69cdbe07528e910fe31992c44894.1920x1080.jpg?t=1778534987",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Serpent Rogue | Launch Trailer",
+          "video_id": "QQxg_wb3qEE",
+          "watch_url": "https://www.youtube.com/watch?v=QQxg_wb3qEE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QQxg_wb3qEE"
+        },
+        "local_media_page": "2023-01/The Serpent Rogue/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256926825/movie.293x165.jpg?t=1674643723",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1453790/532564/72ea871eb325cac43687810a26736530ab1538e9/1750690780/hls_264_master.m3u8?t=1674643723"
+          },
+          {
+            "title": "Launch Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256884025/movie.293x165.jpg?t=1650988810",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1453790/458374/229866c3720de47d7ba2ae82c16d1dc33d294d6b/1750690772/hls_264_master.m3u8?t=1650988810"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.indiegamebundles.com/humble-choice-january-2023-doom-eternal/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1453790&cc=us&l=en"
+      }
+    }
+  ]
+}

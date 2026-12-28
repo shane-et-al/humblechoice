@@ -1,0 +1,2483 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-08",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2021/08/humble-choice-for-august-includes-superliminal-encodya-bloodstained-and-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "ENCODYA used a GOG key. Steam compatibility and reviews apply to the Steam version.",
+    "Superliminal PC launch: https://www.youtube.com/watch?v=d7Us_UyfxVo"
+  ],
+  "games": [
+    {
+      "name": "Bloodstained: Ritual of the Night",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 692850,
+      "release": {
+        "pc_release_date": "Jun 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ArtPlay"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/692850/",
+        "steam_listing_url": "https://store.steampowered.com/app/692850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/692850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bloodstained: Ritual of the Night is an exploration-focused, side-scroller action RPG by Koji Igarashi. Play as Miriam, an orphan scarred by an alchemist's curse that slowly crystallizes her body. Battle through a demon-infested castle and defeat its master to save yourself, and all of humanity!",
+        "source": "https://store.steampowered.com/app/692850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Female Protagonist",
+        "RPG",
+        "Action",
+        "Adventure",
+        "Anime",
+        "Side Scroller",
+        "2.5D",
+        "Platformer",
+        "Great Soundtrack",
+        "Gothic",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=692850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/bloodstained-ritual-of-the-night"
+        },
+        "steam": {
+          "positive_percent": 93.3,
+          "review_count": 29940,
+          "positive_count": 27928,
+          "negative_count": 2012,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=692850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 74,
+            "review_count": 66,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/692850/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 35.5,
+          "source": "https://www.dekudeals.com/items/bloodstained-ritual-of-the-night",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1132,
+        "steam_median_hours": 18.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=692850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Indivisible",
+        "Minoria",
+        "8Doors: Arum's Afterlife Adventure"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Bloodstained- Ritual of the Night",
+        "images": [
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/header.jpg?t=1793353694",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/5df6b92f8efa3304ded876cf3ab721b26afb69ce/capsule_231x87.jpg?t=1793353694",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/5df6b92f8efa3304ded876cf3ab721b26afb69ce/capsule_184x69.jpg?t=1793353694",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_63ccdb5c871228081496da3e50d1282c5417fece.1920x1080.jpg?t=1793353694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_64a85b980aff1af3b691d8841273a3618c9efeab.1920x1080.jpg?t=1793353694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_625c73bdeea4cfd9e131a5b4ab12c6e159deb47b.1920x1080.jpg?t=1793353694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Bloodstained- Ritual of the Night/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_4a39fd45bb2ca57cd6916b8d583766a118f81f38.1920x1080.jpg?t=1793353694",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bloodstained: Ritual of the Night - Launch Trailer",
+          "video_id": "xi7Wzl3YHjU",
+          "watch_url": "https://www.youtube.com/watch?v=xi7Wzl3YHjU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/xi7Wzl3YHjU",
+          "note": "Trailer published by Bloodstained: The Scarlet Engagement."
+        },
+        "local_media_page": "2021-08/Bloodstained- Ritual of the Night/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "BLOOD_CM2_1920x1080_30fps_ESRB_EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257031964/movie.293x165.jpg?t=1718722845",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/692850/715283/683d3e2917f95195477092cf8874b1e05cfad0f7/1750571479/hls_264_master.m3u8?t=1718722845"
+          },
+          {
+            "title": "Bloodstained: Ritual of the Night - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753720/movie.293x165.jpg?t=1715358531",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/692850/228675/6eed7781fc38abedd2696db5785552110557700f/1750571454/hls_264_master.m3u8?t=1715358531"
+          },
+          {
+            "title": "Bloodstained: Ritual of the Night - Classic Mode",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818237/movie.293x165.jpg?t=1610669379",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/692850/340581/7b02661079181426ec7704454b3934487aa44176/1750571470/hls_264_master.m3u8?t=1610669379"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=692850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Last Oasis",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 903950,
+      "release": {
+        "pc_release_date": "Mar 26, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": true
+      },
+      "credits": {
+        "developers": [
+          "Donkey Crew"
+        ],
+        "publishers": [
+          "Donkey Crew",
+          "Snail Games USA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/903950/",
+        "steam_listing_url": "https://store.steampowered.com/app/903950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 9.89,
+        "source": "https://store.steampowered.com/app/903950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Nomadic Survival MMO. Build wooden walking machines to travel to new lands. Create clans and fight for territory. Resources deplete fast, so take your sword and scavenge, pirate, and trade to stay alive.",
+        "source": "https://store.steampowered.com/app/903950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG",
+        "Early Access"
+      ],
+      "steam_tags": [
+        "Massively Multiplayer",
+        "Survival",
+        "Open World",
+        "RPG",
+        "Adventure",
+        "Action",
+        "Crafting",
+        "Indie",
+        "Multiplayer",
+        "Building",
+        "PvP",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=903950"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "MMO",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 63.5,
+          "review_count": 20452,
+          "positive_count": 12988,
+          "negative_count": 7464,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=903950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 66,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 1814,
+        "steam_median_hours": 30.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=903950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "CryoFall",
+        "Boundless",
+        "The Survivalists"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Last Oasis",
+        "images": [
+          {
+            "path": "2021-08/Last Oasis/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/header.jpg?t=1772139765",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/capsule_231x87.jpg?t=1772139765",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/capsule_184x69.jpg?t=1772139765",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/ss_24a237f8fb0d8034fa59d96fd641b8dd2e7ecb85.1920x1080.jpg?t=1772139765",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/ss_5fff67efa9c6f2875faf856d574bd748477a0e21.1920x1080.jpg?t=1772139765",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/ss_cc7742b4b87ab225d50b1063f9293f12d81e983f.1920x1080.jpg?t=1772139765",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Last Oasis/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/903950/ss_af9f0c82d5c6f941dfa2004128a8a4beb776a2a7.1920x1080.jpg?t=1772139765",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Last Oasis Launch Trailer",
+          "video_id": "-Yd9nGbAGYI",
+          "watch_url": "https://www.youtube.com/watch?v=-Yd9nGbAGYI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-Yd9nGbAGYI",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-08/Last Oasis/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779342/movie.293x165.jpg?t=1585313396",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/903950/274547/1c8bf110cd477f2d8fb08f526ce1b6b4f840a441/1751160709/hls_264_master.m3u8?t=1585313396"
+          },
+          {
+            "title": "Nomad's Journey",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763076/movie.293x165.jpg?t=1569511696",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/903950/244973/384aed99149a889b702fa48a4f90c06ea307ae3b/1751160709/hls_264_master.m3u8?t=1569511696"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=903950&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Superliminal",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1049410,
+      "release": {
+        "pc_release_date": "Nov 12, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pillow Castle"
+        ],
+        "publishers": [
+          "Pillow Castle"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1049410/",
+        "steam_listing_url": "https://store.steampowered.com/app/1049410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/1049410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Perception is reality. In this mind-bending first-person puzzler, you escape a surreal dream world through solving impossible puzzles using the ambiguity of depth and perspective.",
+        "source": "https://store.steampowered.com/app/1049410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "First-Person",
+        "Surreal",
+        "Psychological",
+        "Physics",
+        "Singleplayer",
+        "Thriller",
+        "Story Rich",
+        "Psychedelic",
+        "Psychological Horror",
+        "Adventure",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1049410"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Commentary available",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/superliminal"
+        },
+        "steam": {
+          "positive_percent": 94.8,
+          "review_count": 29033,
+          "positive_count": 27513,
+          "negative_count": 1520,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1049410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 231,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1049410/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/superliminal",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 157,
+        "steam_median_hours": 2.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1049410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Everhood",
+        "Smile For Me",
+        "Werewolf: The Apocalypse — Heart of the Forest"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Superliminal",
+        "images": [
+          {
+            "path": "2021-08/Superliminal/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/header.jpg?t=1755294276",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/capsule_231x87.jpg?t=1755294276",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/capsule_184x69.jpg?t=1755294276",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/ss_ec116fe04a78f76212934c3aa20bf8b38681683d.1920x1080.jpg?t=1755294276",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/ss_4a2b446656c93cd3575acc42650ffb79723b020d.1920x1080.jpg?t=1755294276",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/ss_55546194e5a1c244be30b31ebc75a311d1b52756.1920x1080.jpg?t=1755294276",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Superliminal/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049410/ss_8f0ce3f7da9830c8398e13435599c69068877ce8.1920x1080.jpg?t=1755294276",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Superliminal Launch Trailer",
+          "video_id": "_SX8XMwMw6Y",
+          "watch_url": "https://www.youtube.com/watch?v=_SX8XMwMw6Y",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_SX8XMwMw6Y",
+          "note": "Trailer published by Pillow Castle."
+        },
+        "local_media_page": "2021-08/Superliminal/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Superliminal Steam Launch Trailer_v2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803623/movie.293x165.jpg?t=1602530552",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1049410/317020/f501717575328d5f3c2d9121e600ca1f0fbe29f4/1750609801/hls_264_master.m3u8?t=1602530552"
+          },
+          {
+            "title": "MultiplayerUpdate",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256859198/movie.jpg?t=1636132433",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1049410/414826/b70f795d5df7de786333dc47eaeb07be6aa921cd/1750609819/hls_264_master.m3u8?t=1636132433"
+          },
+          {
+            "title": "Superliminal Narrative Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256772474/movie.293x165.jpg?t=1601674472",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1049410/261979/2b6230314cf3075c3e208439601ed12b8831292a/1750609799/hls_264_master.m3u8?t=1601674472"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1049410&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Out of Space",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 400080,
+      "release": {
+        "pc_release_date": "Feb 26, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Behold Studios"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/400080/",
+        "steam_listing_url": "https://store.steampowered.com/app/400080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/400080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Strategy co-op online multiplayer game about living on a spaceship with your roommates. You'll need to generate resources, take care of a deadly alien infestation, upgrade your appliances and build your sustainable space home. Living together is never easy, especially when you are in outer space!",
+        "source": "https://store.steampowered.com/app/400080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Casual",
+        "Strategy",
+        "Indie",
+        "Multiplayer",
+        "Co-op",
+        "Local Co-Op",
+        "Space",
+        "Local Multiplayer",
+        "Online Co-Op",
+        "4 Player Local",
+        "Singleplayer",
+        "Controller"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=400080"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 79.2,
+          "review_count": 2014,
+          "positive_count": 1595,
+          "negative_count": 419,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=400080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/400080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 22,
+          "source": "https://www.dekudeals.com/items/out-of-space",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 265,
+        "steam_median_hours": 4.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=400080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Overcooked! 2",
+        "Unrailed!",
+        "Boomerang Fu"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Out of Space",
+        "images": [
+          {
+            "path": "2021-08/Out of Space/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/header.jpg?t=1787756144",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/capsule_231x87.jpg?t=1787756144",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/capsule_184x69.jpg?t=1787756144",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/ss_44aa2cfb9fc3c1763974c073c207ec7197965f2a.1920x1080.jpg?t=1787756144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/ss_479669183e84754a88cf1dd24d0db878f8f2de79.1920x1080.jpg?t=1787756144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/ss_6cad38b6a078d72ae59b4284aefa072a2f656f3b.1920x1080.jpg?t=1787756144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Out of Space/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/ss_9a2774145fcc202f0dbb899a8707da0543ce7a4e.1920x1080.jpg?t=1787756144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Out of Space - Game Trailer",
+          "video_id": "q23FGokrxYk",
+          "watch_url": "https://www.youtube.com/watch?v=q23FGokrxYk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/q23FGokrxYk",
+          "note": "Trailer published by Behold Studios."
+        },
+        "local_media_page": "2021-08/Out of Space/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Out of Space Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765808/movie.293x165.jpg?t=1572376290",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/400080/250184/7770f7e4781c0efac9a1d72fb51cbcc0e4eaac06/1750526240/hls_264_master.m3u8?t=1572376290"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=400080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "We Need To Go Deeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 307110,
+      "release": {
+        "pc_release_date": "Aug 1, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Deli Interactive LLC"
+        ],
+        "publishers": [
+          "Deli Interactive LLC"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/307110/",
+        "steam_listing_url": "https://store.steampowered.com/app/307110/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 15.99,
+        "current_base_game_price": 3.19,
+        "source": "https://store.steampowered.com/app/307110/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DIVE. DISCOVER. DIE. Crew a submarine with friends in We Need To Go Deeper - a 2-4-player cooperative submarine roguelike set in a Verne-inspired undersea universe.",
+        "source": "https://store.steampowered.com/app/307110/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Co-op",
+        "2D",
+        "Lovecraftian",
+        "Rogue-lite",
+        "Multiplayer",
+        "Submarine",
+        "Hand-drawn",
+        "Underwater",
+        "Steampunk",
+        "Action",
+        "Simulation",
+        "Team-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=307110"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 4655,
+          "positive_count": 4030,
+          "negative_count": 625,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=307110",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 71,
+            "review_count": 14,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/307110/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/we-need-to-go-deeper/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 191,
+        "steam_median_hours": 3.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=307110",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Barotrauma",
+        "Sunless Skies",
+        "Lovecraft's Untold Stories"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/We Need To Go Deeper",
+        "images": [
+          {
+            "path": "2021-08/We Need To Go Deeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/header.jpg?t=1691439811",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/capsule_231x87.jpg?t=1691439811",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/capsule_184x69.jpg?t=1691439811",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/ss_860a83501ee580d38e507d83088b33e279645881.1920x1080.jpg?t=1691439811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/ss_eaf951ecb0f6dda56781e914543a15a9824d8255.1920x1080.jpg?t=1691439811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/ss_dae05d559d6051829d962f8e878002a0a372fa55.1920x1080.jpg?t=1691439811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/We Need To Go Deeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307110/ss_4dde7aef3d0588275f2a0b41338b9abb056e6a7b.1920x1080.jpg?t=1691439811",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "We Need to Go Deeper – Launch Trailer – Nintendo Switch",
+          "video_id": "D9peob4M0lQ",
+          "watch_url": "https://www.youtube.com/watch?v=D9peob4M0lQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/D9peob4M0lQ",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-08/We Need To Go Deeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "v1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757867/movie.293x165.jpg?t=1564675372",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/307110/235964/c0b0ec6c5862bb93d4c13160c2015f7a6638614d/1750504473/hls_264_master.m3u8?t=1564675372"
+          },
+          {
+            "title": "We Need to Go Deeper Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256676433/movie.293x165.jpg?t=1565152390",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/307110/83821/3f07c58b0ca0f648df67d808fbb761823bde4252/1750504452/hls_264_master.m3u8?t=1565152390"
+          },
+          {
+            "title": "We Need To Go Deeper Intro",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757653/movie.293x165.jpg?t=1565152381",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/307110/235586/57c7481f8a4f09052b6d5cd8502dc0a4a483fc57/1750504472/hls_264_master.m3u8?t=1565152381"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=307110&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Carto",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1172450,
+      "release": {
+        "pc_release_date": "Oct 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sunhead Games"
+        ],
+        "publishers": [
+          "Balor Games",
+          "XD"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1172450/",
+        "steam_listing_url": "https://store.steampowered.com/app/1172450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1172450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Carto is a charming adventure game wrapped around a unique, world-altering puzzle mechanic. Use this power to explore mysterious lands, help a quirky cast of characters, and guide Carto on her journey back to her family.",
+        "source": "https://store.steampowered.com/app/1172450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Cute",
+        "Puzzle",
+        "Exploration",
+        "Hand-drawn",
+        "Relaxing",
+        "Adventure",
+        "Story Rich",
+        "Female Protagonist",
+        "Singleplayer",
+        "Atmospheric",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1172450"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/carto"
+        },
+        "steam": {
+          "positive_percent": 96.7,
+          "review_count": 7380,
+          "positive_count": 7137,
+          "negative_count": 243,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1172450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 45,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1172450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/carto",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 118,
+        "steam_median_hours": 1.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1172450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "TOHU",
+        "TOEM: A Photo Adventure",
+        "Omno"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Carto",
+        "images": [
+          {
+            "path": "2021-08/Carto/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/header.jpg?t=1773690780",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/capsule_231x87.jpg?t=1773690780",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/capsule_184x69.jpg?t=1773690780",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/ss_fd280c437089cacb3b66c681d87f63d769b33551.1920x1080.jpg?t=1773690780",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/ss_722dc056235ac70f8cc7bacf1be895e49ed2f231.1920x1080.jpg?t=1773690780",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/ss_85d60c053d7f16b03d3378e4466be3bdbdcea692.1920x1080.jpg?t=1773690780",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Carto/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172450/ss_5e9fb66710e5b0b8912c43f56299830893435379.1920x1080.jpg?t=1773690780",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Carto - Launch Trailer - Nintendo Switch",
+          "video_id": "OR8CjIYwmxM",
+          "watch_url": "https://www.youtube.com/watch?v=OR8CjIYwmxM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OR8CjIYwmxM",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-08/Carto/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806554/movie.293x165.jpg?t=1603820315",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1172450/321934/e48f647abc65f3aa1eb411c89c01ac129bb013f8/1751198732/hls_264_master.m3u8?t=1603820315"
+          },
+          {
+            "title": "Gamescom 2020",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799021/movie.293x165.jpg?t=1603813347",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1172450/308768/1e865f18abd62cc921b22768fe7ced4ecd3873f7/1751198729/hls_264_master.m3u8?t=1603813347"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789125/movie.293x165.jpg?t=1603820652",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1172450/292212/13d0a4d99bd2e6ef9b2ff4f83fd55f9b789108aa/1751198724/hls_264_master.m3u8?t=1603820652"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1172450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "As Far As The Eye",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1119700,
+      "release": {
+        "pc_release_date": "Sep 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Unexpected"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Maple Whispering Limited",
+          "Unexpected"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1119700/",
+        "steam_listing_url": "https://store.steampowered.com/app/1119700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1119700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build a mobile village and travel with your tribe toward the center of the world, called The Eye. This roguelike turn-based resource-management game is made of procedural situations, natural events, skill-trees and hard choices. Ready to move?",
+        "source": "https://store.steampowered.com/app/1119700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Building",
+        "Colony Sim",
+        "City Builder",
+        "Turn-Based Strategy",
+        "Tabletop",
+        "Sandbox",
+        "Singleplayer",
+        "Survival",
+        "Hex Grid",
+        "3D",
+        "Rogue-like"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1119700"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/as-far-as-the-eye?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 62,
+          "source": "https://www.dekudeals.com/items/as-far-as-the-eye-switch"
+        },
+        "steam": {
+          "positive_percent": 73.1,
+          "review_count": 1643,
+          "positive_count": 1201,
+          "negative_count": 442,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1119700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 8.5,
+          "completionist_hours": 73,
+          "source": "https://www.dekudeals.com/items/as-far-as-the-eye-switch",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 231,
+        "steam_median_hours": 3.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1119700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Endzone - A World Apart",
+        "Frostpunk",
+        "Before We Leave"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/As Far As The Eye",
+        "images": [
+          {
+            "path": "2021-08/As Far As The Eye/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/header.jpg?t=1727781048",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/capsule_231x87.jpg?t=1727781048",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/capsule_184x69.jpg?t=1727781048",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/ss_3e318eb2663a74d6d7d909c3bd2805eeb7b5dfd1.1920x1080.jpg?t=1727781048",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/ss_222eaa7ee016787eb75afd2a91e95c0553aef724.1920x1080.jpg?t=1727781048",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/ss_43d76f1058bccb62de4955ac0887cc9723858cc4.1920x1080.jpg?t=1727781048",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/As Far As The Eye/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119700/ss_7df83e9a9a7ed1403eb0b10271ad589e3239ae33.1920x1080.jpg?t=1727781048",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "As Far As The Eye - Launch Trailer | PS4 Games",
+          "video_id": "Qc1uss-zGKk",
+          "watch_url": "https://www.youtube.com/watch?v=Qc1uss-zGKk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Qc1uss-zGKk",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-08/As Far As The Eye/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799676/movie.293x165.jpg?t=1599148001",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1119700/309876/23484a5c6d749992bf5552f1f973008c27a20f89/1751192119/hls_264_master.m3u8?t=1599148001"
+          },
+          {
+            "title": "Commented Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256796241/movie.293x165.jpg?t=1599148008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1119700/304231/dfed4cb1c7e6cdc81cce3331712a6778119adece/1751191113/hls_264_master.m3u8?t=1599148008"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1119700&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cepheus Protocol",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 979640,
+      "release": {
+        "pc_release_date": "May 15, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": true
+      },
+      "credits": {
+        "developers": [
+          "Halcyon Winds"
+        ],
+        "publishers": [
+          "Halcyon Winds"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/979640/",
+        "steam_listing_url": "https://store.steampowered.com/app/979640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 15.99,
+        "source": "https://store.steampowered.com/app/979640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Cepheus Protocol is an Open World RTS Military Survival Game. Play as the CERC hunting Patient 0, maintain Quarantine camps, fight dangerous mutations & Rogue Civilian Combatants . There’s nobody else coming, it’s up to you now.",
+        "source": "https://store.steampowered.com/app/979640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Strategy",
+        "Early Access"
+      ],
+      "steam_tags": [
+        "Zombies",
+        "Sandbox",
+        "RTS",
+        "Survival",
+        "Post-apocalyptic",
+        "Building",
+        "Strategy",
+        "Gore",
+        "Open World",
+        "Singleplayer",
+        "Diplomacy",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=979640"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "MMO",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 76.1,
+          "review_count": 3059,
+          "positive_count": 2329,
+          "negative_count": 730,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=979640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 51,
+            "review_count": 27,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/979640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 2.5,
+          "source": "https://www.dekudeals.com/items/cepheus-protocol",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 573,
+        "steam_median_hours": 9.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=979640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DESOLATE",
+        "ATOM RPG Trudograd",
+        "Endzone - A World Apart"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Cepheus Protocol",
+        "images": [
+          {
+            "path": "2021-08/Cepheus Protocol/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/header.jpg?t=1794873120",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/capsule_231x87.jpg?t=1794873120",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/capsule_184x69.jpg?t=1794873120",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/fbd325ea2393318bb1b29a9225cd313d6d50b920/ss_fbd325ea2393318bb1b29a9225cd313d6d50b920.1920x1080.jpg?t=1794873120",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/fe2d7265b47a550fb814d0f4aa06e1b1d77b8263/ss_fe2d7265b47a550fb814d0f4aa06e1b1d77b8263.1920x1080.jpg?t=1794873120",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/87cf1fb423342f73bbf2e70a9541c8ee5b0b46ad/ss_87cf1fb423342f73bbf2e70a9541c8ee5b0b46ad.1920x1080.jpg?t=1794873120",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Cepheus Protocol/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979640/9c39794cb63d29e705d29af484d5796e6addf828/ss_9c39794cb63d29e705d29af484d5796e6addf828.1920x1080.jpg?t=1794873120",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cepheus Protocol Teaser Trailer",
+          "video_id": "V5Qg2wRiUW8",
+          "watch_url": "https://www.youtube.com/watch?v=V5Qg2wRiUW8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/V5Qg2wRiUW8",
+          "note": "Trailer published by Cepheus Protocol."
+        },
+        "local_media_page": "2021-08/Cepheus Protocol/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Cepheus Protocol Exodus Trailer (Legacy)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822296/movie.293x165.jpg?t=1769984504",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979640/347595/c1803967073994f1cd72de53852478743b52bc40/1751171611/hls_264_master.m3u8?t=1769984504"
+          },
+          {
+            "title": "Cepheus Protocol Uprising Trailer (Legacy)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256918749/movie.293x165.jpg?t=1769984535",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979640/518246/3ca0674260b2a2cee0ae49284f6173c3dd7b8597/1751171612/hls_264_master.m3u8?t=1769984535"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=979640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Drake Hollow",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 739650,
+      "release": {
+        "pc_release_date": "Oct 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Molasses Flood"
+        ],
+        "publishers": [
+          "CD PROJEKT RED"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/739650/",
+        "steam_listing_url": "https://store.steampowered.com/app/739650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/739650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build and defend villages of vegetable folk from deadly feral beasts in the blighted world of The Hollow. Explore, gather, and fight! You can even invite your friends. Can you craft the perfect village?",
+        "source": "https://store.steampowered.com/app/739650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Survival",
+        "Adventure",
+        "Sandbox",
+        "Exploration",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "Action",
+        "Indie",
+        "Building",
+        "Base-Building"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=739650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/drake-hollow"
+        },
+        "steam": {
+          "positive_percent": 77.7,
+          "review_count": 1162,
+          "positive_count": 903,
+          "negative_count": 259,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=739650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 16.5,
+          "completionist_hours": 22.5,
+          "source": "https://www.dekudeals.com/items/drake-hollow",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 182,
+        "steam_median_hours": 3.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=739650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Survivalists",
+        "Niffelheim",
+        "Outward"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Drake Hollow",
+        "images": [
+          {
+            "path": "2021-08/Drake Hollow/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/34df6854822edf785d244fbd14a6f57c5242eca8/header.jpg?t=1749201338",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/d8fc121edb89dcb397c5a9c333eb95cbde00aa10/capsule_231x87.jpg?t=1749201338",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/d8fc121edb89dcb397c5a9c333eb95cbde00aa10/capsule_184x69.jpg?t=1749201338",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/ss_3f82a2132567e37cb2d3d722e4a7da89dec066d9.1920x1080.jpg?t=1749201338",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/ss_92f116783aa928775c38499e1bc4b4506a00fdcc.1920x1080.jpg?t=1749201338",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/ss_69a70dfaa43f7b92cf2adab18a8fdea300617734.1920x1080.jpg?t=1749201338",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Drake Hollow/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739650/ss_194e8d4f247472335cffbfbf4744a403048a17dd.1920x1080.jpg?t=1749201338",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Drake Hollow Launch Trailer",
+          "video_id": "QDg7EKFr9Kk",
+          "watch_url": "https://www.youtube.com/watch?v=QDg7EKFr9Kk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QDg7EKFr9Kk",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-08/Drake Hollow/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "DrakeHollow_BrambleBeatdown_1080_NoRatings",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256828034/movie.293x165.jpg?t=1617199431",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/739650/357645/ee7d3bc92892ee66b0a34bbbe453f186e6c0b834/1751138266/hls_264_master.m3u8?t=1617199431"
+          },
+          {
+            "title": "Drake Hollow Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802768/movie.293x165.jpg?t=1617030643",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/739650/315354/845014d82b2d26eda58ae7df63a5d6ca08469f54/1751138266/hls_264_master.m3u8?t=1617030643"
+          },
+          {
+            "title": "Drake Hollow Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781814/movie.293x165.jpg?t=1617030650",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/739650/278774/f0e3cf0423a94648239e8d557f190ddd64c85409/1751138265/hls_264_master.m3u8?t=1617030650"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=739650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nowhere Prophet",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 681730,
+      "release": {
+        "pc_release_date": "Jul 19, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sharkbomb Studios"
+        ],
+        "publishers": [
+          "No More Robots"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/681730/",
+        "steam_listing_url": "https://store.steampowered.com/app/681730/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/681730/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Prepare your decks and go on a pilgrimage through the wasteland! Nowhere Prophet is a unique single-player card game. Travel across randomly generated maps and lead your followers in deep tactical combat. Discover new cards and build your deck as you explore this strange, broken world.",
+        "source": "https://store.steampowered.com/app/681730/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Rogue-like",
+        "Deckbuilding",
+        "Card Game",
+        "Turn-Based",
+        "Post-apocalyptic",
+        "Card Battler",
+        "Turn-Based Strategy",
+        "Tactical RPG",
+        "Tabletop",
+        "Trading Card Game",
+        "Board Game",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=681730"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/nowhere-prophet?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/nowhere-prophet"
+        },
+        "steam": {
+          "positive_percent": 77.6,
+          "review_count": 722,
+          "positive_count": 560,
+          "negative_count": 162,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=681730",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 36,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/nowhere-prophet",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 239,
+        "steam_median_hours": 3.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=681730",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "NEOVERSE",
+        "Iris and the Giant",
+        "Monster Train"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Nowhere Prophet",
+        "images": [
+          {
+            "path": "2021-08/Nowhere Prophet/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/header.jpg?t=1755248875",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/capsule_231x87.jpg?t=1755248875",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/capsule_184x69.jpg?t=1755248875",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/ss_04ea229f526ad9c345590b2f11ed903d28732c76.1920x1080.jpg?t=1755248875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/ss_5ce88ff2db19dcda7d95441d5d8ccd28f301ba9f.1920x1080.jpg?t=1755248875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/ss_bc1b47eabfc3a398c321b6d714d15bc85a0b1fa3.1920x1080.jpg?t=1755248875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Nowhere Prophet/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681730/ss_dc7cfa540644df3cb86e0532a07754d22e91d3f0.1920x1080.jpg?t=1755248875",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nowhere Prophet - Launch Trailer",
+          "video_id": "MI0k58tZzMg",
+          "watch_url": "https://www.youtube.com/watch?v=MI0k58tZzMg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MI0k58tZzMg",
+          "note": "Trailer published by Sharkbomb Studios."
+        },
+        "local_media_page": "2021-08/Nowhere Prophet/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Nowhere Prophet Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256756637/movie.293x165.jpg?t=1563528836",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/681730/233910/197f77337bc256ef8238d39a3f1a7d4a435c5ea9/1751130580/hls_264_master.m3u8?t=1563528836"
+          },
+          {
+            "title": "Nowhere Prophet Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748260/movie.293x165.jpg?t=1728054279",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/681730/218738/449dfab10da73109ab04cd3850547e57b42b0264/1751130579/hls_264_master.m3u8?t=1728054279"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=681730&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Blue Fire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1220150,
+      "release": {
+        "pc_release_date": "Feb 4, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Robi Studios"
+        ],
+        "publishers": [
+          "Graffiti Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1220150/",
+        "steam_listing_url": "https://store.steampowered.com/app/1220150/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1220150/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore the fallen world of Penumbra in this precision 3D metroidvania platformer. Slash fierce enemies, conquer deadly traps, uncover ancient temples, and master fast, fluid movement across challenging platforming gauntlets in your quest to restore a fallen kingdom.",
+        "source": "https://store.steampowered.com/app/1220150/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Exploration",
+        "Precision Platformer",
+        "3D Platformer",
+        "Hack and Slash",
+        "Souls-like",
+        "Platformer",
+        "Action-Adventure",
+        "3D",
+        "Cute",
+        "Third Person",
+        "Surreal"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1220150"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/blue-fire"
+        },
+        "steam": {
+          "positive_percent": 83.9,
+          "review_count": 1930,
+          "positive_count": 1619,
+          "negative_count": 311,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1220150",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1220150/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/blue-fire",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 455,
+        "steam_median_hours": 7.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1220150",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Skully",
+        "Youropa",
+        "Death’s Gambit"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/Blue Fire",
+        "images": [
+          {
+            "path": "2021-08/Blue Fire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/5e2a7f7607365a71ef2cf295e10f27554a571b2b/header.jpg?t=1756240031",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/de4880fcc2d6946634f31b381d3026ba2be04105/capsule_231x87.jpg?t=1756240031",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/de4880fcc2d6946634f31b381d3026ba2be04105/capsule_184x69.jpg?t=1756240031",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/ss_e2a7740082a06a3da1d5a0e50f3386b7e54edb6b.1920x1080.jpg?t=1756240031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/ss_f489801e915c4d0681550154f0802fb40756d57d.1920x1080.jpg?t=1756240031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/ss_79cc5b1e6a365ac47944ae1c4e1b462e902d8d89.1920x1080.jpg?t=1756240031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-08/Blue Fire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1220150/ss_1c8b41aecb1ed90caf0ed6973a710090f5d98ad3.1920x1080.jpg?t=1756240031",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Blue Fire - Launch Trailer - Nintendo Switch",
+          "video_id": "R0wPny3_8nQ",
+          "watch_url": "https://www.youtube.com/watch?v=R0wPny3_8nQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/R0wPny3_8nQ",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-08/Blue Fire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Void of Sorrows",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853940/038487402097fa66570345523f94b2445e62c655/movie_600x337.jpg?t=1752615722",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1220150/405590/18e83a0d95ecf5fa58bb4c2f3df8a4bcfada9343/1750644385/hls_264_master.m3u8?t=1752615722"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256821048/b79da2e66bef2585b2f68e2da32b640939bc586b/movie_600x337.jpg?t=1752615725",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1220150/345628/ef751a77edf1001b5b7cf9185995adefd2d67a60/1750644382/hls_264_master.m3u8?t=1752615725"
+          },
+          {
+            "title": "February Release Date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818101/1283430c332c3608099af075beda69ca8df434bb/movie_600x337.jpg?t=1752615728",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1220150/340325/c0ec4b307b733e0ae439feab0017593251961b3e/1750837071/hls_264_master.m3u8?t=1752615728"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1220150&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ENCODYA",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1137450,
+      "release": {
+        "pc_release_date": "Jan 26, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Chaosmonger Studio"
+        ],
+        "publishers": [
+          "Assemble Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "GOG",
+        "listing_url": "https://www.gog.com/en/game/encodya",
+        "steam_listing_url": "https://store.steampowered.com/app/1137450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://www.gog.com/en/game/encodya",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Neo Berlin 2062. Tina – a nine-year-old orphan – lives with SAM-53 – her big clumsy robot guardian –in a rooftop makeshift shelter in Neo-Berlin, a dark megalopolis controlled by corporations.",
+        "source": "https://www.gog.com/en/game/encodya",
+        "source_storefront": "GOG",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Point & Click",
+        "Cyberpunk",
+        "Female Protagonist",
+        "Robots",
+        "Sci-fi",
+        "Singleplayer",
+        "Story Rich",
+        "Futuristic",
+        "Atmospheric",
+        "Post-apocalyptic",
+        "Cartoony"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1137450"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/encodya"
+        },
+        "steam": {
+          "positive_percent": 72.7,
+          "review_count": 330,
+          "positive_count": 240,
+          "negative_count": 90,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1137450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80.3,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/ox6r94"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/encodya",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 109,
+        "steam_median_hours": 1.82,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1137450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Uncertain: Last Quiet Day",
+        "Whispers of a Machine",
+        "Tales of the Neon Sea"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-08/ENCODYA",
+        "images": [
+          {
+            "path": "2021-08/ENCODYA/header_image.jpg",
+            "source_url": "https://images.gog-statics.com/d8220c93177f3d7f54aadf0c4f832c47ec125490ccdcf27071f603a5325d7b2b.jpg",
+            "type": "header_image",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-08/ENCODYA/screenshot_01.jpg",
+            "source_url": "https://images.gog-statics.com/b251dc494aa7b4dae12bcff92682c7a153318b618528d6cbd7dbf4b9d9222d03.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-08/ENCODYA/screenshot_02.jpg",
+            "source_url": "https://images.gog-statics.com/c2f1642278361386253b9e591e1519b45362149ac5c4791c58b0f4176def5208.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-08/ENCODYA/screenshot_03.jpg",
+            "source_url": "https://images.gog-statics.com/8d231e09938471b7b5796ebda0d837cf25ce4ce5656d7b21f6500a6a5bbc11f4.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-08/ENCODYA/screenshot_04.jpg",
+            "source_url": "https://images.gog-statics.com/57c638747c3e37ca577ae518fa2624ee3821692e652f0a1cae24ff665d4adbf8.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ENCODYA | Gameplay Trailer",
+          "video_id": "P7CbC1ABjLM",
+          "watch_url": "https://www.youtube.com/watch?v=P7CbC1ABjLM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/P7CbC1ABjLM",
+          "note": "Trailer published by Assemble Entertainment."
+        },
+        "local_media_page": "2021-08/ENCODYA/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819735/movie.293x165.jpg?t=1611676909",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1137450/343337/0cdc63357bc4077e3a24b095cee345aff708d8b2/1751193838/hls_264_master.m3u8?t=1611676909"
+          },
+          {
+            "title": "Encodya Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256810099/movie.293x165.jpg?t=1605785357",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1137450/327685/45cbd5acf4b0bd7596e78f07b5875ec7a83350bc/1751193835/hls_264_master.m3u8?t=1605785357"
+          },
+          {
+            "title": "Intro",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758935/movie.293x165.jpg?t=1566289467",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1137450/237996/72ca724493c3fc9887bd7ee298aa77034682c037/1751193833/hls_264_master.m3u8?t=1566289467"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/xRnT9/humble-bundle-august-2021-humble-choice-21-drake-hollow-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1137450&cc=us&l=en"
+      }
+    }
+  ]
+}

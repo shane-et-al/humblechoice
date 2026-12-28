@@ -1,0 +1,1634 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-05",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://isthereanydeal.com/bundles/11455/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Command & Conquer Remastered Collection used Origin. EA now hosts the listing. The original key deadline was June 7, 2023."
+  ],
+  "games": [
+    {
+      "name": "Planet Zoo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 703080,
+      "release": {
+        "pc_release_date": "Nov 5, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frontier Developments"
+        ],
+        "publishers": [
+          "Frontier Developments"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/703080/",
+        "steam_listing_url": "https://store.steampowered.com/app/703080/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 44.99,
+        "current_base_game_price": 11.24,
+        "source": "https://store.steampowered.com/app/703080/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build a world for wildlife in Planet Zoo. From the developers of Planet Coaster and Zoo Tycoon comes the ultimate zoo sim. Construct detailed habitats, manage your zoo, and meet authentic living animals who think, feel and explore the world you create around them.",
+        "source": "https://store.steampowered.com/app/703080/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Management",
+        "Zoo",
+        "Simulation",
+        "Building",
+        "Sandbox",
+        "Nature",
+        "City Builder",
+        "Economy",
+        "Singleplayer",
+        "Realistic",
+        "Multiplayer",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=703080"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/planet-zoo?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/planet-zoo"
+        },
+        "steam": {
+          "positive_percent": 90.8,
+          "review_count": 82033,
+          "positive_count": 74505,
+          "negative_count": 7528,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=703080",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 286,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/703080/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 36,
+          "main_plus_extras_hours": 61,
+          "completionist_hours": 104,
+          "source": "https://isthereanydeal.com/game/planet-zoo/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 230,
+        "steam_median_hours": 3.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=703080",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nebuchadnezzar",
+        "Planet Coaster",
+        "Tropico 6"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Planet Zoo",
+        "images": [
+          {
+            "path": "2022-05/Planet Zoo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg?t=1765896213",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/capsule_231x87.jpg?t=1765896213",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/capsule_184x69.jpg?t=1765896213",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/ss_fac76f23b1b655dd0459db1a443bc8adb02e4279.1920x1080.jpg?t=1765896213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/ss_275f9a046ba89aa45944a940b4a5c1baaf50c81e.1920x1080.jpg?t=1765896213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/ss_6a247086e998d16983a109f2ab9567b16ddd6ec1.1920x1080.jpg?t=1765896213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Planet Zoo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/ss_37ad5481dcb9ba88f42ef718d0a98450a878ec34.1920x1080.jpg?t=1765896213",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Planet Zoo | Launch Trailer",
+          "video_id": "UCgppIh1tnY",
+          "watch_url": "https://www.youtube.com/watch?v=UCgppIh1tnY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UCgppIh1tnY",
+          "note": "Trailer published by Planet Zoo 2."
+        },
+        "local_media_page": "2022-05/Planet Zoo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Planet_Zoo_Launch_Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256766381/movie.293x165.jpg?t=1686057966",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/703080/251196/d10d27bbc206e86cca577cce0c9c72972d0110de/1750573035/hls_264_master.m3u8?t=1686057966"
+          },
+          {
+            "title": "PZ_PREORDER_TRAILER_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753063/movie.293x165.jpg?t=1686058007",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/703080/227437/30c0fde90f727697b2a272db49b327ca63359bb5/1750572890/hls_264_master.m3u8?t=1686058007"
+          },
+          {
+            "title": "PZ_PREORDER_TRAILER_PEGI",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753061/movie.293x165.jpg?t=1686058011",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/703080/227435/465ac334aa007e312d394565c97c5ce363a6429f/1750572881/hls_264_master.m3u8?t=1686058011"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=703080&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 969990,
+      "release": {
+        "pc_release_date": "Jun 23, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Purple Lamp"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/969990/",
+        "steam_listing_url": "https://store.steampowered.com/app/969990/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/969990/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Are you ready, kids? The cult classic is back, faithfully remade in spongetastic splendor! Play as SpongeBob, Patrick and Sandy and show the evil Plankton that crime pays even less than Mr. Krabs.",
+        "source": "https://store.steampowered.com/app/969990/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Adventure",
+        "Remake",
+        "Multiplayer",
+        "Action",
+        "Family Friendly",
+        "Cartoon",
+        "Casual",
+        "Funny",
+        "Underwater",
+        "Singleplayer",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=969990"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/spongebob-squarepants-battle-for-bikini-bottom-rehydrated/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/spongebob-squarepants-battle-for-bikini-bottom-rehydrated"
+        },
+        "steam": {
+          "positive_percent": 94.2,
+          "review_count": 14615,
+          "positive_count": 13764,
+          "negative_count": 851,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=969990",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 83,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/969990/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 285,
+        "steam_median_hours": 4.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=969990",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Effie",
+        "I Am Fish",
+        "Nickelodeon All-Star Brawl"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated",
+        "images": [
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/header.jpg?t=1754079607",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/capsule_231x87.jpg?t=1754079607",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/capsule_184x69.jpg?t=1754079607",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_7c2e060df8300baacac0d0c1e8b530953e476b3d.1920x1080.jpg?t=1754079607",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_ca18f3fd972845e5a2649392536b89ad18b9ff8f.1920x1080.jpg?t=1754079607",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_9d0b0290c5dd4fc9f1920767ec1e7bcf445abc57.1920x1080.jpg?t=1754079607",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_af4373108d60293bdbf88a83880312bdf7fc2ff2.1920x1080.jpg?t=1754079607",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated - Stadia Release Trailer",
+          "video_id": "qcf4kWO0FxU",
+          "watch_url": "https://www.youtube.com/watch?v=qcf4kWO0FxU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qcf4kWO0FxU",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2022-05/SpongeBob SquarePants- Battle for Bikini Bottom - Rehydrated/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256790499/movie.293x165.jpg?t=1592920446",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969990/294368/d9ef48344ddfc4b29e3fbc3e56843d3a31ee6506/1750602373/hls_264_master.m3u8?t=1592920446"
+          },
+          {
+            "title": "Boss fight trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785400/movie.293x165.jpg?t=1589463582",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969990/285768/7e9cd789d6b271124aa9dfdd25dc3adaf65bfe2f/1750602363/hls_264_master.m3u8?t=1589463582"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256752725/movie.293x165.jpg?t=1559824584",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969990/226874/eee200ae7e6956c4b8a24ff6f5ce680d53ae2829/1750602353/hls_264_master.m3u8?t=1559824584"
+          },
+          {
+            "title": "Preorder Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781862/movie.293x165.jpg?t=1587419064",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969990/278872/c5c54062f53ad879658d006d39bbaf20338013df/1750602362/hls_264_master.m3u8?t=1587419064"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=969990&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Command & Conquer™ Remastered Collection",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1213210,
+      "release": {
+        "pc_release_date": "Jun 5, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Petroglyph",
+          "Lemon Sky Studios"
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "Origin",
+        "listing_url": "https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered",
+        "steam_listing_url": "https://store.steampowered.com/app/1213210/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome back, Commander. Command & Conquer and Red Alert defined the real-time-strategy genre 25 years ago and are now both fully remastered in 4K by the former Westwood Studios team members at Petroglyph Games. The Remastered Collection includes all 3 expansion packs, rebuilt multiplayer, a modernized UI, Map Editor, bonus gallery of unreleased FMV footage, and over 7 hours of legendary, remastered music by Frank Klepacki.",
+        "source": "https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered",
+        "source_storefront": "EA",
+        "note": "EA hosts the former Origin listing."
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "RTS",
+        "Base-Building",
+        "Multiplayer",
+        "Classic",
+        "Great Soundtrack",
+        "War",
+        "Singleplayer",
+        "1990's",
+        "FMV",
+        "Remake",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1213210"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/command-conquer-remastered-collection?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/command-and-conquer-remastered-collection"
+        },
+        "steam": {
+          "positive_percent": 90.9,
+          "review_count": 31847,
+          "positive_count": 28945,
+          "negative_count": 2902,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1213210",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 143,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1213210/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 32,
+          "main_plus_extras_hours": 58,
+          "completionist_hours": 79.5,
+          "source": "https://www.dekudeals.com/items/command-and-conquer-remastered-collection",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 177,
+        "steam_median_hours": 2.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1213210",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "S.W.I.N.E. HD Remaster",
+        "Iron Harvest",
+        "Turok"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Command & Conquer™ Remastered Collection",
+        "images": [
+          {
+            "path": "2022-05/Command & Conquer™ Remastered Collection/header_image.jpg",
+            "source_url": "https://drop-assets.ea.com/images/7AXXKlFrGlI5oxFY2HNpYS/afa2161aae4676bbd9f8c399f4414253/CCRC_Primary-Art_Crop_3840x2160.jpg",
+            "type": "header_image",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-05/Command & Conquer™ Remastered Collection/screenshot_01.jpg",
+            "source_url": "https://drop-assets.ea.com/images/Tny7X2ElMwrroSoA88eBF/1a18cb9bc5af3d4b5ba05ee9fd59cfab/01_CCRM_Screenshot_GP_05__1_.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-05/Command & Conquer™ Remastered Collection/screenshot_02.jpg",
+            "source_url": "https://drop-assets.ea.com/images/65qLtmsluwLM6TLm1YeS8s/a3f59a92e637f34a2c82007c759a3ac2/02_CCRM_Screenshot_GP_06_wSB.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-05/Command & Conquer™ Remastered Collection/screenshot_03.jpg",
+            "source_url": "https://drop-assets.ea.com/images/3b6nj8xAFLz7fFXvBjXL9Q/428c83ddc76ec5dcac93a6bafe3d09fb/05_CCRM_Screenshot_GP_03.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-05/Command & Conquer™ Remastered Collection/screenshot_04.jpg",
+            "source_url": "https://drop-assets.ea.com/images/4ZSz9dFzW7wVQUZf6jXEtt/a3ac223c489258cce8dfc288831d0998/07_CCRM_Screenshot_FMV.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Command & Conquer Remastered Collection Official Launch Trailer",
+          "video_id": "DrtodXOIeW8",
+          "watch_url": "https://www.youtube.com/watch?v=DrtodXOIeW8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DrtodXOIeW8",
+          "note": "Trailer published by Electronic Arts."
+        },
+        "local_media_page": "2022-05/Command & Conquer™ Remastered Collection/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": false,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787918/movie.293x165.jpg?t=1591383845",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1213210/290378/51a94784c69083adb84669cdd379d7d33ad7f22e/1750643498/hls_264_master.m3u8?t=1591383845"
+          },
+          {
+            "title": "Command & Conquer Remastered Collection Official Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256777171/movie.293x165.jpg?t=1583849141",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1213210/270595/9b10ff93f920648c35a04e1132875110e694bf32/1750643494/hls_264_master.m3u8?t=1583849141"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1213210&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Spellcaster University",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 895620,
+      "release": {
+        "pc_release_date": "Jun 15, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sneaky Yak Studio"
+        ],
+        "publishers": [
+          "Sneaky Yak Studio",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/895620/",
+        "steam_listing_url": "https://store.steampowered.com/app/895620/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/895620/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Develop a prestigious university of mages. Build rooms, train your students, fight orcs, slay the bureaucrats, manage your budget... a director's life is not a quiet one.",
+        "source": "https://store.steampowered.com/app/895620/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Magic",
+        "Simulation",
+        "Colony Sim",
+        "Base-Building",
+        "Management",
+        "Immersive Sim",
+        "Singleplayer",
+        "Economy",
+        "Choices Matter",
+        "3D",
+        "Dark Fantasy",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=895620"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/spellcaster-university?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/spellcaster-university"
+        },
+        "steam": {
+          "positive_percent": 83.6,
+          "review_count": 3508,
+          "positive_count": 2934,
+          "negative_count": 574,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=895620",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 16,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/895620/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 31,
+          "source": "https://www.dekudeals.com/items/spellcaster-university",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 353,
+        "steam_median_hours": 5.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=895620",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hammerting",
+        "Aven Colony",
+        "Wildfire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Spellcaster University",
+        "images": [
+          {
+            "path": "2022-05/Spellcaster University/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/header.jpg?t=1796648454",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/a5764bd5aecc07067cd167c41a480b6d778177a4/capsule_231x87.jpg?t=1796648454",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/a5764bd5aecc07067cd167c41a480b6d778177a4/capsule_184x69.jpg?t=1796648454",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/ss_477ec0b6d406674c881d0795196629569d5413b3.1920x1080.jpg?t=1796648454",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/ss_a62c242403f95dd525b5d7abc345da33b6ac7d7e.1920x1080.jpg?t=1796648454",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/ss_341a4188af63b656f5853c72bf7156db4e8b5971.1920x1080.jpg?t=1796648454",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Spellcaster University/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/ss_83e6e892ad2faa09f1d4e2cbfafe737ae5f2aec5.1920x1080.jpg?t=1796648454",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Spellcaster University | Announcement Trailer",
+          "video_id": "nHUS-YCtpJY",
+          "watch_url": "https://www.youtube.com/watch?v=nHUS-YCtpJY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nHUS-YCtpJY",
+          "note": "Trailer published by ID@XBOX."
+        },
+        "local_media_page": "2022-05/Spellcaster University/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Spellcaster University Full 1.0",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838906/movie.293x165.jpg?t=1623774795",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895620/377191/bfc41cf8844c982e7526169bfa328a29a2a9b6cb/1750594488/hls_264_master.m3u8?t=1623774795"
+          },
+          {
+            "title": "Spellcaster University Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256732190/movie.293x165.jpg?t=1579530530",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895620/190351/87328ffcd3c9a82922303f6c7e242bbf3d303376/1750594476/hls_264_master.m3u8?t=1579530530"
+          },
+          {
+            "title": "Spellcaster University Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762726/movie.293x165.jpg?t=1623774802",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895620/244325/64ef1790eeb57a689b21c8136dfd38a4a8dfd902/1750594481/hls_264_master.m3u8?t=1623774802"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=895620&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Surviving the Aftermath",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 684450,
+      "release": {
+        "pc_release_date": "Nov 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Iceflake Studios"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/684450/",
+        "steam_listing_url": "https://store.steampowered.com/app/684450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/684450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Survive and thrive in a post-apocalyptic future — resources are scarce, but opportunity calls! Build the ultimate disaster proof colony, protect your colonists, and restore civilization to a devastated world.",
+        "source": "https://store.steampowered.com/app/684450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Post-apocalyptic",
+        "City Builder",
+        "Survival",
+        "Colony Sim",
+        "Base-Building",
+        "Building",
+        "Singleplayer",
+        "Open World",
+        "Management",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=684450"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/surviving-the-aftermath"
+        },
+        "steam": {
+          "positive_percent": 72.2,
+          "review_count": 3175,
+          "positive_count": 2292,
+          "negative_count": 883,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=684450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 45,
+            "review_count": 20,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/684450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19,
+          "main_plus_extras_hours": 31,
+          "completionist_hours": 35.5,
+          "source": "https://www.dekudeals.com/items/surviving-the-aftermath",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 456,
+        "steam_median_hours": 7.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=684450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Endzone - A World Apart",
+        "Frostpunk",
+        "Aven Colony"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Surviving the Aftermath",
+        "images": [
+          {
+            "path": "2022-05/Surviving the Aftermath/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/header.jpg?t=1726498077",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/capsule_231x87.jpg?t=1726498077",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/capsule_184x69.jpg?t=1726498077",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/ss_4ada856151e27e495881e39f45cacd033cc7b667.1920x1080.jpg?t=1726498077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/ss_d28f515a69eb891355106c296ad4d655733ac020.1920x1080.jpg?t=1726498077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/ss_eaa7c9d4c8cf5a3d7fa410fbe706fb2b794f9783.1920x1080.jpg?t=1726498077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Surviving the Aftermath/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684450/ss_acf3cbaf8927fb8a135dd4f52c58c01ba9ba84f4.1920x1080.jpg?t=1726498077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Surviving the Aftermath | 1.0 Release Trailer",
+          "video_id": "pmJCtf893Fw",
+          "watch_url": "https://www.youtube.com/watch?v=pmJCtf893Fw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pmJCtf893Fw",
+          "note": "Trailer published by Paradox Interactive."
+        },
+        "local_media_page": "2022-05/Surviving the Aftermath/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Surviving the Aftermath",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805987/movie.293x165.jpg?t=1603378546",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/684450/320975/ffdccee9966c47ac88da10712aecaa65c07e1bb4/1750570787/hls_264_master.m3u8?t=1603378546"
+          },
+          {
+            "title": "Surviving the Aftermath Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860691/movie.293x165.jpg?t=1647519184",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/684450/417440/516cbe146bd94ed4835c41a7402a9bfe97749136/1750570794/hls_264_master.m3u8?t=1647519184"
+          },
+          {
+            "title": "Surviving the Aftermath Early Access Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805998/movie.293x165.jpg?t=1603378538",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/684450/320990/b8b59ed96c424effdedbb2a81c48cd2e8916726a/1750570787/hls_264_master.m3u8?t=1603378538"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=684450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "If Found...",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1041920,
+      "release": {
+        "pc_release_date": "May 19, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DREAMFEEL"
+        ],
+        "publishers": [
+          "Annapurna Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1041920/",
+        "steam_listing_url": "https://store.steampowered.com/app/1041920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 4.54,
+        "source": "https://store.steampowered.com/app/1041920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "If Found... is a game about going home, coming out and erasing everything.",
+        "source": "https://store.steampowered.com/app/1041920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "LGBTQ+",
+        "Casual",
+        "Visual Novel",
+        "Female Protagonist",
+        "Story Rich",
+        "Adventure",
+        "Stylized",
+        "Beautiful",
+        "Great Soundtrack",
+        "Interactive Fiction",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1041920"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/if-found?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/if-found"
+        },
+        "steam": {
+          "positive_percent": 93.1,
+          "review_count": 1649,
+          "positive_count": 1536,
+          "negative_count": 113,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1041920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 14,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1041920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 2.5,
+          "completionist_hours": 3,
+          "source": "https://www.dekudeals.com/items/if-found",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 50,
+        "steam_median_hours": 0.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1041920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Milky Way Prince – The Vampire Star",
+        "Vampire: The Masquerade - Shadows of New York",
+        "Vampire: The Masquerade - Coteries of New York"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/If Found",
+        "images": [
+          {
+            "path": "2022-05/If Found/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/header.jpg?t=1729099681",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/capsule_231x87.jpg?t=1729099681",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/capsule_184x69.jpg?t=1729099681",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/ss_111520696d33ae9a7e4d7a10ea192f7c83103e73.1920x1080.jpg?t=1729099681",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/ss_ebcaf22a2dc8faa2f3d4f690022d3cfd24d48053.1920x1080.jpg?t=1729099681",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/ss_a767e2ae661d8b8fa65b72786c7ad82d8543ae1e.1920x1080.jpg?t=1729099681",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/If Found/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1041920/ss_5e28fc12278ebae0b3043164f82ed263ec4d4a1c.1920x1080.jpg?t=1729099681",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "IF FOUND... | Release Date Trailer",
+          "video_id": "q_Qs6CjGeQc",
+          "watch_url": "https://www.youtube.com/watch?v=q_Qs6CjGeQc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/q_Qs6CjGeQc",
+          "note": "Trailer published by Annapurna Interactive."
+        },
+        "local_media_page": "2022-05/If Found/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "If Found... | Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806558/movie.293x165.jpg?t=1603737664",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1041920/321939/ab3845d2c840507ac6f44fb46560a5220d3c1753/1751180435/hls_264_master.m3u8?t=1603737664"
+          },
+          {
+            "title": "If Found... | Animated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922470/movie.293x165.jpg?t=1671830177",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1041920/524422/0dec356912e2f9f29ecb269ddae895314ee98451/1751180436/hls_264_master.m3u8?t=1671830177"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1041920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Genesis Noir",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 735290,
+      "release": {
+        "pc_release_date": "Mar 26, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Feral Cat Den"
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/735290/",
+        "steam_listing_url": "https://store.steampowered.com/app/735290/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/735290/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A noir adventure spanning time and space. When a love triangle between cosmic beings becomes a bitter confrontation, you'll witness a gunshot fired by a jealous god—otherwise known as The Big Bang. Jump into the expanding universe and search for a way to destroy creation and save your love.",
+        "source": "https://store.steampowered.com/app/735290/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Noir",
+        "Point & Click",
+        "Story Rich",
+        "Exploration",
+        "Puzzle",
+        "Surreal",
+        "Stylized",
+        "Atmospheric",
+        "Hand-drawn",
+        "Space",
+        "Adventure",
+        "Indie"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=735290"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/genesis-noir?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/genesis-noir"
+        },
+        "steam": {
+          "positive_percent": 79.5,
+          "review_count": 1722,
+          "positive_count": 1369,
+          "negative_count": 353,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=735290",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 45,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/735290/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 5,
+          "source": "https://isthereanydeal.com/game/genesis-noir/stats/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 334,
+        "steam_median_hours": 5.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=735290",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "TSIOQUE",
+        "TOHU",
+        "Chicken Police - Paint it RED!"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Genesis Noir",
+        "images": [
+          {
+            "path": "2022-05/Genesis Noir/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/header.jpg?t=1789950035",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/capsule_231x87.jpg?t=1789950035",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/capsule_184x69.jpg?t=1789950035",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/ss_11d445b0e6014d4903876bf61e1859ae86ee4184.1920x1080.jpg?t=1789950035",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/ss_4aa381ea727f973115f18f4aa544ff53b85471bd.1920x1080.jpg?t=1789950035",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/ss_9cebd7e389311f8bc20114b7edf301340434e052.1920x1080.jpg?t=1789950035",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Genesis Noir/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735290/ss_9ca8e7e14fd65c8d8f2f2b8ec003f6557b8d70c4.1920x1080.jpg?t=1789950035",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Genesis Noir - Launch Trailer - Nintendo Switch",
+          "video_id": "kKMKWPt7uqs",
+          "watch_url": "https://www.youtube.com/watch?v=kKMKWPt7uqs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kKMKWPt7uqs",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2022-05/Genesis Noir/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Genesis Noir: The Astronomy Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256875033/movie.293x165.jpg?t=1646219012",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/735290/442089/b96c04f97b56d34d991a88b14542d5ecf99872f4/1750576683/hls_264_master.m3u8?t=1646219012"
+          },
+          {
+            "title": "Out Now trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827574/movie.293x165.jpg?t=1616780430",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/735290/356884/b4c76e07e22f7eb76d1c1c52bcf170fd20f10bed/1750576595/hls_264_master.m3u8?t=1616780430"
+          },
+          {
+            "title": "Genesis Noir Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753081/movie.293x165.jpg?t=1560192440",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/735290/227458/ce11f5efc58fc85fdea9c96aa9c91ce930e4e2fd/1750576594/hls_264_master.m3u8?t=1560192440"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=735290&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Embr",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1062830,
+      "release": {
+        "pc_release_date": "Sep 23, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Muse Games"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1062830/",
+        "steam_listing_url": "https://store.steampowered.com/app/1062830/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1062830/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Fight fires for fun and profit in this unpredictable and frantic multiplayer game. Team up with friends, take on daily challenges and climb to the top of the corporate firefighting ladder. More than one way to become a hero!",
+        "source": "https://store.steampowered.com/app/1062830/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Action",
+        "Simulation",
+        "Casual",
+        "Strategy",
+        "Co-op",
+        "Multiplayer",
+        "Co-op Campaign",
+        "Funny",
+        "Singleplayer",
+        "Indie",
+        "Online Co-Op",
+        "First-Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1062830"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "LAN Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/embr?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/embr"
+        },
+        "steam": {
+          "positive_percent": 87.1,
+          "review_count": 1424,
+          "positive_count": 1240,
+          "negative_count": 184,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1062830",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 22,
+          "source": "https://www.dekudeals.com/items/embr",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 148,
+        "steam_median_hours": 2.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1062830",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "We Were Here Together",
+        "Struggling",
+        "Trine 4: The Nightmare Prince"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-05/Embr",
+        "images": [
+          {
+            "path": "2022-05/Embr/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/header.jpg?t=1793439711",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/capsule_231x87.jpg?t=1793439711",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/capsule_184x69.jpg?t=1793439711",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/ss_33cafa9e1c307bbb052c9d495b9a2444c83d33d5.1920x1080.jpg?t=1793439711",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/ss_1e43b760fe3ee8867b3cb7805ba3429305c1ed87.1920x1080.jpg?t=1793439711",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/ss_d8c0bc992355e319e856184e7a587d8a9da3f871.1920x1080.jpg?t=1793439711",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-05/Embr/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062830/ss_48e0925c0c2fa54a16e33b1611b588fb92f999d8.1920x1080.jpg?t=1793439711",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Embr | Official Early Access Launch Trailer | Curve Digital",
+          "video_id": "2BjiEmVejdk",
+          "watch_url": "https://www.youtube.com/watch?v=2BjiEmVejdk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2BjiEmVejdk",
+          "note": "Trailer published by Curve Games."
+        },
+        "local_media_page": "2022-05/Embr/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Embr Out Now Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256852833/movie.293x165.jpg?t=1632409465",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1062830/403600/a56d21a32b2de3387b966d8b4fcf319f0545a99b/1750610912/hls_264_master.m3u8?t=1632409465"
+          },
+          {
+            "title": "Embr Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256852501/movie.293x165.jpg?t=1632409480",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1062830/402998/f645f70ec134f88a52ec64e2c33d7199856b2a05/1750610903/hls_264_master.m3u8?t=1632409480"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/cafQU/humble-bundle-may-2022-humble-choice-30-with-command-conquer-remastered-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1062830&cc=us&l=en"
+      }
+    }
+  ]
+}

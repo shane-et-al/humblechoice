@@ -1,0 +1,1891 @@
+{
+  "schema_version": "1.0",
+  "month": "2023-02",
+  "retrieved_on": "2026-12-26",
+  "game_count": 9,
+  "notes": [
+    "Lineup cross-check https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Fallout 76 launched on PC before Steam. https://fallout.bethesda.net/en-US/news/fallout-76-official-reveal-e3-2018",
+    "Fallout was a separate game included with Fallout 76. The original release date follows the Steam store page because the API returned a later date. https://store.steampowered.com/app/38400/",
+    "Thronebreaker: The Witcher Tales launched on PC before Steam. https://www.cdprojekt.com/en/media/news/thronebreaker-the-witcher-tales-out-now-for-pc/"
+  ],
+  "games": [
+    {
+      "name": "Pathfinder: Wrath of the Righteous",
+      "edition": "Enhanced Edition",
+      "included_dlc": [],
+      "steam_app_id": 1184370,
+      "release": {
+        "pc_release_date": "Sep 2, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Owlcat Games"
+        ],
+        "publishers": [
+          "META Publishing",
+          "Owlcat Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1184370/",
+        "steam_listing_url": "https://store.steampowered.com/app/1184370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1184370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a journey to a realm overrun by demons in a new epic RPG from the creators of the critically acclaimed Pathfinder: Kingmaker. Explore the nature of good and evil, learn the true cost of power, and rise as a Mythic Hero capable of deeds beyond mortal expectations.",
+        "source": "https://store.steampowered.com/app/1184370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Choices Matter",
+        "CRPG",
+        "Singleplayer",
+        "Turn-Based Combat",
+        "Romance",
+        "Character Customization",
+        "Story Rich",
+        "Fantasy",
+        "Strategy",
+        "Tactical RPG",
+        "Isometric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1184370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/pathfinder-wrath-of-the-righteous?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/pathfinder-wrath-of-the-righteous"
+        },
+        "steam": {
+          "positive_percent": 82.9,
+          "review_count": 35104,
+          "positive_count": 29106,
+          "negative_count": 5998,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1184370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 74,
+            "review_count": 282,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1184370/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 57.5,
+          "main_plus_extras_hours": 138.5,
+          "completionist_hours": 256,
+          "source": "https://www.dekudeals.com/items/pathfinder-wrath-of-the-righteous",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 655,
+        "steam_median_hours": 10.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1184370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pathfinder: Kingmaker",
+        "Pillars of Eternity II",
+        "Baldur's Gate 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on party-based role-playing and character builds.",
+      "media": {
+        "directory": "2023-02/Pathfinder- Wrath of the Righteous",
+        "images": [
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg?t=1793719076",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/capsule_231x87.jpg?t=1793719076",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/capsule_184x69.jpg?t=1793719076",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/ss_4f34b17018e09d16731c85cce5e13eb13a66d488.1920x1080.jpg?t=1793719076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/ss_fbdd180f0b51efe2bac9d41f30a18113d125b346.1920x1080.jpg?t=1793719076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/ss_a91350b93f566e63bebcfdc094cef21d3cd4bca7.1920x1080.jpg?t=1793719076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Pathfinder- Wrath of the Righteous/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/ss_59f87eaf54b344855d6ed44bd890ccb4e40b9b92.1920x1080.jpg?t=1793719076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Launch Trailer | Pathfinder: Wrath of the Righteous",
+          "video_id": "rVmMe0GVvm0",
+          "watch_url": "https://www.youtube.com/watch?v=rVmMe0GVvm0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rVmMe0GVvm0"
+        },
+        "local_media_page": "2023-02/Pathfinder- Wrath of the Righteous/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Game of the Year Edition",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257071579/9f164fecfa68cf32c88a491f5be8a7ead1d72428/movie_600x337.jpg?t=1731952039",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/782613/830be056ed5d4184c73f03f33a9307c1cbdf80aa/1750635910/hls_264_master.m3u8?t=1731952039"
+          },
+          {
+            "title": "Enhanced Edition Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907805/movie.293x165.jpg?t=1683123713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/499658/6d703247a3d4b034760375e2fd4bb940b6d3b806/1750635900/hls_264_master.m3u8?t=1683123713"
+          },
+          {
+            "title": "Release trailer_updated on 24.11.2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849888/movie.293x165.jpg?t=1683123721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/397993/bc1a7ff58b8ed907196dafcd6054dbfefcde3a3d/1750635850/hls_264_master.m3u8?t=1683123721"
+          },
+          {
+            "title": "Seelah_ intro_updated on 24.11.2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256861870/movie.293x165.jpg?t=1683123728",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/419485/26ff0c568c809f43377eed01cc609272fa505006/1750635853/hls_264_master.m3u8?t=1683123728"
+          },
+          {
+            "title": "Lann intro_updated on 24.11.2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846527/movie.293x165.jpg?t=1683123736",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/392229/f5c02623e834fcaa5a7bad9ccec7967752013866/1750635825/hls_264_master.m3u8?t=1683123736"
+          },
+          {
+            "title": "Woljif Jefto intro_updated on 24.11.2021",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846526/movie.293x165.jpg?t=1683123743",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1184370/392227/121a9ce595963840b2d04748fb16afecbc02b12e/1750635810/hls_264_master.m3u8?t=1683123743"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1184370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fallout 76",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1151340,
+      "release": {
+        "pc_release_date": "Nov 14, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bethesda Game Studios"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1151340/",
+        "steam_listing_url": "https://store.steampowered.com/app/1151340/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/1151340/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Twenty-five years after the bombs fall, you and your fellow Vault Dwellers emerge into post-nuclear America. Join millions of players as you explore, build, quest, and triumph in a massive open-world multiplayer adventure.",
+        "source": "https://store.steampowered.com/app/1151340/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Multiplayer",
+        "Post-apocalyptic",
+        "RPG",
+        "Dark Comedy",
+        "Capitalism",
+        "Survival",
+        "Base-Building",
+        "Co-op",
+        "Shooter",
+        "MMORPG",
+        "Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1151340"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "MMO",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "In-App Purchases",
+          "Chat Speech-to-text",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Remote Play on Tablet"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 52,
+          "platform": "PC",
+          "source": "https://gg.deals/game/fallout-76/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 54,
+          "source": "https://www.dekudeals.com/items/fallout-76"
+        },
+        "steam": {
+          "positive_percent": 74.5,
+          "review_count": 80009,
+          "positive_count": 59573,
+          "negative_count": 20436,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1151340",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 67,
+            "review_count": 686,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1151340/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 36.5,
+          "main_plus_extras_hours": 117,
+          "completionist_hours": 318,
+          "source": "https://www.dekudeals.com/items/fallout-76",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 788,
+        "steam_median_hours": 13.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1151340",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fallout 4",
+        "The Elder Scrolls Online",
+        "7 Days to Die"
+      ],
+      "similar_games_source": "Editorial recommendations based on multiplayer wasteland exploration and crafting.",
+      "media": {
+        "directory": "2023-02/Fallout 76",
+        "images": [
+          {
+            "path": "2023-02/Fallout 76/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_231x87.jpg?t=1796144842",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_184x69.jpg?t=1796144842",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.1920x1080.jpg?t=1796144842",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.1920x1080.jpg?t=1796144842",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.1920x1080.jpg?t=1796144842",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout 76/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57/ss_206572a9c2b2e2a7bb8b70c3cffebe6aa841ff57.1920x1080.jpg?t=1796144842",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fallout 76 | Launch Trailer | PS4",
+          "video_id": "4DLuLKbqYy0",
+          "watch_url": "https://www.youtube.com/watch?v=4DLuLKbqYy0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/4DLuLKbqYy0"
+        },
+        "local_media_page": "2023-02/Fallout 76/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "World Pets",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257530592/06229517837a121d89bc52b8441e3799beff3172/movie_600x337.jpg?t=1796144830",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/286011125/be95a4134454e83474e15edfcf3a05e46bc53233/1796059185/hls_264_master.m3u8?t=1796144830"
+          },
+          {
+            "title": "The Slasher",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257421976/03bc6917c1aa2fdbb4b034fa8b4d5136b7958df7/movie_600x337.jpg?t=1789488188",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/615502173/ee7fa927a45d12874f5c2a1d481ee8c8acef5a4f/1789051332/hls_264_master.m3u8?t=1789488188"
+          },
+          {
+            "title": "Infestations Event",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257353523/47f0bd680d3f891bc1c71761a18fa5d447549b99/movie_600x337.jpg?t=1780927264",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/663654282/833b831076a6b320ea632bffde530403bc213d29/1780926538/hls_264_master.m3u8?t=1780927264"
+          },
+          {
+            "title": "Infestations",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257344151/f39ec472ba8953ca44aadb913135883d70f7acce/movie_600x337.jpg?t=1780927265",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/1552846405/7d09d27c125bf3ea1e011b748f2284ada6e15675/1779891399/hls_264_master.m3u8?t=1780927265"
+          },
+          {
+            "title": "Burning Springs",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257274698/fb4528f4c9eab988eb2ea6dc34cace47a753aebc/movie_600x337.jpg?t=1769705999",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/425066891/86144b56b09a269bd7f894687cdc4461d5e0f1c7/1769615764/hls_264_master.m3u8?t=1769705999"
+          },
+          {
+            "title": "Announce Trailer (E3 2018)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256776898/movie.293x165.jpg?t=1701797284",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/270020/fbcec98d860baee11857a04d85f771b5b13a8945/1750629004/hls_264_master.m3u8?t=1701797284"
+          },
+          {
+            "title": "Official Trailer (Live Action)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256776863/movie.293x165.jpg?t=1713985136",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/269967/08992c485b5c4c261165a3475cbffe46a0a5dbe9/1750628990/hls_264_master.m3u8?t=1713985136"
+          },
+          {
+            "title": "Wastelanders Official Trailer 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781309/movie.293x165.jpg?t=1692728626",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151340/277757/6c46209321149d0391beaef140f43aa05442e01f/1750629005/hls_264_master.m3u8?t=1692728626"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1151340&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fallout",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 38400,
+      "release": {
+        "pc_release_date": "Sep 30, 1997",
+        "publication_year": 1997,
+        "original_publication_year": 1997,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Interplay Inc."
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/38400/",
+        "steam_listing_url": "https://store.steampowered.com/app/38400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/38400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You've just unearthed the classic post-apocalyptic role-playing game that revitalized the entire CRPG genre. The Fallout® SPECIAL system allows drastically different types of characters, meaningful decisions and development that puts you in complete control. Explore the devastated ruins of a golden age civilization.",
+        "source": "https://store.steampowered.com/app/38400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Post-apocalyptic",
+        "Classic",
+        "Open World",
+        "Isometric",
+        "Turn-Based",
+        "Turn-Based Combat",
+        "Singleplayer",
+        "Sci-fi",
+        "Atmospheric",
+        "CRPG",
+        "Multiple Endings"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=38400"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/fallout?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.1,
+          "review_count": 17020,
+          "positive_count": 16194,
+          "negative_count": 826,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=38400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 136,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/38400/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 23,
+          "completionist_hours": 32,
+          "source": "https://www.dekudeals.com/items/fallout-a-post-nuclear-role-playing-game",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 86,
+        "steam_median_hours": 1.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=38400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fallout 2",
+        "Wasteland 2",
+        "ATOM RPG"
+      ],
+      "similar_games_source": "Editorial recommendations based on turn-based wasteland adventures and moral choices.",
+      "media": {
+        "directory": "2023-02/Fallout",
+        "images": [
+          {
+            "path": "2023-02/Fallout/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/header.jpg?t=1572025441",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/capsule_231x87.jpg?t=1572025441",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/capsule_184x69.jpg?t=1572025441",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/ss_b3df403b5700498031ae09a5fe888741641da402.1920x1080.jpg?t=1572025441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/ss_b0af8ed55a0a71c8d3560de34897ac4ed0b2f004.1920x1080.jpg?t=1572025441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/ss_5ba724d7a92c5347377bed7b98b35f3f92317566.1920x1080.jpg?t=1572025441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fallout/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/ss_6c578ed231f8320c003c9ca2684e5d00aa0dfc69.1920x1080.jpg?t=1572025441",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Exclusive Fallout trailer by GOG.com",
+          "video_id": "CtjGkU2-3Is",
+          "watch_url": "https://www.youtube.com/watch?v=CtjGkU2-3Is",
+          "embed_url": "https://www.youtube-nocookie.com/embed/CtjGkU2-3Is",
+          "note": "GOG storefront trailer for the original Fallout."
+        },
+        "local_media_page": "2023-02/Fallout/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": []
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=38400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Thronebreaker: The Witcher Tales",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 973760,
+      "release": {
+        "pc_release_date": "Oct 23, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "CD PROJEKT RED"
+        ],
+        "publishers": [
+          "CD PROJEKT RED"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/973760/",
+        "steam_listing_url": "https://store.steampowered.com/app/973760/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/973760/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Discover a brand new RPG from the creators of The Witcher 3: Wild Hunt. Facing an imminent invasion, Meve — war-veteran and Queen of Lyria and Rivia — is forced to once again enter the warpath and set out on a dark journey of destruction and revenge.",
+        "source": "https://store.steampowered.com/app/973760/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Adventure",
+        "Card Game",
+        "Story Rich",
+        "Singleplayer",
+        "Choices Matter",
+        "Female Protagonist",
+        "Fantasy",
+        "Strategy",
+        "Great Soundtrack",
+        "Isometric",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=973760"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/thronebreaker-the-witcher-tales?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/thronebreaker-the-witcher-tales"
+        },
+        "steam": {
+          "positive_percent": 89.7,
+          "review_count": 15867,
+          "positive_count": 14233,
+          "negative_count": 1634,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=973760",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 100,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/973760/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 28,
+          "main_plus_extras_hours": 37,
+          "completionist_hours": 42.5,
+          "source": "https://www.dekudeals.com/items/thronebreaker-the-witcher-tales",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 140,
+        "steam_median_hours": 2.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=973760",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Gwent",
+        "Griftlands",
+        "The Witcher 3"
+      ],
+      "similar_games_source": "Editorial recommendations based on story-driven deck building and tactical puzzles.",
+      "media": {
+        "directory": "2023-02/Thronebreaker- The Witcher Tales",
+        "images": [
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/df96e4f776ce5638a5fe8a2f1556b447cd422404/capsule_231x87.jpg?t=1761829221",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/df96e4f776ce5638a5fe8a2f1556b447cd422404/capsule_184x69.jpg?t=1761829221",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/ss_55a85f7cae6d47b0ec1919199a9e414388061b84.1920x1080.jpg?t=1761829221",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/ss_a1990d51e2d251bb91d83d27df96e04f635528d4.1920x1080.jpg?t=1761829221",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/ss_4680bc9ec2acc851140a073c06749aa7e3d64329.1920x1080.jpg?t=1761829221",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Thronebreaker- The Witcher Tales/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/ss_564696b758aeca2fd0f30d986a87e84ccfd33354.1920x1080.jpg?t=1761829221",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Thronebreaker: The Witcher Tales | Official Launch Trailer",
+          "video_id": "xuuVw9OXmJo",
+          "watch_url": "https://www.youtube.com/watch?v=xuuVw9OXmJo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/xuuVw9OXmJo"
+        },
+        "local_media_page": "2023-02/Thronebreaker- The Witcher Tales/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades_Trailer_EN_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734946/movie.293x165.jpg?t=1541805347",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/973760/194978/439e65626d185c2dbea218cc6f5ab6612adf05d6/1751170740/hls_264_master.m3u8?t=1541805347"
+          },
+          {
+            "title": "Story_Trailer_EN_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734986/movie.293x165.jpg?t=1541801244",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/973760/195034/56b1b114f14f449f084c25916f0be6b674f41aa4/1751170769/hls_264_master.m3u8?t=1541801244"
+          },
+          {
+            "title": "Gameplay_Trailer_EN_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735091/movie.293x165.jpg?t=1541853589",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/973760/195218/d546e10af749c0a5942effcd6cb0b2f72648b994/1751170788/hls_264_master.m3u8?t=1541853589"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=973760&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Othercide",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 798490,
+      "release": {
+        "pc_release_date": "Jul 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lightbulb Crew"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/798490/",
+        "steam_listing_url": "https://store.steampowered.com/app/798490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/798490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "As Humanity’s last hope, lead your army to combat in an intricate dance of spectacular actions and counters, using an original Dynamic Timeline System, and face fearsome bosses in epic battles.",
+        "source": "https://store.steampowered.com/app/798490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Indie",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Female Protagonist",
+        "Dark Fantasy",
+        "Rogue-lite",
+        "Dark",
+        "Turn-Based",
+        "Difficult",
+        "Tactical",
+        "Rogue-like"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=798490"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/othercide?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/othercide"
+        },
+        "steam": {
+          "positive_percent": 82.7,
+          "review_count": 4550,
+          "positive_count": 3761,
+          "negative_count": 789,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=798490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 64,
+            "review_count": 17,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/798490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20.5,
+          "main_plus_extras_hours": 32,
+          "completionist_hours": 34.5,
+          "source": "https://www.dekudeals.com/items/othercide",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 150,
+        "steam_median_hours": 2.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=798490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darkest Dungeon",
+        "XCOM 2",
+        "Into the Breach"
+      ],
+      "similar_games_source": "Editorial recommendations based on dark tactical combat and sacrifice mechanics.",
+      "media": {
+        "directory": "2023-02/Othercide",
+        "images": [
+          {
+            "path": "2023-02/Othercide/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/header.jpg?t=1789047990",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/capsule_231x87.jpg?t=1789047990",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/capsule_184x69.jpg?t=1789047990",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/ss_0a58718bf6c776c2b46086cb36182904d940e704.1920x1080.jpg?t=1789047990",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/ss_31e85a46c90d7d07c2daa267a1a011e714a1a539.1920x1080.jpg?t=1789047990",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/ss_f4794333b94e0d11964b5cb7e21c08fc4bb7e023.1920x1080.jpg?t=1789047990",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Othercide/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798490/ss_b664a6c63a5c1ab116606d3efed16c257efdb4cc.1920x1080.jpg?t=1789047990",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Othercide - Launch Trailer",
+          "video_id": "UHgFpd5o_3c",
+          "watch_url": "https://www.youtube.com/watch?v=UHgFpd5o_3c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UHgFpd5o_3c"
+        },
+        "local_media_page": "2023-02/Othercide/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Othercide - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794222/movie.293x165.jpg?t=1595930688",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/798490/300922/11feb38a6ad5b6967f13464a5fe624c59db06fdd/1751146129/hls_264_master.m3u8?t=1595930688"
+          },
+          {
+            "title": "Othercide - IGN Gameplay Walkthrough",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794129/movie.293x165.jpg?t=1595866895",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/798490/300731/889ec22a8cf56f964eacc8f26590fa58ccb4a165/1751146129/hls_264_master.m3u8?t=1595866895"
+          },
+          {
+            "title": "Othercide - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793023/movie.293x165.jpg?t=1595600909",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/798490/298845/daf3ef47f51852bcd7be6d4ecc0da8f5143a6ffe/1751146125/hls_264_master.m3u8?t=1595600909"
+          },
+          {
+            "title": "Othercide - Boss Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793744/movie.293x165.jpg?t=1595501057",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/798490/300066/c34b28cc6aa05146663a3c7f80426e20d5b06707/1751146129/hls_264_master.m3u8?t=1595501057"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=798490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shady Part of Me",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1116580,
+      "release": {
+        "pc_release_date": "Dec 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Douze Dixièmes"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1116580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1116580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.24,
+        "source": "https://store.steampowered.com/app/1116580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Overcome emotional struggles across a touching narrative filled with twists and surprises. Embark on a dream-like journey, with breathtaking artistic direction and the enthralling voice of Hannah Murray (Game of Thrones, Skins).",
+        "source": "https://store.steampowered.com/app/1116580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Puzzle",
+        "Female Protagonist",
+        "Atmospheric",
+        "Platformer",
+        "Psychological",
+        "Singleplayer",
+        "Adventure",
+        "3D Platformer",
+        "Short",
+        "Puzzle-Platformer",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1116580"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/shady-part-of-me?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/shady-part-of-me"
+        },
+        "steam": {
+          "positive_percent": 93.7,
+          "review_count": 2630,
+          "positive_count": 2464,
+          "negative_count": 166,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1116580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 28,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1116580/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/shady-part-of-me",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 329,
+        "steam_median_hours": 5.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1116580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Contrast",
+        "Limbo",
+        "Iris.Fall"
+      ],
+      "similar_games_source": "Editorial recommendations based on shadow manipulation and environmental puzzles.",
+      "media": {
+        "directory": "2023-02/Shady Part of Me",
+        "images": [
+          {
+            "path": "2023-02/Shady Part of Me/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/header.jpg?t=1727793514",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/capsule_231x87.jpg?t=1727793514",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/capsule_184x69.jpg?t=1727793514",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_f33bd6b65b2002916351fb042047b5956ad621b2.1920x1080.jpg?t=1727793514",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_edb1b08cd31e127a7e3f37bc311ebd96bd051029.1920x1080.jpg?t=1727793514",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_ffb1f578965871e217fef5aeaea855d7867933d6.1920x1080.jpg?t=1727793514",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Shady Part of Me/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_e18bedd52d822b4cfbda77a5cf7a79b8f104295c.1920x1080.jpg?t=1727793514",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shady Part of Me - Launch Trailer | The Game Awards 2020",
+          "video_id": "iHzwX0Nv5G4",
+          "watch_url": "https://www.youtube.com/watch?v=iHzwX0Nv5G4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iHzwX0Nv5G4"
+        },
+        "local_media_page": "2023-02/Shady Part of Me/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Shady Part of Me - Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256816061/movie.293x165.jpg?t=1608645603",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1116580/336558/f847c68991f8b747c487983774efeb712b600055/1751190716/hls_264_master.m3u8?t=1608645603"
+          },
+          {
+            "title": "Shady Part of Me - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256813220/movie.293x165.jpg?t=1607644575",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1116580/332875/0dc985235d677817780b7cddcfd66c1ccf4096cf/1751190713/hls_264_master.m3u8?t=1607644575"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1116580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ScourgeBringer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1037020,
+      "release": {
+        "pc_release_date": "Oct 21, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Flying Oak Games",
+          "E-Studio"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1037020/",
+        "steam_listing_url": "https://store.steampowered.com/app/1037020/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 2.54,
+        "source": "https://store.steampowered.com/app/1037020/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ScourgeBringer is a fast-paced free-moving roguelite platformer. Help Kyhra to explore the unknown and slash her way through ancient machines guarding the seal of her past, and maybe the redemption of humanity.",
+        "source": "https://store.steampowered.com/app/1037020/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Action",
+        "Adventure",
+        "Rogue-lite",
+        "Pixel Graphics",
+        "Action Roguelike",
+        "Rogue-like",
+        "2D",
+        "Platformer",
+        "Metroidvania",
+        "Singleplayer",
+        "Bullet Hell"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1037020"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Includes level editor",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/scourgebringer?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/scourgebringer"
+        },
+        "steam": {
+          "positive_percent": 87.8,
+          "review_count": 2670,
+          "positive_count": 2343,
+          "negative_count": 327,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1037020",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 13,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1037020/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/scourgebringer",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 131,
+        "steam_median_hours": 2.18,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1037020",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Dead Cells",
+        "Rogue Legacy 2",
+        "Revita"
+      ],
+      "similar_games_source": "Editorial recommendations based on high-speed roguelite platforming.",
+      "media": {
+        "directory": "2023-02/ScourgeBringer",
+        "images": [
+          {
+            "path": "2023-02/ScourgeBringer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/header.jpg?t=1745582111",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/capsule_231x87.jpg?t=1745582111",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/capsule_184x69.jpg?t=1745582111",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/ss_c6e2e6d78df3b062d490d62632773ed9977b8807.1920x1080.jpg?t=1745582111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/ss_6f235cecd5c1cf5925df7307264a9c238d9a4934.1920x1080.jpg?t=1745582111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/ss_41f79dc148d268bf70e4fc5b83ef72cd5c6f1a56.1920x1080.jpg?t=1745582111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/ScourgeBringer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037020/ss_93cd0baa7c8632c42faef06ca99076b732d936ce.1920x1080.jpg?t=1745582111",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ScourgeBringer Animated Launch Trailer",
+          "video_id": "6mIgxXuQvA0",
+          "watch_url": "https://www.youtube.com/watch?v=6mIgxXuQvA0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6mIgxXuQvA0"
+        },
+        "local_media_page": "2023-02/ScourgeBringer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804804/movie.293x165.jpg?t=1602683787",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/319051/517af24998210fafda39ff0beca0aeda69dd6719/1751179736/hls_264_master.m3u8?t=1602683787"
+          },
+          {
+            "title": "Animated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805676/movie.293x165.jpg?t=1614769004",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/320411/b4d8b212b9905590b8ced4a608c3ff5a19610a05/1751179737/hls_264_master.m3u8?t=1614769004"
+          },
+          {
+            "title": "Releaase date announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799215/movie.293x165.jpg?t=1598874562",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/309100/d1067379de2c56bbd8399da6f2525e6820e7bb70/1751179735/hls_264_master.m3u8?t=1598874562"
+          },
+          {
+            "title": "Trailer Upd 5 - The Old World",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793428/movie.293x165.jpg?t=1595422905",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/299566/375407b0d2e1d0fce2e4ae818128e3aa8cb7a264/1751179732/hls_264_master.m3u8?t=1595422905"
+          },
+          {
+            "title": "Trailer Update Living Wall",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783681/movie.293x165.jpg?t=1588180154",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/282180/a4c57bfc9950b80868aeb296c582f641a5d687fb/1751179728/hls_264_master.m3u8?t=1588180154"
+          },
+          {
+            "title": "EA Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256774417/movie.293x165.jpg?t=1580999416",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037020/265624/f12906ccb08d0048d0f0ed330ae45f7e87b2b9ba/1751179727/hls_264_master.m3u8?t=1580999416"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1037020&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fobia - St. Dinfna Hotel",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1298140,
+      "release": {
+        "pc_release_date": "Jun 28, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Pulsatrix Studios"
+        ],
+        "publishers": [
+          "Maximum Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1298140/",
+        "steam_listing_url": "https://store.steampowered.com/app/1298140/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1298140/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore a decadent hotel across different timelines and uncover the dark history of a fanatical cult and your role in their plans.",
+        "source": "https://store.steampowered.com/app/1298140/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Survival Horror",
+        "Puzzle",
+        "Violent",
+        "First-Person",
+        "Shooter",
+        "Horror",
+        "Singleplayer",
+        "Exploration",
+        "Atmospheric",
+        "Mystery",
+        "Sci-fi"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1298140"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://gg.deals/game/fobia-o-jogo/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/fobia-st-dinfna-hotel"
+        },
+        "steam": {
+          "positive_percent": 83.1,
+          "review_count": 1594,
+          "positive_count": 1324,
+          "negative_count": 270,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1298140",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 69,
+            "review_count": 13,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1298140/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 18.5,
+          "source": "https://www.dekudeals.com/items/fobia-st-dinfna-hotel",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1038,
+        "steam_median_hours": 17.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1298140",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Resident Evil 7",
+        "Outlast",
+        "MADiSON"
+      ],
+      "similar_games_source": "Editorial recommendations based on first-person survival horror and puzzle solving.",
+      "media": {
+        "directory": "2023-02/Fobia - St. Dinfna Hotel",
+        "images": [
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/header.jpg?t=1725487910",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/capsule_231x87.jpg?t=1725487910",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/capsule_184x69.jpg?t=1725487910",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/ss_fe62d42928dfb43a3c55409c2a19cdcc4d9affe3.1920x1080.jpg?t=1725487910",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/ss_b453db010ef2c3e481439bd53a8a29c01b0464ef.1920x1080.jpg?t=1725487910",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/ss_da1f35dae49a53aa284eff78f43b8b3a48449375.1920x1080.jpg?t=1725487910",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Fobia - St. Dinfna Hotel/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1298140/ss_845565874f7fe14758c62e42fb36e4cc929075bf.1920x1080.jpg?t=1725487910",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fobia: St. Dinfna Hotel - Launch Trailer",
+          "video_id": "Myk8rbFQOvM",
+          "watch_url": "https://www.youtube.com/watch?v=Myk8rbFQOvM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Myk8rbFQOvM"
+        },
+        "local_media_page": "2023-02/Fobia - St. Dinfna Hotel/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256894912/movie.293x165.jpg?t=1657042459",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1298140/477215/3aa3bcaf6d3997a60e2f19a9bbd0b68bddc09197/1751217356/hls_264_master.m3u8?t=1657042459"
+          },
+          {
+            "title": "Re-announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878874/movie.293x165.jpg?t=1647970053",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1298140/448802/899e18c2aabfab98c528e42fea9ad0073dbd8538/1751217356/hls_264_master.m3u8?t=1647970053"
+          },
+          {
+            "title": "Fobia St. Dinfna Hotel",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825188/movie.293x165.jpg?t=1615312098",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1298140/352936/c44c2dbf239da41ec3c082ec469fa3b9d08dc813/1751217353/hls_264_master.m3u8?t=1615312098"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1298140&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Five Dates",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1353270,
+      "release": {
+        "pc_release_date": "Nov 17, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Wales Interactive",
+          "Good Gate Media"
+        ],
+        "publishers": [
+          "Wales Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1353270/",
+        "steam_listing_url": "https://store.steampowered.com/app/1353270/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1353270/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Five Dates is an interactive rom-com about the unpredictable world of digital dating. With five potential female matches, Vinny explores whether compatibility, chemistry and connection is still possible in a world where physical touch is no longer an option.",
+        "source": "https://store.steampowered.com/app/1353270/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Dating Sim",
+        "FMV",
+        "Choose Your Own Adventure",
+        "Choices Matter",
+        "Adventure",
+        "Visual Novel",
+        "Interactive Fiction",
+        "Point & Click",
+        "Sexual Content",
+        "Nudity",
+        "Simulation",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1353270"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 64,
+          "platform": "PC",
+          "source": "https://gg.deals/game/five-dates/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/five-dates"
+        },
+        "steam": {
+          "positive_percent": 87.3,
+          "review_count": 2097,
+          "positive_count": 1831,
+          "negative_count": 266,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1353270",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/10w835g/february_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 5.5,
+          "source": "https://www.dekudeals.com/items/five-dates",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 135,
+        "steam_median_hours": 2.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1353270",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ten Dates",
+        "The Complex",
+        "Late Shift"
+      ],
+      "similar_games_source": "Editorial recommendations based on interactive video and branching relationships.",
+      "media": {
+        "directory": "2023-02/Five Dates",
+        "images": [
+          {
+            "path": "2023-02/Five Dates/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/header.jpg?t=1780395695",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/capsule_231x87.jpg?t=1780395695",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/capsule_184x69.jpg?t=1780395695",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/ss_ae404a6968389a4cca081c7a439acac6abbc3689.1920x1080.jpg?t=1780395695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/ss_8ccf793e474e499870eafaa662725e24d7040fd1.1920x1080.jpg?t=1780395695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/ss_b561bc7648683f052cdd01d21df23885aee00aac.1920x1080.jpg?t=1780395695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-02/Five Dates/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353270/ss_77720bf67763f4d5e21062a57a3cd8cff1e7573f.1920x1080.jpg?t=1780395695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Five Dates - An Interactive Rom-Com (Official Trailer)",
+          "video_id": "K8l3PDkRsic",
+          "watch_url": "https://www.youtube.com/watch?v=K8l3PDkRsic",
+          "embed_url": "https://www.youtube-nocookie.com/embed/K8l3PDkRsic"
+        },
+        "local_media_page": "2023-02/Five Dates/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803748/movie.293x165.jpg?t=1780395694",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1353270/317304/4300e857b5aac9c97ad90756e83aec74ca66da48/1751225844/hls_264_master.m3u8?t=1780395694"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/02/february-humble-choice-includes-fallout-76-thronebreaker-pathfinder/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1353270&cc=us&l=en"
+      }
+    }
+  ]
+}

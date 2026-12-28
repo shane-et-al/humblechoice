@@ -1,0 +1,1767 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-07",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/07/humble-choice-has-deep-rock-galactic-this-month/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Deep Rock Galactic",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 548430,
+      "release": {
+        "pc_release_date": "May 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ghost Ship Games"
+        ],
+        "publishers": [
+          "Coffee Stain Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/548430/",
+        "steam_listing_url": "https://store.steampowered.com/app/548430/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/548430/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
+        "source": "https://store.steampowered.com/app/548430/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Dwarves",
+        "Co-op",
+        "PvE",
+        "FPS",
+        "Procedural Generation",
+        "Class-Based",
+        "Shooter",
+        "Exploration",
+        "First-Person",
+        "Loot",
+        "Sci-fi",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=548430"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/deep-rock-galactic?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/deep-rock-galactic"
+        },
+        "steam": {
+          "positive_percent": 97.3,
+          "review_count": 308396,
+          "positive_count": 300070,
+          "negative_count": 8326,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=548430",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 2038,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/548430/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 43,
+          "main_plus_extras_hours": 137,
+          "completionist_hours": 497.5,
+          "source": "https://www.dekudeals.com/items/deep-rock-galactic",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1001,
+        "steam_median_hours": 16.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=548430",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Void Bastards",
+        "Neon Abyss",
+        "Borderlands 3"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Deep Rock Galactic",
+        "images": [
+          {
+            "path": "2022-07/Deep Rock Galactic/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/9de0aefcb4b03e71147d8b0b8c0085944fa4a27c/header_alt_assets_29.jpg?t=1797509141",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/1a881a724266fff7af201e18b1af3d2f4d6f4290/capsule_231x87.jpg?t=1797509141",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/1a881a724266fff7af201e18b1af3d2f4d6f4290/capsule_184x69.jpg?t=1797509141",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/4ae569803aaf7ceca569494a22731db8f00615f3/ss_4ae569803aaf7ceca569494a22731db8f00615f3.1920x1080.jpg?t=1797509141",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/d676a47d670dba7a5b70d6cd9bdf2bcbb06d0bfc/ss_d676a47d670dba7a5b70d6cd9bdf2bcbb06d0bfc.1920x1080.jpg?t=1797509141",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/351d8b4c3df1d640769e5d714ad2460e0c381b1c/ss_351d8b4c3df1d640769e5d714ad2460e0c381b1c.1920x1080.jpg?t=1797509141",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Deep Rock Galactic/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/e4267238fac10ae7efec1f381f99115a74fff889/ss_e4267238fac10ae7efec1f381f99115a74fff889.1920x1080.jpg?t=1797509141",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Deep Rock Galactic - Launch Trailer",
+          "video_id": "OgTWmKFuMZ8",
+          "watch_url": "https://www.youtube.com/watch?v=OgTWmKFuMZ8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OgTWmKFuMZ8",
+          "note": "Trailer published by Coffee Stain Studios."
+        },
+        "local_media_page": "2022-07/Deep Rock Galactic/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Season 07 - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257535542/adb67be191dfa84405dd335cfc04259d5856925e/movie_600x337.jpg?t=1796298763",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/278524883/2538d0edf6fded7b789e214b8bd1c86cce530512/1796293639/hls_264_master.m3u8?t=1796298763"
+          },
+          {
+            "title": "Season 07 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257524050/c6ff216c69179b1cbfe1e40026b092c953d9bd81/movie_600x337.jpg?t=1796298763",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/111631174/581a40f2ba810659de58b69418990d1f21ef38a8/1795698727/hls_264_master.m3u8?t=1796298763"
+          },
+          {
+            "title": "Season 06 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257274503/ec01dd9ef60548cf523dccbc407eacd472eae374/movie_600x337.jpg?t=1769688641",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/1912821037/a9a4174ee3e32773076b9f64e2f27cd7627bdbed/1769597323/hls_264_master.m3u8?t=1769688641"
+          },
+          {
+            "title": "Season 06 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257273689/404e4a01ac75368461e139272c7c9f40859cca72/movie_600x337.jpg?t=1769510392",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/1959556252/59bacc9b1b7a5b2fb26f22598cdd3ab18b2c6711/1769506161/hls_264_master.m3u8?t=1769510392"
+          },
+          {
+            "title": "Season 05 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257031000/movie.293x165.jpg?t=1718276246",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/713453/bd140ea8a7f291d5980f9a83d0f107ccd2081278/1750548761/hls_264_master.m3u8?t=1718276246"
+          },
+          {
+            "title": "Season 05 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257028126/movie.293x165.jpg?t=1717499526",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/709009/a589da61b047684cf818adc6caa8480d6848ba0a/1750548746/hls_264_master.m3u8?t=1717499526"
+          },
+          {
+            "title": "1.0 Launch Trailer with Quotes",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800421/movie.293x165.jpg?t=1599719181",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/311163/dd315b18a00dbb0ca9ca27bdf28a7e855db3d007/1750548663/hls_264_master.m3u8?t=1599719181"
+          },
+          {
+            "title": "Season 04 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256954361/movie.293x165.jpg?t=1687789236",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/580550/262b272e56d41bf68faf28b4d6bf46e15313e45a/1750548740/hls_264_master.m3u8?t=1687789236"
+          },
+          {
+            "title": "Season 04 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953013/movie.293x165.jpg?t=1686826756",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/578439/97b55fb2a657360910fbcf4dc56fa06ad40b6013/1750548736/hls_264_master.m3u8?t=1686826756"
+          },
+          {
+            "title": "Season 04 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256950265/movie.293x165.jpg?t=1685629317",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/573786/39d6201644ad2e2c96f8e8de99771d9ac3b6046b/1750548715/hls_264_master.m3u8?t=1685629317"
+          },
+          {
+            "title": "Season 03 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256914352/movie.293x165.jpg?t=1667477058",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/510655/0ed96e1035d6e4ab75563d90fefe360908b4ce8a/1750548707/hls_264_master.m3u8?t=1667477058"
+          },
+          {
+            "title": "Season 03 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256914354/movie.293x165.jpg?t=1667477054",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/510657/251f2e9f2794f914b1a2e706228ac3c58576270c/1750548714/hls_264_master.m3u8?t=1667477054"
+          },
+          {
+            "title": "Season 02 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256884378/movie.293x165.jpg?t=1651143704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/458935/57f41b2ed2dff64efd5682b09284ca53c2fdcbe9/1750548695/hls_264_master.m3u8?t=1651143704"
+          },
+          {
+            "title": "Season 02 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256881810/movie.293x165.jpg?t=1651143708",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/454569/f1cbf63a333aa605bc28ab5ed4e5e537620f227a/1750548691/hls_264_master.m3u8?t=1651143708"
+          },
+          {
+            "title": "Season 01 - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256858709/movie.293x165.jpg?t=1636025521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/414069/9ff6d89180a046464140c48619ce9c0b072ea023/1750548687/hls_264_master.m3u8?t=1636025521"
+          },
+          {
+            "title": "Season 01 - Narrated Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856971/movie.293x165.jpg?t=1636025529",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/411013/23c9ac9b0edb2589e4175e35f7a5de4a9be52760/1750548679/hls_264_master.m3u8?t=1636025529"
+          },
+          {
+            "title": "Update 33 trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820784/movie.293x165.jpg?t=1612439352",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/345201/46ebb49723018cc56ccd8153f2999dd2a0303643/1750548679/hls_264_master.m3u8?t=1612439352"
+          },
+          {
+            "title": "Launch Day Narrated Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783673/movie.293x165.jpg?t=1588226844",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/282168/e2fd93dbdc47c0e19fbf33b2965ad4a9028588bd/1750548577/hls_264_master.m3u8?t=1588226844"
+          },
+          {
+            "title": "Update 32 Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806044/movie.293x165.jpg?t=1603380614",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/321050/21a4f4927bc65ec738e2ecd3dd9e271b631aa379/1750548671/hls_264_master.m3u8?t=1603380614"
+          },
+          {
+            "title": "Fan Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785114/movie.293x165.jpg?t=1589374877",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/285153/d24569763fc2a5f362d387c09ebd39d630fe6e96/1750548631/hls_264_master.m3u8?t=1589374877"
+          },
+          {
+            "title": "Update 27 Status Report Subbed",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256770590/movie.293x165.jpg?t=1603365780",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/258465/195fcf94d836692e60585b84c6dcdadf44d97a5a/1750548562/hls_264_master.m3u8?t=1603365780"
+          },
+          {
+            "title": "Update 26 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767878/movie.293x165.jpg?t=1574355387",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/253829/63af8cb035e228f8962a70d230d138a62f377e6a/1750548553/hls_264_master.m3u8?t=1574355387"
+          },
+          {
+            "title": "Update 23 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745930/movie.293x165.jpg?t=1588170749",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/214468/3ecf8fac318c808c5dc3c03a3c107c360a6bbef6/1750548520/hls_264_master.m3u8?t=1588170749"
+          },
+          {
+            "title": "Update 21 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256742394/movie.293x165.jpg?t=1568296075",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/208194/9e666775a15cdff590d85cde191d6c2ad0da7917/1750548491/hls_264_master.m3u8?t=1568296075"
+          },
+          {
+            "title": "Update 19 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736980/movie.293x165.jpg?t=1543505350",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/548430/198319/124af8ace62755dd5b2f8e970cf8e8f78c10462d/1750548437/hls_264_master.m3u8?t=1543505350"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=548430&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Necromunda: Hired Gun",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1222370,
+      "release": {
+        "pc_release_date": "May 31, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Streum On Studio"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1222370/",
+        "steam_listing_url": "https://store.steampowered.com/app/1222370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/1222370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become a Hired Gun. The money’s good, the dog’s loyal, and the gun’s reliable. Embark on a fast-paced, violent, and thrilling FPS set in the darkest reaches of Warhammer 40,000’s most infamous hive city.",
+        "source": "https://store.steampowered.com/app/1222370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "FPS",
+        "Shooter",
+        "Gore",
+        "Singleplayer",
+        "First-Person",
+        "Violent",
+        "Action-Adventure",
+        "Combat",
+        "Dogs",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1222370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 62,
+          "platform": "PC",
+          "source": "https://gg.deals/game/necromunda-hired-gun/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 58,
+          "source": "https://www.dekudeals.com/items/necromunda-hired-gun"
+        },
+        "steam": {
+          "positive_percent": 68.1,
+          "review_count": 5946,
+          "positive_count": 4047,
+          "negative_count": 1899,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1222370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 60,
+            "review_count": 38,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1222370/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 17.5,
+          "source": "https://www.dekudeals.com/items/necromunda-hired-gun",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 264,
+        "steam_median_hours": 4.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1222370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "WRATH: Aeon of Ruin",
+        "Turok 2: Seeds of Evil",
+        "Forgive Me Father"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Necromunda- Hired Gun",
+        "images": [
+          {
+            "path": "2022-07/Necromunda- Hired Gun/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/header.jpg?t=1727865639",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/capsule_231x87.jpg?t=1727865639",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/capsule_184x69.jpg?t=1727865639",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/ss_0ed36e4acdb8c850a71315c9cce713485ca107c7.1920x1080.jpg?t=1727865639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/ss_b40fbfe7b0d44efbc7bd59271f8081fac55f4854.1920x1080.jpg?t=1727865639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/ss_04071565110761dadfbe12021a30b86b00c93f60.1920x1080.jpg?t=1727865639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Necromunda- Hired Gun/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222370/ss_05076daf928bfd454218dfafd5894bea59ca11c0.1920x1080.jpg?t=1727865639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Necromunda: Hired Gun – Launch Trailer",
+          "video_id": "QOS_oc1qLCM",
+          "watch_url": "https://www.youtube.com/watch?v=QOS_oc1qLCM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QOS_oc1qLCM",
+          "note": "Trailer published by Focus Entertainment."
+        },
+        "local_media_page": "2022-07/Necromunda- Hired Gun/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Necromunda: Hired Gun - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836892/movie.293x165.jpg?t=1622543103",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222370/373709/3b4d4a7aa6024cd78da839f6fe69a9f5536f60e9/1750644478/hls_264_master.m3u8?t=1622543103"
+          },
+          {
+            "title": "Necromunda: Hired Gun - Friends Forever Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835423/movie.293x165.jpg?t=1621506270",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222370/371023/50615fdec8bb3c8472e49123b088b44f7fac5142/1750644455/hls_264_master.m3u8?t=1621506270"
+          },
+          {
+            "title": "Necromunda: Hired Gun - Gameplay Overview",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256833444/movie.293x165.jpg?t=1620209868",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222370/367327/b039ccdd2c719429f51be89f0b2eb35b3d9e9e77/1750644450/hls_264_master.m3u8?t=1620209868"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1222370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Legion TD 2 - Multiplayer Tower Defense",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 469600,
+      "release": {
+        "pc_release_date": "Oct 1, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AutoAttack Games"
+        ],
+        "publishers": [
+          "AutoAttack Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/469600/",
+        "steam_listing_url": "https://store.steampowered.com/app/469600/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/469600/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An infinitely replayable multiplayer and single-player tower defense. Defend against waves of enemies and destroy the enemy's king before they destroy yours. Legion TD 2 is a one-of-a-kind game of tactics, teamwork, and prediction. Party as 1-8 players.",
+        "source": "https://store.steampowered.com/app/469600/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tower Defense",
+        "Multiplayer",
+        "Auto Battler",
+        "Strategy",
+        "PvP",
+        "Replay Value",
+        "Competitive",
+        "Online Co-Op",
+        "Co-op",
+        "PvE",
+        "Base-Building",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=469600"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Stats"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 12808,
+          "positive_count": 11088,
+          "negative_count": 1720,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=469600",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 56,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/469600/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/legion-td-2-multiplayer-tower-defense/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1483,
+        "steam_median_hours": 24.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=469600",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Bad North: Jotunn Edition",
+        "Warstone TD",
+        "Kingdom Two Crowns"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Legion TD 2 - Multiplayer Tower Defense",
+        "images": [
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/c479d6518d32066b33ed4d7451bc6fa569b35904/header.jpg?t=1786564865",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/5260ac39e1b8346f0095f5b7153da60997db2f50/capsule_231x87.jpg?t=1786564865",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/5260ac39e1b8346f0095f5b7153da60997db2f50/capsule_184x69.jpg?t=1786564865",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/ss_e279d036f93bdab230950f04b1144c2d6871621b.1920x1080.jpg?t=1786564865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/ss_2f441638aed91cbf8ed69e762bd65cc4c2714203.1920x1080.jpg?t=1786564865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/ss_8e107f6f3fb39d31a9edb7a94f4e4a341fb8949d.1920x1080.jpg?t=1786564865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legion TD 2 - Multiplayer Tower Defense/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/ss_8f9c453a2006974fb2a2807511c4911182da0e3a.1920x1080.jpg?t=1786564865",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Legion TD 2 - Full Launch Trailer",
+          "video_id": "iw34Muhp4w8",
+          "watch_url": "https://www.youtube.com/watch?v=iw34Muhp4w8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iw34Muhp4w8",
+          "note": "Trailer published by Legion TD 2."
+        },
+        "local_media_page": "2022-07/Legion TD 2 - Multiplayer Tower Defense/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hype Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256959956/movie.293x165.jpg?t=1715672274",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/469600/590657/2dc903b457242382d9786a2859e9c80b7d3325c9/1750534711/hls_264_master.m3u8?t=1715672274"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257078009/97bb82f70a9b8d2eb351ab6b6da5bc3e5d657472/movie_600x337.jpg?t=1733035462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/469600/793426/9e4bd86473ff9e6dbd48608277cb22f4228ed077/1750534744/hls_264_master.m3u8?t=1733035462"
+          },
+          {
+            "title": "Full Launch Trailer - Play Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856840/movie.293x165.jpg?t=1715672278",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/469600/410769/9d60340afed3d861ba68e8638a3dab28e56b5246/1750534658/hls_264_master.m3u8?t=1715672278"
+          },
+          {
+            "title": "How to Play Legion TD 2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256812015/movie.293x165.jpg?t=1715672283",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/469600/330924/504f4033b79d1e7bf935131fd1e9136d4668a2ed/1750534623/hls_264_master.m3u8?t=1715672283"
+          },
+          {
+            "title": "What is Legion TD 2?",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257023086/movie.293x165.jpg?t=1715672288",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/469600/699937/497545b82e96989cfa668c00aaa3df14f0a2dbeb/1750836157/hls_264_master.m3u8?t=1715672288"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=469600&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Legend of Keepers: Career of a Dungeon Manager",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 978520,
+      "release": {
+        "pc_release_date": "Apr 29, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Goblinz Studio"
+        ],
+        "publishers": [
+          "Goblinz Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/978520/",
+        "steam_listing_url": "https://store.steampowered.com/app/978520/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/978520/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Legend of Keepers is the perfect mix between Dungeon Defender and Roguelite. You have been hired as a dungeon manager by the Dungeons Company. Your job is simple: protect their dungeons!",
+        "source": "https://store.steampowered.com/app/978520/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Turn-Based Combat",
+        "Villain Protagonist",
+        "Rogue-like",
+        "Dungeon Crawler",
+        "Strategy",
+        "Replay Value",
+        "Difficult",
+        "Management",
+        "Rogue-lite",
+        "Dark",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=978520"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/legend-of-keepers-career-of-a-dungeon-manager?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/legend-of-keepers-career-of-a-dungeon-manager"
+        },
+        "steam": {
+          "positive_percent": 79.3,
+          "review_count": 3956,
+          "positive_count": 3137,
+          "negative_count": 819,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=978520",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 57,
+            "review_count": 14,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/978520/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18,
+          "main_plus_extras_hours": 23.5,
+          "completionist_hours": 63.5,
+          "source": "https://www.dekudeals.com/items/legend-of-keepers-career-of-a-dungeon-manager",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 323,
+        "steam_median_hours": 5.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=978520",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Crown Trick",
+        "Ring of Pain",
+        "West of Dead"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Legend of Keepers- Career of a Dungeon Manager",
+        "images": [
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/header.jpg?t=1765920747",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/capsule_231x87.jpg?t=1765920747",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/capsule_184x69.jpg?t=1765920747",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/ss_2ec70c560f7bd06b095b65bed08cfaa204ab122d.1920x1080.jpg?t=1765920747",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/ss_bc9d4ccc20863b2289cb2e8456427182190e8980.1920x1080.jpg?t=1765920747",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/ss_8d61ba4dbc4ca85a7a952ab9bed81545e05f748e.1920x1080.jpg?t=1765920747",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Legend of Keepers- Career of a Dungeon Manager/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/ss_45d97c80a94edc956d3fade1b882a899b64bd583.1920x1080.jpg?t=1765920747",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "LEGEND OF KEEPERS - Launch Trailer",
+          "video_id": "_e1RU9dcHOg",
+          "watch_url": "https://www.youtube.com/watch?v=_e1RU9dcHOg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_e1RU9dcHOg",
+          "note": "Trailer published by Goblinz Publishing."
+        },
+        "local_media_page": "2022-07/Legend of Keepers- Career of a Dungeon Manager/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832729/movie.293x165.jpg?t=1619714533",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/978520/365979/8df628979573d57f464d854aef530bd6fd7cb7b1/1751171469/hls_264_master.m3u8?t=1619714533"
+          },
+          {
+            "title": "Gameplay VO",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256821275/movie.293x165.jpg?t=1628147767",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/978520/346023/a7e4852b26a55d6a8bdd961f8a289cde56776dc1/1751171448/hls_264_master.m3u8?t=1628147767"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=978520&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lawn Mowing Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1480560,
+      "release": {
+        "pc_release_date": "Aug 10, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Skyhook Games"
+        ],
+        "publishers": [
+          "Headup"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1480560/",
+        "steam_listing_url": "https://store.steampowered.com/app/1480560/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1480560/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience the beauty and detail of mowing the Great British countryside in Lawn Mowing Simulator, the only simulator that allows you to ride an authentic and expansive roster of real-world licensed lawn mowers from prestigious manufacturers; Toro, SCAG and STIGA as you manage your business.",
+        "source": "https://store.steampowered.com/app/1480560/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Relaxing",
+        "Realistic",
+        "Farming Sim",
+        "Immersive Sim",
+        "Management",
+        "Physics",
+        "Driving",
+        "Agriculture",
+        "Time Management",
+        "Automobile Sim",
+        "Economy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1480560"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "DualShock Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/lawn-mowing-simulator"
+        },
+        "steam": {
+          "positive_percent": 74.0,
+          "review_count": 2159,
+          "positive_count": 1598,
+          "negative_count": 561,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1480560",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 45,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1480560/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 34,
+          "completionist_hours": 70.5,
+          "source": "https://www.dekudeals.com/items/lawn-mowing-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 272,
+        "steam_median_hours": 4.53,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1480560",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Farmer’s Dynasty",
+        "112 Operator",
+        "DiRT Rally 2.0"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Lawn Mowing Simulator",
+        "images": [
+          {
+            "path": "2022-07/Lawn Mowing Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/header.jpg?t=1792428296",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/capsule_231x87.jpg?t=1792428296",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/capsule_184x69.jpg?t=1792428296",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/ss_e83a8fe6d441fb90eaa0716c4cba3dc8ef27ac32.1920x1080.jpg?t=1792428296",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/ss_acd5f84ad64f175337afb4021567831f6b81775f.1920x1080.jpg?t=1792428296",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/ss_c2fcd2f43e5d9d72d7b062829da21f3dfb86e984.1920x1080.jpg?t=1792428296",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Lawn Mowing Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1480560/ss_f887ca21c7d427d33cafd7c3fc430191f464828c.1920x1080.jpg?t=1792428296",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lawn Mowing Simulator | Out Now | Curve Digital",
+          "video_id": "zRRXpgxRe7Y",
+          "watch_url": "https://www.youtube.com/watch?v=zRRXpgxRe7Y",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zRRXpgxRe7Y",
+          "note": "Trailer published by Curve Games."
+        },
+        "local_media_page": "2022-07/Lawn Mowing Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Heritage Park",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257193168/e23e6c0e2e78eff429592129ed02388477de265d/movie_600x337.jpg?t=1757002560",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/1745944618/3d8df3904ab20e748be06360edfbcea527442107/1757000704/hls_264_master.m3u8?t=1757002560"
+          },
+          {
+            "title": "LMS_EcoUpdate_Steam",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256912734/movie.293x165.jpg?t=1666704529",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/507959/a4dac85c1158cc1691cc1e0a45eb110ba78070d2/1750693658/hls_264_master.m3u8?t=1666704529"
+          },
+          {
+            "title": "LMS_SteamStore_launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846045/movie.293x165.jpg?t=1628615333",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/391287/68f92a4b1c14dfaf4f9088688854023817e5bf1f/1750693622/hls_264_master.m3u8?t=1628615333"
+          },
+          {
+            "title": "LMS_StringStrimmerUpdate_Steam_OutNow",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256861674/movie.293x165.jpg?t=1637768952",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/419182/e008d3bbe8add3ec5da18a2f21502a7d2e589de6/1750693639/hls_264_master.m3u8?t=1637768952"
+          },
+          {
+            "title": "LMS_DateReveal Trailer_v001",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256843018/movie.293x165.jpg?t=1626354146",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/385000/e87e0d21f81cd14eca6f04da6c92af619eea6fcb/1750693601/hls_264_master.m3u8?t=1626354146"
+          },
+          {
+            "title": "Lawn Mowing Simulator - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826670/movie.293x165.jpg?t=1616781309",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1480560/355379/c97dcaf412865f29b1b9c1128ccc2fbe457aa6fd/1750693540/hls_264_master.m3u8?t=1616781309"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1480560&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Banners of Ruin",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1075740,
+      "release": {
+        "pc_release_date": "Jul 29, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "MonteBearo"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Maple Whispering Limited"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1075740/",
+        "steam_listing_url": "https://store.steampowered.com/app/1075740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1075740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Assemble your party. Answer the call. Win the war. Build a deck and fight a series of turn-based combats with up to 6 party characters through the city of Dawn's Point. Each character can unlock a set of unique cards and abilities that can augment your deck in powerful, exciting ways.",
+        "source": "https://store.steampowered.com/app/1075740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Roguelike",
+        "Card Battler",
+        "Card Game",
+        "Difficult",
+        "Turn-Based",
+        "Deckbuilding",
+        "Strategy",
+        "Singleplayer",
+        "Turn-Based Tactics",
+        "Dungeon Crawler",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1075740"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/banners-of-ruin?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 79.2,
+          "review_count": 2318,
+          "positive_count": 1835,
+          "negative_count": 483,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1075740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/banners-of-ruin",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 966,
+        "steam_median_hours": 16.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1075740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Iris and the Giant",
+        "Monster Train",
+        "Book of Demons"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Banners of Ruin",
+        "images": [
+          {
+            "path": "2022-07/Banners of Ruin/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/header.jpg?t=1727786787",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/capsule_231x87.jpg?t=1727786787",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/capsule_184x69.jpg?t=1727786787",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/ss_2d887a2094f9e8d612a0d4f52f0430aa3b77d030.1920x1080.jpg?t=1727786787",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/ss_465557f27adfecc0ac428fdd1089f975afda2cb0.1920x1080.jpg?t=1727786787",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/ss_beb70c70a9ed0b0a44e3bbd038d3bb0449c7b9e5.1920x1080.jpg?t=1727786787",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Banners of Ruin/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075740/ss_04b97ccec3fbe283e5f9b97c6ba52fee279d3a85.1920x1080.jpg?t=1727786787",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Banners of Ruin - Launch Trailer",
+          "video_id": "FdW634XLJSk",
+          "watch_url": "https://www.youtube.com/watch?v=FdW634XLJSk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/FdW634XLJSk",
+          "note": "Trailer published by Epic Games."
+        },
+        "local_media_page": "2022-07/Banners of Ruin/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844736/movie.293x165.jpg?t=1627577753",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1075740/388855/423b1c2d047136131c51d141f67e753881434df6/1751185063/hls_264_master.m3u8?t=1627577753"
+          },
+          {
+            "title": "Early Access Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793594/movie.293x165.jpg?t=1595414743",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1075740/299833/47b4917674649d686e70182beff12f3169256433/1751185061/hls_264_master.m3u8?t=1595414743"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1075740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yes, Your Grace",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1115690,
+      "release": {
+        "pc_release_date": "Mar 6, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Brave At Night"
+        ],
+        "publishers": [
+          "No More Robots"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1115690/",
+        "steam_listing_url": "https://store.steampowered.com/app/1115690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1115690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "These are troubling times, Your Grace. The petitioners’ petty matters exceed our limited resources, to say nothing of the war. A careful balance must be struck. Your throne awaits.",
+        "source": "https://store.steampowered.com/app/1115690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "Indie",
+        "Medieval",
+        "Pixel Graphics",
+        "RPG",
+        "Story Rich",
+        "LGBTQ+",
+        "Management",
+        "Life Sim",
+        "Casual",
+        "Multiple Endings",
+        "Resource Management"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1115690"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://gg.deals/game/yes-your-grace/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/yes-your-grace"
+        },
+        "steam": {
+          "positive_percent": 87.2,
+          "review_count": 12838,
+          "positive_count": 11201,
+          "negative_count": 1637,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1115690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 59,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1115690/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 8.5,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/yes-your-grace",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 213,
+        "steam_median_hours": 3.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1115690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Crusader Kings III",
+        "Fantasy Blacksmith",
+        "Not Tonight"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/Yes, Your Grace",
+        "images": [
+          {
+            "path": "2022-07/Yes, Your Grace/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/header.jpg?t=1773841283",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/capsule_231x87.jpg?t=1773841283",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/capsule_184x69.jpg?t=1773841283",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/ss_2e9fca63997b454b0084cc30aac2ff82319de33d.1920x1080.jpg?t=1773841283",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/ss_2c3da12b5f0fa84e593fc8d6aba763481609f25a.1920x1080.jpg?t=1773841283",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/ss_5210625f582f305d8b5892e8207e2e6ad3af75bf.1920x1080.jpg?t=1773841283",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/Yes, Your Grace/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1115690/ss_7cb27d9bcbb43f1830a23659f9948da95cd7aee0.1920x1080.jpg?t=1773841283",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yes, Your Grace Reveal Trailer",
+          "video_id": "nKjJarr-cWE",
+          "watch_url": "https://www.youtube.com/watch?v=nKjJarr-cWE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nKjJarr-cWE",
+          "note": "Trailer published by No More Robots."
+        },
+        "local_media_page": "2022-07/Yes, Your Grace/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Yes, Your Grace Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763450/movie.293x165.jpg?t=1570028080",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1115690/245741/982e406caf40156914b1208d4d35985f916d6324/1750621972/hls_264_master.m3u8?t=1570028080"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1115690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ATOM RPG Trudograd",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1139940,
+      "release": {
+        "pc_release_date": "Sep 13, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AtomTeam"
+        ],
+        "publishers": [
+          "AtomTeam"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1139940/",
+        "steam_listing_url": "https://store.steampowered.com/app/1139940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 10.99,
+        "current_base_game_price": 2.19,
+        "source": "https://store.steampowered.com/app/1139940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ATOM RPG: Trudograd is a turn-based post-apocalyptic roleplaying game, which continues the story of ATOM RPG as a stand-alone sequel/expansion, and follows the traditions set by classic cRPGs such as the early Fallout and Wasteland titles.",
+        "source": "https://store.steampowered.com/app/1139940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "CRPG",
+        "Open World",
+        "Survival",
+        "RPG",
+        "Post-apocalyptic",
+        "Sandbox",
+        "Turn-Based Combat",
+        "Immersive Sim",
+        "Story Rich",
+        "Isometric",
+        "Replay Value",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1139940"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Input API Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/atom-rpg-trudograd?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/atom-rpg-trudograd"
+        },
+        "steam": {
+          "positive_percent": 83.4,
+          "review_count": 4034,
+          "positive_count": 3364,
+          "negative_count": 670,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1139940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 58,
+            "review_count": 24,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1139940/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 32,
+          "completionist_hours": 61,
+          "source": "https://www.dekudeals.com/items/atom-rpg-trudograd",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 307,
+        "steam_median_hours": 5.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1139940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wasteland 3",
+        "ADOM (Ancient Domains Of Mystery)",
+        "Pathfinder: Kingmaker — Enhanced Plus Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-07/ATOM RPG Trudograd",
+        "images": [
+          {
+            "path": "2022-07/ATOM RPG Trudograd/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/header.jpg?t=1769382081",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/capsule_231x87.jpg?t=1769382081",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/capsule_184x69.jpg?t=1769382081",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/ss_ff726823e9a13fdd7b923fe4a2a9ed813b37d6f7.1920x1080.jpg?t=1769382081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/ss_d56d16d3925fd9a294d8f5416f9cbcb9992f0585.1920x1080.jpg?t=1769382081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/ss_ce278c84fe4149c0d3a19d142900818742b6ce07.1920x1080.jpg?t=1769382081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-07/ATOM RPG Trudograd/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139940/ss_cf9df08355dcabac2ce16b015cf2d4e858e6033a.1920x1080.jpg?t=1769382081",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ATOM RPG Trudograd - Release Trailer",
+          "video_id": "QX-LvgaOXbs",
+          "watch_url": "https://www.youtube.com/watch?v=QX-LvgaOXbs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QX-LvgaOXbs",
+          "note": "Trailer published by ATOM RPG."
+        },
+        "local_media_page": "2022-07/ATOM RPG Trudograd/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trudograd Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851342/movie.293x165.jpg?t=1631875654",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139940/400826/eb8e76cf31e7e11b5412a234b4ab931182a37938/1750628254/hls_264_master.m3u8?t=1631875654"
+          },
+          {
+            "title": "Trudograd EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781670/movie.293x165.jpg?t=1587225439",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1139940/278478/385899707660c53358b7271d1fc5f845af067218/1750626832/hls_264_master.m3u8?t=1587225439"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/YpQOY/humble-bundle-july-2022-humble-choice-32-banners-of-ruin-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1139940&cc=us&l=en"
+      }
+    }
+  ]
+}

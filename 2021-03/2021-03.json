@@ -1,0 +1,2458 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-03",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.youtube.com/watch?v=Izb9NH1g5m8",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Control Standard Edition offered Steam or Epic redemption. Steam now lists the Ultimate Edition.",
+    "Control PC launch: https://store.epicgames.com/p/control"
+  ],
+  "games": [
+    {
+      "name": "Control",
+      "edition": "Standard Edition",
+      "included_dlc": [],
+      "steam_app_id": 870780,
+      "release": {
+        "pc_release_date": "Aug 27, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Remedy Entertainment"
+        ],
+        "publishers": [
+          "Remedy Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/870780/",
+        "steam_listing_url": "https://store.steampowered.com/app/870780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
+        "source": "https://store.steampowered.com/app/870780/",
+        "source_storefront": "Steam",
+        "note": "Current Steam listing for the same app. The edition and name reflect the historical offer."
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action",
+        "Supernatural",
+        "Female Protagonist",
+        "Story Rich",
+        "Adventure",
+        "Third Person",
+        "Atmospheric",
+        "Singleplayer",
+        "Horror",
+        "Third-Person Shooter",
+        "Sci-fi",
+        "Surreal"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=870780"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/control?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/control"
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 54152,
+          "positive_count": 46893,
+          "negative_count": 7259,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=870780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 791,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/870780/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 29,
+          "source": "https://www.dekudeals.com/items/control",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 345,
+        "steam_median_hours": 5.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=870780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wildfire",
+        "A Plague Tale: Innocence",
+        "Backbone (Tails Noir)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Control",
+        "images": [
+          {
+            "path": "2021-03/Control/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_184x69.jpg?t=1781607969",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ss_8376498631b089e52fb5c75ffe119e0de5e6aed1.1920x1080.jpg?t=1781607969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ss_5a16ce565951479e142c56a23f19d88333d84945.1920x1080.jpg?t=1781607969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ss_c038bb7b20d72ba5d33cc95f7235aefa0b84a706.1920x1080.jpg?t=1781607969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Control/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ss_949cf39deee737fec3aadff903ec5311dd22bdab.1920x1080.jpg?t=1781607969",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Control - Launch Trailer - Out NOW (PEGI)",
+          "video_id": "uvKAHpIvbl8",
+          "watch_url": "https://www.youtube.com/watch?v=uvKAHpIvbl8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uvKAHpIvbl8",
+          "note": "Trailer published by Control Remedy."
+        },
+        "local_media_page": "2021-03/Control/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Control Ultimate Edition Trailer (Eng ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795524/movie.293x165.jpg?t=1599146533",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/870780/302947/a9fd4106f169a2a8828160ffbfa16aadd7fea059/1750591905/hls_264_master.m3u8?t=1599146533"
+          },
+          {
+            "title": "What is Control Video ENG ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795957/movie.293x165.jpg?t=1597237267",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/870780/303729/fbcaf2833ae6864cd53fde6a9d43a545fe691a19/1750591967/hls_264_master.m3u8?t=1597237267"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=870780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "XCOM®: Chimera Squad",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 882100,
+      "release": {
+        "pc_release_date": "Apr 23, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Firaxis Games"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/882100/",
+        "steam_listing_url": "https://store.steampowered.com/app/882100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/882100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "XCOM: Chimera Squad delivers an all-new story and turn-based tactical combat experience in the XCOM universe.",
+        "source": "https://store.steampowered.com/app/882100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Turn-Based Strategy",
+        "Turn-Based",
+        "Singleplayer",
+        "Aliens",
+        "Sci-fi",
+        "Futuristic",
+        "Tactical",
+        "Turn-Based Combat",
+        "RPG",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=882100"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://gg.deals/game/xcom-chimera-squad/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/xcom-chimera-squad"
+        },
+        "steam": {
+          "positive_percent": 71.4,
+          "review_count": 20673,
+          "positive_count": 14754,
+          "negative_count": 5919,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=882100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 53,
+            "review_count": 26,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/882100/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21.5,
+          "main_plus_extras_hours": 27,
+          "completionist_hours": 64.5,
+          "source": "https://www.dekudeals.com/items/xcom-chimera-squad",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 660,
+        "steam_median_hours": 11.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=882100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Battlestar Galactica Deadlock",
+        "Age of Wonders: Planetfall",
+        "Phoenix Point"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/XCOM®- Chimera Squad",
+        "images": [
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/header.jpg?t=1797629931",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/capsule_231x87.jpg?t=1797629931",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/capsule_184x69.jpg?t=1797629931",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_05da9ecfa48f79eaf04f1efa02043130c81d2b52.1920x1080.jpg?t=1797629931",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_29e66f5367aa6f42db117bf1bd13ef3167ee6be1.1920x1080.jpg?t=1797629931",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_85c538c08dbc74a109dd13f47e14a9678146b1e2.1920x1080.jpg?t=1797629931",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/XCOM®- Chimera Squad/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/882100/ss_73be46336d1c23bacf5cd347ed8743b456c96ff7.1920x1080.jpg?t=1797629931",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "XCOM: Chimera Squad - Game Reveal Trailer",
+          "video_id": "aZnpl3hWfVM",
+          "watch_url": "https://www.youtube.com/watch?v=aZnpl3hWfVM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aZnpl3hWfVM",
+          "note": "Trailer published by XCOM."
+        },
+        "local_media_page": "2021-03/XCOM®- Chimera Squad/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "XCOM: Chimera Squad Gameplay Overview- EN ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781296/movie.293x165.jpg?t=1586872967",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/882100/277736/2435506ecc35fdacb6c9c031d97a95c6f49dcb2e/1750592923/hls_264_master.m3u8?t=1586872967"
+          },
+          {
+            "title": "XCOM: Chimera Squad - EN ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781290/movie.293x165.jpg?t=1586873002",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/882100/277728/3776cc35266ba1a583b56c07c72ca72172dfe11d/1750592910/hls_264_master.m3u8?t=1586873002"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=882100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ELEX",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 411300,
+      "release": {
+        "pc_release_date": "Oct 17, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Piranha Bytes"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/411300/",
+        "steam_listing_url": "https://store.steampowered.com/app/411300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/411300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ELEX is a handcrafted action role-playing experience from the award-winning creators of the Gothic series, set in a brand new post-apocalyptic Science Fantasy universe that puts players into a huge seamless game world full of original characters, mutated creatures, deep moral choices and powerful action.",
+        "source": "https://store.steampowered.com/app/411300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Open World",
+        "Singleplayer",
+        "Post-apocalyptic",
+        "Sci-fi",
+        "Fantasy",
+        "Adventure",
+        "Action",
+        "Third Person",
+        "Gothic",
+        "Story Rich",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=411300"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 67,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/elex?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 61,
+          "source": "https://www.dekudeals.com/items/elex"
+        },
+        "steam": {
+          "positive_percent": 72.5,
+          "review_count": 12468,
+          "positive_count": 9038,
+          "negative_count": 3430,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=411300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 82,
+            "review_count": 29,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/411300/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 27.5,
+          "main_plus_extras_hours": 50.5,
+          "completionist_hours": 85,
+          "source": "https://www.dekudeals.com/items/elex",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 346,
+        "steam_median_hours": 5.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=411300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Middle-earth™: Shadow of War™",
+        "Metro Exodus",
+        "GreedFall"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/ELEX",
+        "images": [
+          {
+            "path": "2021-03/ELEX/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/header.jpg?t=1744710669",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/capsule_231x87.jpg?t=1744710669",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/capsule_184x69.jpg?t=1744710669",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_ca6e4a0a5da94a2002aa7153f80711e40fe6d4f8.1920x1080.jpg?t=1744710669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f6eb4ae0d565c937e720776fd91b7c91d115adae.1920x1080.jpg?t=1744710669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_0ba9793767f5234b04066ea96474d7375bd3d211.1920x1080.jpg?t=1744710669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/ELEX/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411300/ss_f53307d6b7eff854d643dc5a1babe55487e42ba9.1920x1080.jpg?t=1744710669",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "ELEX - Launch Trailer",
+          "video_id": "iKg52Wg6C_E",
+          "watch_url": "https://www.youtube.com/watch?v=iKg52Wg6C_E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/iKg52Wg6C_E",
+          "note": "Trailer published by Piranha Bytes."
+        },
+        "local_media_page": "2021-03/ELEX/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256698163/movie.293x165.jpg?t=1508162076",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/411300/128170/c36123657832206a1b71a258c635d25d3609a81a/1750527018/hls_264_master.m3u8?t=1508162076"
+          },
+          {
+            "title": "CGI Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256686287/movie.293x165.jpg?t=1508484738",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/411300/105738/63b84f257649f44254d644101567453cd6d7e91d/1750526997/hls_264_master.m3u8?t=1508484738"
+          },
+          {
+            "title": "The Berserkers",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256684337/movie.293x165.jpg?t=1498512463",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/411300/100844/f19fe8574b210e76ac42bab4dc92a7047054a190/1750526994/hls_264_master.m3u8?t=1498512463"
+          },
+          {
+            "title": "Unite against the Albs EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697287/movie.293x165.jpg?t=1507191197",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/411300/126543/100464e1698919484295d88110457a69c73fc2f6/1750527012/hls_264_master.m3u8?t=1507191197"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=411300&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Kingdom Two Crowns",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 701160,
+      "release": {
+        "pc_release_date": "Dec 11, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fury Studios",
+          "Coatsink"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/701160/",
+        "steam_listing_url": "https://store.steampowered.com/app/701160/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/701160/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
+        "source": "https://store.steampowered.com/app/701160/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tower Defense",
+        "Minimalist",
+        "City Builder",
+        "Building",
+        "Base-Building",
+        "Singleplayer",
+        "Medieval",
+        "Strategy",
+        "Fantasy",
+        "Co-op",
+        "Atmospheric",
+        "Colony Sim"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=701160"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/kingdom-two-crowns"
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 33968,
+          "positive_count": 30560,
+          "negative_count": 3408,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=701160",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 642,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/701160/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21.5,
+          "main_plus_extras_hours": 29,
+          "completionist_hours": 61.5,
+          "source": "https://www.dekudeals.com/items/kingdom-two-crowns",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 613,
+        "steam_median_hours": 10.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=701160",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warstone TD",
+        "Legion TD 2 - Multiplayer Tower Defense",
+        "Bad North: Jotunn Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Kingdom Two Crowns",
+        "images": [
+          {
+            "path": "2021-03/Kingdom Two Crowns/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/d72cfd4ce3ae1d24e54bf05d6255d56b6e20d5b5/header.jpg?t=1796200664",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/a6b90c7c7f4c869587a8fa91234ae0367526567d/capsule_231x87.jpg?t=1796200664",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/a6b90c7c7f4c869587a8fa91234ae0367526567d/capsule_184x69.jpg?t=1796200664",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_ca9df45386d8ead4a0cf62a16c2524095a610f6c.1920x1080.jpg?t=1796200664",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_fb33eeb33590f492c39c714fd673e059599895a5.1920x1080.jpg?t=1796200664",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_7b16a9ab8f9498ec1a28507120ab3ae7eb7c7217.1920x1080.jpg?t=1796200664",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Kingdom Two Crowns/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_55d314b0e9f6f52a34d03a5851fedbf3f13b3ff8.1920x1080.jpg?t=1796200664",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Kingdom Two Crowns - Launch Trailer",
+          "video_id": "GnqjjY38anQ",
+          "watch_url": "https://www.youtube.com/watch?v=GnqjjY38anQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/GnqjjY38anQ",
+          "note": "Trailer published by Raw Fury."
+        },
+        "local_media_page": "2021-03/Kingdom Two Crowns/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Pharaoh Lands Release EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257533635/0feca9d6d33f680e562c5c0dbcde4843916398ce/movie_600x337.jpg?t=1796200662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/2130729959/52cf2d8b42d6bfb7b7e1c993fcf8395184afbd27/1796200157/hls_264_master.m3u8?t=1796200662"
+          },
+          {
+            "title": "Build Explore Conquer Defend",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409025/955597dd5bee1deffd44b679dde861fd7c50c232/movie_600x337.jpg?t=1787746446",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/1283470261/56260c97eae8ad0496bc46fe695f9df725728012/1787744390/hls_264_master.m3u8?t=1787746446"
+          },
+          {
+            "title": "This is Kingdom Two Crowns",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257034147/movie.293x165.jpg?t=1729278935",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/719209/a62efca8d10612e7775d827a8b84a1e7a40387a0/1750572420/hls_264_master.m3u8?t=1729278935"
+          },
+          {
+            "title": "Kingdom Anniversary 2025 EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257215471/d42727749dc717822a7857b7fc599f2d76ca05b0/movie_600x337.jpg?t=1760089069",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/1925882069/d34b6e6b9e14603480db3df2755595e4a6bc5254/1760083923/hls_264_master.m3u8?t=1760089069"
+          },
+          {
+            "title": "Olympian Trials",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257160614/6ee508d8e02676e784fce56c2507873e2dc0538b/movie_600x337.jpg?t=1750768651",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/99556008/839150ac51afe42774a059ef2e02f1d9d267dee4/1750758636/hls_264_master.m3u8?t=1750768651"
+          },
+          {
+            "title": "KTC: Call of Olympus - Launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257062480/ee5c35994db0acacb14b324e632e67d10e2f04f2/movie_600x337.jpg?t=1729278931",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/767686/623fb3bfe7ca43cf451c28efc5ff4e48c7c49e7b/1750572488/hls_264_master.m3u8?t=1729278931"
+          },
+          {
+            "title": "KTC: Call of Olympus - Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257024475/movie.293x165.jpg?t=1729278951",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/702458/4028caa654b7ee12ec3a60ba9c903c83f2c20231/1750572333/hls_264_master.m3u8?t=1729278951"
+          },
+          {
+            "title": "Kingdom Two Crowns: Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256737692/movie.293x165.jpg?t=1729278961",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/199558/abcb7a852d9899363bd1050e86d6f214d5e2d26b/1750572228/hls_264_master.m3u8?t=1729278961"
+          },
+          {
+            "title": "Kingdom Two Crowns: Challenge Islands",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760548/movie.293x165.jpg?t=1787746451",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/701160/240624/f8019033ac1d4540b0316f1e6a28430f4c465df3/1750572296/hls_264_master.m3u8?t=1787746451"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=701160&cc=us&l=en"
+      }
+    },
+    {
+      "name": "WWE 2K BATTLEGROUNDS",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1142100,
+      "release": {
+        "pc_release_date": "Sep 17, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Saber Interactive"
+        ],
+        "publishers": [
+          "2K"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1142100/",
+        "steam_listing_url": "https://store.steampowered.com/app/1142100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The world of WWE is your battleground with all-new, over the top, in-your-face arcade action as your favorite WWE Superstars and Legends battle it out in outlandish interactive environments.",
+        "source": "https://store.steampowered.com/app/1142100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Action",
+        "Sports",
+        "Fighting",
+        "4 Player Local",
+        "Wrestling",
+        "Cartoony",
+        "Multiplayer",
+        "Arcade"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1142100"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "In-App Purchases",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 58,
+          "source": "https://www.dekudeals.com/items/wwe-2k-battlegrounds"
+        },
+        "steam": {
+          "positive_percent": 57.6,
+          "review_count": 1144,
+          "positive_count": 659,
+          "negative_count": 485,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1142100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 69,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 15,
+          "source": "https://www.dekudeals.com/items/wwe-2k-battlegrounds",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 81,
+        "steam_median_hours": 1.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1142100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boomerang Fu",
+        "Street Fighter V",
+        "DIRT 5"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/WWE 2K BATTLEGROUNDS",
+        "images": [
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/header.jpg?t=1772125445",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/capsule_231x87.jpg?t=1772125445",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/capsule_184x69.jpg?t=1772125445",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/ss_3b61d437bb5fe43fe375e846ad7a3e8ab7368006.1920x1080.jpg?t=1772125445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/ss_6070d19be7b3eb134455b1421d4c11dffcca07e0.1920x1080.jpg?t=1772125445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/ss_cfc2a5b4c64c4fb3f8b35643e7fb764fd89a8595.1920x1080.jpg?t=1772125445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/WWE 2K BATTLEGROUNDS/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142100/ss_49f6cc1cb2530887d27da2a5f7b686a4e48da1c6.1920x1080.jpg?t=1772125445",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "WWE 2K Battlegrounds - Official Trailer | PS4",
+          "video_id": "ujOqTFgFnKQ",
+          "watch_url": "https://www.youtube.com/watch?v=ujOqTFgFnKQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ujOqTFgFnKQ",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-03/WWE 2K BATTLEGROUNDS/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "WWE BATTLEGROUNDS - EN ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792079/movie.293x165.jpg?t=1594225401",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1142100/297175/e2c1f1e73f69076911b08074f92f0270b8ee4918/1751194507/hls_264_master.m3u8?t=1594225401"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1142100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Hotshot Racing",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 609920,
+      "release": {
+        "pc_release_date": "Sep 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sumo Digital Ltd",
+          "Lucky Mountain Games"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/609920/",
+        "steam_listing_url": "https://store.steampowered.com/app/609920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/609920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hotshot Racing is a blisteringly fast arcade-style racing game fusing drift handling, razor-sharp retro visuals and an incredible sense of speed to create an exhilarating driving experience.",
+        "source": "https://store.steampowered.com/app/609920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Racing"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Indie",
+        "Arcade",
+        "Multiplayer",
+        "Split Screen",
+        "Singleplayer",
+        "Local Multiplayer",
+        "Action",
+        "Driving",
+        "Old School",
+        "Retro",
+        "Online Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=609920"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Save Anytime",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/hotshot-racing"
+        },
+        "steam": {
+          "positive_percent": 78.8,
+          "review_count": 1324,
+          "positive_count": 1043,
+          "negative_count": 281,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=609920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 28.5,
+          "source": "https://www.dekudeals.com/items/hotshot-racing",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 125,
+        "steam_median_hours": 2.08,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=609920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "HOT WHEELS UNLEASHED™",
+        "GRIP: Combat Racing",
+        "GRID"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Hotshot Racing",
+        "images": [
+          {
+            "path": "2021-03/Hotshot Racing/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/header.jpg?t=1753707980",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/capsule_231x87.jpg?t=1753707980",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/capsule_184x69.jpg?t=1753707980",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/ss_a205665dcd2ad559a4bd493636667d591a8cb45d.1920x1080.jpg?t=1753707980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/ss_ad5f8a50f80a188258a28471c9870e96e6af25d5.1920x1080.jpg?t=1753707980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/ss_c6768579bdf066ee43d5f2d8a091350ae6066bd4.1920x1080.jpg?t=1753707980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Hotshot Racing/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/609920/ss_23fff0e89697ed2aad2d951022b170b4de177a89.1920x1080.jpg?t=1753707980",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hotshot Racing | Launch Trailer",
+          "video_id": "UkZ6HkpXvj0",
+          "watch_url": "https://www.youtube.com/watch?v=UkZ6HkpXvj0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UkZ6HkpXvj0",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-03/Hotshot Racing/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Hotshot Racing Big Boss Bundle Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256809453/movie.293x165.jpg?t=1606221733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/609920/326506/a556e7096fd02c9645d1a49922f8f7fe51d45a4f/1750561966/hls_264_master.m3u8?t=1606221733"
+          },
+          {
+            "title": "Hotshot Racing Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799659/movie.293x165.jpg?t=1599757337",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/609920/309849/40fda6f75229d0268d3ae0e168b6973f118351aa/1750561954/hls_264_master.m3u8?t=1599757337"
+          },
+          {
+            "title": "Hotshot Racing Pre-order Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798078/movie.293x165.jpg?t=1598551068",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/609920/307274/e0471b18439bf154ee25905ff50967e24680c66d/1750561948/hls_264_master.m3u8?t=1598551068"
+          },
+          {
+            "title": "Hotshot Racing Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775470/movie.293x165.jpg?t=1582724830",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/609920/267432/2a454f11bba4f598c551046a6ca80156a2161895/1750561913/hls_264_master.m3u8?t=1582724830"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=609920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Peaky Blinders: Mastermind",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1013310,
+      "release": {
+        "pc_release_date": "Aug 20, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "FuturLab"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1013310/",
+        "steam_listing_url": "https://store.steampowered.com/app/1013310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Peaky Blinders: Mastermind is a puzzle-adventure game, based on the multi-award-winning TV show. Become the Mastermind as you control key characters and pull off perfectly synchronized plans.",
+        "source": "https://store.steampowered.com/app/1013310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Adventure",
+        "Indie",
+        "Violent",
+        "Puzzle",
+        "Crime",
+        "Time Management",
+        "Singleplayer",
+        "Time Manipulation",
+        "Stealth"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1013310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/peaky-blinders-mastermind"
+        },
+        "steam": {
+          "positive_percent": 77.1,
+          "review_count": 955,
+          "positive_count": 736,
+          "negative_count": 219,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1013310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 11,
+          "source": "https://www.dekudeals.com/items/peaky-blinders-mastermind",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 195,
+        "steam_median_hours": 3.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1013310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "John Wick Hex",
+        "Timelie",
+        "HITMAN™ 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Peaky Blinders- Mastermind",
+        "images": [
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/header.jpg?t=1672419043",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/capsule_231x87.jpg?t=1672419043",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/capsule_184x69.jpg?t=1672419043",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/ss_20d91e84c625e0aa22f37090c640d8a10b10ec6f.1920x1080.jpg?t=1672419043",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/ss_8505100dd9735aee1b314941f6c72ac530107ff2.1920x1080.jpg?t=1672419043",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/ss_ca3b066a6797859d8fcfde0f27982a9a1394ea04.1920x1080.jpg?t=1672419043",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Peaky Blinders- Mastermind/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013310/ss_5731ba9941e1fdfe4f6a7d71f1fe0c02a5322961.1920x1080.jpg?t=1672419043",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Peaky Blinders: Mastermind - Launch Trailer | PS4",
+          "video_id": "-2W4bTnGMfQ",
+          "watch_url": "https://www.youtube.com/watch?v=-2W4bTnGMfQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-2W4bTnGMfQ",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-03/Peaky Blinders- Mastermind/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797029/movie.293x165.jpg?t=1597918506",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1013310/305501/8dbb7bcfb2e216567ab52415c6d881b8841d84db/1751176361/hls_264_master.m3u8?t=1597918506"
+          },
+          {
+            "title": "Date announcement trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794134/movie.293x165.jpg?t=1596113310",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1013310/300739/2ec99262638ddddc8d134f824898e71bacb78ab3/1751176356/hls_264_master.m3u8?t=1596113310"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256782710/movie.293x165.jpg?t=1587560205",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1013310/280282/ab53dbd10dbf1cdd7dda5965eb92cbb06698aefa/1751176354/hls_264_master.m3u8?t=1587560205"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1013310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Cyber Hook",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1130410,
+      "release": {
+        "pc_release_date": "Sep 24, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Blazing Stick"
+        ],
+        "publishers": [
+          "Graffiti Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1130410/",
+        "steam_listing_url": "https://store.steampowered.com/app/1130410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/1130410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Speed through a gorgeous retrowave world using parkour skills and a grappling hook to scale and ride walls in this fast-paced, 3D platformer. Blast enemies, manipulate time and abuse physics to avoid falling to your death.",
+        "source": "https://store.steampowered.com/app/1130410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Indie",
+        "Parkour",
+        "Fast-Paced",
+        "Action",
+        "Time Attack",
+        "First-Person",
+        "Singleplayer",
+        "Platformer",
+        "Retro",
+        "FPS",
+        "1980s"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1130410"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/cyber-hook"
+        },
+        "steam": {
+          "positive_percent": 95.3,
+          "review_count": 3122,
+          "positive_count": 2976,
+          "negative_count": 146,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1130410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 13,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1130410/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 9.5,
+          "source": "https://www.dekudeals.com/items/cyber-hook",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 273,
+        "steam_median_hours": 4.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1130410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Verlet Swing",
+        "The King's Bird",
+        "Youropa"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Cyber Hook",
+        "images": [
+          {
+            "path": "2021-03/Cyber Hook/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/header.jpg?t=1755126094",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/capsule_231x87.jpg?t=1755126094",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/capsule_184x69.jpg?t=1755126094",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/ss_6d3f658371a6649ec9cc23223d491db40965dcd9.1920x1080.jpg?t=1755126094",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/ss_6ca85229b799dd2896f8ed7c0e0270d67eabea8b.1920x1080.jpg?t=1755126094",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/ss_626f924b1c24bc329e216597891b165f3ccfb623.1920x1080.jpg?t=1755126094",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Cyber Hook/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1130410/ss_5dd0d649d16a71d40a641fceb9e842ea1f7e8778.1920x1080.jpg?t=1755126094",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Cyber Hook - Launch Trailer - Nintendo Switch",
+          "video_id": "lyvZcJ8q1rE",
+          "watch_url": "https://www.youtube.com/watch?v=lyvZcJ8q1rE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lyvZcJ8q1rE",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-03/Cyber Hook/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Cyber Hook Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802480/movie.293x165.jpg?t=1601059995",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1130410/314829/1c0ee4f244e1c3b79add56c1c25bd9d7a78b8732/1750625090/hls_264_master.m3u8?t=1601059995"
+          },
+          {
+            "title": "Cyber Hook Announce v2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256777400/movie.293x165.jpg?t=1583794294",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1130410/271032/948a97409ad5ce8ea1a074b2edddf71b73353550/1750625086/hls_264_master.m3u8?t=1583794294"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1130410&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Pesterquest",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1144030,
+      "release": {
+        "pc_release_date": "Sep 4, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "What Pumpkin Games, Inc."
+        ],
+        "publishers": [
+          "Fellow Traveller"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1144030/",
+        "steam_listing_url": "https://store.steampowered.com/app/1144030/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 1.79,
+        "source": "https://store.steampowered.com/app/1144030/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on a quest of epic importance in Pesterquest, a grimsical episodic visual novel adventure set in the darkly funny Homestuck / Hiveswap universe, created by American author and artist Andrew Hussie.",
+        "source": "https://store.steampowered.com/app/1144030/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Adventure",
+        "RPG",
+        "Visual Novel",
+        "Story Rich",
+        "LGBTQ+",
+        "Time Travel",
+        "Comedy",
+        "Funny",
+        "Sci-fi",
+        "Great Soundtrack",
+        "Nudity"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1144030"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Full controller support",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Narrated Game Menus",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.8,
+          "review_count": 1366,
+          "positive_count": 1254,
+          "negative_count": 112,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1144030",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1144030/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/pesterquest",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 629,
+        "steam_median_hours": 10.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1144030",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Milky Way Prince – The Vampire Star",
+        "If Found...",
+        "Vampire: The Masquerade - Shadows of New York"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Pesterquest",
+        "images": [
+          {
+            "path": "2021-03/Pesterquest/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/header.jpg?t=1762180700",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/bb16c64e057c08704848e044defa8b06586e5c1c/capsule_231x87.jpg?t=1762180700",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/bb16c64e057c08704848e044defa8b06586e5c1c/capsule_184x69.jpg?t=1762180700",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/ss_a63791eda0b0d35e425fc19e898b4e8f936a0154.1920x1080.jpg?t=1762180700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/ss_24f0e8dbc556f55258fae82616bac33553f4e13c.1920x1080.jpg?t=1762180700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/ss_8058f4e6792fa9e4e8ea75ed5aa09206e8d371d9.1920x1080.jpg?t=1762180700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Pesterquest/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144030/ss_8e82f179c2bb416444197beba76fa2843f92a63b.1920x1080.jpg?t=1762180700",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pesterquest Trailer - All Platforms",
+          "video_id": "NEJBdJOvgjM",
+          "watch_url": "https://www.youtube.com/watch?v=NEJBdJOvgjM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/NEJBdJOvgjM",
+          "note": "Trailer published by Fellow Traveller."
+        },
+        "local_media_page": "2021-03/Pesterquest/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Season Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779756/movie.293x165.jpg?t=1585754612",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1144030/275306/ccb335482ea5cc970cdf1ed5357e62e62b36db44/1750627288/hls_264_master.m3u8?t=1585754612"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1144030&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Wildfire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 431940,
+      "release": {
+        "pc_release_date": "May 25, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sneaky Bastards"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/431940/",
+        "steam_listing_url": "https://store.steampowered.com/app/431940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/431940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Master the elements in this stealth game where everything burns. Use your elemental powers to start fires, freeze water, and move earth as you outsmart superstitious enemies in this mischievous 2D stealth game.",
+        "source": "https://store.steampowered.com/app/431940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Stealth",
+        "Puzzle Platformer",
+        "Immersive Sim",
+        "Pixel Graphics",
+        "Action",
+        "Supernatural",
+        "Magic",
+        "Atmospheric",
+        "Fantasy",
+        "Controller",
+        "Platformer",
+        "Replay Value"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=431940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Captions available",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wildfire?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/wildfire"
+        },
+        "steam": {
+          "positive_percent": 84.0,
+          "review_count": 457,
+          "positive_count": 384,
+          "negative_count": 73,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=431940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 20.5,
+          "source": "https://www.dekudeals.com/items/wildfire",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 134,
+        "steam_median_hours": 2.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=431940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ageless",
+        "The Occupation",
+        "Spellcaster University"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Wildfire",
+        "images": [
+          {
+            "path": "2021-03/Wildfire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/header.jpg?t=1773699856",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/capsule_231x87.jpg?t=1773699856",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/capsule_184x69.jpg?t=1773699856",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/ss_c270c40fef475306769f9d85547c51ffc4853534.1920x1080.jpg?t=1773699856",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/ss_c68fcdc6484908d929ce5389c30816a4eba605f9.1920x1080.jpg?t=1773699856",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/ss_dff68f352c21868d2e44190ae390ee7bfd236ae4.1920x1080.jpg?t=1773699856",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Wildfire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431940/ss_765b4ff5c4b46abab8e9669285c1d15f99e2e53f.1920x1080.jpg?t=1773699856",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wildfire | Launch Trailer",
+          "video_id": "SEorfx4Rc6Y",
+          "watch_url": "https://www.youtube.com/watch?v=SEorfx4Rc6Y",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SEorfx4Rc6Y",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-03/Wildfire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Wildfire - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786144/movie.293x165.jpg?t=1693977713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431940/287242/dd17dcca73b649d57f9c67065527fdf3d31d303c/1751283840/hls_264_master.m3u8?t=1693977713"
+          },
+          {
+            "title": "Wildfire - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256782853/movie.293x165.jpg?t=1693977717",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431940/280559/3b5d7101ec7bae5ec4b73e58a10d3549b916f2f3/1751283837/hls_264_master.m3u8?t=1693977717"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=431940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Boreal Blade",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 598780,
+      "release": {
+        "pc_release_date": "Nov 12, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frozenbyte"
+        ],
+        "publishers": [
+          "Frozenbyte"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/598780/",
+        "steam_listing_url": "https://store.steampowered.com/app/598780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 3.99,
+        "current_base_game_price": 0.79,
+        "source": "https://store.steampowered.com/app/598780/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Boreal Blade is a team-based melee fighting game with a focus on player vs player combat, combining reactive and tactical gameplay with extraordinary freedom to variate your attacks and develop your unique fighting style.",
+        "source": "https://store.steampowered.com/app/598780/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "Swordplay",
+        "Competitive",
+        "Multiplayer",
+        "Character Customization",
+        "Medieval",
+        "Combat",
+        "Fantasy",
+        "PvP",
+        "Third Person",
+        "Tactical",
+        "Gore"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=598780"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 71.5,
+          "review_count": 449,
+          "positive_count": 321,
+          "negative_count": 128,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=598780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 2,
+          "source": "https://isthereanydeal.com/game/boreal-blade/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 49,
+        "steam_median_hours": 0.82,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=598780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "MORDHAU",
+        "Kingdoms of Amalur: Re-Reckoning",
+        "ELDERBORN"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Boreal Blade",
+        "images": [
+          {
+            "path": "2021-03/Boreal Blade/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/31d90693f267d3113eb54654a0854fd43b8cce20/header.jpg?t=1764158219",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/385282ac79b48cd682e4b1cccc49fdd0c8e5696b/capsule_231x87.jpg?t=1764158219",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/385282ac79b48cd682e4b1cccc49fdd0c8e5696b/capsule_184x69.jpg?t=1764158219",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/ss_c7bb352b453d62b4508534226998764594bd9502.1920x1080.jpg?t=1764158219",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/ss_91bafb499878e80d7f9254b56c99ef7a209281c7.1920x1080.jpg?t=1764158219",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/ss_63b8d35e31aa91e3b1a3cc90b0779abc7903387f.1920x1080.jpg?t=1764158219",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Boreal Blade/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598780/ss_8e1e85541d841d3779a8fd1f447d33076a5ae259.1920x1080.jpg?t=1764158219",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Boreal Blade  - Announcement Trailer",
+          "video_id": "5SmZqbvZlb0",
+          "watch_url": "https://www.youtube.com/watch?v=5SmZqbvZlb0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5SmZqbvZlb0",
+          "note": "Trailer published by FrozenbyteGames."
+        },
+        "local_media_page": "2021-03/Boreal Blade/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Boreal Blade - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758429/movie.293x165.jpg?t=1566993709",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/598780/237099/06772db135c832434600335f7765eddb8843345f/1751108026/hls_264_master.m3u8?t=1566993709"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=598780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ageless",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1210150,
+      "release": {
+        "pc_release_date": "Jul 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "One More Dream Studios"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1210150/",
+        "steam_listing_url": "https://store.steampowered.com/app/1210150/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1210150/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Ageless is a story driven puzzle platformer where you must alter the age of animals and plant life around you to progress. Play as Kiara, a young girl who braves through heartache and loss as she journeys across a mysterious world to discovers its secrets and herself.",
+        "source": "https://store.steampowered.com/app/1210150/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Indie",
+        "Female Protagonist",
+        "Pixel Graphics",
+        "Platformer",
+        "Puzzle Platformer",
+        "Singleplayer",
+        "Story Rich",
+        "2D Platformer",
+        "Precision Platformer",
+        "Side Scroller",
+        "Controller"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1210150"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ageless?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/ageless"
+        },
+        "steam": {
+          "positive_percent": 69.6,
+          "review_count": 56,
+          "positive_count": 39,
+          "negative_count": 17,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1210150",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 68,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 16.5,
+          "source": "https://www.dekudeals.com/items/ageless",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 120,
+        "steam_median_hours": 2.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1210150",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wildfire",
+        "Super Magbot",
+        "Deleveled"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-03/Ageless",
+        "images": [
+          {
+            "path": "2021-03/Ageless/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/header.jpg?t=1797861425",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/capsule_231x87.jpg?t=1797861425",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/capsule_184x69.jpg?t=1797861425",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/ss_e87224f03a3ef38452a51e598a1ad4368ce7f601.1920x1080.jpg?t=1797861425",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/ss_b0008c6ec32394061845ba3f3e7c528cbf55e748.1920x1080.jpg?t=1797861425",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/ss_4e173a58cc2d789bc77a6feb6c03bc7e060f1c50.1920x1080.jpg?t=1797861425",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-03/Ageless/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210150/ss_ad7ff1915473a944779d1e8d88489afdc3bbb564.1920x1080.jpg?t=1797861425",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ageless - Launch Trailer (Nintendo Switch & PC)",
+          "video_id": "P9UwinW0edc",
+          "watch_url": "https://www.youtube.com/watch?v=P9UwinW0edc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/P9UwinW0edc",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2021-03/Ageless/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794605/movie.293x165.jpg?t=1596119177",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1210150/301491/0fff32fd1d6da202f731837f84c1b9a27022d634/1751204538/hls_264_master.m3u8?t=1596119177"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775745/movie.293x165.jpg?t=1582553669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1210150/267907/4f768ad42f984ef233f7efb2e336a3314324d7a1/1751204526/hls_264_master.m3u8?t=1582553669"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/qVNp3/humble-bundle-march-2021-humble-choice-16",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1210150&cc=us&l=en"
+      }
+    }
+  ]
+}

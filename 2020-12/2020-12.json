@@ -1,0 +1,2912 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-12",
+  "retrieved_on": "2026-12-27",
+  "game_count": 14,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/12/humble-choice-for-december-has-14-games-including-children-of-morta-overcooked-2/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Overcooked! 2",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Overcooked! 2 - Surf 'n' Turf",
+          "storefront_url": "https://store.steampowered.com/app/909720/",
+          "regular_price_usd": 5.99
+        },
+        {
+          "name": "Overcooked! 2 - Too Many Cooks Pack",
+          "storefront_url": "https://store.steampowered.com/app/858240/",
+          "regular_price_usd": 2.99
+        }
+      ],
+      "steam_app_id": 728880,
+      "release": {
+        "pc_release_date": "Aug 7, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ghost Town Games Ltd.",
+          "Team17"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/728880/",
+        "steam_listing_url": "https://store.steampowered.com/app/728880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/728880/",
+        "included_content_regular_price": 8.98
+      },
+      "description": {
+        "short": "Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons… it’s time to save the world again!",
+        "source": "https://store.steampowered.com/app/728880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Local Co-Op",
+        "Online Co-Op",
+        "Co-op",
+        "Cooking",
+        "Casual",
+        "Funny",
+        "4 Player Local",
+        "Local Multiplayer",
+        "Indie",
+        "Family Friendly",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=728880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/overcooked!-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/overcooked-2"
+        },
+        "steam": {
+          "positive_percent": 90.7,
+          "review_count": 63433,
+          "positive_count": 57550,
+          "negative_count": 5883,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=728880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 544,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/728880/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 26,
+          "source": "https://www.dekudeals.com/items/overcooked-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 338,
+        "steam_median_hours": 5.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=728880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boomerang Fu",
+        "Epic Chef",
+        "Unrailed!"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Overcooked! 2",
+        "images": [
+          {
+            "path": "2020-12/Overcooked! 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1797850430",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/729e5b5ce6a2c529d104a37baec5bfe555c609e1/capsule_231x87.jpg?t=1797850430",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/729e5b5ce6a2c529d104a37baec5bfe555c609e1/capsule_184x69.jpg?t=1797850430",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/ss_2f84a12e1fe82cca37848bf29d4b8b16e83db03b.1920x1080.jpg?t=1797850430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/ss_7f290dccbdc3c0eb9ded951717bceba5d7455764.1920x1080.jpg?t=1797850430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/ss_652d62549a8a5fdf4f0061e20b16a3cd9a19dc45.1920x1080.jpg?t=1797850430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Overcooked! 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/ss_773917e64738bc879685cff49b8ac6eb4f15ab93.1920x1080.jpg?t=1797850430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Overcooked 2 – Launch Trailer | PS4",
+          "video_id": "uKLb8D36YKk",
+          "watch_url": "https://www.youtube.com/watch?v=uKLb8D36YKk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uKLb8D36YKk",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-12/Overcooked! 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Moon Harvest Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803126/movie.293x165.jpg?t=1601561015",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/728880/316103/1b19211ee13dc4881fae850c036de885578dc15c/1750576130/hls_264_master.m3u8?t=1601561015"
+          },
+          {
+            "title": "SOBO Out Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791674/movie.293x165.jpg?t=1593958372",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/728880/296457/c1f60a04f77fe98f46e5c5f219b359c648b9d670/1750576129/hls_264_master.m3u8?t=1593958372"
+          },
+          {
+            "title": "Gourmet Edition Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781910/movie.293x165.jpg?t=1593958380",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/728880/278989/b4b09555e8d5f74011638e034497437de4c1e707/1750576127/hls_264_master.m3u8?t=1593958380"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724865/movie.293x165.jpg?t=1576578696",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/728880/177329/22678c50c57f165118b50c14397b7b944b4485ce/1750576101/hls_264_master.m3u8?t=1576578696"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=728880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Children of Morta",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 330020,
+      "release": {
+        "pc_release_date": "Sep 3, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dead Mage"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/330020/",
+        "steam_listing_url": "https://store.steampowered.com/app/330020/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 21.99,
+        "current_base_game_price": 3.29,
+        "source": "https://store.steampowered.com/app/330020/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Children of Morta is a story-driven action RPG game about an extraordinary family of heroes. Lead the Bergsons, with all their flaws and virtues, against the forthcoming Corruption. Will you be able to sacrifice everything to save the ones you care for?",
+        "source": "https://store.steampowered.com/app/330020/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Rogue-like",
+        "Pixel Graphics",
+        "Online Co-Op",
+        "Hack and Slash",
+        "Action Roguelike",
+        "Local Co-Op",
+        "RPG",
+        "Rogue-lite",
+        "Dungeon Crawler",
+        "Action",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=330020"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Stats",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/children-of-morta?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/children-of-morta"
+        },
+        "steam": {
+          "positive_percent": 88.7,
+          "review_count": 18710,
+          "positive_count": 16593,
+          "negative_count": 2117,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=330020",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 78,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/330020/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 28.5,
+          "source": "https://www.dekudeals.com/items/children-of-morta",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 273,
+        "steam_median_hours": 4.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=330020",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Going Under",
+        "Voidigo",
+        "Rogue Heroes: Ruins of Tasos"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Children of Morta",
+        "images": [
+          {
+            "path": "2020-12/Children of Morta/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/header.jpg?t=1796732790",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/capsule_231x87.jpg?t=1796732790",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/capsule_184x69.jpg?t=1796732790",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_83a775e3ef93bde16a08d009a0ad1fb1b2a43b76.1920x1080.jpg?t=1796732790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_e7bbfd5607b247a6931f521c397bcd50328d45fc.1920x1080.jpg?t=1796732790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_7e1a090f480f8392e1e1ae019624425a8ded8484.1920x1080.jpg?t=1796732790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Children of Morta/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_35184bb42eaf327d0926a8f437ad37d8b1f30652.1920x1080.jpg?t=1796732790",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Children of Morta is OUT NOW on PC! | Official Launch Trailer",
+          "video_id": "OqSD3aZc5BU",
+          "watch_url": "https://www.youtube.com/watch?v=OqSD3aZc5BU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OqSD3aZc5BU",
+          "note": "Trailer published by 11 bit studios."
+        },
+        "local_media_page": "2020-12/Children of Morta/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Final Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878941/movie.293x165.jpg?t=1685027960",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/330020/448965/9873bfeb7f76606162f6db109331baefc2eaf762/1750509707/hls_264_master.m3u8?t=1685027960"
+          },
+          {
+            "title": "11 facts about Children of Morta",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256915020/movie.293x165.jpg?t=1685027964",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/330020/511747/94282b75d0ca3c845df2abbfb69155c079005eb5/1750509760/hls_264_master.m3u8?t=1685027964"
+          },
+          {
+            "title": "Children of Morta Online Co-Op Release",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256873778/movie.293x165.jpg?t=1685027969",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/330020/439914/9863230a695ea1ba6110b9dd162c20b34dba581c/1750509696/hls_264_master.m3u8?t=1685027969"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=330020&cc=us&l=en"
+      }
+    },
+    {
+      "name": "One Step From Eden",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 960690,
+      "release": {
+        "pc_release_date": "Mar 26, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Thomas Moon Kang"
+        ],
+        "publishers": [
+          "Balor Games",
+          "Maple Whispering Limited"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/960690/",
+        "steam_listing_url": "https://store.steampowered.com/app/960690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/960690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build a powerful deck, cast spells on the fly, battle evolving enemies, find game-changing artifacts, make friends or make enemies, just make it to Eden.",
+        "source": "https://store.steampowered.com/app/960690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Rogue-lite",
+        "Deckbuilding",
+        "Difficult",
+        "Card Battler",
+        "Action",
+        "Replay Value",
+        "Adventure",
+        "Strategy",
+        "Card Game",
+        "Rogue-like",
+        "Action RPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=960690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/one-step-from-eden?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/one-step-from-eden"
+        },
+        "steam": {
+          "positive_percent": 94.3,
+          "review_count": 6058,
+          "positive_count": 5714,
+          "negative_count": 344,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=960690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 19.5,
+          "completionist_hours": 49,
+          "source": "https://www.dekudeals.com/items/one-step-from-eden",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 226,
+        "steam_median_hours": 3.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=960690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "NEOVERSE",
+        "Monster Train",
+        "Nowhere Prophet"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/One Step From Eden",
+        "images": [
+          {
+            "path": "2020-12/One Step From Eden/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/header.jpg?t=1781020092",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/capsule_231x87.jpg?t=1781020092",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/capsule_184x69.jpg?t=1781020092",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/ss_5a35707cf1ba929d4e00f9436a66e77cf02e71bb.1920x1080.jpg?t=1781020092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/ss_feed0dbf03168eed514634d53dcc357238ad2c3b.1920x1080.jpg?t=1781020092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/ss_6a1f20148ca9417b47bd6ae49b411b0ed06fb0b5.1920x1080.jpg?t=1781020092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/One Step From Eden/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/ss_159a41470dfb339f39fe79aac92f6ec032919395.1920x1080.jpg?t=1781020092",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "One Step from Eden - Launch Trailer - Nintendo Switch",
+          "video_id": "0ZZuo7Xpmqs",
+          "watch_url": "https://www.youtube.com/watch?v=0ZZuo7Xpmqs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/0ZZuo7Xpmqs",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2020-12/One Step From Eden/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer 2020",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779034/movie.293x165.jpg?t=1585238406",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/960690/273927/a22d15bfd3fc5d20615f64f1a57b0c86f5bbf0e8/1750601268/hls_264_master.m3u8?t=1585238406"
+          },
+          {
+            "title": "Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775622/movie.293x165.jpg?t=1582179381",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/960690/267675/f8beff430b61cad8a375f5cdfd8d81e4112e43bb/1750601254/hls_264_master.m3u8?t=1582179381"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=960690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Beast Inside",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 792300,
+      "release": {
+        "pc_release_date": "Oct 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Illusion Ray"
+        ],
+        "publishers": [
+          "Illusion Ray"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/792300/",
+        "steam_listing_url": "https://store.steampowered.com/app/792300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/792300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Beast Inside is a unique, gripping twist on thriller and survival horror. Immerse in the story of long-buried secrets, personal tragedies, and madness. Play as two protagonists bounded by dark heritage. Combat the enemies, solve riddles and experience real terror in the 3D-scanned environment.",
+        "source": "https://store.steampowered.com/app/792300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Adventure",
+        "First-Person",
+        "Survival Horror",
+        "Action",
+        "Multiplayer",
+        "Singleplayer",
+        "Psychological Horror",
+        "Indie",
+        "Story Rich",
+        "Survival",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=792300"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-beast-inside?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/the-beast-inside-console-version"
+        },
+        "steam": {
+          "positive_percent": 83.3,
+          "review_count": 10601,
+          "positive_count": 8828,
+          "negative_count": 1773,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=792300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 49,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/792300/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 10.5,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/the-beast-inside-console-version",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 124,
+        "steam_median_hours": 2.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=792300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darkwood",
+        "Hello Neighbor",
+        "The Dark Pictures Anthology: Little Hope"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/The Beast Inside",
+        "images": [
+          {
+            "path": "2020-12/The Beast Inside/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/header.jpg?t=1669227434",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/capsule_231x87.jpg?t=1669227434",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/capsule_184x69.jpg?t=1669227434",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/ss_bd224375b1c57e969b22707d1d8f5e008f890edd.1920x1080.jpg?t=1669227434",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/ss_e6b37df820dafde4cf1d49a5464ed2c0c24857e3.1920x1080.jpg?t=1669227434",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/ss_b1f7ca5343ac8ae592d17fd33e90b7800d434f3a.1920x1080.jpg?t=1669227434",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/The Beast Inside/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792300/ss_2de2fcb5b4753d89b8c6bb4835afbc19eb88bc5f.1920x1080.jpg?t=1669227434",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Beast Inside - Official Console Release Trailer",
+          "video_id": "8cz3vD6ba9k",
+          "watch_url": "https://www.youtube.com/watch?v=8cz3vD6ba9k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8cz3vD6ba9k",
+          "note": "Trailer published by IGN."
+        },
+        "local_media_page": "2020-12/The Beast Inside/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Beast Inside Launch Trailer - action trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764894/movie.293x165.jpg?t=1669222824",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/792300/248558/20e28b0d5c8a3e18aa4aaef5b14bc109902fd969/1751145392/hls_264_master.m3u8?t=1669222824"
+          },
+          {
+            "title": "Second Trailer - hotel",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764340/movie.293x165.jpg?t=1669222828",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/792300/247502/2b5b5f7a2df2a62a2800e3a445c2f2a50752f764/1751145391/hls_264_master.m3u8?t=1669222828"
+          },
+          {
+            "title": "First Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764339/movie.293x165.jpg?t=1669227427",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/792300/247501/0353936c8fac6595f75bc5b743f27c68a9f6bad3/1751145389/hls_264_master.m3u8?t=1669227427"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=792300&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Indivisible",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 421170,
+      "release": {
+        "pc_release_date": "Oct 8, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lab Zero Games"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/421170/",
+        "steam_listing_url": "https://store.steampowered.com/app/421170/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/421170/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Indivisible is a hand drawn action RPG platformer from Lab Zero, creators of the critically acclaimed Skullgirls! Set in a huge fantasy world, Indivisible tells the story of Ajna, a fearless girl with a rebellious streak who sets out on a quest to save everything she knows from being destroyed.",
+        "source": "https://store.steampowered.com/app/421170/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Indie",
+        "Action",
+        "Female Protagonist",
+        "Platformer",
+        "Metroidvania",
+        "Anime",
+        "Hand-drawn",
+        "Turn-Based Combat",
+        "2D",
+        "Singleplayer",
+        "Side Scroller"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=421170"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/indivisible?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/indivisible"
+        },
+        "steam": {
+          "positive_percent": 72.3,
+          "review_count": 2475,
+          "positive_count": 1789,
+          "negative_count": 686,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=421170",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 58,
+            "review_count": 12,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/421170/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.5,
+          "main_plus_extras_hours": 23,
+          "completionist_hours": 27.5,
+          "source": "https://www.dekudeals.com/items/indivisible",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 408,
+        "steam_median_hours": 6.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=421170",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Bloodstained: Ritual of the Night",
+        "8Doors: Arum's Afterlife Adventure",
+        "Minoria"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Indivisible",
+        "images": [
+          {
+            "path": "2020-12/Indivisible/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/header.jpg?t=1793373516",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/capsule_231x87.jpg?t=1793373516",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/capsule_184x69.jpg?t=1793373516",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/ss_28feb815932e53b2ba703aae34cc868b34ef1b07.1920x1080.jpg?t=1793373516",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/ss_a8a9059289d7d31ccbd0f06e6e14ad685865b60c.1920x1080.jpg?t=1793373516",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/ss_459dc421bc1a89bc5ddb9f06a67b1bc20ae6586e.1920x1080.jpg?t=1793373516",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Indivisible/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421170/ss_b6cf0430e2e4dceb9cdf3e2a425e523213fa308a.1920x1080.jpg?t=1793373516",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Indivisible- Launch Trailer | PS4",
+          "video_id": "S5846AJ898U",
+          "watch_url": "https://www.youtube.com/watch?v=S5846AJ898U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/S5846AJ898U",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-12/Indivisible/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764040/movie.293x165.jpg?t=1570546852",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/421170/246772/b460f564f8ad86abcc56cfeca32188b4aaae1d03/1750528792/hls_264_master.m3u8?t=1570546852"
+          },
+          {
+            "title": "Trigger & Titmouse Animated Opening",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762623/movie.293x165.jpg?t=1568997830",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/421170/244128/d79877e27287a0d7cf619783a5ddad5a2f3fcb6c/1750528780/hls_264_master.m3u8?t=1568997830"
+          },
+          {
+            "title": "Release Date & Preorder Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758514/movie.293x165.jpg?t=1565274626",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/421170/237245/2eb15fc428ebe698ee93d2d290d83778ea116c88/1750528771/hls_264_master.m3u8?t=1565274626"
+          },
+          {
+            "title": "Anime Expo Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256690177/movie.293x165.jpg?t=1499988521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/421170/113478/87295b98ec67c12c48f298510cfbe74df107a750/1750528761/hls_264_master.m3u8?t=1499988521"
+          },
+          {
+            "title": "Indivisible Video 1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256658401/movie.293x165.jpg?t=1497287257",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/421170/47189/16a867976ecb30f79bdfeb572499037320f8c054/1750528754/hls_264_master.m3u8?t=1497287257"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=421170&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shining Resonance Refrain",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 809890,
+      "release": {
+        "pc_release_date": "Jul 9, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SEGA"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/809890/",
+        "steam_listing_url": "https://store.steampowered.com/app/809890/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/809890/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Play as Yuma Ilvern and stop the Empire from exploiting the power of the ancient dragons, including the soul of the Shining Dragon within you. With the help of your friends, realize your destiny, save Astoria, and unleash the strength you’ve always had locked away.",
+        "source": "https://store.steampowered.com/app/809890/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Adventure",
+        "Anime",
+        "JRPG",
+        "Action RPG",
+        "Hack and Slash",
+        "Singleplayer",
+        "Dragons",
+        "Story Rich",
+        "Action",
+        "Dating Sim",
+        "Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=809890"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/shining-resonance-refrain?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/shining-resonance-refrain"
+        },
+        "steam": {
+          "positive_percent": 72.2,
+          "review_count": 930,
+          "positive_count": 671,
+          "negative_count": 259,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=809890",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 30,
+          "main_plus_extras_hours": 41.5,
+          "completionist_hours": 64.5,
+          "source": "https://www.dekudeals.com/items/shining-resonance-refrain",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 215,
+        "steam_median_hours": 3.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=809890",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Zwei: The Ilvard Insurrection",
+        "Zwei: The Arges Adventure",
+        "Milky Way Prince – The Vampire Star"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Shining Resonance Refrain",
+        "images": [
+          {
+            "path": "2020-12/Shining Resonance Refrain/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/header.jpg?t=1721827529",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/capsule_231x87.jpg?t=1721827529",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/capsule_184x69.jpg?t=1721827529",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/ss_938fee2fa416765b47d13365382be0ef5bc5c8a1.1920x1080.jpg?t=1721827529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/ss_a51a47db7b9961339d44517974c5ad567795c74b.1920x1080.jpg?t=1721827529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/ss_06e1df708c3f46e2143c4aed7c5223e4a560eb07.1920x1080.jpg?t=1721827529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Shining Resonance Refrain/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/809890/ss_822032d3690504502a3149aacb0455327b523ddf.1920x1080.jpg?t=1721827529",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shining Resonance Refrain Launch Trailer",
+          "video_id": "d8hi7ojfE4c",
+          "watch_url": "https://www.youtube.com/watch?v=d8hi7ojfE4c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/d8hi7ojfE4c",
+          "note": "Trailer published by SEGA."
+        },
+        "local_media_page": "2020-12/Shining Resonance Refrain/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SRR_Launch_Trailer_ESRB_Updated",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722259/movie.293x165.jpg?t=1531222508",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/809890/172390/d90acf917299fd12cc0b3785fd46c6cb128d7e31/1751147458/hls_264_master.m3u8?t=1531222508"
+          },
+          {
+            "title": "Story_Trailer_ESRB_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256720388/movie.293x165.jpg?t=1529510713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/809890/169223/1cadb5a7a41815219c8e3acf6741fef7a6888f54/1751147451/hls_264_master.m3u8?t=1529510713"
+          },
+          {
+            "title": "SR+ Dragons Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256717532/movie.293x165.jpg?t=1527002545",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/809890/164199/098b62e62714341b606efd4a3368ffe10558781d/1751147435/hls_264_master.m3u8?t=1527002545"
+          },
+          {
+            "title": "Heroes Trailer ESRB_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256715055/movie.293x165.jpg?t=1524576628",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/809890/159778/d1adc2ea424e85da2513a5558fdd2e2965d16d14/1751147427/hls_264_master.m3u8?t=1524576628"
+          },
+          {
+            "title": "SR+ Announcement Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256709535/movie.293x165.jpg?t=1519227230",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/809890/148428/ddc0e0fce091d09c515ddd17f94f433fbe6b5870/1751147415/hls_264_master.m3u8?t=1519227230"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=809890&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Zwei: The Arges Adventure",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 427680,
+      "release": {
+        "pc_release_date": "Jan 24, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2001,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nihon Falcom"
+        ],
+        "publishers": [
+          "XSEED Games",
+          "Marvelous USA, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/427680/",
+        "steam_listing_url": "https://store.steampowered.com/app/427680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/427680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Filterless fashionista Pipiro and poindextrous punster Pokkle are ordinary step-siblings facing an ordinary day in their ordinary little burg...until a grand theft macguffin occurs and they decide to become unlikely heroes for cash and glory (in that order). This goes about as well as you’d expect.",
+        "source": "https://store.steampowered.com/app/427680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Action",
+        "Great Soundtrack",
+        "JRPG",
+        "Cute",
+        "Anime",
+        "Action RPG",
+        "Female Protagonist",
+        "2D",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=427680"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/zwei-the-arges-adventure?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/zwei-the-arges-adventure"
+        },
+        "steam": {
+          "positive_percent": 87.8,
+          "review_count": 378,
+          "positive_count": 332,
+          "negative_count": 46,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=427680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/427680/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 23,
+          "completionist_hours": 47.5,
+          "source": "https://www.dekudeals.com/items/zwei-the-arges-adventure",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 105,
+        "steam_median_hours": 1.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=427680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Zwei: The Ilvard Insurrection",
+        "Shining Resonance Refrain",
+        "Valkyria Chronicles 4 Complete Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Zwei- The Arges Adventure",
+        "images": [
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/header.jpg?t=1732150077",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/capsule_231x87.jpg?t=1732150077",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/capsule_184x69.jpg?t=1732150077",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/ss_180d960226164154ca85e5e6c0cb65e291bd97f6.1920x1080.jpg?t=1732150077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/ss_f2b559ee11e02181d224318acb8d601130466b78.1920x1080.jpg?t=1732150077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/ss_2e77dc76768cf9f202f7a35d9b11d67078d4d7c2.1920x1080.jpg?t=1732150077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Arges Adventure/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427680/ss_eeee638116d35daaaf0e1f9d636bb1d1ce377f59.1920x1080.jpg?t=1732150077",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Zwei: The Arges Adventure Gameplay (PC) - XSEED Games",
+          "video_id": "SuwYkfetdVA",
+          "watch_url": "https://www.youtube.com/watch?v=SuwYkfetdVA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SuwYkfetdVA",
+          "note": "Trailer published by XSEEDgames."
+        },
+        "local_media_page": "2020-12/Zwei- The Arges Adventure/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256706860/movie.293x165.jpg?t=1683314968",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427680/143687/d589ad73661d29058763489953ca2d82a3aca839/1751282695/hls_264_master.m3u8?t=1683314968"
+          },
+          {
+            "title": "Launch Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256705707/movie.293x165.jpg?t=1683314972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427680/141487/73f288b2a7edd5189f8b4bac3a3f19e581d17635/1751282694/hls_264_master.m3u8?t=1683314972"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256702251/movie.293x165.jpg?t=1683314977",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427680/135488/2d7e400935d70016f35a00be0d0578c543b37048/1751282692/hls_264_master.m3u8?t=1683314977"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=427680&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Zwei: The Ilvard Insurrection",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 427700,
+      "release": {
+        "pc_release_date": "Oct 31, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2008,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nihon Falcom"
+        ],
+        "publishers": [
+          "XSEED Games",
+          "Marvelous USA, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/427700/",
+        "steam_listing_url": "https://store.steampowered.com/app/427700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/427700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a world where magic and technology exist side by side, vampire princess Alwen must reclaim her ancestral castle and her magic alongside her unlikely ally, treasure hunter Ragna Valentine. They may make for an odd pair, but when they combine their talents, the sky’s the limit!",
+        "source": "https://store.steampowered.com/app/427700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "RPG",
+        "Anime",
+        "Great Soundtrack",
+        "JRPG",
+        "Cute",
+        "Action RPG",
+        "Female Protagonist"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=427700"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/zwei-the-ilvard-insurrection?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/zwei-the-ilvard-insurrection"
+        },
+        "steam": {
+          "positive_percent": 95.5,
+          "review_count": 530,
+          "positive_count": 506,
+          "negative_count": 24,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=427700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 20,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 38.5,
+          "source": "https://www.dekudeals.com/items/zwei-the-ilvard-insurrection",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 206,
+        "steam_median_hours": 3.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=427700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Zwei: The Arges Adventure",
+        "Shining Resonance Refrain",
+        "Valkyria Chronicles 4 Complete Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Zwei- The Ilvard Insurrection",
+        "images": [
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/header.jpg?t=1732150962",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/capsule_231x87.jpg?t=1732150962",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/capsule_184x69.jpg?t=1732150962",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/ss_fde92433a8d082dbffd05dcb4f56c7f6c1f58843.1920x1080.jpg?t=1732150962",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/ss_8d6b400a851adb7d08c2966f0045cf58ff6c5d92.1920x1080.jpg?t=1732150962",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/ss_22a5ae0dc10d402eea6ff67e2517c3db3490739d.1920x1080.jpg?t=1732150962",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Zwei- The Ilvard Insurrection/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427700/ss_1c8e5216ac3814b5becbe18469f40ba3be54619d.1920x1080.jpg?t=1732150962",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Zwei: The Ilvard Insurrection - Alwen",
+          "video_id": "WD4toLQwIf8",
+          "watch_url": "https://www.youtube.com/watch?v=WD4toLQwIf8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WD4toLQwIf8",
+          "note": "Trailer published by XSEEDgames."
+        },
+        "local_media_page": "2020-12/Zwei- The Ilvard Insurrection/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256699834/movie.293x165.jpg?t=1683314512",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427700/131113/1d5b85da51769cb5feea2532d3d3a82b4b308a38/1751284154/hls_264_master.m3u8?t=1683314512"
+          },
+          {
+            "title": "Ragna",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256699819/movie.293x165.jpg?t=1683314517",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427700/131093/7e155e5dd89ee36cfaf5de4a6a21aa3de89fff92/1751282700/hls_264_master.m3u8?t=1683314517"
+          },
+          {
+            "title": "Halloween frights coming",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256698956/movie.293x165.jpg?t=1683314521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427700/129597/0fa355850627427c643b0d4bab78316d20fecaf4/1751282696/hls_264_master.m3u8?t=1683314521"
+          },
+          {
+            "title": "E3 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256694961/movie.293x165.jpg?t=1683314525",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/427700/122148/ca3a30354ac1b04714ad4ded2d6199752dbeec8c/1751282696/hls_264_master.m3u8?t=1683314525"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=427700&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Tabletop Playground",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 838410,
+      "release": {
+        "pc_release_date": "May 15, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": true
+      },
+      "credits": {
+        "developers": [
+          "Plasticity Studios"
+        ],
+        "publishers": [
+          "Modularity"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/838410/",
+        "steam_listing_url": "https://store.steampowered.com/app/838410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/838410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The modern digital tabletop game for fans and creators! Featuring deep customization and choice, enjoy more immersive tabletop sessions with friends than ever before. Build new rule sets for traditional games, play custom-made games by the community or create your own and share them with the world.",
+        "source": "https://store.steampowered.com/app/838410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy",
+        "Early Access"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Simulation",
+        "Strategy",
+        "Casual",
+        "Tabletop",
+        "VR",
+        "Board Game",
+        "Early Access",
+        "Moddable",
+        "Multiplayer",
+        "Card Game",
+        "Sandbox"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=838410"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Tracked Controller Support",
+          "VR Supported",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Includes level editor",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 80.0,
+          "review_count": 125,
+          "positive_count": 100,
+          "negative_count": 25,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=838410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 0.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 1.5,
+          "source": "https://www.dekudeals.com/items/tabletop-playground",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 76,
+        "steam_median_hours": 1.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=838410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Chess Ultra",
+        "Wingspan",
+        "Nowhere Prophet"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Tabletop Playground",
+        "images": [
+          {
+            "path": "2020-12/Tabletop Playground/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/header.jpg?t=1766141533",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/capsule_231x87.jpg?t=1766141533",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/capsule_184x69.jpg?t=1766141533",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/ss_60e027dd7606a4bdf1400f639edd15b9ecc0d18d.1920x1080.jpg?t=1766141533",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/ss_fedb582dc3e4eaca50161476585b0329ffb02578.1920x1080.jpg?t=1766141533",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/ss_7f0f2513bcfc9c1b169c9bf849661a6fa9d6a262.1920x1080.jpg?t=1766141533",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Tabletop Playground/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/838410/ss_450bf9cb6abdebc860b2a32a1009f711d8ce06c9.1920x1080.jpg?t=1766141533",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": null,
+        "local_media_page": "2020-12/Tabletop Playground/trailer.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Tabletop Playground Early Access Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784453/movie.293x165.jpg?t=1588769076",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/838410/283644/303fcb5b8151585c7bad0a796afd4352e87c0661/1751150900/hls_264_master.m3u8?t=1588769076"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746358/movie.293x165.jpg?t=1568796317",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/838410/215262/26f3b5c985a4e3aa9bff7158849902ffc9977434/1751150899/hls_264_master.m3u8?t=1568796317"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=838410&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Frog Detective 1: The Haunted Island",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 963000,
+      "release": {
+        "pc_release_date": "Nov 22, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Grace Bruxner",
+          "Thomas Bowker"
+        ],
+        "publishers": [
+          "worm club",
+          "SUPERHOT PRESENTS"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/963000/",
+        "steam_listing_url": "https://store.steampowered.com/app/963000/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/963000/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You're a detective, and a frog, and it's time to solve a mystery.",
+        "source": "https://store.steampowered.com/app/963000/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Comedy",
+        "Short",
+        "Casual",
+        "Funny",
+        "Cute",
+        "Detective",
+        "Mystery",
+        "Relaxing",
+        "Colorful",
+        "Investigation",
+        "Exploration",
+        "Walking Simulator"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=963000"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-haunted-island-a-frog-detective-game?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/frog-detective-1-the-haunted-island"
+        },
+        "steam": {
+          "positive_percent": 94.0,
+          "review_count": 3045,
+          "positive_count": 2862,
+          "negative_count": 183,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=963000",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 18,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/963000/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 0.5,
+          "main_plus_extras_hours": 1,
+          "completionist_hours": 1,
+          "source": "https://www.dekudeals.com/items/frog-detective-1-the-haunted-island",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 42,
+        "steam_median_hours": 0.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=963000",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frog Detective 2: The Case of the Invisible Wizard",
+        "The Suicide of Rachel Foster",
+        "Kill It With Fire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Frog Detective 1- The Haunted Island",
+        "images": [
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/header.jpg?t=1746201247",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/capsule_231x87.jpg?t=1746201247",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/capsule_184x69.jpg?t=1746201247",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/ss_481ae2fef229e200d82beacbe4f3d0175dd89c40.1920x1080.jpg?t=1746201247",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/ss_6d6244720e610fb4126fd9f54439d5ae589c1a36.1920x1080.jpg?t=1746201247",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/ss_2a9357849b9740f22b3b2633d2012b2b9ccf1e7d.1920x1080.jpg?t=1746201247",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 1- The Haunted Island/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/963000/ss_b28cf3b77bc8b20c385972d743bca33745642eed.1920x1080.jpg?t=1746201247",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Haunted Island, a Frog Detective Game [GAMEPLAY TRAILER]",
+          "video_id": "QzHDU47MeRk",
+          "watch_url": "https://www.youtube.com/watch?v=QzHDU47MeRk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QzHDU47MeRk",
+          "note": "Trailer published by Grace Bruxner."
+        },
+        "local_media_page": "2020-12/Frog Detective 1- The Haunted Island/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256732355/movie.293x165.jpg?t=1684379505",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/963000/190697/0026823b667b777cbdbb0b56e1d82e0e52c613a6/1750601781/hls_264_master.m3u8?t=1684379505"
+          },
+          {
+            "title": "Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256731967/movie.293x165.jpg?t=1684379509",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/963000/189999/96002a27bbc9848be89fe52fd1ed5aff56683532/1750601779/hls_264_master.m3u8?t=1684379509"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=963000&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Frog Detective 2: The Case of the Invisible Wizard",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1047220,
+      "release": {
+        "pc_release_date": "Dec 9, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Grace Bruxner",
+          "Thomas Bowker"
+        ],
+        "publishers": [
+          "worm club",
+          "SUPERHOT PRESENTS"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1047220/",
+        "steam_listing_url": "https://store.steampowered.com/app/1047220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1047220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You're a detective, and a frog, and it's time to solve a mystery. Also there's a wizard.",
+        "source": "https://store.steampowered.com/app/1047220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Comedy",
+        "Casual",
+        "Short",
+        "Funny",
+        "Detective",
+        "Cute",
+        "Mystery",
+        "Colorful",
+        "Investigation",
+        "Relaxing",
+        "Exploration",
+        "Point & Click"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1047220"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/frog-detective-2-the-case-of-the-invisible-wizard?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/frog-detective-2-the-case-of-the-invisible-wizard"
+        },
+        "steam": {
+          "positive_percent": 97.5,
+          "review_count": 1326,
+          "positive_count": 1293,
+          "negative_count": 33,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1047220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 98,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1,
+          "main_plus_extras_hours": 1.5,
+          "completionist_hours": 1.5,
+          "source": "https://www.dekudeals.com/items/frog-detective-2-the-case-of-the-invisible-wizard",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 44,
+        "steam_median_hours": 0.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1047220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frog Detective 1: The Haunted Island",
+        "TSIOQUE",
+        "A Case of Distrust"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Frog Detective 2- The Case of the Invisible Wizard",
+        "images": [
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/header.jpg?t=1746201438",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/capsule_231x87.jpg?t=1746201438",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/capsule_184x69.jpg?t=1746201438",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/ss_244b6ed29aced06620e397819538986f5c14d57f.1920x1080.jpg?t=1746201438",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/ss_94e69c3a46b69d82a54217bcdf90e2b84cff4502.1920x1080.jpg?t=1746201438",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/ss_949a114f52bdf8a03c499bdd44fb5d30233ec109.1920x1080.jpg?t=1746201438",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1047220/ss_de16936784d8fd8c3fb20fbffa365242bd8bc652.1920x1080.jpg?t=1746201438",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": null,
+        "local_media_page": "2020-12/Frog Detective 2- The Case of the Invisible Wizard/trailer.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256768878/movie.293x165.jpg?t=1684379613",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1047220/255710/89c826ad50a15b088bacf6f8bc056fe6e013bfdb/1750609780/hls_264_master.m3u8?t=1684379613"
+          },
+          {
+            "title": "Teaser trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256756662/movie.293x165.jpg?t=1684379617",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1047220/233950/05cf38572efc50fe8923236a28968f70111c6829/1750609775/hls_264_master.m3u8?t=1684379617"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1047220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Still There",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1063490,
+      "release": {
+        "pc_release_date": "Nov 20, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "GhostShark"
+        ],
+        "publishers": [
+          "Iceberg Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1063490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1063490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.69,
+        "source": "https://store.steampowered.com/app/1063490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Every day is the same on the faraway Bento space-lighthouse - until a mysterious radio message breaks through. Evade the past, welcome oblivion, make the perfect Italian coffee. Still There is a psychological adventure game about grief, technical puzzles, wacky AIs and dark humour. How far is far enough?",
+        "source": "https://store.steampowered.com/app/1063490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Point & Click",
+        "Adventure",
+        "Emotional",
+        "Story Rich",
+        "Space",
+        "Psychological",
+        "Sci-fi",
+        "Atmospheric",
+        "Puzzle",
+        "Singleplayer",
+        "Mystery",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1063490"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/still-there?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/still-there"
+        },
+        "steam": {
+          "positive_percent": 87.3,
+          "review_count": 779,
+          "positive_count": 680,
+          "negative_count": 99,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1063490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/still-there",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 108,
+        "steam_median_hours": 1.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1063490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Eliza",
+        "The Stillness of the Wind",
+        "TSIOQUE"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Still There",
+        "images": [
+          {
+            "path": "2020-12/Still There/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/header.jpg?t=1725031772",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/capsule_231x87.jpg?t=1725031772",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/capsule_184x69.jpg?t=1725031772",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/ss_88f6f9f3468eec17058eecc979b21ef8b04b31ff.1920x1080.jpg?t=1725031772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/ss_024dc84e5203c7dd741442447c6d2d3405eb1fb6.1920x1080.jpg?t=1725031772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/ss_817c41589bb8edda66103e5e3995b8cdb6f7a800.1920x1080.jpg?t=1725031772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Still There/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063490/ss_4c257b4b9a5f8cac85970a52a4c06e591bc7452f.1920x1080.jpg?t=1725031772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Still There - Announcement Trailer",
+          "video_id": "733Fx_h8FIk",
+          "watch_url": "https://www.youtube.com/watch?v=733Fx_h8FIk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/733Fx_h8FIk",
+          "note": "Trailer published by Iceberg Interactive."
+        },
+        "local_media_page": "2020-12/Still There/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Still There - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758536/movie.293x165.jpg?t=1565270057",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1063490/237289/f6d494d11579199fdb7d11c1881398e2a7c43eb5/1751183399/hls_264_master.m3u8?t=1565270057"
+          },
+          {
+            "title": "Still There - Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751467/movie.293x165.jpg?t=1558969277",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1063490/224685/4006c2314aa297c39eccbdecbb7d9bf641d4b9cb/1751183399/hls_264_master.m3u8?t=1558969277"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1063490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Struggling",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1035560,
+      "release": {
+        "pc_release_date": "Aug 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Chasing Rats Games"
+        ],
+        "publishers": [
+          "Frontier Foundry"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1035560/",
+        "steam_listing_url": "https://store.steampowered.com/app/1035560/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1035560/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Struggling is a physics-based co-op platformer with a twisted spin on teamwork. Control the arms of a squishy abomination and lead it through a deranged world.",
+        "source": "https://store.steampowered.com/app/1035560/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Funny",
+        "Co-op",
+        "Physics",
+        "Psychological Horror",
+        "Adventure",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Multiplayer",
+        "Co-op Campaign",
+        "Cartoony",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1035560"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 65,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/struggling?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/struggling"
+        },
+        "steam": {
+          "positive_percent": 93.2,
+          "review_count": 398,
+          "positive_count": 371,
+          "negative_count": 27,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1035560",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 8.5,
+          "completionist_hours": 11,
+          "source": "https://www.dekudeals.com/items/struggling",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 150,
+        "steam_median_hours": 2.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1035560",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Heave Ho",
+        "Trine 4: The Nightmare Prince",
+        "Overcooked! 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Struggling",
+        "images": [
+          {
+            "path": "2020-12/Struggling/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/header.jpg?t=1725377739",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/capsule_231x87.jpg?t=1725377739",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/capsule_184x69.jpg?t=1725377739",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/ss_a76269921b6ee82b61d7c71c2e6eed559a9c1e57.1920x1080.jpg?t=1725377739",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/ss_6ccbd217f99fb23c90509a08c104659c0e7a1663.1920x1080.jpg?t=1725377739",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/ss_b041d620c47d53b6f1cd0dc7b22fa5cceb87950a.1920x1080.jpg?t=1725377739",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Struggling/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1035560/ss_83a488d9638032ea8753d3f6f7df1e9e95abcf43.1920x1080.jpg?t=1725377739",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Struggling - Launch Trailer",
+          "video_id": "LeHvc7B8zeQ",
+          "watch_url": "https://www.youtube.com/watch?v=LeHvc7B8zeQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LeHvc7B8zeQ",
+          "note": "Trailer published by Frontier."
+        },
+        "local_media_page": "2020-12/Struggling/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB_Launch_Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798717/movie.293x165.jpg?t=1710935606",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1035560/308303/22307b6df48570f7eb7253aeeae4bfccfa01c1af/1751179470/hls_264_master.m3u8?t=1710935606"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1035560&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Path of Giants",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1181400,
+      "release": {
+        "pc_release_date": "Feb 14, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Journey Bound Games"
+        ],
+        "publishers": [
+          "Journey Bound Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1181400/",
+        "steam_listing_url": "https://store.steampowered.com/app/1181400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 8.99,
+        "current_base_game_price": 3.59,
+        "source": "https://store.steampowered.com/app/1181400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Path of Giants is a serene puzzle adventure that follows three adorable explorers as they take on an icy mountain full of trials in search of a lost treasure. Control three characters, use their teamwork, leave no one behind, and hopefully find some gold!",
+        "source": "https://store.steampowered.com/app/1181400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Casual",
+        "Adventure",
+        "Puzzle",
+        "Singleplayer",
+        "Snow",
+        "Relaxing",
+        "Family Friendly",
+        "Beautiful",
+        "Stylized",
+        "Fantasy",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1181400"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 97.6,
+          "review_count": 419,
+          "positive_count": 409,
+          "negative_count": 10,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1181400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 4,
+          "source": "https://isthereanydeal.com/game/path-of-giants/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 213,
+        "steam_median_hours": 3.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1181400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Winter",
+        "GRIS",
+        "TOHU"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-12/Path of Giants",
+        "images": [
+          {
+            "path": "2020-12/Path of Giants/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/header.jpg?t=1584030952",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/capsule_231x87.jpg?t=1584030952",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/capsule_184x69.jpg?t=1584030952",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/ss_0beacdc260205c4cd7a3b492626e19405de67e5d.1920x1080.jpg?t=1584030952",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/ss_23a8250400bc8adb06c863b5937b4f304f8ff215.1920x1080.jpg?t=1584030952",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/ss_36a900ab46887808b9728d0c29897b48355a2dc5.1920x1080.jpg?t=1584030952",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-12/Path of Giants/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181400/ss_1bde57bfcb13f7b0e9ab8bac43a7eec8ab6c8cde.1920x1080.jpg?t=1584030952",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Path of Giants - Release Trailer - Out Now!",
+          "video_id": "a8xCO1W4ZB4",
+          "watch_url": "https://www.youtube.com/watch?v=a8xCO1W4ZB4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/a8xCO1W4ZB4",
+          "note": "Trailer published by Journey Bound Games."
+        },
+        "local_media_page": "2020-12/Path of Giants/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765726/movie.293x165.jpg?t=1579572463",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1181400/250017/2147557bd5599d3b15046444dcf3f5a04576a112/1751200028/hls_264_master.m3u8?t=1579572463"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/2vg6w/humble-bundle-december-2020-humble-choice-13-tabletop-playground-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1181400&cc=us&l=en"
+      }
+    }
+  ]
+}

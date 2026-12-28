@@ -1,0 +1,2493 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-12",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2021/12/new-humble-choice-and-multiple-humble-bundles-are-live/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Maneater",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 629820,
+      "release": {
+        "pc_release_date": "May 25, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tripwire Interactive"
+        ],
+        "publishers": [
+          "Tripwire Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/629820/",
+        "steam_listing_url": "https://store.steampowered.com/app/629820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/629820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience the ultimate power fantasy as the apex predator of the seas - a giant Shark! Terrorize the coastal waterways. Tear swimmers and divers limb from limb, give the humans a reason to fear you!",
+        "source": "https://store.steampowered.com/app/629820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Dark Humor",
+        "Violent",
+        "Underwater",
+        "Nature",
+        "Gore",
+        "RPG",
+        "Villain Protagonist",
+        "Singleplayer",
+        "Hack and Slash",
+        "Exploration",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=629820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/maneater?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/maneater"
+        },
+        "steam": {
+          "positive_percent": 87.5,
+          "review_count": 22860,
+          "positive_count": 20008,
+          "negative_count": 2852,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=629820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 420,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/629820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 10,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/maneater",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 320,
+        "steam_median_hours": 5.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=629820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Ancestors: The Humankind Odyssey",
+        "Middle-earth™: Shadow of War™",
+        "Darksiders III"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Maneater",
+        "images": [
+          {
+            "path": "2021-12/Maneater/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/header.jpg?t=1789673023",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/capsule_231x87.jpg?t=1789673023",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/capsule_184x69.jpg?t=1789673023",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/ss_12d1382dd1c06bfcfa7d05a79e13fc67ec5e2ca8.1920x1080.jpg?t=1789673023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/ss_2450b7f0433dc220a544403c03d0e8f59f401154.1920x1080.jpg?t=1789673023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/ss_8b51b5c1002fc1a2ff99b55a9dd987751a01557c.1920x1080.jpg?t=1789673023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Maneater/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/ss_ef257cb0b9a1dbbfdeadff91e4a082af17ec074b.1920x1080.jpg?t=1789673023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Maneater - Official Launch Trailer",
+          "video_id": "2UIc5hRNSwk",
+          "watch_url": "https://www.youtube.com/watch?v=2UIc5hRNSwk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2UIc5hRNSwk",
+          "note": "Trailer published by Epic Games."
+        },
+        "local_media_page": "2021-12/Maneater/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Maneater Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835669/movie.293x165.jpg?t=1621951183",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629820/371486/3d1c538a510754f3e274a5705b86dac71f174697/1750564160/hls_264_master.m3u8?t=1621951183"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=629820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "MORDHAU",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 629760,
+      "release": {
+        "pc_release_date": "Apr 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Triternion"
+        ],
+        "publishers": [
+          "Triternion"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/629760/",
+        "steam_listing_url": "https://store.steampowered.com/app/629760/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/629760/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "MORDHAU is a multiplayer medieval slasher. Create your mercenary and fight in brutal battles where you will experience fast paced combat, castle sieges, cavalry charges, and more.",
+        "source": "https://store.steampowered.com/app/629760/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Medieval",
+        "Multiplayer",
+        "First-Person",
+        "Gore",
+        "Swordplay",
+        "PvP",
+        "Online Co-Op",
+        "Action",
+        "Fighting",
+        "Hack and Slash",
+        "PvE",
+        "Character Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=629760"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Valve Anti-Cheat enabled",
+          "Stats",
+          "Remote Play on Phone",
+          "Remote Play on Tablet"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/mordhau?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/mordhau"
+        },
+        "steam": {
+          "positive_percent": 80.3,
+          "review_count": 91653,
+          "positive_count": 73571,
+          "negative_count": 18082,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=629760",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 67,
+            "review_count": 76,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/629760/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 72,
+          "completionist_hours": 176,
+          "source": "https://isthereanydeal.com/game/mordhau/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 875,
+        "steam_median_hours": 14.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=629760",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boreal Blade",
+        "ELDERBORN",
+        "Ghostrunner"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/MORDHAU",
+        "images": [
+          {
+            "path": "2021-12/MORDHAU/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/header.jpg?t=1777933284",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/a3c23c764d4e2184322980bc8e40f69dafb99e2a/capsule_231x87.jpg?t=1777933284",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/a3c23c764d4e2184322980bc8e40f69dafb99e2a/capsule_184x69.jpg?t=1777933284",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/ss_d031d26f307b988aa27718faebfc7ae28cf3c886.1920x1080.jpg?t=1777933284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/ss_ce604b8561e7d1cb26ddf74e3db97d94662e2d5b.1920x1080.jpg?t=1777933284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/ss_042536debecd5fc19600e55a5cd95989f7e94c9f.1920x1080.jpg?t=1777933284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/MORDHAU/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629760/ss_9c1cfefb44d683696dd9e43fc3d1029a36031e9f.1920x1080.jpg?t=1777933284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mordhau - Official Trailer",
+          "video_id": "nFpoDlH6Sxs",
+          "watch_url": "https://www.youtube.com/watch?v=nFpoDlH6Sxs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nFpoDlH6Sxs",
+          "note": "Trailer published by TRITERNION."
+        },
+        "local_media_page": "2021-12/MORDHAU/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "MORDHAU - Demon Horde",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257019522/movie.293x165.jpg?t=1714391407",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629760/693539/514970715eda030578d7379e28b21bc8686f3563/1750564153/hls_264_master.m3u8?t=1714391407"
+          },
+          {
+            "title": "MORDHAU - Eastern Invasion",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256866116/movie.293x165.jpg?t=1640107068",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629760/426500/789f0cff68a42662e69f742559e235d6e3cb958a/1750564148/hls_264_master.m3u8?t=1640107068"
+          },
+          {
+            "title": "MORDHAU - Ranked 3v3 Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256801805/movie.293x165.jpg?t=1600692704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629760/313581/4712548178058f4215a2d403249221eb855dad5c/1750564142/hls_264_master.m3u8?t=1600692704"
+          },
+          {
+            "title": "MORDHAU - Major Update: Castello & Mountain Peak",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256778329/movie.293x165.jpg?t=1584468262",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629760/272561/b042674c8f34583eeb11fc1644d3a6145237f015/1750564134/hls_264_master.m3u8?t=1584468262"
+          },
+          {
+            "title": "MORDHAU - Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748400/movie.293x165.jpg?t=1555606059",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/629760/218987/9eaf5de69f1f004497733a287d4777847834a2f3/1750564133/hls_264_master.m3u8?t=1555606059"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=629760&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Endzone - A World Apart",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 933820,
+      "release": {
+        "pc_release_date": "Mar 18, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gentlymad Studios"
+        ],
+        "publishers": [
+          "Assemble Entertainment",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/933820/",
+        "steam_listing_url": "https://store.steampowered.com/app/933820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/933820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Endzone is a post-apocalyptic survival city builder, where you start a new civilization with a group of people after an ecological disaster. Build them a new home and ensure their survival in a shattered world, threatened by constant radiation, toxic rain, sandstorms and droughts.",
+        "source": "https://store.steampowered.com/app/933820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Survival",
+        "Strategy",
+        "Post-apocalyptic",
+        "Simulation",
+        "Base-Building",
+        "Indie",
+        "Colony Sim",
+        "Building",
+        "Sandbox",
+        "Management",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=933820"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Captions available",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/endzone-a-world-apart?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/endzone-a-world-apart"
+        },
+        "steam": {
+          "positive_percent": 76.2,
+          "review_count": 8367,
+          "positive_count": 6373,
+          "negative_count": 1994,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=933820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 41,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/933820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22.5,
+          "main_plus_extras_hours": 47.5,
+          "completionist_hours": 80,
+          "source": "https://www.dekudeals.com/items/endzone-a-world-apart",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 284,
+        "steam_median_hours": 4.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=933820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "Surviving the Aftermath",
+        "Aven Colony"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Endzone - A World Apart",
+        "images": [
+          {
+            "path": "2021-12/Endzone - A World Apart/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/header.jpg?t=1793719254",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/capsule_231x87.jpg?t=1793719254",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/capsule_184x69.jpg?t=1793719254",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/ss_04932227976f235dccd25a6754c0c9ae6d0c8558.1920x1080.jpg?t=1793719254",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/ss_319e63c7c36bd2c1c3e17eeba92eac99436da565.1920x1080.jpg?t=1793719254",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/ss_79741eaef478117a57a7c5124f6b3dab2d75f4af.1920x1080.jpg?t=1793719254",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Endzone - A World Apart/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933820/ss_7ebd405a994c22dd4705fc9e201aa501d6a5df35.1920x1080.jpg?t=1793719254",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Endzone - A World Apart | Full Release Trailer | EN",
+          "video_id": "O7eLGc0judo",
+          "watch_url": "https://www.youtube.com/watch?v=O7eLGc0judo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/O7eLGc0judo",
+          "note": "Trailer published by Assemble Entertainment."
+        },
+        "local_media_page": "2021-12/Endzone - A World Apart/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Release Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826453/movie.293x165.jpg?t=1616085191",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/354996/e02f52e0123330b94c127b390358a79ce0e66349/1751165854/hls_264_master.m3u8?t=1616085191"
+          },
+          {
+            "title": "Early Access Journey",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256823756/movie.293x165.jpg?t=1614255393",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/350257/d1244a6c1825059ef459c52277e1af7a479952c6/1751165853/hls_264_master.m3u8?t=1614255393"
+          },
+          {
+            "title": "Trailer #13 Collect & Explore",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820088/movie.293x165.jpg?t=1614264467",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/343961/d0ab78ba0f9405c35e62a6edb184f188229172f8/1751165852/hls_264_master.m3u8?t=1614264467"
+          },
+          {
+            "title": "Trailer #12 Research Equipment",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256814288/movie.293x165.jpg?t=1608049027",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/334323/313fefad8a61f7c6ca403f430f054b10ef1e7afa/1751165852/hls_264_master.m3u8?t=1608049027"
+          },
+          {
+            "title": "Trailer #11 Livestock",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256811803/movie.293x165.jpg?t=1606827255",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/330582/9037230e6fbca613bc646867e06be8142b5ce0dd/1751165852/hls_264_master.m3u8?t=1606827255"
+          },
+          {
+            "title": "Trailer #10 Trade & Barter",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256807318/movie.293x165.jpg?t=1603987546",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/322964/bd6ac654016e2a0e8bb22ef0d624d79464620645/1751165850/hls_264_master.m3u8?t=1603987546"
+          },
+          {
+            "title": "Trailer #9 Leadership",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802316/movie.293x165.jpg?t=1602836647",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/314526/34d4125eba0b40d70290d7c3b7dd15d63ce4d908/1751165849/hls_264_master.m3u8?t=1602836647"
+          },
+          {
+            "title": "Trailer #8 A New Civilization",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798778/movie.293x165.jpg?t=1602836655",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/308388/b9281abb5d86965f013f215d67f78aee9d5bc00b/1751165848/hls_264_master.m3u8?t=1602836655"
+          },
+          {
+            "title": "Trailer #7 Radiation Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256794234/movie.293x165.jpg?t=1602836662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/300940/c24b192656fbc21204e3c152f7e8d029bc0f533c/1751165846/hls_264_master.m3u8?t=1602836662"
+          },
+          {
+            "title": "Trailer #6 Technology",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256790636/movie.293x165.jpg?t=1602836670",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/294614/8ae3d891e803cce16e15c0b3a19798656899ece0/1751165846/hls_264_master.m3u8?t=1602836670"
+          },
+          {
+            "title": "Trailer #5 Scenarios",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787710/movie.293x165.jpg?t=1602836678",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/290029/084c5677e4160841c7dfb18bff6f5fbedf61bc7b/1751165845/hls_264_master.m3u8?t=1602836678"
+          },
+          {
+            "title": "Feature Trailer #4 Expeditions",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781851/movie.293x165.jpg?t=1602836685",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/278851/0d72574c5ce1c5ef7f1a4e48129384947c110d89/1751165844/hls_264_master.m3u8?t=1602836685"
+          },
+          {
+            "title": "Release Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256780633/movie.293x165.jpg?t=1598551618",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/933820/276595/1d5da3c65b24500031ebeafce1645bd4f1b43361/1751165842/hls_264_master.m3u8?t=1598551618"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=933820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Beyond The Wire",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1058650,
+      "release": {
+        "pc_release_date": "Aug 31, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Redstone Interactive"
+        ],
+        "publishers": [
+          "Offworld"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1058650/",
+        "steam_listing_url": "https://store.steampowered.com/app/1058650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1058650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Set in the muddy trenches of WW1, Beyond The Wire is a 50v50 multiplayer FPS that immerses players in the desperate & brutal circumstances of the Great War. Featuring an arsenal of historic weapons, ten massive maps, ten playable factions, era-specific tanks, & a brutal melee combat system.",
+        "source": "https://store.steampowered.com/app/1058650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Massively Multiplayer",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "FPS",
+        "War",
+        "World War I",
+        "Military",
+        "PvP",
+        "Shooter",
+        "First-Person",
+        "Tanks",
+        "Historical",
+        "Strategy",
+        "Action",
+        "Realistic"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1058650"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 68.8,
+          "review_count": 5241,
+          "positive_count": 3604,
+          "negative_count": 1637,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1058650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": null,
+          "scope": null
+        },
+        "steam_median_minutes": 314,
+        "steam_median_hours": 5.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1058650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hell Let Loose",
+        "Iron Harvest",
+        "Men of War: Assault Squad 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Beyond The Wire",
+        "images": [
+          {
+            "path": "2021-12/Beyond The Wire/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/header.jpg?t=1707462227",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/capsule_231x87.jpg?t=1707462227",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/capsule_184x69.jpg?t=1707462227",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/ss_35b61a631fe5be0a3caedca45c2233548c058f76.1920x1080.jpg?t=1707462227",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/ss_dfa313981eb8c7c934ac867827030893c1c75c54.1920x1080.jpg?t=1707462227",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/ss_bff11f2e013c586814a11c94ff48a2ce61363810.1920x1080.jpg?t=1707462227",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Beyond The Wire/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1058650/ss_f71c126990a7508d496dbd08a964221dabeaab07.1920x1080.jpg?t=1707462227",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Beyond The Wire Launch Trailer",
+          "video_id": "LWKhL8RbS78",
+          "watch_url": "https://www.youtube.com/watch?v=LWKhL8RbS78",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LWKhL8RbS78",
+          "note": "Trailer published by Beyond The Wire."
+        },
+        "local_media_page": "2021-12/Beyond The Wire/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903279/movie.293x165.jpg?t=1661968892",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1058650/491845/6e3ea74ff655941cda8e592633752987439672bd/1751182621/hls_264_master.m3u8?t=1661968892"
+          },
+          {
+            "title": "v0.13",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256858817/movie.293x165.jpg?t=1635965017",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1058650/414238/a46e56771c11efff83051d774a48321e7185414a/1751182621/hls_264_master.m3u8?t=1635965017"
+          },
+          {
+            "title": "v0.10",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830414/movie.293x165.jpg?t=1618439737",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1058650/361811/ac58007f0d369c5a3034289747ca1770d1bdaa6e/1751182618/hls_264_master.m3u8?t=1618439737"
+          },
+          {
+            "title": "0.9 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822803/movie.293x165.jpg?t=1613584850",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1058650/348572/e4cfcb6a8d965004ec1b21513d7a7a20d8f27d45/1751182616/hls_264_master.m3u8?t=1613584850"
+          },
+          {
+            "title": "Early Access Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804806/movie.293x165.jpg?t=1602689050",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1058650/319060/e5d448d8b38bcc16bdf8a37f54ea2d5e7e475010/1751182615/hls_264_master.m3u8?t=1602689050"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1058650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Partisans 1941",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1227530,
+      "release": {
+        "pc_release_date": "Oct 14, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Alter Games"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1227530/",
+        "steam_listing_url": "https://store.steampowered.com/app/1227530/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1227530/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Partisans 1941 is a real-time tactics game with stealth elements, set on the eastern front of WW II. As an army commander behind enemy lines you gather a group of Partisans to wage guerilla warfare against the German occupants.",
+        "source": "https://store.steampowered.com/app/1227530/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Real Time Tactics",
+        "World War II",
+        "Stealth",
+        "Tactical",
+        "Singleplayer",
+        "Isometric",
+        "Indie",
+        "War",
+        "Historical",
+        "Tactical RPG",
+        "Assassins"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1227530"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/partisans-1941/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/partisans-1941"
+        },
+        "steam": {
+          "positive_percent": 82.3,
+          "review_count": 7588,
+          "positive_count": 6246,
+          "negative_count": 1342,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1227530",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 29,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1227530/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 24,
+          "completionist_hours": 25,
+          "source": "https://www.dekudeals.com/items/partisans-1941",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 256,
+        "steam_median_hours": 4.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1227530",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Desperados III",
+        "Shadow Tactics: Aiko's Choice",
+        "Men of War: Assault Squad 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Partisans 1941",
+        "images": [
+          {
+            "path": "2021-12/Partisans 1941/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/header.jpg?t=1789476831",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/capsule_231x87.jpg?t=1789476831",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/capsule_184x69.jpg?t=1789476831",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/ss_6a1883d0f682cbce5cb12b0a8d0b65c626ca226b.1920x1080.jpg?t=1789476831",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/ss_f028f7763124d6b9bef10307af729abb89090378.1920x1080.jpg?t=1789476831",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/ss_61695bb0fe16a05b093194555b59bbe552fccc36.1920x1080.jpg?t=1789476831",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Partisans 1941/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1227530/ss_21174a51ff37aac122b1827a0d669a14c41c3c02.1920x1080.jpg?t=1789476831",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Partisans 1941 - Feature Trailer",
+          "video_id": "cBvQ1IiURtU",
+          "watch_url": "https://www.youtube.com/watch?v=cBvQ1IiURtU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cBvQ1IiURtU",
+          "note": "Trailer published by Daedalic Entertainment."
+        },
+        "local_media_page": "2021-12/Partisans 1941/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Feature Trailer ENG",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804785/movie.293x165.jpg?t=1602686924",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1227530/319017/6bb3f7eb74f5c53b1620254fde9d5c6e7af87b6b/1750645068/hls_264_master.m3u8?t=1602686924"
+          },
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256801044/movie.293x165.jpg?t=1602686949",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1227530/312330/028ffe512c0d6fcfc4991314808653a7fbed3175/1750645041/hls_264_master.m3u8?t=1602686949"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1227530&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Survivalists",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 897450,
+      "release": {
+        "pc_release_date": "Oct 9, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Team17"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/897450/",
+        "steam_listing_url": "https://store.steampowered.com/app/897450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/897450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe. Explore, build, craft and even train monkeys with up to three friends in a desperate bid to survive. Have you got what it takes to be a Survivalist?",
+        "source": "https://store.steampowered.com/app/897450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Crafting",
+        "Survival",
+        "Online Co-Op",
+        "Adventure",
+        "Multiplayer",
+        "Open World Survival Craft",
+        "Singleplayer",
+        "Base-Building",
+        "Pixel Graphics",
+        "Open World",
+        "Sandbox",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=897450"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-survivalists?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/the-survivalists"
+        },
+        "steam": {
+          "positive_percent": 76.3,
+          "review_count": 8143,
+          "positive_count": 6210,
+          "negative_count": 1933,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=897450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 56,
+            "review_count": 53,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/897450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22,
+          "main_plus_extras_hours": 39.5,
+          "completionist_hours": 48,
+          "source": "https://www.dekudeals.com/items/the-survivalists",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 165,
+        "steam_median_hours": 2.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=897450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Wild Eight",
+        "Forager",
+        "Niffelheim"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/The Survivalists",
+        "images": [
+          {
+            "path": "2021-12/The Survivalists/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg?t=1784119159",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/capsule_231x87.jpg?t=1784119159",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/capsule_184x69.jpg?t=1784119159",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/ss_13e34de1f5d03ff501210d3808c43de2f4b965b9.1920x1080.jpg?t=1784119159",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/ss_631f04ae5f50296ba16dd34d97f37f0b9cf9c578.1920x1080.jpg?t=1784119159",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/ss_35d75b90d21f45fa532499ca2b4b253cf6fc4665.1920x1080.jpg?t=1784119159",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/The Survivalists/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/ss_790eaf2644cc7b699105cc11929f40154e8f4fb6.1920x1080.jpg?t=1784119159",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Survivalists | Launch Trailer",
+          "video_id": "k0D5z1sqx6k",
+          "watch_url": "https://www.youtube.com/watch?v=k0D5z1sqx6k",
+          "embed_url": "https://www.youtube-nocookie.com/embed/k0D5z1sqx6k",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2021-12/The Survivalists/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Survivalists - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804192/movie.293x165.jpg?t=1624529115",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/897450/318037/2d5606a2801e6a84cc3a75cd929205922a86245a/1750594782/hls_264_master.m3u8?t=1624529115"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=897450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lacuna – A Sci-Fi Noir Adventure",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1364100,
+      "release": {
+        "pc_release_date": "May 20, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DigiTales Interactive"
+        ],
+        "publishers": [
+          "Assemble Entertainment",
+          "WhisperGames",
+          "Mayflower Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1364100/",
+        "steam_listing_url": "https://store.steampowered.com/app/1364100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 15.99,
+        "current_base_game_price": 1.59,
+        "source": "https://store.steampowered.com/app/1364100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A murder. A hack. A bombing. All it takes to plunge the solar system into war – unless you do something about it. Help CDI agent Neil Conrad make a string of increasingly difficult decisions in this modern dialog-driven adventure set in a gorgeous 2D sci-fi noir universe.",
+        "source": "https://store.steampowered.com/app/1364100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Detective",
+        "Noir",
+        "Interactive Fiction",
+        "Multiple Endings",
+        "Cyberpunk",
+        "Dialogue Heavy",
+        "Crime",
+        "Choices Matter",
+        "Sci-fi",
+        "Adventure",
+        "Text-Based"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1364100"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/lacuna---a-sci-fi-noir-adventure?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/lacuna-a-sci-fi-noir-adventure"
+        },
+        "steam": {
+          "positive_percent": 91.2,
+          "review_count": 2207,
+          "positive_count": 2013,
+          "negative_count": 194,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1364100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 16,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1364100/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/lacuna-a-sci-fi-noir-adventure",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 210,
+        "steam_median_hours": 3.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1364100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Backbone (Tails Noir)",
+        "Chicken Police - Paint it RED!",
+        "A Case of Distrust"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Lacuna – A Sci-Fi Noir Adventure",
+        "images": [
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/bec4c314c42aab918b88a5e7530d7d74d23235eb/header.jpg?t=1795971293",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/2f141b70398ce62fb98c1d849a56a05267f917a7/capsule_231x87.jpg?t=1795971293",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/2f141b70398ce62fb98c1d849a56a05267f917a7/capsule_184x69.jpg?t=1795971293",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/ss_5a6ce7e9a3123ab430c2dff7db7f8c5c711439f0.1920x1080.jpg?t=1795971293",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/ss_67dba873b4562f8ab08ba61e7635d7d7228dc67a.1920x1080.jpg?t=1795971293",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/ss_52d4940a77a2d1758cb5ebf56d3e7a35373a76c4.1920x1080.jpg?t=1795971293",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Lacuna – A Sci-Fi Noir Adventure/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364100/ss_92fd286ce4e626e2bbe506e2fbad244bdaf767bd.1920x1080.jpg?t=1795971293",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lacuna | Release Stream | Sci-Fi Noir Adventure",
+          "video_id": "cjXuqOujAzk",
+          "watch_url": "https://www.youtube.com/watch?v=cjXuqOujAzk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cjXuqOujAzk",
+          "note": "Trailer published by Assemble Entertainment."
+        },
+        "local_media_page": "2021-12/Lacuna – A Sci-Fi Noir Adventure/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835255/movie.293x165.jpg?t=1652721698",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1364100/370628/1cb0e86b1ab3d05255960ec7a934323e54bfaa35/1751227406/hls_264_master.m3u8?t=1652721698"
+          },
+          {
+            "title": "Announcement Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797751/movie.293x165.jpg?t=1652721706",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1364100/306685/9173fde046cdcfec72da7713f7748bfc294ac9cd/1751227405/hls_264_master.m3u8?t=1652721706"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1364100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "8Doors: Arum's Afterlife Adventure",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 668550,
+      "release": {
+        "pc_release_date": "Apr 7, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rootless Studio"
+        ],
+        "publishers": [
+          "NEOWIZ"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/668550/",
+        "steam_listing_url": "https://store.steampowered.com/app/668550/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/668550/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "8Doors is a story-driven Metroidvania-style action platformer heavily influenced by Korean folktales. Play as ‘Arum’, a brave girl that has entered the realm of the afterlife in search of her father’s soul and guide her through the '8 Doors of Purgatory' to solve the mysteries that lie deep within.",
+        "source": "https://store.steampowered.com/app/668550/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Metroidvania",
+        "Platformer",
+        "Action-Adventure",
+        "Side Scroller",
+        "Hand-drawn",
+        "2D",
+        "Singleplayer",
+        "Female Protagonist",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=668550"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/8doors-arums-afterlife-adventure-switch"
+        },
+        "steam": {
+          "positive_percent": 79.5,
+          "review_count": 955,
+          "positive_count": 759,
+          "negative_count": 196,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=668550",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 17,
+          "source": "https://www.dekudeals.com/items/8doors-arums-afterlife-adventure-switch",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 696,
+        "steam_median_hours": 11.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=668550",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Bloodstained: Ritual of the Night",
+        "Indivisible",
+        "Blue Fire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/8Doors- Arum's Afterlife Adventure",
+        "images": [
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/header.jpg?t=1740637876",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/capsule_231x87.jpg?t=1740637876",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/capsule_184x69.jpg?t=1740637876",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_5d061566aa8fe4da74820a6cbc4ccb4dcb51abbe.1920x1080.jpg?t=1740637876",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_b1352a1111f1b49668cd987c9bb020902e4a4a74.1920x1080.jpg?t=1740637876",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_12002c2ae8f5b68b942ca6e2f7d450495a2ee621.1920x1080.jpg?t=1740637876",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/8Doors- Arum's Afterlife Adventure/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668550/ss_5d6d3aa65c805c17381dbe73301468cb168c88a2.1920x1080.jpg?t=1740637876",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "8Doors: Arum's Afterlife Adventure - Official Launch Trailer",
+          "video_id": "RbAPvuYb7FA",
+          "watch_url": "https://www.youtube.com/watch?v=RbAPvuYb7FA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RbAPvuYb7FA",
+          "note": "Trailer published by NEOWIZ."
+        },
+        "local_media_page": "2021-12/8Doors- Arum's Afterlife Adventure/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "LaunchTraier",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826228/movie.293x165.jpg?t=1615970691",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668550/354644/adf7a7b20446684690ca3172ef4d3adaa248b029/1751128601/hls_264_master.m3u8?t=1615970691"
+          },
+          {
+            "title": "opening",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825589/movie.293x165.jpg?t=1615513967",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668550/353563/3a0a28c8c56fe1bc3dd78ee5ae8ef14e8380c6ea/1751128601/hls_264_master.m3u8?t=1615513967"
+          },
+          {
+            "title": "Trailer2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256817194/movie.293x165.jpg?t=1609999095",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/668550/338576/02f3cedd85d6e4aafee7bed609427998640bceac/1751128600/hls_264_master.m3u8?t=1609999095"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=668550&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Greak: Memories of Azur",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1311070,
+      "release": {
+        "pc_release_date": "Aug 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Navegante"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1311070/",
+        "steam_listing_url": "https://store.steampowered.com/app/1311070/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1311070/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Greak: Memories of Azur is a single-player puzzle platformer adventure. Azur is under threat from an enemy attack who have control of strange creatures infecting the land. Take on the role of three siblings: Greak, Adara and Raydel and utilize their unique abilities to escape the invasion together.",
+        "source": "https://store.steampowered.com/app/1311070/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Atmospheric",
+        "Fantasy",
+        "Cinematic",
+        "Metroidvania",
+        "Action-Adventure",
+        "Singleplayer",
+        "Stylized",
+        "Puzzle-Platformer",
+        "Puzzle",
+        "Action",
+        "2D Platformer",
+        "Hand-drawn"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1311070"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/greak-memories-of-azur"
+        },
+        "steam": {
+          "positive_percent": 80.0,
+          "review_count": 1025,
+          "positive_count": 820,
+          "negative_count": 205,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1311070",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/greak-memories-of-azur",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 233,
+        "steam_median_hours": 3.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1311070",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Horace",
+        "Supraland",
+        "Trine 4: The Nightmare Prince"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Greak- Memories of Azur",
+        "images": [
+          {
+            "path": "2021-12/Greak- Memories of Azur/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/0afdab65b2477831e14fd1e2e6d7aaec51eeb6ea/header_alt_assets_3.jpg?t=1797951934",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/57b03f38f23e3f4f5f7d981b793ba30161426507/capsule_231x87_alt_assets_3.jpg?t=1797951934",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/57b03f38f23e3f4f5f7d981b793ba30161426507/capsule_184x69_alt_assets_3.jpg?t=1797951934",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/ss_29a344329dc55e334d7c5d488222fc31f6b2593a.1920x1080.jpg?t=1797951934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/ss_35e5a72857c2ee9df1a3e89175414169e99eafe5.1920x1080.jpg?t=1797951934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/ss_a5500da0bfd689353e3159350fe195ccadafa6ad.1920x1080.jpg?t=1797951934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Greak- Memories of Azur/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1311070/ss_a3ec1936a2869f22ec8b1eda0b0274b7c782bc69.1920x1080.jpg?t=1797951934",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Greak: Memories of Azur - Launch Trailer | PS5",
+          "video_id": "-tK0SAQNeqs",
+          "watch_url": "https://www.youtube.com/watch?v=-tK0SAQNeqs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-tK0SAQNeqs",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-12/Greak- Memories of Azur/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940771/movie.293x165.jpg?t=1681307387",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1311070/557247/76e637ef0efc7cfcdaceafbe74ba7da2884ec0a4/1750671573/hls_264_master.m3u8?t=1681307387"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847176/movie.293x165.jpg?t=1629215194",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1311070/393373/fd3761c2fea357fdeaaea43aa9f178a3647aacbf/1750671569/hls_264_master.m3u8?t=1629215194"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1311070&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fling to the Finish",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1054430,
+      "release": {
+        "pc_release_date": "Jan 18, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SplitSide Games"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1054430/",
+        "steam_listing_url": "https://store.steampowered.com/app/1054430/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1054430/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Fling to the Finish is a cooperative racing game where teammates are tethered together by a stretchy elastic rope. Get up close and personal with your partner to maneuver two characters bouncing, rolling, and flinging their way to the finish line!",
+        "source": "https://store.steampowered.com/app/1054430/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Racing"
+      ],
+      "steam_tags": [
+        "Physics",
+        "Party Game",
+        "Multiplayer",
+        "Casual",
+        "Online Co-Op",
+        "Racing",
+        "Local Co-Op",
+        "Competitive",
+        "Combat Racing",
+        "Local Multiplayer",
+        "Platformer",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1054430"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.7,
+          "review_count": 854,
+          "positive_count": 732,
+          "negative_count": 122,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1054430",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/fling-to-the-finish",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 80,
+        "steam_median_hours": 1.33,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1054430",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boomerang Fu",
+        "Retimed",
+        "Levelhead"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Fling to the Finish",
+        "images": [
+          {
+            "path": "2021-12/Fling to the Finish/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/header.jpg?t=1793983453",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/capsule_231x87.jpg?t=1793983453",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/capsule_184x69.jpg?t=1793983453",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/ss_dc5ad643d6606cf7319c0749a7b6db97a63ac836.1920x1080.jpg?t=1793983453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/ss_77d1bff51c5b5754d5d0dbc48dba8a1667e37c83.1920x1080.jpg?t=1793983453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/ss_ec67b6be056f5f9191a16211ca594df2c814ba98.1920x1080.jpg?t=1793983453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Fling to the Finish/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/ss_79021f6114261732526007d2ce04cb5c60ec03de.1920x1080.jpg?t=1793983453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Fling to the Finish | 1.0 Full Release Now on PC!",
+          "video_id": "RGJmiK_AijU",
+          "watch_url": "https://www.youtube.com/watch?v=RGJmiK_AijU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RGJmiK_AijU",
+          "note": "Trailer published by Daedalic Entertainment."
+        },
+        "local_media_page": "2021-12/Fling to the Finish/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "1.0 Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256994820/movie.293x165.jpg?t=1705601008",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054430/651557/46632e8719ad1e6220d9afcaca098ccc96bc1f4c/1751182047/hls_264_master.m3u8?t=1705601008"
+          },
+          {
+            "title": "Reactions V1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851367/movie.293x165.jpg?t=1631551071",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054430/400873/7fb0bbd363ff5f0209e8a7f17ec17c0089ea5536/1751182042/hls_264_master.m3u8?t=1631551071"
+          },
+          {
+            "title": "Stumpt Short Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827439/movie.293x165.jpg?t=1616709704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054430/356656/4f27900d333abbcf7908720dc139b21b6629ae94/1751182031/hls_264_master.m3u8?t=1616709704"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1054430&cc=us&l=en"
+      }
+    },
+    {
+      "name": "TOHU",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1075200,
+      "release": {
+        "pc_release_date": "Jan 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Fireart Games"
+        ],
+        "publishers": [
+          "Fireart Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1075200/",
+        "steam_listing_url": "https://store.steampowered.com/app/1075200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1075200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience a brand new adventure game set amongst a world of weird and wonderful fish planets. Explore beautiful environments, solve intricate puzzles and discover the truth about a mysterious little girl and her mechanical alter-ego, Cubus.",
+        "source": "https://store.steampowered.com/app/1075200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Point & Click",
+        "Casual",
+        "Female Protagonist",
+        "Cute",
+        "2D",
+        "Relaxing",
+        "Puzzle",
+        "Story Rich",
+        "Surreal",
+        "Hand-drawn",
+        "Stylized",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1075200"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/tohu?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/tohu"
+        },
+        "steam": {
+          "positive_percent": 85.7,
+          "review_count": 307,
+          "positive_count": 263,
+          "negative_count": 44,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1075200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/tohu",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 96,
+        "steam_median_hours": 1.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1075200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Genesis Noir",
+        "TSIOQUE",
+        "Carto"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/TOHU",
+        "images": [
+          {
+            "path": "2021-12/TOHU/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/header.jpg?t=1734532707",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/capsule_231x87.jpg?t=1734532707",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/capsule_184x69.jpg?t=1734532707",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/ss_b84aa85dac6df7226265ef4dd4aeded7e4986efb.1920x1080.jpg?t=1734532707",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/ss_455cdbd23beda28778f21a92d413c8ddf97b0313.1920x1080.jpg?t=1734532707",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/ss_f41dbc60e67363ccd2213b382eaa6957909854fb.1920x1080.jpg?t=1734532707",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/TOHU/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1075200/ss_ea3aba49f5c991c7db40ff0e42c6c5fb1d805f2e.1920x1080.jpg?t=1734532707",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "TOHU - Launch Trailer - Nintendo Switch",
+          "video_id": "EkzFwtn9Hpg",
+          "watch_url": "https://www.youtube.com/watch?v=EkzFwtn9Hpg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EkzFwtn9Hpg",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-12/TOHU/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TOHU - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820048/movie.293x165.jpg?t=1611843668",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1075200/343899/a4b9a0486028a5a7726e5be8d902e722d7da0c43/1751185035/hls_264_master.m3u8?t=1611843668"
+          },
+          {
+            "title": "TOHU - Gameplay Walkthrough",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800923/movie.293x165.jpg?t=1600107047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1075200/312136/30d2b78612fea0ecdfb2aa0fdb1c2314c30ba26c/1751185035/hls_264_master.m3u8?t=1600107047"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1075200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Voidigo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1304680,
+      "release": {
+        "pc_release_date": "Jun 8, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "semiwork"
+        ],
+        "publishers": [
+          "semiwork"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1304680/",
+        "steam_listing_url": "https://store.steampowered.com/app/1304680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 4.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1304680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A vividly animated action roguelite focused on boss hunting. Unleash an array of diverse weapons and powerups to combat the corruption of the Void.",
+        "source": "https://store.steampowered.com/app/1304680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Twin Stick Shooter",
+        "Rogue-like",
+        "Local Co-Op",
+        "Bullet Hell",
+        "Shoot 'Em Up",
+        "Rogue-lite",
+        "Top-Down Shooter",
+        "Funny",
+        "Pixel Graphics",
+        "Difficult",
+        "Comedy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1304680"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 96.6,
+          "review_count": 3834,
+          "positive_count": 3702,
+          "negative_count": 132,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1304680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 30,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1304680/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 26.5,
+          "completionist_hours": 87.5,
+          "source": "https://www.dekudeals.com/items/voidigo",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 455,
+        "steam_median_hours": 7.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1304680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Atomicrops",
+        "West of Dead",
+        "Beat Hazard 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-12/Voidigo",
+        "images": [
+          {
+            "path": "2021-12/Voidigo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/header.jpg?t=1791818069",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/d58a72e1212d5c9d0dc68ae81e62d9588be49053/capsule_231x87.jpg?t=1791818069",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/d58a72e1212d5c9d0dc68ae81e62d9588be49053/capsule_184x69.jpg?t=1791818069",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/ss_355fb13edf49aa8cb404789572b72d4b9bb7c499.1920x1080.jpg?t=1791818069",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/ss_f4643f934b82c7384e4b6ef0a809ddcbcf68c5a2.1920x1080.jpg?t=1791818069",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/ss_7ce67f70926b5d0c90f721465c619385f870d92f.1920x1080.jpg?t=1791818069",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-12/Voidigo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304680/ss_cce4ca46c0b1900f6a56c5dd6d594794e2ee7bc3.1920x1080.jpg?t=1791818069",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Voidigo Early Access Release Trailer",
+          "video_id": "SZ5InyYBO2g",
+          "watch_url": "https://www.youtube.com/watch?v=SZ5InyYBO2g",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SZ5InyYBO2g",
+          "note": "Trailer published by semiwork."
+        },
+        "local_media_page": "2021-12/Voidigo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Voidigo 1.0 Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256823744/4903721686174f9cb25c7d615ec3adfe4aaa148b/movie_600x337.jpg?t=1732113019",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1304680/350235/59291c91d007c2fa16ca6f133e86d21421254962/1750671205/hls_264_master.m3u8?t=1732113019"
+          },
+          {
+            "title": "Voidigo Weapons Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257033403/movie.293x165.jpg?t=1719303257",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1304680/717919/4c3a3e1cd98e1568f1dad4327515962b21c70673/1750671210/hls_264_master.m3u8?t=1719303257"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/3YWM6/humble-bundle-december-2021-humble-choice-25",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1304680&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1681 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-03",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.indiegamebundles.com/humble-choice-march-2022/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Mass Effect Legendary Edition used Origin. EA now hosts the listing. The original key deadline was March 1, 2023.",
+    "Warsim: The Realm of Aslona replaced Man of Medan in some Asian regions."
+  ],
+  "games": [
+    {
+      "name": "Desperados III",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 610370,
+      "release": {
+        "pc_release_date": "Jun 16, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mimimi Games"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/610370/",
+        "steam_listing_url": "https://store.steampowered.com/app/610370/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/610370/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Desperados III is a story-driven, hardcore tactical stealth game, set in a ruthless Wild West scenario. Play smart if you want to succeed. A good plan can make the difference between survival and finding yourself at the business end of a pistol.",
+        "source": "https://store.steampowered.com/app/610370/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Real Time Tactics",
+        "Strategy",
+        "Stealth",
+        "Western",
+        "Tactical",
+        "Isometric",
+        "Singleplayer",
+        "Assassins",
+        "Difficult",
+        "Third Person",
+        "Atmospheric",
+        "Historical"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=610370"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/desperados-iii?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 85,
+          "source": "https://www.dekudeals.com/items/desperados-iii"
+        },
+        "steam": {
+          "positive_percent": 96.5,
+          "review_count": 12036,
+          "positive_count": 11620,
+          "negative_count": 416,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=610370",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 50,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/610370/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 27,
+          "main_plus_extras_hours": 37,
+          "completionist_hours": 65,
+          "source": "https://www.dekudeals.com/items/desperados-iii",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 293,
+        "steam_median_hours": 4.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=610370",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Partisans 1941",
+        "Shadow Tactics: Aiko's Choice",
+        "John Wick Hex"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Desperados III",
+        "images": [
+          {
+            "path": "2022-03/Desperados III/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/header.jpg?t=1725010859",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/capsule_231x87.jpg?t=1725010859",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/capsule_184x69.jpg?t=1725010859",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_0278ff2c4d3a7bc4b2e2968f27b07db332d81edf.1920x1080.jpg?t=1725010859",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_63e3744aef636d584b7d4cd8dc98b2e6629192b2.1920x1080.jpg?t=1725010859",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_f6460db130b27d95f8fc883045a648c256db40c6.1920x1080.jpg?t=1725010859",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Desperados III/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/ss_94bf6cd34055f7219290e6191a124eaa9c40f6e3.1920x1080.jpg?t=1725010859",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Desperados III - John Cooper Trailer",
+          "video_id": "jwyYiURDMtY",
+          "watch_url": "https://www.youtube.com/watch?v=jwyYiURDMtY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jwyYiURDMtY",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2022-03/Desperados III/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791353/movie.293x165.jpg?t=1604430438",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/295872/c4076aad4878d3495fddee39af929a6e7998ffe1/1750562306/hls_264_master.m3u8?t=1604430438"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789524/movie.293x165.jpg?t=1604430447",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/292831/2b238301f88f2796d39f80aaaf34f8a867ef6849/1750562262/hls_264_master.m3u8?t=1604430447"
+          },
+          {
+            "title": "Characters Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789824/movie.293x165.jpg?t=1604430454",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/293245/1b9d9702fac6d57c5b4939f586fcf9db574cd460/1750562289/hls_264_master.m3u8?t=1604430454"
+          },
+          {
+            "title": "Explanation trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786109/movie.293x165.jpg?t=1604430462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/287163/55b40e573d6523f8b7c1791cffff3a1f55745371/1750562257/hls_264_master.m3u8?t=1604430462"
+          },
+          {
+            "title": "announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256725839/movie.293x165.jpg?t=1604430470",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/179366/bdd2ca35805582015d1176db27cf963bb0e2d250/1750562242/hls_264_master.m3u8?t=1604430470"
+          },
+          {
+            "title": "John Cooper",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256782629/movie.293x165.jpg?t=1604430477",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/280166/0ab8b35b0e4af55c7bff1c22d4479cd85175a714/1750562253/hls_264_master.m3u8?t=1604430477"
+          },
+          {
+            "title": "Isabelle Moreau reveal trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760272/movie.293x165.jpg?t=1604430485",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/610370/240201/e137ba4165a03cab4028b9b67ee332b0230b3696/1750562242/hls_264_master.m3u8?t=1604430485"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=610370&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Mass Effect™ Legendary Edition",
+      "edition": "Legendary Edition",
+      "included_dlc": [],
+      "steam_app_id": 1328670,
+      "release": {
+        "pc_release_date": "May 14, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "BioWare"
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "Origin",
+        "listing_url": "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+        "steam_listing_url": "https://store.steampowered.com/app/1328670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "One person is all that stands between humanity and the greatest threat it’s ever faced. Relive the legend of Commander Shepard in the highly acclaimed Mass Effect trilogy with the Mass Effect™ Legendary Edition. Includes single-player base content and over 40 DLC from Mass Effect, Mass Effect 2, and Mass Effect 3 games, including promo weapons, armors, and packs – remastered and optimized for 4K Ultra HD. Experience an amazingly rich and detailed universe where your decisions have profound consequences on the action and the outcome.",
+        "source": "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition",
+        "source_storefront": "EA",
+        "note": "EA hosts the former Origin listing."
+      },
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "RPG",
+        "Choices Matter",
+        "Sci-fi",
+        "Singleplayer",
+        "Space",
+        "Character Customization",
+        "Third-Person Shooter",
+        "Action",
+        "Action RPG",
+        "Sexual Content",
+        "Romance"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1328670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Difficulty",
+          "Stereo Sound",
+          "Surround Sound",
+          "Remote Play on TV"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/mass-effect-legendary-edition?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 87,
+          "source": "https://www.dekudeals.com/items/mass-effect-legendary-edition"
+        },
+        "steam": {
+          "positive_percent": 91.4,
+          "review_count": 65006,
+          "positive_count": 59400,
+          "negative_count": 5606,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1328670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 637,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1328670/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 61,
+          "main_plus_extras_hours": 102,
+          "completionist_hours": 138,
+          "source": "https://isthereanydeal.com/game/mass-effect-legendary-edition/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 926,
+        "steam_median_hours": 15.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1328670",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "GreedFall",
+        "Wasteland 3",
+        "Catherine Classic"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Mass Effect™ Legendary Edition",
+        "images": [
+          {
+            "path": "2022-03/Mass Effect™ Legendary Edition/header_image.jpg",
+            "source_url": "https://drop-assets.ea.com/images/47t4wDGTpUO5yEfDLJKSqi/4613f0b7b246a046a88b921bc6bf8cbd/MELE-Crop-Hero-Drop.jpg",
+            "type": "header_image",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-03/Mass Effect™ Legendary Edition/screenshot_01.jpg",
+            "source_url": "https://drop-assets.ea.com/images/2FJZ3ofF4jriOvEsCTatVW/4aacb890cef30f6fe4c7f60f3408d478/MassEffect-LE-Screenshot-1-16x9.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-03/Mass Effect™ Legendary Edition/screenshot_02.jpg",
+            "source_url": "https://drop-assets.ea.com/images/59GZ7r8LFUWNSeL2UgzQ64/2a1d45041be7ee8fd17b2a033b00081f/MassEffect-LE-Screenshot-3-16x9.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-03/Mass Effect™ Legendary Edition/screenshot_03.jpg",
+            "source_url": "https://drop-assets.ea.com/images/25gIAZkONpmpC3iCPtoqQr/90dc975f8d5c8d4dab292880f099db40/MassEffect-LE-Screenshot-4-16x9.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-03/Mass Effect™ Legendary Edition/screenshot_04.jpg",
+            "source_url": "https://drop-assets.ea.com/images/2JAvKGJSVrzGFMd6dlv8Rm/d1d3e588c21cb04f128d20c8a8e3c27a/MassEffect-LE-Screenshot-2-16x9.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mass Effect Legendary Edition – Official Launch Trailer (4K)",
+          "video_id": "q0lVjqxF0C0",
+          "watch_url": "https://www.youtube.com/watch?v=q0lVjqxF0C0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/q0lVjqxF0C0",
+          "note": "Trailer published by Mass Effect."
+        },
+        "local_media_page": "2022-03/Mass Effect™ Legendary Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": false,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836016/movie.293x165.jpg?t=1621958368",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1328670/372173/1cc8c9e70e2125b86e6aea9c216ac6a6fb4e14fb/1750672745/hls_264_master.m3u8?t=1621958368"
+          },
+          {
+            "title": "Comparison",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830146/movie.293x165.jpg?t=1618332556",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1328670/361422/40ddf3b71a057319d051b6839a9c22b2f906107f/1750672745/hls_264_master.m3u8?t=1618332556"
+          },
+          {
+            "title": "Reveal trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820668/movie.293x165.jpg?t=1612284537",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1328670/345002/d4b5ae496fc5012d5868356a0d956c5faf2d5fea/1750672737/hls_264_master.m3u8?t=1612284537"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1328670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nickelodeon All-Star Brawl",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1414850,
+      "release": {
+        "pc_release_date": "Oct 4, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ludosity",
+          "Fair Play Labs"
+        ],
+        "publishers": [
+          "GameMill Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1414850/",
+        "steam_listing_url": "https://store.steampowered.com/app/1414850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1414850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Brawl it out with your Nickelodeon favorites in epic platform battles.",
+        "source": "https://store.steampowered.com/app/1414850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "2D Fighter",
+        "Cartoon",
+        "Action",
+        "1990's",
+        "Beat 'em up",
+        "Arcade",
+        "e-sports",
+        "2D Platformer",
+        "Cartoony",
+        "2D",
+        "Family Friendly"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1414850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/nickelodeon-all-star-brawl"
+        },
+        "steam": {
+          "positive_percent": 75.0,
+          "review_count": 4319,
+          "positive_count": 3240,
+          "negative_count": 1079,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1414850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/nickelodeon-all-star-brawl",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 81,
+        "steam_median_hours": 1.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1414850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Street Fighter V",
+        "Them's Fightin' Herds",
+        "Lethal League Blaze"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Nickelodeon All-Star Brawl",
+        "images": [
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/header.jpg?t=1746026335",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/capsule_231x87.jpg?t=1746026335",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/capsule_184x69.jpg?t=1746026335",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/ss_1c19dafdc836f0fe3b99d41d86700755854fa9e7.1920x1080.jpg?t=1746026335",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/ss_a9993c7054c75b9b4bdac4b7a930ae212cb724fc.1920x1080.jpg?t=1746026335",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/ss_0adbdc6dbb8d26a05443f5f84757ea5e359e82e7.1920x1080.jpg?t=1746026335",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nickelodeon All-Star Brawl/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1414850/ss_927adfaef67852dfdb87344e1f93d356b2b6125d.1920x1080.jpg?t=1746026335",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nickelodeon All-Star Brawl Launch Trailer",
+          "video_id": "0Yl-_LYD0ik",
+          "watch_url": "https://www.youtube.com/watch?v=0Yl-_LYD0ik",
+          "embed_url": "https://www.youtube-nocookie.com/embed/0Yl-_LYD0ik",
+          "note": "Trailer published by GameMill Entertainment."
+        },
+        "local_media_page": "2022-03/Nickelodeon All-Star Brawl/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Nickelodeon All-Star Brawl Announcement Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256845743/movie.293x165.jpg?t=1630015611",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1414850/390713/6fcbde60e43d1f46025f332394bdab133ba47da3/1751234943/hls_264_master.m3u8?t=1630015611"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1414850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Dark Pictures Anthology: Man of Medan",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 939850,
+      "release": {
+        "pc_release_date": "Aug 29, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Supermassive Games"
+        ],
+        "publishers": [
+          "BANDAI NAMCO Entertainment Europe"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/939850/",
+        "steam_listing_url": "https://store.steampowered.com/app/939850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/939850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Dark Pictures Anthology is a series of stand-alone, branching cinematic horror games that can also be played online with a friend. In Man of Medan, five friends set sail on a holiday diving trip that soon changes into something much more sinister.",
+        "source": "https://store.steampowered.com/app/939850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "Co-op",
+        "Horror",
+        "Adventure",
+        "Multiplayer",
+        "Cinematic",
+        "Story Rich",
+        "Gore",
+        "Violent",
+        "Singleplayer",
+        "Quick-Time Events",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=939850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-dark-pictures-anthology-man-of-medan?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/the-dark-pictures-anthology-man-of-medan"
+        },
+        "steam": {
+          "positive_percent": 76.1,
+          "review_count": 9372,
+          "positive_count": 7130,
+          "negative_count": 2242,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=939850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 38,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/939850/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 19,
+          "source": "https://www.dekudeals.com/items/the-dark-pictures-anthology-man-of-medan",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 280,
+        "steam_median_hours": 4.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=939850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Dark Pictures Anthology: Little Hope",
+        "SONG OF HORROR COMPLETE EDITION",
+        "Maid of Sker"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/The Dark Pictures Anthology- Man of Medan",
+        "images": [
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/header.jpg?t=1728913265",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/capsule_231x87.jpg?t=1728913265",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/capsule_184x69.jpg?t=1728913265",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/ss_1af0e37de162c10f6c17160801f5941f08cfcc37.1920x1080.jpg?t=1728913265",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/ss_47b3cc64b4b2637f6c988eeb64ed2e5efc80ea9b.1920x1080.jpg?t=1728913265",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/ss_a839dd472bba49ff3f1f38699a35b7e9455e9ecb.1920x1080.jpg?t=1728913265",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/The Dark Pictures Anthology- Man of Medan/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/ss_d4c61629dd5f19edef4a3a17c370fdcbc9d70e7c.1920x1080.jpg?t=1728913265",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Dark Pictures Anthology: Man of Medan – Launch Trailer | PS4",
+          "video_id": "OQvo4-Ly-sA",
+          "watch_url": "https://www.youtube.com/watch?v=OQvo4-Ly-sA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OQvo4-Ly-sA",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-03/The Dark Pictures Anthology- Man of Medan/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB The Dark Pictures Anthology: Man of Medan & Little Hope – New Updates Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919439/movie.293x165.jpg?t=1670602483",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/939850/519384/868aa6acc73c780babeb18eaf17b0f3b14d37f96/1750599006/hls_264_master.m3u8?t=1670602483"
+          },
+          {
+            "title": "Man of Medan Trailer 3 EN [ESRB]",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758196/movie.293x165.jpg?t=1564995116",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/939850/236661/4dcdeb5f235637f4f6f635a48da1baaf97976bb3/1750598975/hls_264_master.m3u8?t=1564995116"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=939850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Red Solstice 2: Survivors",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 768520,
+      "release": {
+        "pc_release_date": "Jun 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ironward"
+        ],
+        "publishers": [
+          "505 Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/768520/",
+        "steam_listing_url": "https://store.steampowered.com/app/768520/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 10.49,
+        "source": "https://store.steampowered.com/app/768520/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Sequel to the best-seller ​The Red Solstice​. Plan your strategy and infiltrate a real-time tactical battlefield - alone or with up to 7 squad members. Can you demonstrate the combat prowess to survive and secure a future for humanity?",
+        "source": "https://store.steampowered.com/app/768520/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy RPG",
+        "Zombies",
+        "Real Time Tactics",
+        "Third Person",
+        "Multiplayer",
+        "RPG",
+        "Strategy",
+        "Sci-fi",
+        "Futuristic",
+        "Aliens",
+        "Team-Based",
+        "Procedural Generation"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=768520"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/red-solstice-2-survivors"
+        },
+        "steam": {
+          "positive_percent": 70.6,
+          "review_count": 2586,
+          "positive_count": 1826,
+          "negative_count": 760,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=768520",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 22,
+          "main_plus_extras_hours": 36,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/red-solstice-2-survivors",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 327,
+        "steam_median_hours": 5.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=768520",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM®: Chimera Squad",
+        "Stubbs the Zombie in Rebel Without a Pulse",
+        "Desperados III"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Red Solstice 2- Survivors",
+        "images": [
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/header.jpg?t=1729321715",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/capsule_231x87.jpg?t=1729321715",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/capsule_184x69.jpg?t=1729321715",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/ss_90e0ff09f19cd7156144db3c0aa41cba806c3f3f.1920x1080.jpg?t=1729321715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/ss_50cbb9334642de62376dacf44ebec6ccd848d476.1920x1080.jpg?t=1729321715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/ss_64fe44b586decb5dc812ca3f3f5e770b606467a0.1920x1080.jpg?t=1729321715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Red Solstice 2- Survivors/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768520/ss_7fd9e4dab7337f939986e76581dac8c60f8dd1f7.1920x1080.jpg?t=1729321715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Red Solstice 2: Survivors - OUT NOW! [PEGI]",
+          "video_id": "y1x6ZbgMSG4",
+          "watch_url": "https://www.youtube.com/watch?v=y1x6ZbgMSG4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/y1x6ZbgMSG4",
+          "note": "Trailer published by 505 Games."
+        },
+        "local_media_page": "2022-03/Red Solstice 2- Survivors/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Red Solstice 2 Terminator Class Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256845532/movie.293x165.jpg?t=1688558902",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/390334/4fc2d364b513116d6c6c119807acf88ef849eb56/1750581946/hls_264_master.m3u8?t=1688558902"
+          },
+          {
+            "title": "Red Solstice 2 Launch Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256839453/movie.293x165.jpg?t=1623952045",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/378105/93097afb5da6a52a1f9b2c8fe5adbfc173f8bf4a/1750582622/hls_264_master.m3u8?t=1623952045"
+          },
+          {
+            "title": "Red Solstice 2 Classes Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256833428/movie.293x165.jpg?t=1688558948",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/367306/de2632be676807d70a3f9ba51587c9e9d93a2533/1750581797/hls_264_master.m3u8?t=1688558948"
+          },
+          {
+            "title": "Red Solstice 2 Announcement Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827186/movie.293x165.jpg?t=1688558992",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/356247/bc2aa326784afbfe5badf47195bf389a0b90f5a6/1750581623/hls_264_master.m3u8?t=1688558992"
+          },
+          {
+            "title": "Red Solstice 2 Hellfire Class Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256855468/movie.293x165.jpg?t=1688558859",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/408394/757ad8b5c48d205fb0370d967f8db488ec382260/1750581994/hls_264_master.m3u8?t=1688558859"
+          },
+          {
+            "title": "Red Solstice 2 Announcement Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822575/movie.293x165.jpg?t=1688559033",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/348124/665acded1ecf9a0565423b6a24da1660f0f1224b/1750581462/hls_264_master.m3u8?t=1688559033"
+          },
+          {
+            "title": "Combat Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800732/movie.293x165.jpg?t=1688559041",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/311782/5014ef91164948479be5a406f3bafc877c0b697f/1750581441/hls_264_master.m3u8?t=1688559041"
+          },
+          {
+            "title": "Coop Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789750/movie.293x165.jpg?t=1592422733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/293144/18f13f7cfc549318fbc764076e439b338f523896/1750581436/hls_264_master.m3u8?t=1592422733"
+          },
+          {
+            "title": "Price of Failure",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762755/movie.293x165.jpg?t=1569359300",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/244361/935aa6d960e79b3ff8f307b1cfd83cd78bca6e14/1750581408/hls_264_master.m3u8?t=1569359300"
+          },
+          {
+            "title": "Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760158/movie.293x165.jpg?t=1592332046",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/768520/240005/93f23285ed1eee19e59a392f3f026ffe9e5ecedd/1750581405/hls_264_master.m3u8?t=1592332046"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=768520&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Nebuchadnezzar",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1157220,
+      "release": {
+        "pc_release_date": "Feb 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nepos Games"
+        ],
+        "publishers": [
+          "Astra Logical"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1157220/",
+        "steam_listing_url": "https://store.steampowered.com/app/1157220/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1157220/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Create and customize cities in Nebuchadnezzar, a classic isometric city-builder where careful planning and define your rise as a ruler in ancient Mesopotamia.",
+        "source": "https://store.steampowered.com/app/1157220/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "City Builder",
+        "Sandbox",
+        "Building",
+        "Economy",
+        "Management",
+        "Trading",
+        "Isometric",
+        "Strategy",
+        "Historical",
+        "RTS",
+        "Tutorial",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1157220"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/nebuchadnezzar?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 58,
+          "source": "https://www.dekudeals.com/items/nebuchadnezzar"
+        },
+        "steam": {
+          "positive_percent": 79.3,
+          "review_count": 1461,
+          "positive_count": 1159,
+          "negative_count": 302,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1157220",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 39,
+          "main_plus_extras_hours": 52,
+          "completionist_hours": 97,
+          "source": "https://www.dekudeals.com/items/nebuchadnezzar",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 172,
+        "steam_median_hours": 2.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1157220",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Rise of Industry",
+        "Railway Empire",
+        "Shoppe Keep 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Nebuchadnezzar",
+        "images": [
+          {
+            "path": "2022-03/Nebuchadnezzar/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/165365f59a47432aa31c8379df9eb3424ce29bc9/header.jpg?t=1771346776",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/71ad4e44351ed54e0670f5ede31db98d5c04024c/capsule_231x87.jpg?t=1771346776",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/71ad4e44351ed54e0670f5ede31db98d5c04024c/capsule_184x69.jpg?t=1771346776",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/ss_1167cf91764a5dcea84cdad41d70709925bcfaa5.1920x1080.jpg?t=1771346776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/ss_05897cc637b76261b882fbbe680cf3cb226faa11.1920x1080.jpg?t=1771346776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/ss_23041b1e579b5e2020dffb432aeee649877412d3.1920x1080.jpg?t=1771346776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Nebuchadnezzar/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1157220/ss_bf4d2a739e01eb1591d56a3169bd818d87916303.1920x1080.jpg?t=1771346776",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Nebuchadnezzar Launch Trailer",
+          "video_id": "xNLv2tpnp1c",
+          "watch_url": "https://www.youtube.com/watch?v=xNLv2tpnp1c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/xNLv2tpnp1c",
+          "note": "Trailer published by Nepos Games."
+        },
+        "local_media_page": "2022-03/Nebuchadnezzar/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257281524/abc43bd2be3628bbb0162116de99e5ac7d6bb140/movie_600x337.jpg?t=1770403975",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1157220/1093032670/95383127125399df742eb36aa75b17eb7009bb91/1770401693/hls_264_master.m3u8?t=1770403975"
+          },
+          {
+            "title": "Release date trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256810729/movie.293x165.jpg?t=1770403978",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1157220/328662/54f7551563b1950b32495c95a14ead572c0bbe19/1751196710/hls_264_master.m3u8?t=1770403978"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1157220&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Police Stories",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 539470,
+      "release": {
+        "pc_release_date": "Sep 19, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "HypeTrain Digital"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/539470/",
+        "steam_listing_url": "https://store.steampowered.com/app/539470/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/539470/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A fresh take on top-down shooters with an emphasis on tactics that forces you to make split second decisions. Neutralize criminals, rescue civilians and defuse bombs in Single Player mode or Co-op. And remember - shooting first is not an option!",
+        "source": "https://store.steampowered.com/app/539470/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Action",
+        "Strategy",
+        "Co-op",
+        "Tactical",
+        "Simulation",
+        "Top-Down Shooter",
+        "Villain Protagonist",
+        "Shooter",
+        "Multiplayer",
+        "Pixel Graphics",
+        "Online Co-Op",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=539470"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Includes level editor",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/police-stories?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/police-stories"
+        },
+        "steam": {
+          "positive_percent": 85.3,
+          "review_count": 7960,
+          "positive_count": 6792,
+          "negative_count": 1168,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=539470",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 81,
+            "review_count": 43,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/539470/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 11,
+          "source": "https://www.dekudeals.com/items/police-stories",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 193,
+        "steam_median_hours": 3.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=539470",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Ascent",
+        "Killsquad",
+        "Legend of Keepers: Career of a Dungeon Manager"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Police Stories",
+        "images": [
+          {
+            "path": "2022-03/Police Stories/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/676ca8b7da835e3c527e16ce3a18d69002883ac0/header.jpg?t=1759742381",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/51aed868f0fcc143de9199b5eca0a589a3f54520/capsule_231x87.jpg?t=1759742381",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/51aed868f0fcc143de9199b5eca0a589a3f54520/capsule_184x69.jpg?t=1759742381",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/ss_9b2e101b69b21ee559e80d4b6b6e036b481a0587.1920x1080.jpg?t=1759742381",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/ss_b5272f89d4a0565676d140e8f67383de03d1dd3e.1920x1080.jpg?t=1759742381",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/ss_279a8a7208baffde1d3d0516e53076cdfc42d6c3.1920x1080.jpg?t=1759742381",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Police Stories/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539470/ss_5e70b265ca737ff834219204e7ef9fb420de7202.1920x1080.jpg?t=1759742381",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Police Stories - Release Date Trailer [September 19]",
+          "video_id": "o4AcYJEtHZA",
+          "watch_url": "https://www.youtube.com/watch?v=o4AcYJEtHZA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/o4AcYJEtHZA",
+          "note": "Trailer published by HypeTrain Digital."
+        },
+        "local_media_page": "2022-03/Police Stories/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753113/movie.293x165.jpg?t=1560212991",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/539470/227505/b08d932178587bdafb90c417189ac886892a1a9c/1750547761/hls_264_master.m3u8?t=1560212991"
+          },
+          {
+            "title": "level editor",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762454/movie.293x165.jpg?t=1597745156",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/539470/243825/23c7a07297adf4341a732171d77c90a456326d42/1750547768/hls_264_master.m3u8?t=1597745156"
+          },
+          {
+            "title": "Equipment",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762414/movie.293x165.jpg?t=1568874701",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/539470/243768/471cae2e47366fb4a1a4330896d742e281418b58/1750547764/hls_264_master.m3u8?t=1568874701"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=539470&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Evan's Remains",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1110050,
+      "release": {
+        "pc_release_date": "Jun 11, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "maitan69"
+        ],
+        "publishers": [
+          "Whitethorn Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1110050/",
+        "steam_listing_url": "https://store.steampowered.com/app/1110050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 6.99,
+        "current_base_game_price": 1.39,
+        "source": "https://store.steampowered.com/app/1110050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Years after a boy genius named Evan disappears, a bizarre letter arrives. Evan wants a girl named Dysis to come find him. As Dysis, you’ll need to solve an intricate series of puzzles to unravel the entire mystery—and bring Evan home.",
+        "source": "https://store.steampowered.com/app/1110050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle-Platformer",
+        "Casual",
+        "Female Protagonist",
+        "Visual Novel",
+        "Platformer",
+        "Pixel Graphics",
+        "2D",
+        "Story Rich",
+        "Puzzle",
+        "Cute",
+        "Colorful",
+        "Anime"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1110050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Playable without Timed Input",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/evans-remains?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/evans-remains"
+        },
+        "steam": {
+          "positive_percent": 89.4,
+          "review_count": 1113,
+          "positive_count": 995,
+          "negative_count": 118,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1110050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3.5,
+          "completionist_hours": 3.5,
+          "source": "https://www.dekudeals.com/items/evans-remains",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 126,
+        "steam_median_hours": 2.1,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1110050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Omno",
+        "Relicta",
+        "Deleveled"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-03/Evan's Remains",
+        "images": [
+          {
+            "path": "2022-03/Evan's Remains/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/header.jpg?t=1750953380",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/capsule_231x87.jpg?t=1750953380",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/capsule_184x69.jpg?t=1750953380",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/ss_7774898c071adb5467dbb95c6afd6be3a047beb1.1920x1080.jpg?t=1750953380",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/ss_1f2bbce275ff554157630174534229f24e7b4e53.1920x1080.jpg?t=1750953380",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/ss_59bbe2a9dd399d3a528c61fb8b092869d623b56c.1920x1080.jpg?t=1750953380",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-03/Evan's Remains/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110050/ss_c7fef9538c1f698d72b37a2a4c6dd80f5b0a34d1.1920x1080.jpg?t=1750953380",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Evan’s Remains - Launch Trailer - Nintendo Switch",
+          "video_id": "A1Zg5_PWc3U",
+          "watch_url": "https://www.youtube.com/watch?v=A1Zg5_PWc3U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/A1Zg5_PWc3U",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2022-03/Evan's Remains/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Evan's Remains - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256777998/movie.293x165.jpg?t=1584137294",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1110050/272016/e35a4dbe11a75199bed5d1ae98916181d541b88f/1751189845/hls_264_master.m3u8?t=1584137294"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/zK8Y2/humble-bundle-march-2022-humble-choice-28-evans-remains-desperados-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1110050&cc=us&l=en"
+      }
+    }
+  ]
+}

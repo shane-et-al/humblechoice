@@ -1,0 +1,1663 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-12",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/12/humble-choice-for-december-includes-wasteland-3-and-greedfall-and-other-deals/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Backbone is now listed as Tails Noir."
+  ],
+  "games": [
+    {
+      "name": "Wasteland 3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 719040,
+      "release": {
+        "pc_release_date": "Aug 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "inXile Entertainment"
+        ],
+        "publishers": [
+          "inXile Entertainment",
+          "Xbox Game Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/719040/",
+        "steam_listing_url": "https://store.steampowered.com/app/719040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/719040/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Following the critically acclaimed 2014 Game of the Year winner Wasteland 2, the RPG series that pioneered the post-apocalyptic genre in video games returns with Wasteland 3.",
+        "source": "https://store.steampowered.com/app/719040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "CRPG",
+        "Character Customization",
+        "Choices Matter",
+        "Story Rich",
+        "Post-apocalyptic",
+        "RPG",
+        "Sexual Content",
+        "Violent",
+        "Tactical RPG",
+        "Turn-Based Tactics",
+        "Party-Based RPG",
+        "Isometric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=719040"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 85,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wasteland-3?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/wasteland-3-xbox-one"
+        },
+        "steam": {
+          "positive_percent": 84.8,
+          "review_count": 17451,
+          "positive_count": 14802,
+          "negative_count": 2649,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=719040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 65,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/719040/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 36,
+          "main_plus_extras_hours": 49.5,
+          "completionist_hours": 75.5,
+          "source": "https://www.dekudeals.com/items/wasteland-3-xbox-one",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1575,
+        "steam_median_hours": 26.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=719040",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pathfinder: Kingmaker — Enhanced Plus Edition",
+        "ATOM RPG Trudograd",
+        "The Bard's Tale IV: Director's Cut"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/Wasteland 3",
+        "images": [
+          {
+            "path": "2022-12/Wasteland 3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/header.jpg?t=1788467695",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/capsule_231x87.jpg?t=1788467695",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/capsule_184x69.jpg?t=1788467695",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/ss_d1bb87eaea446d6d7d9ff82aa1592e2284939b9b.1920x1080.jpg?t=1788467695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/ss_66187a458c186a5ac8e286c03c680c170793844b.1920x1080.jpg?t=1788467695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/ss_c19df4114abddee31e35fb778918f2a2970f9be4.1920x1080.jpg?t=1788467695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Wasteland 3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/719040/ss_bbdb56acc36497bbbb54ca34d98e8e4903f30ab9.1920x1080.jpg?t=1788467695",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wasteland 3 - Launch Trailer",
+          "video_id": "YGSPq-K1khE",
+          "watch_url": "https://www.youtube.com/watch?v=YGSPq-K1khE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/YGSPq-K1khE",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2022-12/Wasteland 3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Wasteland 3 Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256947687/movie.293x165.jpg?t=1684434096",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/719040/569246/dd58ade0ff38ff6bbbf53692402b2ca6249ab7a7/1750575263/hls_264_master.m3u8?t=1684434096"
+          },
+          {
+            "title": "Wasteland 3 Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256800637/movie.293x165.jpg?t=1684434100",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/719040/311636/aa8ed3986c855d6af08e6d14a88a698c0e64b8e5/1750575263/hls_264_master.m3u8?t=1684434100"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=719040&cc=us&l=en"
+      }
+    },
+    {
+      "name": "GreedFall",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 606880,
+      "release": {
+        "pc_release_date": "Sep 9, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Spiders"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/606880/",
+        "steam_listing_url": "https://store.steampowered.com/app/606880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 3.49,
+        "source": "https://store.steampowered.com/app/606880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Engage in a core roleplaying experience, and forge the destiny of a new world seeping with magic, and filled with riches, lost secrets, and fantastic creatures. With diplomacy, deception and force, become part of a living, evolving world - influence its course and shape your story.",
+        "source": "https://store.steampowered.com/app/606880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Open World",
+        "Character Customization",
+        "Singleplayer",
+        "Choices Matter",
+        "Story Rich",
+        "Sexual Content",
+        "Fantasy",
+        "Third Person",
+        "Adventure",
+        "Action RPG",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=606880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/greedfall?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/greedfall"
+        },
+        "steam": {
+          "positive_percent": 75.9,
+          "review_count": 18658,
+          "positive_count": 14155,
+          "negative_count": 4503,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=606880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 61,
+            "review_count": 70,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/606880/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 41.5,
+          "completionist_hours": 51.5,
+          "source": "https://www.dekudeals.com/items/greedfall",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 449,
+        "steam_median_hours": 7.48,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=606880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wasteland 3",
+        "Mass Effect™ Legendary Edition",
+        "Kingdoms of Amalur: Re-Reckoning"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/GreedFall",
+        "images": [
+          {
+            "path": "2022-12/GreedFall/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/header.jpg?t=1786381206",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/capsule_231x87.jpg?t=1786381206",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/capsule_184x69.jpg?t=1786381206",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/ss_b60ef85892a1777fb119ea9dd4b407d89970b240.1920x1080.jpg?t=1786381206",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/ss_fc324dd18b9da108e70b40fe8dd65970e11e471f.1920x1080.jpg?t=1786381206",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/ss_559dff7041b638b596c78fd26275320cd95efc71.1920x1080.jpg?t=1786381206",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/GreedFall/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606880/ss_ab59c4cce6582add8f40ff0320b7cc84cedb9e36.1920x1080.jpg?t=1786381206",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GreedFall - Launch Trailer",
+          "video_id": "uS8-Qze0QGU",
+          "watch_url": "https://www.youtube.com/watch?v=uS8-Qze0QGU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uS8-Qze0QGU",
+          "note": "Trailer published by Focus Entertainment."
+        },
+        "local_media_page": "2022-12/GreedFall/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "GreedFall - Gold Edition - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256841035/movie.293x165.jpg?t=1625049015",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606880/381057/b32b713c9e8dc3a830c674b14a15890c1886752a/1750561688/hls_264_master.m3u8?t=1625049015"
+          },
+          {
+            "title": "GreedFall - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256768212/movie.293x165.jpg?t=1574852767",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606880/254511/a13131c9037cf1e4e7cb63db90145197f90f79b1/1750561688/hls_264_master.m3u8?t=1574852767"
+          },
+          {
+            "title": "Greedfall - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758421/movie.293x165.jpg?t=1565173237",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606880/237082/c8ef2c3fbfdf20cbf7549b74f9f0f453c258c3fc/1750561684/hls_264_master.m3u8?t=1565173237"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=606880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "First Class Trouble",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 953880,
+      "release": {
+        "pc_release_date": "Nov 1, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Invisible Walls"
+        ],
+        "publishers": [
+          "Invisible Walls"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/953880/",
+        "steam_listing_url": "https://store.steampowered.com/app/953880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/953880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "First Class Trouble is a party game where players must work together and against each other to survive a disaster. The goal is to shut down a deadly A.I. Some players are impostors, secretly playing as human-looking killer robots intent on betraying the other players.",
+        "source": "https://store.steampowered.com/app/953880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Social Deduction",
+        "Funny",
+        "Survival",
+        "Multiplayer",
+        "Difficult",
+        "Online Co-Op",
+        "Dark Humor",
+        "3D",
+        "Party Game",
+        "Third Person",
+        "Casual",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=953880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 79.4,
+          "review_count": 3123,
+          "positive_count": 2479,
+          "negative_count": 644,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=953880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 25,
+          "source": "https://isthereanydeal.com/game/first-class-trouble/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 154,
+        "steam_median_hours": 2.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=953880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Winter",
+        "Maneater",
+        "Fling to the Finish"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/First Class Trouble",
+        "images": [
+          {
+            "path": "2022-12/First Class Trouble/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/header.jpg?t=1788455874",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/capsule_231x87.jpg?t=1788455874",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/capsule_184x69.jpg?t=1788455874",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/ss_c9ff85470ca9eeb0ea50aeeb5c1f2c024d42b24f.1920x1080.jpg?t=1788455874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/ss_07afc51b8e73dc19064ab9aeee38f5ae7e8a6b88.1920x1080.jpg?t=1788455874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/0a441230e03698c65fc9f3539560fd032c43881c/ss_0a441230e03698c65fc9f3539560fd032c43881c.1920x1080.jpg?t=1788455874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/First Class Trouble/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/ss_60d65f3094bbb0d008d2624529f9372b3ad67f63.1920x1080.jpg?t=1788455874",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "First Class Trouble - Official 1.0 Launch Trailer",
+          "video_id": "7XsqOmBVh3I",
+          "watch_url": "https://www.youtube.com/watch?v=7XsqOmBVh3I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/7XsqOmBVh3I",
+          "note": "Trailer published by Versus Evil."
+        },
+        "local_media_page": "2022-12/First Class Trouble/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Among The Stars Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257365266/f5f9c071368e73f5c130d642e717ca3af5f35fec/movie_600x337.jpg?t=1782397101",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/953880/1908526358/c3e5f5903c295d0b34be46700b6c623a5ba2a859/1782367525/hls_264_master.m3u8?t=1782397101"
+          },
+          {
+            "title": "Full Release Launch Trailer - New Audio",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256858615/movie.293x165.jpg?t=1635874902",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/953880/413914/41eb46a85ce9716178d2fe29cab6a5b8de84cf03/1750600358/hls_264_master.m3u8?t=1635874902"
+          },
+          {
+            "title": "Early Access Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256829204/movie.293x165.jpg?t=1635812042",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/953880/359665/a7627b432b443cc61c45e2a3b588cae1b5280a23/1750600347/hls_264_master.m3u8?t=1635812042"
+          },
+          {
+            "title": "Steam Game Fest React Trailer Wishlist Message",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822738/movie.293x165.jpg?t=1613512048",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/953880/348425/26a69cf9383d735954062a8439734c9098983a9a/1750600337/hls_264_master.m3u8?t=1613512048"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=953880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Backbone (Tails Noir)",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 865610,
+      "release": {
+        "pc_release_date": "Jun 8, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eggnut"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/865610/",
+        "steam_listing_url": "https://store.steampowered.com/app/865610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/865610/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Tails Noir is a post-noir narrative adventure. Become raccoon private eye Howard Lotor and explore dystopian Vancouver inhabited by animals as you uncover a deeply personal story of change and transformation.",
+        "source": "https://store.steampowered.com/app/865610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Detective",
+        "Pixel Graphics",
+        "Visual Novel",
+        "Dialogue Heavy",
+        "Adventure",
+        "Story Rich",
+        "Interactive Fiction",
+        "Point & Click",
+        "Investigation",
+        "Conspiracy",
+        "Casual",
+        "Supernatural"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=865610"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 66.8,
+          "review_count": 2620,
+          "positive_count": 1749,
+          "negative_count": 871,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=865610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 77,
+            "review_count": 18,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/865610/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 62,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 8,
+          "source": "https://isthereanydeal.com/game/tails-noir/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 161,
+        "steam_median_hours": 2.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=865610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Chicken Police - Paint it RED!",
+        "Lacuna – A Sci-Fi Noir Adventure",
+        "A Case of Distrust"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/Backbone (Tails Noir)",
+        "images": [
+          {
+            "path": "2022-12/Backbone (Tails Noir)/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/header.jpg?t=1776068127",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/capsule_231x87.jpg?t=1776068127",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/capsule_184x69.jpg?t=1776068127",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/ss_e950f52ee4d972c135d1acbd70def74e9eb497b9.1920x1080.jpg?t=1776068127",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/ss_fb62709a90ea74bd6c8be04683a9519c0299bd59.1920x1080.jpg?t=1776068127",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/ss_3f2aa82e5d504cb9a73516eae41bcef4479b5e13.1920x1080.jpg?t=1776068127",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Backbone (Tails Noir)/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/ss_ab5ac76febb2c7ee1bb437e40a7692c301ee90e0.1920x1080.jpg?t=1776068127",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Backbone Launch Trailer",
+          "video_id": "034f3KSaWb8",
+          "watch_url": "https://www.youtube.com/watch?v=034f3KSaWb8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/034f3KSaWb8",
+          "note": "Trailer published by Epic Games."
+        },
+        "local_media_page": "2022-12/Backbone (Tails Noir)/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Tails Noir Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256837799/movie.293x165.jpg?t=1691410135",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/865610/375290/e5557dab7a01b3cd53d43af66c7daa32eb110539/1751155265/hls_264_master.m3u8?t=1691410135"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=865610&cc=us&l=en"
+      }
+    },
+    {
+      "name": "TOEM: A Photo Adventure",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1307580,
+      "release": {
+        "pc_release_date": "Sep 17, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Something We Made"
+        ],
+        "publishers": [
+          "Something We Made",
+          "popagenda"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1307580/",
+        "steam_listing_url": "https://store.steampowered.com/app/1307580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1307580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Set off on a delightful expedition and use your photographic eye to uncover the mysteries of the magical TOEM in this hand-drawn adventure game. Chat with quirky characters, solve their problems by snapping neat photos, and make your way through a relaxing landscape!",
+        "source": "https://store.steampowered.com/app/1307580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Cozy",
+        "Puzzle",
+        "Wholesome",
+        "Adventure",
+        "Exploration",
+        "Cute",
+        "Relaxing",
+        "Casual",
+        "Hand-drawn",
+        "Photo Editing",
+        "Hidden Object",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1307580"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Captions available",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/toem?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/toem"
+        },
+        "steam": {
+          "positive_percent": 99.1,
+          "review_count": 10718,
+          "positive_count": 10622,
+          "negative_count": 96,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1307580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 338,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1307580/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4.5,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/toem",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 325,
+        "steam_median_hours": 5.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1307580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Omno",
+        "Carto",
+        "Wingspan"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/TOEM- A Photo Adventure",
+        "images": [
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/header.jpg?t=1791210023",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/capsule_231x87.jpg?t=1791210023",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/capsule_184x69.jpg?t=1791210023",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/ss_452053e6976add5d6690c6f5dc227d3fd4bda26d.1920x1080.jpg?t=1791210023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/ss_3c5c560a2627d6d35f69a138ec3159517c662e44.1920x1080.jpg?t=1791210023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/ss_88ec5d56ccceb942d8baa5f56481d254db78c398.1920x1080.jpg?t=1791210023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/TOEM- A Photo Adventure/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1307580/ss_dfeeaf5b6eb5d45930fc931edf83d450841e0c82.1920x1080.jpg?t=1791210023",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "TOEM - Launch Trailer - Nintendo Switch",
+          "video_id": "Jd9LhXu4MKA",
+          "watch_url": "https://www.youtube.com/watch?v=Jd9LhXu4MKA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Jd9LhXu4MKA",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2022-12/TOEM- A Photo Adventure/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851407/movie.293x165.jpg?t=1683185928",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1307580/400938/ea2da2807661381ab725dfcb09f17704a256c5b9/1750671290/hls_264_master.m3u8?t=1683185928"
+          },
+          {
+            "title": "Fisherman's Tune Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847470/movie.293x165.jpg?t=1683185935",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1307580/394071/571e0113641b9af8812a04760a5db377abf01d41/1750671284/hls_264_master.m3u8?t=1683185935"
+          },
+          {
+            "title": "Hop Skip Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256848166/movie.293x165.jpg?t=1683185942",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1307580/395289/a781d8a266be8d5abdbe3eb0d55d839bcd480cd1/1750671288/hls_264_master.m3u8?t=1683185942"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1307580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Where the Water Tastes Like Wine",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 447120,
+      "release": {
+        "pc_release_date": "Feb 28, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Dim Bulb Games",
+          "Serenity Forge"
+        ],
+        "publishers": [
+          "Good Shepherd Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/447120/",
+        "steam_listing_url": "https://store.steampowered.com/app/447120/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/447120/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Where the Water Tastes Like Wine is a Narrative-Adventure game about traveling, sharing stories, and surviving manifest destiny.",
+        "source": "https://store.steampowered.com/app/447120/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Indie",
+        "Story Rich",
+        "Interactive Fiction",
+        "Great Soundtrack",
+        "RPG",
+        "Atmospheric",
+        "Walking Simulator",
+        "Singleplayer",
+        "Western",
+        "Visual Novel",
+        "Historical"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=447120"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/where-the-water-tastes-like-wine?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/where-the-water-tastes-like-wine"
+        },
+        "steam": {
+          "positive_percent": 76.8,
+          "review_count": 1434,
+          "positive_count": 1101,
+          "negative_count": 333,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=447120",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": 26,
+          "source": "https://www.dekudeals.com/items/where-the-water-tastes-like-wine",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 166,
+        "steam_median_hours": 2.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=447120",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire: The Masquerade - Coteries of New York",
+        "A Case of Distrust",
+        "Werewolf: The Apocalypse — Heart of the Forest"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/Where the Water Tastes Like Wine",
+        "images": [
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/header.jpg?t=1599638565",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/capsule_231x87.jpg?t=1599638565",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/capsule_184x69.jpg?t=1599638565",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/ss_fb800955aa970caa4dda325b283612403d5095ae.1920x1080.jpg?t=1599638565",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/ss_0cdb49c3d3b0352201a6f0526d8a3d39976555d2.1920x1080.jpg?t=1599638565",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/ss_855eacbd59a12d5c76aff9fafb2e689dff70e782.1920x1080.jpg?t=1599638565",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Where the Water Tastes Like Wine/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447120/ss_f9cbc8805d2eb9e42aa643403f4a2f1fd2a28383.1920x1080.jpg?t=1599638565",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Where The Water Tastes Like Wine - Launch Trailer",
+          "video_id": "wsFVbg-IndM",
+          "watch_url": "https://www.youtube.com/watch?v=wsFVbg-IndM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/wsFVbg-IndM",
+          "note": "Trailer published by Good Shepherd Entertainment."
+        },
+        "local_media_page": "2022-12/Where the Water Tastes Like Wine/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256711899/movie.293x165.jpg?t=1521651073",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/152624/6df08652d9b6d725eacd75ce0d1258b0246f57ac/1751286553/hls_264_master.m3u8?t=1521651073"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256710166/movie.293x165.jpg?t=1519836102",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/149546/feede150294d061b98893413b4eb5d99a671cec3/1751286551/hls_264_master.m3u8?t=1519836102"
+          },
+          {
+            "title": "Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256708852/movie.293x165.jpg?t=1518635381",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/147255/0daf67ee7897a145afc74d30f4b86b13bea19478/1751286547/hls_264_master.m3u8?t=1518635381"
+          },
+          {
+            "title": "Where The Water Tastes Like Wine - Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693046/movie.293x165.jpg?t=1502931795",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/118724/ddd9321033ef338f992b2b653b769bdd9c9d8bbe/1751286541/hls_264_master.m3u8?t=1502931795"
+          },
+          {
+            "title": "Character Trailer 1 - Featuring Sting",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256708836/movie.293x165.jpg?t=1518635393",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/147201/8bf2aa9c3423cb5d29af28c8244d279293fa9cbc/1751286547/hls_264_master.m3u8?t=1518635393"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256666020/movie.293x165.jpg?t=1502931807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/63115/8b5f65988b879d7247d3d10ff96a44ef0f185dcb/1751286539/hls_264_master.m3u8?t=1502931807"
+          },
+          {
+            "title": "Where The Water Tastes Like Wine - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693293/movie.293x165.jpg?t=1503192107",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/447120/119133/fa7b35d703db35ac59d5af65a9579afef81ebd05/1751286545/hls_264_master.m3u8?t=1503192107"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=447120&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Blade Assault",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1367300,
+      "release": {
+        "pc_release_date": "Jan 17, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "TeamSuneat"
+        ],
+        "publishers": [
+          "NEOWIZ"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1367300/",
+        "steam_listing_url": "https://store.steampowered.com/app/1367300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 3.59,
+        "source": "https://store.steampowered.com/app/1367300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Blade Assault is a 2D action rogue-lite platformer with beautiful pixel art set in a desolate sci-fi world. Fight against the corrupt military of Esperanza as part of the resistance force of the Undercity. Bring the corrupt to justice by becoming stronger and fighting alongside your trusty comrades.",
+        "source": "https://store.steampowered.com/app/1367300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Rogue-like",
+        "Pixel Graphics",
+        "Platformer",
+        "2D Platformer",
+        "Action-Adventure",
+        "Cyberpunk",
+        "Rogue-lite",
+        "Side Scroller",
+        "2D",
+        "Hack and Slash",
+        "Action Roguelike"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1367300"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 59,
+          "source": "https://www.dekudeals.com/items/blade-assault"
+        },
+        "steam": {
+          "positive_percent": 74.7,
+          "review_count": 1823,
+          "positive_count": 1362,
+          "negative_count": 461,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1367300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 21,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/blade-assault",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 105,
+        "steam_median_hours": 1.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1367300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Katana ZERO",
+        "Children of Morta",
+        "Neon Abyss"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/Blade Assault",
+        "images": [
+          {
+            "path": "2022-12/Blade Assault/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/header.jpg?t=1723790386",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/capsule_231x87.jpg?t=1723790386",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/capsule_184x69.jpg?t=1723790386",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/ss_41d1a9ec14e65f599b8e4996bedc14f9f5a678a5.1920x1080.jpg?t=1723790386",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/ss_420332bbb09aed2975d9f50330fbed589a0d1c26.1920x1080.jpg?t=1723790386",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/ss_1a085e39af9fd9f1f43972934e36d1b155cfe9eb.1920x1080.jpg?t=1723790386",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Blade Assault/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367300/ss_bb167fd522e8d8e06bac234337be6f7eb6c2016e.1920x1080.jpg?t=1723790386",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Blade Assault | Physical Launch Trailer",
+          "video_id": "vgf_RBAhMRI",
+          "watch_url": "https://www.youtube.com/watch?v=vgf_RBAhMRI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vgf_RBAhMRI",
+          "note": "Trailer published by PM Studios."
+        },
+        "local_media_page": "2022-12/Blade Assault/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "jett",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256883964/movie.293x165.jpg?t=1650936814",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1367300/458257/ffbf4c9e115971ee7fd15ebe199e5d231ff80247/1751227906/hls_264_master.m3u8?t=1650936814"
+          },
+          {
+            "title": "1.0",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256868387/movie.293x165.jpg?t=1650945257",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1367300/430370/0b61bc6c58d06073e4cfa25a86221505886758d5/1751227904/hls_264_master.m3u8?t=1650945257"
+          },
+          {
+            "title": "jenny",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256868386/movie.293x165.jpg?t=1641781589",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1367300/430369/aa4468a92099e12dc333bda095396a1f15c50e83/1751227902/hls_264_master.m3u8?t=1641781589"
+          },
+          {
+            "title": "Darcy",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846651/movie.293x165.jpg?t=1628837942",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1367300/392442/c08a06176786b9fbce9068d8cc670477990e067e/1751227901/hls_264_master.m3u8?t=1628837942"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1367300&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Super Magbot",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1205170,
+      "release": {
+        "pc_release_date": "Jun 22, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Astral Pixel"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1205170/",
+        "steam_listing_url": "https://store.steampowered.com/app/1205170/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1205170/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A precise 2D platformer with a twist. NO JUMPING. Master your magnetic powers to beat each level with speed and skill. Enjoy classic 16-bit gaming vibes, tackle challenging achievements and compete for global leaderboard supremacy along the way.",
+        "source": "https://store.steampowered.com/app/1205170/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Precision Platformer",
+        "Indie",
+        "Pixel Graphics",
+        "Action",
+        "Adventure",
+        "Difficult",
+        "Singleplayer",
+        "2D Platformer",
+        "Puzzle-Platformer",
+        "Platformer",
+        "2D",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1205170"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/super-magbot?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/super-magbot"
+        },
+        "steam": {
+          "positive_percent": 88.5,
+          "review_count": 209,
+          "positive_count": 185,
+          "negative_count": 24,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1205170",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 23.5,
+          "source": "https://www.dekudeals.com/items/super-magbot",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 247,
+        "steam_median_hours": 4.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1205170",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Deleveled",
+        "Skully",
+        "Remnants of Naezith"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-12/Super Magbot",
+        "images": [
+          {
+            "path": "2022-12/Super Magbot/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/header.jpg?t=1778535076",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/capsule_231x87.jpg?t=1778535076",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/capsule_184x69.jpg?t=1778535076",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/ss_57bb11558a4ac1dbee41dfa708875fc6cee979af.1920x1080.jpg?t=1778535076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/ss_ee487215b052a74641a550b126655c89cddea3ac.1920x1080.jpg?t=1778535076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/ss_3ecbed5712e56b3d5441999a9722279b1830141c.1920x1080.jpg?t=1778535076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-12/Super Magbot/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205170/ss_f82595fe6a307efe0cbe21678ae0b247afd4fdcc.1920x1080.jpg?t=1778535076",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Super Magbot Launch Trailer | Master the power of magnets!",
+          "video_id": "p4uWRGWyj_8",
+          "watch_url": "https://www.youtube.com/watch?v=p4uWRGWyj_8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/p4uWRGWyj_8",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2022-12/Super Magbot/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256842060/movie.293x165.jpg?t=1625739042",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205170/383093/59a724a3949d888ec6ea37a08c60488e48e63abb/1750641744/hls_264_master.m3u8?t=1625739042"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836297/movie.293x165.jpg?t=1624372145",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205170/372674/7406158d22bf4593d973b6034f769b6fce0343b3/1750641713/hls_264_master.m3u8?t=1624372145"
+          },
+          {
+            "title": "Year of the Super Magbot",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256831545/movie.293x165.jpg?t=1618996040",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205170/363579/83e61ccae6a51d7b36e5c9bda565045f82c659c5/1750641701/hls_264_master.m3u8?t=1618996040"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/eBJAt/humble-bundle-december-2022-humble-choice-37-first-class-trouble-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1205170&cc=us&l=en"
+      }
+    }
+  ]
+}

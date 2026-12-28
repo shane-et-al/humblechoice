@@ -1,0 +1,2457 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-09",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/09/humble-choices-latest-has-golf-with-your-friends-evoland-lethal-league-blaze-plus-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Golf With Your Friends included the Caddy Pack and soundtrack."
+  ],
+  "games": [
+    {
+      "name": "Golf With Your Friends",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Golf With Your Friends - Caddy Pack",
+          "storefront_url": "https://store.steampowered.com/app/1277570/",
+          "regular_price_usd": 3.99
+        },
+        {
+          "name": "Golf With Your Friends - OST",
+          "storefront_url": "https://store.steampowered.com/app/564170/",
+          "regular_price_usd": 0.99
+        }
+      ],
+      "steam_app_id": 431240,
+      "release": {
+        "pc_release_date": "May 19, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Blacklight Interactive",
+          "Team17"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/431240/",
+        "steam_listing_url": "https://store.steampowered.com/app/431240/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/431240/",
+        "included_content_regular_price": 4.98
+      },
+      "description": {
+        "short": "Why have friends if not to play Golf... With Your Friends! Nothing is out of bounds as you take on courses filled with fast paced, exciting, simultaneous mini golf for up to 12 players!",
+        "source": "https://store.steampowered.com/app/431240/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Casual",
+        "Mini Golf",
+        "Sports",
+        "Golf",
+        "Indie",
+        "Funny",
+        "Family Friendly",
+        "Co-op",
+        "Singleplayer",
+        "Physics",
+        "Local Multiplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=431240"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Stats",
+          "Includes level editor",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/golf-with-your-friends"
+        },
+        "steam": {
+          "positive_percent": 88.0,
+          "review_count": 51556,
+          "positive_count": 45386,
+          "negative_count": 6170,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=431240",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 79,
+            "review_count": 353,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/431240/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 28,
+          "source": "https://www.dekudeals.com/items/golf-with-your-friends",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 323,
+        "steam_median_hours": 5.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=431240",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Golf Gang",
+        "PGA TOUR 2K21",
+        "Struggling"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Golf With Your Friends",
+        "images": [
+          {
+            "path": "2020-09/Golf With Your Friends/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/header.jpg?t=1797606430",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/capsule_231x87.jpg?t=1797606430",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/capsule_184x69.jpg?t=1797606430",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/ss_db651179701c4c78f89448506f6fe177585d28a7.1920x1080.jpg?t=1797606430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/ss_ca58d6c760d172df3875d9634ca35703d73a4d05.1920x1080.jpg?t=1797606430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/ss_91d45c28c463c2fc5d4d28f15f900e2456ccf73c.1920x1080.jpg?t=1797606430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Golf With Your Friends/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/ss_af779fcd049a35140f47ff8781eec8d0e5d7d7bd.1920x1080.jpg?t=1797606430",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Golf With Your Friends | Launch Trailer",
+          "video_id": "no_IUGXGFEI",
+          "watch_url": "https://www.youtube.com/watch?v=no_IUGXGFEI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/no_IUGXGFEI",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2020-09/Golf With Your Friends/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Golf With Your Friends - Olympus Odyssey Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257052332/movie.293x165.jpg?t=1725527162",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/750934/c844e4324a3ad8f7a5c7d0a26ac9e4dee828c0ef/1750530208/hls_264_master.m3u8?t=1725527162"
+          },
+          {
+            "title": "Golf With Your Friends - Speed Golf Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257016640/movie.293x165.jpg?t=1713430702",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/688669/725e20656af836477dee97cf35c2f440bda8c152/1750530207/hls_264_master.m3u8?t=1713430702"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785877/movie.293x165.jpg?t=1589898300",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/286788/801b4250c06e2148b5293e75d0a97457fe3171b3/1750530176/hls_264_master.m3u8?t=1589898300"
+          },
+          {
+            "title": "Sports Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256906152/movie.293x165.jpg?t=1663261814",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/496779/02feca2044643f3cc51083e4a55874a306888a4f/1750530200/hls_264_master.m3u8?t=1663261814"
+          },
+          {
+            "title": "The Deep Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256807157/movie.293x165.jpg?t=1603894491",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/322741/ccef50a269bfe19932de15ce0c1edad24ee78022/1750530192/hls_264_master.m3u8?t=1603894491"
+          },
+          {
+            "title": "worms",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765681/movie.293x165.jpg?t=1572273622",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/249936/c0b82b1072fddc163092d4674cccac7528e7e503/1750530170/hls_264_master.m3u8?t=1572273622"
+          },
+          {
+            "title": "Space Theme Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761089/movie.293x165.jpg?t=1589898309",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/431240/241490/96cfe15c273bd0d29843c052606eaaa23a9ff4a5/1750530163/hls_264_master.m3u8?t=1589898309"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=431240&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Generation Zero®",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 704270,
+      "release": {
+        "pc_release_date": "Mar 26, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Systemic Reaction™"
+        ],
+        "publishers": [
+          "Avalanche Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/704270/",
+        "steam_listing_url": "https://store.steampowered.com/app/704270/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/704270/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.",
+        "source": "https://store.steampowered.com/app/704270/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Survival",
+        "Co-op",
+        "FPS",
+        "Multiplayer",
+        "Base-Building",
+        "Robots",
+        "Post-apocalyptic",
+        "Shooter",
+        "Atmospheric",
+        "Mechs",
+        "Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=704270"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 49,
+          "source": "https://www.dekudeals.com/items/generation-zero"
+        },
+        "steam": {
+          "positive_percent": 75.7,
+          "review_count": 29376,
+          "positive_count": 22224,
+          "negative_count": 7152,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=704270",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 125,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/704270/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 67,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18,
+          "main_plus_extras_hours": 49,
+          "completionist_hours": 87.5,
+          "source": "https://www.dekudeals.com/items/generation-zero",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 600,
+        "steam_median_hours": 10.0,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=704270",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Metro Exodus",
+        "Genesis Alpha One Deluxe Edition",
+        "Surviving the Aftermath"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Generation Zero®",
+        "images": [
+          {
+            "path": "2020-09/Generation Zero®/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/header.jpg?t=1790320635",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/capsule_231x87.jpg?t=1790320635",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/capsule_184x69.jpg?t=1790320635",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/ss_37669975913ad1787703a0af1ebb8e20b56c230c.1920x1080.jpg?t=1790320635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/ss_17e183e6aee71f2d2f5a76d0f37d539f2a5397b5.1920x1080.jpg?t=1790320635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/ss_75bc4dfb131f88d4ed57a749731be2c966330de2.1920x1080.jpg?t=1790320635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Generation Zero®/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/704270/ss_5015a9b74e8bbb319761830f143c7f36eb5e4053.1920x1080.jpg?t=1790320635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Generation Zero - Launch Trailer",
+          "video_id": "4tplokWuW7U",
+          "watch_url": "https://www.youtube.com/watch?v=4tplokWuW7U",
+          "embed_url": "https://www.youtube-nocookie.com/embed/4tplokWuW7U",
+          "note": "Trailer published by Generation Zero."
+        },
+        "local_media_page": "2020-09/Generation Zero®/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Generation Zero",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256920050/movie.293x165.jpg?t=1670835574",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/704270/520354/582f72c20a34bca116b38f2372710daf405ae93d/1750573131/hls_264_master.m3u8?t=1670835574"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=704270&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Forager",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 751780,
+      "release": {
+        "pc_release_date": "Apr 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "HopFrog"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/751780/",
+        "steam_listing_url": "https://store.steampowered.com/app/751780/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/751780/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The highly popular and quirky \"idle game that you want to actively keep playing\". Explore, craft, gather & manage resources, find secrets and build your base out of nothing! Buy land to explore and expand!",
+        "source": "https://store.steampowered.com/app/751780/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Open World Survival Craft",
+        "Pixel Graphics",
+        "Survival",
+        "Crafting",
+        "Indie",
+        "Farming Sim",
+        "Sandbox",
+        "2D",
+        "Adventure",
+        "Base-Building",
+        "Resource Management",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=751780"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Commentary available",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/forager?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/forager"
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 35854,
+          "positive_count": 32256,
+          "negative_count": 3598,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=751780",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 215,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/751780/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 25,
+          "completionist_hours": 42.5,
+          "source": "https://www.dekudeals.com/items/forager",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 669,
+        "steam_median_hours": 11.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=751780",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Survivalists",
+        "Boundless",
+        "CryoFall"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Forager",
+        "images": [
+          {
+            "path": "2020-09/Forager/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/header.jpg?t=1794346279",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/capsule_231x87.jpg?t=1794346279",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/capsule_184x69.jpg?t=1794346279",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/ss_288c1647ffd3639358505e4e0e5a74214a9a9a23.1920x1080.jpg?t=1794346279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/ss_f16f8a367daf470f242543c80fd5dc0ec69104da.1920x1080.jpg?t=1794346279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/ss_e2c17107d5896b8a5ecc01b26f5f4dc358e9edf6.1920x1080.jpg?t=1794346279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Forager/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/751780/ss_c66e6e5abdadbf32899f54efdcf1104381fbc36a.1920x1080.jpg?t=1794346279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Forager | Launch Trailer",
+          "video_id": "ruT-wjtKBNo",
+          "watch_url": "https://www.youtube.com/watch?v=ruT-wjtKBNo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ruT-wjtKBNo",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2020-09/Forager/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Steam Release Trailer #1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745580/movie.293x165.jpg?t=1552854543",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/751780/213871/fdb41a9f809c3262e6a783dad6cdd888238af0fd/1750579036/hls_264_master.m3u8?t=1552854543"
+          },
+          {
+            "title": "Forager Release Date Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747496/movie.293x165.jpg?t=1570211035",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/751780/217323/dd0c75cdf7f30bd7acc8082fa6c28b8665ec4e3b/1750579049/hls_264_master.m3u8?t=1570211035"
+          },
+          {
+            "title": "Steam Release Trailer #2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256711144/movie.293x165.jpg?t=1552854551",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/751780/151197/8b730a36e9db2dad71ff535131de7e623f9c50aa/1750579554/hls_264_master.m3u8?t=1552854551"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=751780&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Vampire: The Masquerade - Coteries of New York",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1096410,
+      "release": {
+        "pc_release_date": "Dec 11, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Draw Distance"
+        ],
+        "publishers": [
+          "Dear Villagers"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1096410/",
+        "steam_listing_url": "https://store.steampowered.com/app/1096410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1096410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Vampire: The Masquerade - Coteries of New York is a narrative experience set in the rich universe of Vampire: The Masquerade 5th Edition. It presents the struggle for power between two vampiric factions - the Camarilla and the Anarchs - bathed in the night lights of the Big Apple.",
+        "source": "https://store.steampowered.com/app/1096410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "Indie",
+        "Vampires",
+        "Interactive Fiction",
+        "Story Rich",
+        "Atmospheric",
+        "RPG",
+        "Dark",
+        "Narrative",
+        "Singleplayer",
+        "LGBTQ+",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1096410"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/vampire-the-masquerade---coteries-of-new-york?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/vampire-the-masquerade-coteries-of-new-york"
+        },
+        "steam": {
+          "positive_percent": 74.8,
+          "review_count": 2298,
+          "positive_count": 1719,
+          "negative_count": 579,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1096410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/vampire-the-masquerade-coteries-of-new-york",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 196,
+        "steam_median_hours": 3.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1096410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire: The Masquerade - Shadows of New York",
+        "Vampyr",
+        "Heaven's Vault"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Vampire- The Masquerade - Coteries of New York",
+        "images": [
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/header.jpg?t=1748869309",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/capsule_231x87.jpg?t=1748869309",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/capsule_184x69.jpg?t=1748869309",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/ss_41ed0251a5b70e568946db552612cce4050593e2.1920x1080.jpg?t=1748869309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/ss_eb7b03b2783c6f9ce9e77af1c196e1be13c999df.1920x1080.jpg?t=1748869309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/ss_cfefbf7edf7e62bc69a806ebf0372303628ff086.1920x1080.jpg?t=1748869309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Vampire- The Masquerade - Coteries of New York/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096410/ss_a7c9859b2076a10d661afa1f3415aaaf5cbe3ede.1920x1080.jpg?t=1748869309",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Vampire The Masquerade   Coteries of New York Launch Trailer",
+          "video_id": "nSVo9srHP4E",
+          "watch_url": "https://www.youtube.com/watch?v=nSVo9srHP4E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nSVo9srHP4E",
+          "note": "Trailer published by Draw Distance."
+        },
+        "local_media_page": "2020-09/Vampire- The Masquerade - Coteries of New York/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Vampire The Masquerade Coteries of New York Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769661/movie.293x165.jpg?t=1576094521",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1096410/256992/bf33e89d4dbd6039e9b42e386bbe12b958833f6c/1751187947/hls_264_master.m3u8?t=1576094521"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1096410&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Fun with Ragdolls: The Game",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1142500,
+      "release": {
+        "pc_release_date": "Sep 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Jadon Barnes"
+        ],
+        "publishers": [
+          "Fun & Simple"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1142500/",
+        "steam_listing_url": "https://store.steampowered.com/app/1142500/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1142500/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Become a ragdoll and create your own environments in Sandbox Mode, explore worlds created by others, or just flop around your destructible sets! Fun with Ragdolls®: The Game lets you enjoy everything you love about ragdolls!",
+        "source": "https://store.steampowered.com/app/1142500/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Sandbox",
+        "Physics",
+        "Funny",
+        "Simulation",
+        "Action",
+        "Indie",
+        "Building",
+        "3D",
+        "Singleplayer",
+        "Multiplayer",
+        "Family Friendly",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1142500"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 90.5,
+          "review_count": 4495,
+          "positive_count": 4066,
+          "negative_count": 429,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1142500",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 11,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1142500/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 0.167,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 0.25,
+          "source": "https://gg.deals/game/fun-with-ragdolls-the-game/",
+          "scope": "Game via GG.deals"
+        },
+        "steam_median_minutes": 52,
+        "steam_median_hours": 0.87,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1142500",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Trailmakers",
+        "Planet Coaster",
+        "Shoppe Keep 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Fun with Ragdolls- The Game",
+        "images": [
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/header.jpg?t=1766094629",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/capsule_231x87.jpg?t=1766094629",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/capsule_184x69.jpg?t=1766094629",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/ss_cb3f56f5360ec68245369aec679af12b2c8025f7.1920x1080.jpg?t=1766094629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/ss_50ab7d09a845ca9a860f560b65f1dfdc1739b54b.1920x1080.jpg?t=1766094629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/ss_300ecf8626baa8c14d90d72862d827ccf10d49a6.1920x1080.jpg?t=1766094629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Fun with Ragdolls- The Game/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142500/ss_229f91ada5274980cbb3eaac29c8e24e0066abe7.1920x1080.jpg?t=1766094629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "2.0 Announcement Trailer - Fun with Ragdolls: The Game",
+          "video_id": "Ifw3Y4DtqHs",
+          "watch_url": "https://www.youtube.com/watch?v=Ifw3Y4DtqHs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Ifw3Y4DtqHs",
+          "note": "Trailer published by Jadon Barnes."
+        },
+        "local_media_page": "2020-09/Fun with Ragdolls- The Game/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Fun with Ragdolls The Game - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798154/movie.293x165.jpg?t=1598474580",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1142500/307426/cc0be0da116a9e921a9a69288624660f5b684b19/1750627090/hls_264_master.m3u8?t=1598474580"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1142500&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lethal League Blaze",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 553310,
+      "release": {
+        "pc_release_date": "Oct 24, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Team Reptile"
+        ],
+        "publishers": [
+          "Team Reptile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/553310/",
+        "steam_listing_url": "https://store.steampowered.com/app/553310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/553310/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Banging beats and mad style, Lethal League Blaze is the most intense ball game you can play online with up to 4 players.",
+        "source": "https://store.steampowered.com/app/553310/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Indie",
+        "Action",
+        "2D Fighter",
+        "Great Soundtrack",
+        "Sports",
+        "Fighting",
+        "Fast-Paced",
+        "Local Multiplayer",
+        "Competitive",
+        "Multiplayer",
+        "Arcade",
+        "Online Co-Op"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=553310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/lethal-league-blaze"
+        },
+        "steam": {
+          "positive_percent": 97.3,
+          "review_count": 4782,
+          "positive_count": 4652,
+          "negative_count": 130,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=553310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 16,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/553310/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 35,
+          "source": "https://www.dekudeals.com/items/lethal-league-blaze",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 203,
+        "steam_median_hours": 3.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=553310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Street Fighter V",
+        "Them's Fightin' Herds",
+        "Nickelodeon All-Star Brawl"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Lethal League Blaze",
+        "images": [
+          {
+            "path": "2020-09/Lethal League Blaze/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/header.jpg?t=1785851690",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/capsule_231x87.jpg?t=1785851690",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/capsule_184x69.jpg?t=1785851690",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/ss_dcb022877a87f11d683c099652ad3a32a3adb968.1920x1080.jpg?t=1785851690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/ss_5205636892c47da607fc973e6700724d319ffc95.1920x1080.jpg?t=1785851690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/ss_65f94bc9956c1d9f3d5d189b88643097582376fc.1920x1080.jpg?t=1785851690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Lethal League Blaze/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/ss_c3397116e42ec9dae1dbc5506247b035363e4e46.1920x1080.jpg?t=1785851690",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lethal League Blaze Trailer",
+          "video_id": "3Sc-6GOrGNw",
+          "watch_url": "https://www.youtube.com/watch?v=3Sc-6GOrGNw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/3Sc-6GOrGNw",
+          "note": "Trailer published by Team Reptile."
+        },
+        "local_media_page": "2020-09/Lethal League Blaze/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Lethal League Blaze Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256728369/movie.293x165.jpg?t=1536591035",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/553310/183818/f20947ad1f91a13b2a7722870417af8610adee93/1750549956/hls_264_master.m3u8?t=1536591035"
+          },
+          {
+            "title": "Lethal League Blaze Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256718621/movie.293x165.jpg?t=1536591040",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/553310/166031/1e077eaeb92cd0e51f482a491fb61633db87830d/1750549952/hls_264_master.m3u8?t=1536591040"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=553310&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Strange Brigade",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 312670,
+      "release": {
+        "pc_release_date": "Aug 27, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Rebellion"
+        ],
+        "publishers": [
+          "Rebellion"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/312670/",
+        "steam_listing_url": "https://store.steampowered.com/app/312670/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/312670/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Embark on an exotic journey into danger in this rip-roaring 1930s third person adventure for 1-4 players! Encounter pulse-pounding action, treacherous traps and tales of derring-do!",
+        "source": "https://store.steampowered.com/app/312670/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Action",
+        "Co-op",
+        "Zombies",
+        "Shooter",
+        "Multiplayer",
+        "Third Person",
+        "Online Co-Op",
+        "Singleplayer",
+        "Violent",
+        "Third-Person Shooter",
+        "PvE"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=312670"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/strange-brigade?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/strange-brigade"
+        },
+        "steam": {
+          "positive_percent": 84.5,
+          "review_count": 8335,
+          "positive_count": 7039,
+          "negative_count": 1296,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=312670",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 26,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/312670/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/strange-brigade",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 177,
+        "steam_median_hours": 2.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=312670",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Stubbs the Zombie in Rebel Without a Pulse",
+        "Darksburg",
+        "GARAGE: Bad Trip"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Strange Brigade",
+        "images": [
+          {
+            "path": "2020-09/Strange Brigade/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/header.jpg?t=1589878497",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/capsule_231x87.jpg?t=1589878497",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/capsule_184x69.jpg?t=1589878497",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/ss_0e4322df692bea6472fd5055b29dc0f3e6e6c035.1920x1080.jpg?t=1589878497",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/ss_31fb28a96761efec755161004e14fc16a448c281.1920x1080.jpg?t=1589878497",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/ss_154310d26653ac2c436b0d648c916c617acff03c.1920x1080.jpg?t=1589878497",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Strange Brigade/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312670/ss_7b10301318a8b8db11c26a176950dfb1885c9734.1920x1080.jpg?t=1589878497",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Strange Brigade – Launch Trailer | PS4",
+          "video_id": "f5Df508visY",
+          "watch_url": "https://www.youtube.com/watch?v=f5Df508visY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/f5Df508visY",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-09/Strange Brigade/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Strange Brigade - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256686514/movie.293x165.jpg?t=1536080187",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/312670/106102/8698960c6a199bb89961ccc53c7eb91f2ede9334/1751263336/hls_264_master.m3u8?t=1536080187"
+          },
+          {
+            "title": "Strange Brigade – Co-op Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719795/movie.293x165.jpg?t=1535411301",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/312670/168200/fd1f96fcaed71fd037cb3a3fc6c7d9bcbfb0b7eb/1751263344/hls_264_master.m3u8?t=1535411301"
+          },
+          {
+            "title": "Strange Brigade - Season Pass Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256723491/movie.293x165.jpg?t=1535411296",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/312670/174802/9383977e8bbed4d66395fec90d06a61ec0ca2c2f/1751263345/hls_264_master.m3u8?t=1535411296"
+          },
+          {
+            "title": "Strange Brigade pre-order trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256714567/movie.293x165.jpg?t=1535411306",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/312670/158827/27d4728d3cfc2f7f42a0decc40b4e443746ed0ac/1751263342/hls_264_master.m3u8?t=1535411306"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=312670&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Evoland Legendary Edition",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1020470,
+      "release": {
+        "pc_release_date": "Feb 7, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Shiro Games"
+        ],
+        "publishers": [
+          "Shiro Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1020470/",
+        "steam_listing_url": "https://store.steampowered.com/app/1020470/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1020470/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Evoland Legendary Edition brings you two great and unique RPGs, with their graphic style and gameplay changing as you progress through the game!",
+        "source": "https://store.steampowered.com/app/1020470/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Adventure",
+        "Indie",
+        "Action",
+        "Casual",
+        "Singleplayer",
+        "Retro",
+        "Pixel Graphics",
+        "Action-Adventure",
+        "2D",
+        "Action RPG",
+        "Exploration"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1020470"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/evoland-legendary-edition"
+        },
+        "steam": {
+          "positive_percent": 82.5,
+          "review_count": 1442,
+          "positive_count": 1190,
+          "negative_count": 252,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1020470",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 25.5,
+          "completionist_hours": 32.5,
+          "source": "https://www.dekudeals.com/items/evoland-legendary-edition",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 81,
+        "steam_median_hours": 1.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1020470",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Narita Boy",
+        "The Messenger",
+        "UnMetal"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Evoland Legendary Edition",
+        "images": [
+          {
+            "path": "2020-09/Evoland Legendary Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/header.jpg?t=1716564571",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/capsule_231x87.jpg?t=1716564571",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/capsule_184x69.jpg?t=1716564571",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/ss_ed09c784b8b38545dc2f0254c67aee267783aba5.1920x1080.jpg?t=1716564571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/ss_a4cf129444d0892c176d17ef81cf349ed088c299.1920x1080.jpg?t=1716564571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/ss_5be99fcb66ba541e7f6a2f85013b00ee85d9c5e9.1920x1080.jpg?t=1716564571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Evoland Legendary Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020470/ss_a9d7f4d59134bffc09178ea23dca9e7e4e617583.1920x1080.jpg?t=1716564571",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Evoland Legendary Edition - Release Trailer | PS4",
+          "video_id": "PwMq9RfPSNg",
+          "watch_url": "https://www.youtube.com/watch?v=PwMq9RfPSNg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/PwMq9RfPSNg",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-09/Evoland Legendary Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Evoland Legendary Edition - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741155/movie.293x165.jpg?t=1549280508",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1020470/205854/aa624122b9cb42ecd8c359913178b91f02e69630/1750607059/hls_264_master.m3u8?t=1549280508"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1020470&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yooka-Laylee and the Impossible Lair",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 846870,
+      "release": {
+        "pc_release_date": "Oct 8, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Playtonic Games"
+        ],
+        "publishers": [
+          "Playtonic Friends"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/846870/",
+        "steam_listing_url": "https://store.steampowered.com/app/846870/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/846870/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Run, jump and roll through a critically acclaimed platforming adventure! Explore a puzzling 3D Overworld, transform levels and rescue bees to bolster your chances on the ultimate platforming test: the Impossible Lair… or perhaps you dare to take it on right from the start!?",
+        "source": "https://store.steampowered.com/app/846870/",
+        "source_storefront": "Steam",
+        "note": "Current Steam listing for the same app. The edition and name reflect the historical offer."
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Indie",
+        "Platformer",
+        "2.5D",
+        "Great Soundtrack",
+        "Singleplayer",
+        "Colorful",
+        "Family Friendly",
+        "Exploration",
+        "Funny",
+        "Comedy",
+        "Cute"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=846870"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/yooka-laylee-and-the-impossible-lair?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/yooka-laylee-and-the-impossible-lair"
+        },
+        "steam": {
+          "positive_percent": 83.8,
+          "review_count": 881,
+          "positive_count": 738,
+          "negative_count": 143,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=846870",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 68,
+            "review_count": 16,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/846870/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 21.5,
+          "source": "https://www.dekudeals.com/items/yooka-laylee-and-the-impossible-lair",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 135,
+        "steam_median_hours": 2.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=846870",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Trine 4: The Nightmare Prince",
+        "Kill It With Fire",
+        "Worms Rumble"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Yooka-Laylee and the Impossible Lair",
+        "images": [
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/4946b806c562626ec5e3f7fcfd32694dc410c620/header.jpg?t=1797521682",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/2e4f8ec18a1d888289250c0dd921f6409e014df7/capsule_231x87.jpg?t=1797521682",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/2e4f8ec18a1d888289250c0dd921f6409e014df7/capsule_184x69.jpg?t=1797521682",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/bcc2244609c7aba4ae2ac17a5e9b08457f9b3471/ss_bcc2244609c7aba4ae2ac17a5e9b08457f9b3471.1920x1080.jpg?t=1797521682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/d47e29cf746a8026e93bc2a825addc6ec34418c0/ss_d47e29cf746a8026e93bc2a825addc6ec34418c0.1920x1080.jpg?t=1797521682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/4b4d4766a6f139e6d2035b5c2641bdf078056a0c/ss_4b4d4766a6f139e6d2035b5c2641bdf078056a0c.1920x1080.jpg?t=1797521682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Yooka-Laylee and the Impossible Lair/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/45ec09e4ec26b6cb9fbd212e63a9a19fa3916250/ss_45ec09e4ec26b6cb9fbd212e63a9a19fa3916250.1920x1080.jpg?t=1797521682",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yooka-Laylee and the Impossible Lair - Launch Trailer | PS4",
+          "video_id": "8nsppftz1kA",
+          "watch_url": "https://www.youtube.com/watch?v=8nsppftz1kA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8nsppftz1kA",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-09/Yooka-Laylee and the Impossible Lair/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Definitive Edition | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257556450/ed3799920c16d222edc4fc4aab8f693be1a64b68/movie_600x337.jpg?t=1797329628",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/846870/1148260794/9e4316dc856b030475d8825e5ebbedf944d3775d/1797246101/hls_264_master.m3u8?t=1797329628"
+          },
+          {
+            "title": "Accolade Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763943/movie.293x165.jpg?t=1797329629",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/846870/246573/2876ea5832670cf47eaac8bfecf78265ef80fde1/1750588792/hls_264_master.m3u8?t=1797329629"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256764223/movie.293x165.jpg?t=1571221735",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/846870/247097/bebaff20db21337d5755979c6cb3fe1fa03d4aa4/1750588795/hls_264_master.m3u8?t=1571221735"
+          },
+          {
+            "title": "Pre-Order Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761029/movie.293x165.jpg?t=1578047436",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/846870/241373/2243e80f83abad03d371ab86360db92e1c592e69/1750588787/hls_264_master.m3u8?t=1578047436"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=846870&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Catherine Classic",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 893180,
+      "release": {
+        "pc_release_date": "Jan 10, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2011,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "ATLUS"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/893180/",
+        "steam_listing_url": "https://store.steampowered.com/app/893180/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/893180/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Catherine: a tale of love, betrayal, and the terror of commitment. Experience the mature action-adventure-puzzle game unlike any other from the makers of the Persona series, now enhanced for PC in all its Classic glory. Is love over? Climb to the top or die trying.",
+        "source": "https://store.steampowered.com/app/893180/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Sexual Content",
+        "Anime",
+        "Nudity",
+        "Puzzle",
+        "Story Rich",
+        "Choices Matter",
+        "Multiple Endings",
+        "Puzzle Platformer",
+        "Horror",
+        "Singleplayer",
+        "Difficult",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=893180"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/catherine-classic?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/catherine-classic"
+        },
+        "steam": {
+          "positive_percent": 87.9,
+          "review_count": 9045,
+          "positive_count": 7954,
+          "negative_count": 1091,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=893180",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 86,
+            "review_count": 111,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/893180/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 64,
+          "source": "https://isthereanydeal.com/game/catherine-classic/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 396,
+        "steam_median_hours": 6.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=893180",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Shapeshifting Detective",
+        "Yuppie Psycho",
+        "Wasteland 3"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/Catherine Classic",
+        "images": [
+          {
+            "path": "2020-09/Catherine Classic/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/header.jpg?t=1796686979",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/capsule_231x87.jpg?t=1796686979",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/capsule_184x69.jpg?t=1796686979",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/ss_de14bfbfbc5a8b027705a86e72ae86c7e94089a3.1920x1080.jpg?t=1796686979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/ss_78f7aea4aa9f5152a835f64437f54602b51ca0fb.1920x1080.jpg?t=1796686979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/ss_7b1556235564ab43505d4801cf4278f3d058b891.1920x1080.jpg?t=1796686979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/Catherine Classic/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893180/ss_8d6a4ec9a4b39ea4e7bbcf73e70161ec8a23e1bf.1920x1080.jpg?t=1796686979",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Catherine Classic is now available on PC!",
+          "video_id": "ntWAxwfBkcs",
+          "watch_url": "https://www.youtube.com/watch?v=ntWAxwfBkcs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ntWAxwfBkcs",
+          "note": "Trailer published by SEGA Europe."
+        },
+        "local_media_page": "2020-09/Catherine Classic/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Catherine_PC_Trailer_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256739076/movie.293x165.jpg?t=1547132156",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/893180/202028/f305b67dbf33326dbdb96d1a5878b69bc16d746f/1750594103/hls_264_master.m3u8?t=1547132156"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=893180&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Occupation",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 765880,
+      "release": {
+        "pc_release_date": "Mar 5, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "White Paper Games"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/765880/",
+        "steam_listing_url": "https://store.steampowered.com/app/765880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/765880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Occupation is a fixed-time, investigative thriller set in North West England on Saturday 24th October, 1987.",
+        "source": "https://store.steampowered.com/app/765880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Immersive Sim",
+        "Detective",
+        "Stealth",
+        "Adventure",
+        "Indie",
+        "Mystery",
+        "1980s",
+        "Choices Matter",
+        "Thriller",
+        "Story Rich",
+        "First-Person",
+        "Female Protagonist"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=765880"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-occupation?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/the-occupation"
+        },
+        "steam": {
+          "positive_percent": 67.4,
+          "review_count": 184,
+          "positive_count": 124,
+          "negative_count": 60,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=765880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 13,
+          "source": "https://www.dekudeals.com/items/the-occupation",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 229,
+        "steam_median_hours": 3.82,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=765880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SIMULACRA",
+        "DEATHLOOP",
+        "The Suicide of Rachel Foster"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/The Occupation",
+        "images": [
+          {
+            "path": "2020-09/The Occupation/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/header.jpg?t=1786607394",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/capsule_231x87.jpg?t=1786607394",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/capsule_184x69.jpg?t=1786607394",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/ss_233a1e4aa792883e4e6ff0cb364e147af33a6320.1920x1080.jpg?t=1786607394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/ss_c98b5b294765eb1d348167c17fae86d7cc0f3849.1920x1080.jpg?t=1786607394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/ss_8779e882e953bc920ce2999fdd1c8b71deb8faab.1920x1080.jpg?t=1786607394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Occupation/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/765880/ss_4d8188f2bda1a287d9b5a8c220e7ef39e5caffdc.1920x1080.jpg?t=1786607394",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Occupation - Launch Trailer",
+          "video_id": "LnFIuPcVwKQ",
+          "watch_url": "https://www.youtube.com/watch?v=LnFIuPcVwKQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LnFIuPcVwKQ",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2020-09/The Occupation/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Occupation Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256744610/movie.293x165.jpg?t=1551803153",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/765880/212066/7121c82ab55dd86b5e9c9f87ae3790d0ae9ee6c7/1750581147/hls_264_master.m3u8?t=1551803153"
+          },
+          {
+            "title": "The Occupation Gameplay Trailer: Investigating A Lead",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256743699/movie.293x165.jpg?t=1551722481",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/765880/210493/41d35bb3f1811d64eb77e9239d77e1b92497f2b6/1750585407/hls_264_master.m3u8?t=1551722481"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=765880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Shapeshifting Detective",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 898650,
+      "release": {
+        "pc_release_date": "Nov 6, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "D'Avekki Studios Ltd",
+          "Wales Interactive"
+        ],
+        "publishers": [
+          "Wales Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/898650/",
+        "steam_listing_url": "https://store.steampowered.com/app/898650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.54,
+        "source": "https://store.steampowered.com/app/898650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Shapeshifting Detective is a supernatural murder mystery FMV game where you play as a detective who can shapeshift into other characters, allowing you to unlock secret conversations and private encounters.",
+        "source": "https://store.steampowered.com/app/898650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FMV",
+        "Adventure",
+        "Indie",
+        "Detective",
+        "Choices Matter",
+        "Mystery",
+        "Sexual Content",
+        "Story Rich",
+        "Nudity",
+        "Horror",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=898650"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 66,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-shapeshifting-detective?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/the-shapeshifting-detective"
+        },
+        "steam": {
+          "positive_percent": 77.8,
+          "review_count": 1181,
+          "positive_count": 919,
+          "negative_count": 262,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=898650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/the-shapeshifting-detective",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 155,
+        "steam_median_hours": 2.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=898650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Catherine Classic",
+        "SIMULACRA",
+        "SIMULACRA 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-09/The Shapeshifting Detective",
+        "images": [
+          {
+            "path": "2020-09/The Shapeshifting Detective/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/header.jpg?t=1780398945",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/capsule_231x87.jpg?t=1780398945",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/capsule_184x69.jpg?t=1780398945",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/ss_18c725e83e03a82e69ffd5d37dd1dbc5bc133849.1920x1080.jpg?t=1780398945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/ss_7bce4f94a1aa26167f65a2e1b920c4373fdb9fc5.1920x1080.jpg?t=1780398945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/ss_aeed635881801cb533ecd3e287a533b44810e3a3.1920x1080.jpg?t=1780398945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-09/The Shapeshifting Detective/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/898650/ss_8a688f71484ecfe5c082a5baf473e47fdd7297ad.1920x1080.jpg?t=1780398945",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Shapeshifting Detective - Official Launch Trailer",
+          "video_id": "5vTIe8Mxw5g",
+          "watch_url": "https://www.youtube.com/watch?v=5vTIe8Mxw5g",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5vTIe8Mxw5g",
+          "note": "Trailer published by Wales Interactive."
+        },
+        "local_media_page": "2020-09/The Shapeshifting Detective/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Shapeshifting - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734108/a8ec77b553a42aa47828bf2deb8a1792717a74b8/movie_600x337.jpg?t=1780398942",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/898650/193722/5ad73d0db5b18450ecf6e128dc91d5a23b88c2de/1751160150/hls_264_master.m3u8?t=1780398942"
+          },
+          {
+            "title": "Shapeshifting - Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256729140/a8ec77b553a42aa47828bf2deb8a1792717a74b8/movie_600x337.jpg?t=1780398944",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/898650/184998/caf90ea7332a78bd87d60ed156f9233785bd1e53/1751160149/hls_264_master.m3u8?t=1780398944"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/JiOxu/humble-bundle-september-2020-humble-choice-10-strange-brigade-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=898650&cc=us&l=en"
+      }
+    }
+  ]
+}

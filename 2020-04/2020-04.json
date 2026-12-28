@@ -1,0 +1,2886 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-04",
+  "retrieved_on": "2026-12-27",
+  "game_count": 14,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.indiegamebundles.com/humble-choice-april-2020/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "The Bard’s Tale IV also unlocks The Bard’s Tale Trilogy. Train Valley 2 was the April bonus. https://www.reddit.com/r/humblebundles/comments/fy75ux",
+    "Capitalism 2 PC launch: https://store.steampowered.com/app/638200/Capitalism_2"
+  ],
+  "games": [
+    {
+      "name": "HITMAN™ 2",
+      "edition": "Standard Edition",
+      "included_dlc": [
+        {
+          "name": "HITMAN™ 2 - Hawke's Bay",
+          "storefront_url": "https://store.steampowered.com/app/950556/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Miami",
+          "storefront_url": "https://store.steampowered.com/app/950557/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Santa Fortuna",
+          "storefront_url": "https://store.steampowered.com/app/950558/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Mumbai",
+          "storefront_url": "https://store.steampowered.com/app/950559/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Whittleton Creek",
+          "storefront_url": "https://store.steampowered.com/app/950560/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Isle of Sgàil",
+          "storefront_url": "https://store.steampowered.com/app/950561/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "HITMAN™ 2 - Himmelstein",
+          "storefront_url": "https://store.steampowered.com/app/950562/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 863550,
+      "release": {
+        "pc_release_date": "Nov 13, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "IO Interactive A/S"
+        ],
+        "publishers": [
+          "IO Interactive A/S"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/863550/",
+        "steam_listing_url": "https://store.steampowered.com/app/863550/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Travel the globe and track your targets across exotic sandbox locations in HITMAN™ 2. From sun-drenched streets to dark and dangerous rainforests, nowhere is safe from the world’s most creative assassin, Agent 47 in the ultimate spy thriller story.",
+        "source": "https://store.steampowered.com/app/863550/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Stealth",
+        "Assassin",
+        "Action",
+        "Singleplayer",
+        "Third Person",
+        "Multiplayer",
+        "Violent",
+        "Open World",
+        "Sandbox",
+        "Strategy",
+        "Puzzle",
+        "Gore"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=863550"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/hitman-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/hitman-2"
+        },
+        "steam": {
+          "positive_percent": 91.0,
+          "review_count": 74943,
+          "positive_count": 68165,
+          "negative_count": 6778,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=863550",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 40,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/863550/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 130.5,
+          "source": "https://www.dekudeals.com/items/hitman-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 173,
+        "steam_median_hours": 2.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=863550",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Middle-earth™: Shadow of War™",
+        "Remothered: Broken Porcelain",
+        "Maneater"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/HITMAN™ 2",
+        "images": [
+          {
+            "path": "2020-04/HITMAN™ 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/header.jpg?t=1674755762",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/capsule_231x87.jpg?t=1674755762",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/capsule_184x69.jpg?t=1674755762",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/ss_425ab1fa29823f7dd675cc62e5cb36260462a578.1920x1080.jpg?t=1674755762",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/ss_125a77369fad60ed898a789c99981e2b929dd297.1920x1080.jpg?t=1674755762",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/ss_64f9fb0758ffced895e03f2e0ae44ad23cdae053.1920x1080.jpg?t=1674755762",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/HITMAN™ 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/ss_5aeac044627931658333a44bf288ee5eb5dc4c41.1920x1080.jpg?t=1674755762",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hitman 2 – Live Action Launch Trailer | PS4",
+          "video_id": "54fAP-QBqKo",
+          "watch_url": "https://www.youtube.com/watch?v=54fAP-QBqKo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/54fAP-QBqKo",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-04/HITMAN™ 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "HITMAN 2 Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738783/movie.293x165.jpg?t=1545171866",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/863550/201567/4382593241948163a28ad996af833d93a6e273b0/1751154983/hls_264_master.m3u8?t=1545171866"
+          },
+          {
+            "title": "HITMAN 2 Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719138/movie.293x165.jpg?t=1539275080",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/863550/167123/3477b75327f862a1ba469ce0a5e70bf3d315fdb2/1751154979/hls_264_master.m3u8?t=1539275080"
+          },
+          {
+            "title": "HITMAN 2 - Colombia Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256730311/movie.293x165.jpg?t=1541082769",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/863550/186946/926001c0030dc2638bd362685316e7dac4cf8411/1751154982/hls_264_master.m3u8?t=1541082769"
+          },
+          {
+            "title": "HITMAN Sniper Assassin",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719232/movie.293x165.jpg?t=1539275068",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/863550/167268/705e8208a9b01496795e964ae740e0561e55ab5d/1751154979/hls_264_master.m3u8?t=1539275068"
+          },
+          {
+            "title": "HITMAN 2 Miami Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256720426/movie.293x165.jpg?t=1539275084",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/863550/169289/676ffd52ac6c9bafed5cf9566258d0f93bc435c7/1751154981/hls_264_master.m3u8?t=1539275084"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=863550&cc=us&l=en"
+      }
+    },
+    {
+      "name": "GRIS",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 683320,
+      "release": {
+        "pc_release_date": "Dec 13, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nomada Studio"
+        ],
+        "publishers": [
+          "Devolver Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/683320/",
+        "steam_listing_url": "https://store.steampowered.com/app/683320/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/683320/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gris is a hopeful young girl lost in her own world, dealing with a painful experience in her life. Her journey through sorrow is manifested in her dress, which grants new abilities to better navigate her faded reality.",
+        "source": "https://store.steampowered.com/app/683320/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Beautiful",
+        "Atmospheric",
+        "Great Soundtrack",
+        "Indie",
+        "Female Protagonist",
+        "Adventure",
+        "Hand-drawn",
+        "Platformer",
+        "Singleplayer",
+        "Relaxing",
+        "2D",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=683320"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/gris?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/gris"
+        },
+        "steam": {
+          "positive_percent": 96.1,
+          "review_count": 84933,
+          "positive_count": 81583,
+          "negative_count": 3350,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=683320",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 493,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/683320/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/gris",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 197,
+        "steam_median_hours": 3.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=683320",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Eliza",
+        "The Stillness of the Wind",
+        "If Found..."
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/GRIS",
+        "images": [
+          {
+            "path": "2020-04/GRIS/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/capsule_231x87.jpg?t=1759429603",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/capsule_184x69.jpg?t=1759429603",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_4fa618f5a2141d48a05716d43598a260235b0aaa.1920x1080.jpg?t=1759429603",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_a155ad5423e11e3e764a1a270dcf4f30323f0a35.1920x1080.jpg?t=1759429603",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_62883bfa8a341db3f9c5c03768f5c14f938fe8fc.1920x1080.jpg?t=1759429603",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/GRIS/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_9c717701f0a67af52d227f69001e1415c932ae60.1920x1080.jpg?t=1759429603",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GRIS - Launch Trailer",
+          "video_id": "RdrvV25zoA8",
+          "watch_url": "https://www.youtube.com/watch?v=RdrvV25zoA8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/RdrvV25zoA8",
+          "note": "Trailer published by DevolverDigital."
+        },
+        "local_media_page": "2020-04/GRIS/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738119/movie.293x165.jpg?t=1544618804",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/683320/200460/29cbf23d07e46655693d40aed594510666e087e6/1750570724/hls_264_master.m3u8?t=1544618804"
+          },
+          {
+            "title": "Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724876/movie.293x165.jpg?t=1534168095",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/683320/177402/ab46f72c953f822a0cfe1d4ba1fb9278531a2c0e/1750570711/hls_264_master.m3u8?t=1534168095"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734787/movie.293x165.jpg?t=1541599348",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/683320/194691/eb301c69585e470fcf46dc9fbf4a963e05539a1b/1750570715/hls_264_master.m3u8?t=1541599348"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=683320&cc=us&l=en"
+      }
+    },
+    {
+      "name": "This Is the Police 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 785740,
+      "release": {
+        "pc_release_date": "Jul 31, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Weappy Studio"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/785740/",
+        "steam_listing_url": "https://store.steampowered.com/app/785740/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/785740/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Interpret the law as you see fit! Run the sheriff’s department, manage your cops, make tough decisions – and try to keep out of prison yourself – in this story-driven mixture of adventure, strategy, and turn-based tactical combat.",
+        "source": "https://store.steampowered.com/app/785740/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Story Rich",
+        "Turn-Based",
+        "Singleplayer",
+        "Management",
+        "Indie",
+        "Adventure",
+        "Choices Matter",
+        "Crime",
+        "Villain Protagonist",
+        "Atmospheric",
+        "Simulation"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=785740"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 66,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/this-is-the-police-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/this-is-the-police-2"
+        },
+        "steam": {
+          "positive_percent": 77.2,
+          "review_count": 5365,
+          "positive_count": 4140,
+          "negative_count": 1225,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=785740",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 28,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/785740/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 76,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 26,
+          "completionist_hours": 30,
+          "source": "https://www.dekudeals.com/items/this-is-the-police-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 192,
+        "steam_median_hours": 3.2,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=785740",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Basement",
+        "Sigma Theory: Global Cold War",
+        "Yes, Your Grace"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/This Is the Police 2",
+        "images": [
+          {
+            "path": "2020-04/This Is the Police 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/header.jpg?t=1727253481",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/capsule_231x87.jpg?t=1727253481",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/capsule_184x69.jpg?t=1727253481",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/ss_607ecfa76739d4121a632ca414cab53825245cf6.1920x1080.jpg?t=1727253481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/ss_e071d4f753c64557fe7630670ac47bf836949725.1920x1080.jpg?t=1727253481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/ss_7c2fed5292bf004b6998ac0176d4d8a1e9ba8815.1920x1080.jpg?t=1727253481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/This Is the Police 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/785740/ss_ac456f68c6f518782a16889d68e637c55aa98e9e.1920x1080.jpg?t=1727253481",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "This Is the Police 2 - Release Trailer 'Why Am I Here' 4K",
+          "video_id": "f9exnCXfx1w",
+          "watch_url": "https://www.youtube.com/watch?v=f9exnCXfx1w",
+          "embed_url": "https://www.youtube-nocookie.com/embed/f9exnCXfx1w",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2020-04/This Is the Police 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "This Is the Police 2 Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724149/movie.293x165.jpg?t=1533049093",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/785740/175920/66612e953a51ee3fc5342fd82d932e3469e27542/1750583836/hls_264_master.m3u8?t=1533049093"
+          },
+          {
+            "title": "This Is the Police 2 Mood Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256723464/movie.293x165.jpg?t=1533037693",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/785740/174765/51a27f4b5d4793dd390541d31182b898e3745c4e/1750583836/hls_264_master.m3u8?t=1533037693"
+          },
+          {
+            "title": "This Is the Police 2 Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256714362/movie.293x165.jpg?t=1533037697",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/785740/158360/740ee832ff7712ee1e2e605b140d38b59167f8db/1750583822/hls_264_master.m3u8?t=1533037697"
+          },
+          {
+            "title": "This Is the Police 2 Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256707363/movie.293x165.jpg?t=1517337127",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/785740/144596/d9b1b40ecb3dbe7b60c704aec58ad751540a292c/1750583778/hls_264_master.m3u8?t=1517337127"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=785740&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Opus Magnum",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 558990,
+      "release": {
+        "pc_release_date": "Dec 7, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Zachtronics"
+        ],
+        "publishers": [
+          "Zachtronics"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/558990/",
+        "steam_listing_url": "https://store.steampowered.com/app/558990/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/558990/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Opus Magnum is the latest open-ended puzzle game from Zachtronics, the creators of SpaceChem, Infinifactory, and SHENZHEN I/O. Design and build machines that assemble potions, poisons, and more using the alchemical engineer’s most advanced tool: the transmutation engine!",
+        "source": "https://store.steampowered.com/app/558990/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Programming",
+        "Automation",
+        "Indie",
+        "Simulation",
+        "Logic",
+        "Singleplayer",
+        "Steampunk",
+        "Great Soundtrack",
+        "2D",
+        "Difficult",
+        "Building"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=558990"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 90,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/opus-magnum?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 97.2,
+          "review_count": 6130,
+          "positive_count": 5959,
+          "negative_count": 171,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=558990",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 69,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/558990/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15.5,
+          "main_plus_extras_hours": 26.5,
+          "completionist_hours": 46.5,
+          "source": "https://www.dekudeals.com/items/opus-magnum",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 802,
+        "steam_median_hours": 13.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=558990",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SHENZHEN I/O",
+        "EXAPUNKS",
+        "MOLEK-SYNTEZ"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Opus Magnum",
+        "images": [
+          {
+            "path": "2020-04/Opus Magnum/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/6d8aa1ce08dd0c0e711e0eb068d9d9af6fdb3317/header.jpg?t=1774910584",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/c2c8cce73d865f9c2a6f09328566e0c3f07ffde3/capsule_231x87.jpg?t=1774910584",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/c2c8cce73d865f9c2a6f09328566e0c3f07ffde3/capsule_184x69.jpg?t=1774910584",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e54f24ab7b2bebaee812be7e46e907ccc6323643.1920x1080.jpg?t=1774910584",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_e395f88a023ad623f64a622d343eee17e1e6ea9d.1920x1080.jpg?t=1774910584",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_0e35cab840c52b9d39b988d0b0c96b8fe9117264.1920x1080.jpg?t=1774910584",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Opus Magnum/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/ss_92c30b0f0d8737cfe8c0b70364bbb3712e2bdd43.1920x1080.jpg?t=1774910584",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Opus Magnum, by Zachtronics",
+          "video_id": "Uj689znjxpg",
+          "watch_url": "https://www.youtube.com/watch?v=Uj689znjxpg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Uj689znjxpg",
+          "note": "Trailer published by Zachtronics."
+        },
+        "local_media_page": "2020-04/Opus Magnum/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Opus Magnum Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697803/movie.293x165.jpg?t=1508172049",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/558990/127514/6ebf4fd8b8a4cea71df5df6bb172bf0a25c6604d/1750551251/hls_264_master.m3u8?t=1508172049"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=558990&cc=us&l=en"
+      }
+    },
+    {
+      "name": "MOLEK-SYNTEZ",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1168880,
+      "release": {
+        "pc_release_date": "Nov 19, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Zachtronics"
+        ],
+        "publishers": [
+          "Zachtronics"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1168880/",
+        "steam_listing_url": "https://store.steampowered.com/app/1168880/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1168880/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Use the MOLEK-SYNTEZ to create small molecules with various pharmacological effects from the comfort of your small Romanian apartment.",
+        "source": "https://store.steampowered.com/app/1168880/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Puzzle",
+        "Programming",
+        "Indie",
+        "Singleplayer",
+        "Science",
+        "Automation",
+        "Logic"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1168880"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.5,
+          "review_count": 530,
+          "positive_count": 485,
+          "negative_count": 45,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1168880",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 26,
+          "source": "https://isthereanydeal.com/game/molek-syntez/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 13,
+        "steam_median_hours": 0.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1168880",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SHENZHEN I/O",
+        "Opus Magnum",
+        "EXAPUNKS"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/MOLEK-SYNTEZ",
+        "images": [
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/header.jpg?t=1667070622",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/capsule_231x87.jpg?t=1667070622",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/capsule_184x69.jpg?t=1667070622",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/ss_a89514da4020844eaea221a049c963d75663cd1f.1920x1080.jpg?t=1667070622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/ss_7fc2087cd36671065f632ce9ee2bb0dc41c678c7.1920x1080.jpg?t=1667070622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/ss_3b12176607bd06781d9328954ee311b459c6b0d6.1920x1080.jpg?t=1667070622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/MOLEK-SYNTEZ/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1168880/ss_23721f65e31622b434283ef66f6dd080dafd2688.1920x1080.jpg?t=1667070622",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "MOLEK-SYNTEZ, by Zachtronics",
+          "video_id": "gqf1V5tCaXM",
+          "watch_url": "https://www.youtube.com/watch?v=gqf1V5tCaXM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gqf1V5tCaXM",
+          "note": "Trailer published by Zachtronics."
+        },
+        "local_media_page": "2020-04/MOLEK-SYNTEZ/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765712/movie.293x165.jpg?t=1572905701",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1168880/250000/d058b93220ed75a61c48f0b0042ecb66259404fb/1751198277/hls_264_master.m3u8?t=1572905701"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1168880&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Raiden V: Director's Cut | 雷電 V Director's Cut | 雷電V:導演剪輯版",
+      "edition": "Director’s Cut",
+      "included_dlc": [],
+      "steam_app_id": 570050,
+      "release": {
+        "pc_release_date": "Oct 10, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "MOSS Co., Ltd."
+        ],
+        "publishers": [
+          "UFO Interactive Games "
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/570050/",
+        "steam_listing_url": "https://store.steampowered.com/app/570050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/570050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Arcade hit Raiden first left its mark on the shooting genre 25 years ago. The easy to learn, hard to master series comes to the PC in its most modern and advanced form yet! Join the war for Earth's future-where the tide of battle holds constant surprises.",
+        "source": "https://store.steampowered.com/app/570050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Shoot 'Em Up",
+        "Action",
+        "Arcade",
+        "Shooter",
+        "Bullet Hell",
+        "Great Soundtrack",
+        "Sci-fi",
+        "Local Co-Op",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=570050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/raiden-v-directors-cut"
+        },
+        "steam": {
+          "positive_percent": 65.9,
+          "review_count": 267,
+          "positive_count": 176,
+          "negative_count": 91,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=570050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 68,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 10.5,
+          "source": "https://www.dekudeals.com/items/raiden-v-directors-cut",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 21,
+        "steam_median_hours": 0.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=570050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Voidigo",
+        "Beat Hazard 2",
+        "198X"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版",
+        "images": [
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/header.jpg?t=1747722629",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/capsule_231x87.jpg?t=1747722629",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/capsule_184x69.jpg?t=1747722629",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/ss_5994f51091c2ce50b05b3869573be4672e5ba88d.1920x1080.jpg?t=1747722629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/ss_967725b9cb826c51ee940c6469ef60201d07007d.1920x1080.jpg?t=1747722629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/ss_df21a1382e9f7beffa7ee701b94252c4eead105d.1920x1080.jpg?t=1747722629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570050/ss_fa5d2014ccff886f771c5dc0564ea57c7aa7debc.1920x1080.jpg?t=1747722629",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Raiden V: Director’s Cut – Launch Trailer | PS4",
+          "video_id": "3DnONEFudH8",
+          "watch_url": "https://www.youtube.com/watch?v=3DnONEFudH8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/3DnONEFudH8",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-04/Raiden V- Director's Cut - 雷電 V Director's Cut - 雷電V-導演剪輯版/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Raiden V: Director's Cut Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256692184/movie.293x165.jpg?t=1503010963",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/570050/117055/49c7e64430bc9ed9d22b8ecb5a1e63b539a89f98/1751303115/hls_264_master.m3u8?t=1503010963"
+          },
+          {
+            "title": "Raiden V: Director's Cut Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697810/movie.293x165.jpg?t=1507781768",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/570050/127525/c74e617ffda88ed0effcdb37e03c16e47438c4e5/1751303122/hls_264_master.m3u8?t=1507781768"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=570050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Driftland: The Magic Revival",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 718650,
+      "release": {
+        "pc_release_date": "Apr 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Star Drifters"
+        ],
+        "publishers": [
+          "Star Drifters"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/718650/",
+        "steam_listing_url": "https://store.steampowered.com/app/718650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/718650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "After a devastating war between ancient mages, a powerful spell is all that holds together the shattered planet of Driftland. Take on the role of a powerful mage capable of moving and connecting floating lands, develop a mighty empire, and restore Driftland to its former glory!",
+        "source": "https://store.steampowered.com/app/718650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RTS",
+        "4X",
+        "God Game",
+        "Grand Strategy",
+        "City Builder",
+        "Economy",
+        "Management",
+        "Survival",
+        "Strategy",
+        "Top-Down",
+        "PvP",
+        "Dragons"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=718650"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Workshop",
+          "Adjustable Text Size",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/driftland-the-magic-revival?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 73.6,
+          "review_count": 1447,
+          "positive_count": 1065,
+          "negative_count": 382,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=718650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 24,
+          "main_plus_extras_hours": 35.5,
+          "completionist_hours": 42.5,
+          "source": "https://www.dekudeals.com/items/driftland-the-magic-revival",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 135,
+        "steam_median_hours": 2.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=718650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "AI War 2",
+        "Age of Wonders: Planetfall",
+        "Sid Meier’s Civilization® VI"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Driftland- The Magic Revival",
+        "images": [
+          {
+            "path": "2020-04/Driftland- The Magic Revival/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/22be6f68639ec4c0b0a3c6b35e93dec2ee16746b/header.jpg?t=1745488466",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/capsule_231x87.jpg?t=1745488466",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/capsule_184x69.jpg?t=1745488466",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/ss_e2b1d0f8686c729d388c3bef511a7bc6b8244969.1920x1080.jpg?t=1745488466",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/ss_2e41c48f04cc4124ca7b2ea02ac6ec2c0f397efa.1920x1080.jpg?t=1745488466",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/ss_6ca6c64035b3ea3d6955666ed72d72d787b6889e.1920x1080.jpg?t=1745488466",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Driftland- The Magic Revival/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718650/ss_69ae81ab767ccdf66458afcac02aac618be7e735.1920x1080.jpg?t=1745488466",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DRIFTLAND: The Magic Revival - Release Trailer",
+          "video_id": "kxgJGyRV3Yw",
+          "watch_url": "https://www.youtube.com/watch?v=kxgJGyRV3Yw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kxgJGyRV3Yw",
+          "note": "Trailer published by Star Drifters."
+        },
+        "local_media_page": "2020-04/Driftland- The Magic Revival/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Driftland - Release Trailer part II",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257123312/d6ba5c79430058de73401b8c6cf7309614eb014c/movie_600x337.jpg?t=1744056183",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718650/865513/ec68d47609e10aed0b067469e2a65afb042f6db6/1751135601/hls_264_master.m3u8?t=1744056183"
+          },
+          {
+            "title": "Driftland - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748376/adbf7088b1e204c73ed3c60fe38cefbc46807aa4/movie_600x337.jpg?t=1744039615",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718650/218949/fa55660512d6f8d005fa08c0cd72ef93bb034109/1751135598/hls_264_master.m3u8?t=1744039615"
+          },
+          {
+            "title": "Driftland - Dwarf Karaoke Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256744466/506ae6a6d24664a75731bd1d324433bc00f9a0e9/movie_600x337.jpg?t=1744037515",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/718650/211837/5e1044b162c0884a5aaf35c29fa4f7153e272a17/1751135597/hls_264_master.m3u8?t=1744037515"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=718650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Turok 2: Seeds of Evil",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 405830,
+      "release": {
+        "pc_release_date": "Mar 16, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 1998,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Iguana Entertainment",
+          "Nightdive Studios"
+        ],
+        "publishers": [
+          "Nightdive Studios",
+          "Atari"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/405830/",
+        "steam_listing_url": "https://store.steampowered.com/app/405830/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/405830/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Having defeated the Campaigner, Turok throws the Chronocepter into a waiting volcano to destroy it. Unfortunately the blast awakens an even deadlier force - The Primagen. Once again a Turok is tasked with restoring peace to the land and stopping the Primagen from merging Earth with the nether world.",
+        "source": "https://store.steampowered.com/app/405830/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Action",
+        "Classic",
+        "Dinosaurs",
+        "Gore",
+        "Violent",
+        "Adventure",
+        "Singleplayer",
+        "Multiplayer",
+        "Sci-fi",
+        "Shooter",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=405830"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/turok-2-seeds-of-evil"
+        },
+        "steam": {
+          "positive_percent": 91.5,
+          "review_count": 2413,
+          "positive_count": 2208,
+          "negative_count": 205,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=405830",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 63,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/405830/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 15.5,
+          "completionist_hours": 16.5,
+          "source": "https://www.dekudeals.com/items/turok-2-seeds-of-evil",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 627,
+        "steam_median_hours": 10.45,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=405830",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Turok",
+        "Jurassic World Evolution",
+        "Overload"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Turok 2- Seeds of Evil",
+        "images": [
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/header.jpg?t=1774276494",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/capsule_231x87.jpg?t=1774276494",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/capsule_184x69.jpg?t=1774276494",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/ss_226ee75ae5c2cbd3479840755f51518fc35def5b.1920x1080.jpg?t=1774276494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/ss_83fd437080d1833b254f08f65f88dea04cd9e854.1920x1080.jpg?t=1774276494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/ss_23656e2ca439454a9f8e29222a6d51aceac43b60.1920x1080.jpg?t=1774276494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Turok 2- Seeds of Evil/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405830/ss_95f55a77ebc610d1e6a92d5df63214a7a4cfee39.1920x1080.jpg?t=1774276494",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Turok 2: Seeds of Evil - Trailer",
+          "video_id": "UCjxJ_Xa1To",
+          "watch_url": "https://www.youtube.com/watch?v=UCjxJ_Xa1To",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UCjxJ_Xa1To",
+          "note": "Trailer published by GOG."
+        },
+        "local_media_page": "2020-04/Turok 2- Seeds of Evil/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Turok 2: Seeds of Evil - Nightdive Studios Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256678451/movie.293x165.jpg?t=1488297584",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/405830/87903/06a0c1ca24e7f5efa5fe9df32ad3d8cf4989b686/1750526731/hls_264_master.m3u8?t=1488297584"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=405830&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Truberbrook / Trüberbrook",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 757300,
+      "release": {
+        "pc_release_date": "Mar 12, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "btf"
+        ],
+        "publishers": [
+          "Headup"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/757300/",
+        "steam_listing_url": "https://store.steampowered.com/app/757300/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/757300/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Enjoy an adventurous vacation to a 1960's parallel universe! A Sci-Fi-Mystery Adventure Game with handmade scenery.",
+        "source": "https://store.steampowered.com/app/757300/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Point & Click",
+        "Indie",
+        "Singleplayer",
+        "Story Rich",
+        "Exploration",
+        "Puzzle",
+        "Great Soundtrack",
+        "Funny",
+        "Atmospheric",
+        "Retro",
+        "3D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=757300"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/truberbrook"
+        },
+        "steam": {
+          "positive_percent": 73.7,
+          "review_count": 1489,
+          "positive_count": 1097,
+          "negative_count": 392,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=757300",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 15,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/757300/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/truberbrook",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 223,
+        "steam_median_hours": 3.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=757300",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "TSIOQUE",
+        "Genesis Noir",
+        "Smile For Me"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Truberbrook - Trüberbrook",
+        "images": [
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/header.jpg?t=1717681834",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/capsule_231x87.jpg?t=1717681834",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/capsule_184x69.jpg?t=1717681834",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/ss_333f8d443e1c33f5adffb4d245b033bf8f7ecc1e.1920x1080.jpg?t=1717681834",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/ss_cd57e1fdf36114f9561b50b076a7c8ed32fed53d.1920x1080.jpg?t=1717681834",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/ss_94e7c0669b1d6454696a6d5c288719f9a76c5ef0.1920x1080.jpg?t=1717681834",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Truberbrook - Trüberbrook/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757300/ss_b37ecb4bf47ddd33cd79a558b690195778a1dccc.1920x1080.jpg?t=1717681834",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Trüberbrook - Kickstarter Trailer",
+          "video_id": "odYoCMiULOM",
+          "watch_url": "https://www.youtube.com/watch?v=odYoCMiULOM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/odYoCMiULOM",
+          "note": "Trailer published by Headup."
+        },
+        "local_media_page": "2020-04/Truberbrook - Trüberbrook/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256745044/movie.293x165.jpg?t=1552323503",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/757300/212902/db4879b6b95e4fe883567becbfab9096a5e2e716/1750837071/hls_264_master.m3u8?t=1552323503"
+          },
+          {
+            "title": "Interrogation Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256740508/movie.293x165.jpg?t=1552323509",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/757300/204680/a8c483dac4fd82083ad95453ee0066bd3d34248e/1750579326/hls_264_master.m3u8?t=1552323509"
+          },
+          {
+            "title": "Kickstarter Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256708174/movie.293x165.jpg?t=1552323515",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/757300/145990/5b2c567054547892be4d58050496e941e8bfb552/1750579324/hls_264_master.m3u8?t=1552323515"
+          },
+          {
+            "title": "Announcement Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256707272/movie.293x165.jpg?t=1519209094",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/757300/144401/15e08901e266056e019e50f55f136ead317f7f20/1750579319/hls_264_master.m3u8?t=1519209094"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=757300&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Bard's Tale IV: Director's Cut",
+      "edition": "Director’s Cut – Deluxe Edition",
+      "included_dlc": [],
+      "steam_app_id": 1091980,
+      "release": {
+        "pc_release_date": "Aug 27, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "inXile Entertainment"
+        ],
+        "publishers": [
+          "inXile Entertainment",
+          "Xbox Game Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1091980/",
+        "steam_listing_url": "https://store.steampowered.com/app/1091980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 34.99,
+        "current_base_game_price": 8.74,
+        "source": "https://store.steampowered.com/app/1091980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Bard's Tale IV: Director's Cut is the triumphant return of one of the most iconic RPG series of all-time. Delve into a tactically rich combat system that rewards creativity, solve puzzles to gain treasure and advantages, and discover a beautifully crafted world.",
+        "source": "https://store.steampowered.com/app/1091980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Turn-Based",
+        "Dungeon Crawler",
+        "Party-Based RPG",
+        "First-Person",
+        "Puzzle",
+        "Fantasy",
+        "CRPG",
+        "Singleplayer",
+        "Turn-Based Combat",
+        "Character Customization",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1091980"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/the-bards-tale-iv-directors-cut?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/the-bards-tale-iv-directors-cut"
+        },
+        "steam": {
+          "positive_percent": 78.0,
+          "review_count": 700,
+          "positive_count": 546,
+          "negative_count": 154,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1091980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 71,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 43.5,
+          "main_plus_extras_hours": 61,
+          "completionist_hours": 79.5,
+          "source": "https://www.dekudeals.com/items/the-bards-tale-iv-directors-cut",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 576,
+        "steam_median_hours": 9.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1091980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pathfinder: Kingmaker — Enhanced Plus Edition",
+        "The Bard's Tale Trilogy",
+        "ADOM (Ancient Domains Of Mystery)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/The Bard's Tale IV- Director's Cut",
+        "images": [
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/header.jpg?t=1776379974",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/capsule_231x87.jpg?t=1776379974",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/capsule_184x69.jpg?t=1776379974",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/ss_7ee6dc0c0ad4ae96028f096a8b84d6395ef06635.1920x1080.jpg?t=1776379974",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/ss_89413fc609ae8904adfa4729abda1cf68e6c61d0.1920x1080.jpg?t=1776379974",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/ss_f95cb3f017d772055db537044a39ef7e3c6b3647.1920x1080.jpg?t=1776379974",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale IV- Director's Cut/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091980/ss_f4ee0a20ef3086ca1d49b83b39609069b0178f1f.1920x1080.jpg?t=1776379974",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Bard's Tale IV: Director's Cut Launch Trailer OUT NOW!",
+          "video_id": "AXUs1xXkQOs",
+          "watch_url": "https://www.youtube.com/watch?v=AXUs1xXkQOs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/AXUs1xXkQOs",
+          "note": "Trailer published by inXile entertainment."
+        },
+        "local_media_page": "2020-04/The Bard's Tale IV- Director's Cut/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Bard's Tale IV",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256959060/movie.293x165.jpg?t=1689780601",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1091980/589082/ac4dc9540d0b53d9e426de100db4b7063e9917d0/1751187300/hls_264_master.m3u8?t=1689780601"
+          },
+          {
+            "title": "The Bard's Tale IV: Director's Cut Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760307/movie.293x165.jpg?t=1689780605",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1091980/240251/0074739ce68d08ff48c93b6d000fa447a0037fcf/1751187300/hls_264_master.m3u8?t=1689780605"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1091980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Bard's Tale Trilogy",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 843260,
+      "release": {
+        "pc_release_date": "Aug 14, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Krome Studios",
+          "inXile Entertainment"
+        ],
+        "publishers": [
+          "inXile Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/843260/",
+        "steam_listing_url": "https://store.steampowered.com/app/843260/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/843260/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Bard's Tale Trilogy is a complete remaster of the iconic series that helped define the RPG genre. Featuring updated graphics and optional quality of life gameplay features, this is the ideal way to experience the dungeon crawling challenge that made the original games beloved classics.",
+        "source": "https://store.steampowered.com/app/843260/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Dungeon Crawler",
+        "Classic",
+        "Grid-Based Movement",
+        "Fantasy",
+        "First-Person",
+        "Old School",
+        "Singleplayer",
+        "Party-Based RPG",
+        "Remake",
+        "Retro",
+        "Turn-Based"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=843260"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 95.0,
+          "review_count": 1235,
+          "positive_count": 1173,
+          "negative_count": 62,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=843260",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/843260/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 29,
+          "main_plus_extras_hours": 48,
+          "completionist_hours": 106,
+          "source": "https://isthereanydeal.com/game/the-bards-tale-trilogy/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1777,
+        "steam_median_hours": 29.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=843260",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Bard's Tale IV: Director's Cut",
+        "S.W.I.N.E. HD Remaster",
+        "Turok"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/The Bard's Tale Trilogy",
+        "images": [
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/header.jpg?t=1770081163",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/capsule_231x87.jpg?t=1770081163",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/capsule_184x69.jpg?t=1770081163",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/ss_e240f56ec770d0d66b9ba207326dce281413a02b.1920x1080.jpg?t=1770081163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/ss_cf3e75efb565f7e9e38e3e76cacbb133530889ab.1920x1080.jpg?t=1770081163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/ss_8bb17f4891f767a9f43b2fee31b20272fb89bf76.1920x1080.jpg?t=1770081163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/The Bard's Tale Trilogy/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/ss_e225c34c6cd7ccba67e8f1303a9d7ee61cc17d52.1920x1080.jpg?t=1770081163",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Bard's Tale Trilogy Launch Trailer",
+          "video_id": "mS968afvrEk",
+          "watch_url": "https://www.youtube.com/watch?v=mS968afvrEk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/mS968afvrEk",
+          "note": "Trailer published by inXile entertainment."
+        },
+        "local_media_page": "2020-04/The Bard's Tale Trilogy/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "The Bard's Tale Trilogy Complete Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758905/movie.293x165.jpg?t=1565701208",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/843260/237934/c97d116d26242476e796c5810cf2a30bc2628a7d/1750588476/hls_264_master.m3u8?t=1565701208"
+          },
+          {
+            "title": "The Bard's Tale Trilogy Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724625/movie.293x165.jpg?t=1533570320",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/843260/176821/874daf60dff072e04b4085443f61f433415d9637/1750588455/hls_264_master.m3u8?t=1533570320"
+          },
+          {
+            "title": "The Bard's Tale Trilogy The Destiny Knight Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256732961/movie.293x165.jpg?t=1540228326",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/843260/191691/49a50a8bcaf17b85733e9a45630e8afa2bb852ec/1750588462/hls_264_master.m3u8?t=1540228326"
+          },
+          {
+            "title": "The Bard's Tale Trilogy Thief of Fate Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256743991/movie.293x165.jpg?t=1551195891",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/843260/210983/6bb0ddb1d63f1790fb1b6064046074646698dc6e/1750588471/hls_264_master.m3u8?t=1551195891"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=843260&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Shoppe Keep 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 684580,
+      "release": {
+        "pc_release_date": "Apr 25, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Strange Fire"
+        ],
+        "publishers": [
+          "Excalibur Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/684580/",
+        "steam_listing_url": "https://store.steampowered.com/app/684580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/684580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Shoppe Keep returns bigger and better than ever! Build your business empire and defend it from thieves. Explore the open-world in single-player or with up to 4 players online. Renovate and design your store, cook, fish, hunt for products, charm customers, evolve the town, and make your millions.",
+        "source": "https://store.steampowered.com/app/684580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Trading",
+        "Management",
+        "Exploration",
+        "Open World",
+        "FPS",
+        "Sandbox",
+        "Funny",
+        "Fishing",
+        "Building",
+        "PvP",
+        "Character Customization",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=684580"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 57,
+          "source": "https://www.dekudeals.com/items/shoppe-keep"
+        },
+        "steam": {
+          "positive_percent": 57.5,
+          "review_count": 1528,
+          "positive_count": 879,
+          "negative_count": 649,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=684580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 63,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16,
+          "main_plus_extras_hours": 28,
+          "completionist_hours": 93,
+          "source": "https://www.dekudeals.com/items/shoppe-keep",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 217,
+        "steam_median_hours": 3.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=684580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nebuchadnezzar",
+        "Railway Empire",
+        "Rise of Industry"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Shoppe Keep 2",
+        "images": [
+          {
+            "path": "2020-04/Shoppe Keep 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/header.jpg?t=1726151151",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/capsule_231x87.jpg?t=1726151151",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/capsule_184x69.jpg?t=1726151151",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/ss_99de8e44800dc8097438caf5d11123216fcbcaea.1920x1080.jpg?t=1726151151",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/ss_d8b515fe26215c246a91cd56be450faada444a37.1920x1080.jpg?t=1726151151",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/ss_5f0b36b807426d385d0c73f363c815f6fbf10ead.1920x1080.jpg?t=1726151151",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Shoppe Keep 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684580/ss_e689da92fc80fff89fd806ac58d9c3739435b149.1920x1080.jpg?t=1726151151",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Shoppe Keep 2 | Launch Trailer",
+          "video_id": "UbQBHD5hPjk",
+          "watch_url": "https://www.youtube.com/watch?v=UbQBHD5hPjk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UbQBHD5hPjk",
+          "note": "Trailer published by ExcaliburPubVideos."
+        },
+        "local_media_page": "2020-04/Shoppe Keep 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "October 2018",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256732492/movie.293x165.jpg?t=1539864326",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/684580/190943/681f40c63bdde07c6d91c2615252133cfe52b9ce/1751130908/hls_264_master.m3u8?t=1539864326"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=684580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Capitalism 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 638200,
+      "release": {
+        "pc_release_date": "Dec 17, 2001",
+        "publication_year": 2001,
+        "original_publication_year": 2001,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Enlight Software Limited"
+        ],
+        "publishers": [
+          "Enlight Software Limited "
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/638200/",
+        "steam_listing_url": "https://store.steampowered.com/app/638200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/638200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Create and control the business empire of your dreams. This in-depth strategy game covers almost every aspect of business that could be encountered in the real world.",
+        "source": "https://store.steampowered.com/app/638200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Economy",
+        "Simulation",
+        "Capitalism",
+        "Strategy",
+        "Management",
+        "Indie",
+        "Villain Protagonist",
+        "RTS",
+        "Classic",
+        "Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=638200"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 87.6,
+          "review_count": 453,
+          "positive_count": 397,
+          "negative_count": 56,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=638200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 53,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/capitalism-ii/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 190,
+        "steam_median_hours": 3.17,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=638200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Driftland: The Magic Revival",
+        "Nebuchadnezzar",
+        "Rise of Industry"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Capitalism 2",
+        "images": [
+          {
+            "path": "2020-04/Capitalism 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/header.jpg?t=1796836702",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/capsule_231x87.jpg?t=1796836702",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/capsule_184x69.jpg?t=1796836702",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/ss_7d8d83de5c8f269aff26cb56f20ffd8d91f73ac0.1920x1080.jpg?t=1796836702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/ss_c1768738825a7975129a0948525b0e174e87f076.1920x1080.jpg?t=1796836702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/ss_a1b69e49ce291cedca3df6c6b9ef4a06038f0cab.1920x1080.jpg?t=1796836702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Capitalism 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638200/ss_1b742d5371c8a628963490deef376336f482ad81.1920x1080.jpg?t=1796836702",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Capitalism 2 Trailer",
+          "video_id": "IYVB7E6LXYM",
+          "watch_url": "https://www.youtube.com/watch?v=IYVB7E6LXYM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IYVB7E6LXYM",
+          "note": "Trailer published by Retroism."
+        },
+        "local_media_page": "2020-04/Capitalism 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Capitalism 2 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257546563/9899e1f39d0e7615f7de91e2f8f04772aad5c241/movie_600x337.jpg?t=1796836669",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/638200/1682371152/0d1f316d935ec60a4f3323432d8dda983653e9df/1796835930/hls_264_master.m3u8?t=1796836669"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=638200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Train Valley 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 602320,
+      "release": {
+        "pc_release_date": "Apr 15, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Alexey Davydov",
+          "Sergey Dvoynikov",
+          "Timofey Shargorodskiy",
+          "Flazm"
+        ],
+        "publishers": [
+          "Flazm",
+          "META Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/602320/",
+        "steam_listing_url": "https://store.steampowered.com/app/602320/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 1.49,
+        "source": "https://store.steampowered.com/app/602320/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build bigger and more complex railway networks than ever before! Building on the success of the original, you’ll get more of what you loved about the original and then some. With increasingly difficult and complex challenges from local industries, the Valley has never felt so vast! ALL ABOARD!",
+        "source": "https://store.steampowered.com/app/602320/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Trains",
+        "Puzzle",
+        "Strategy",
+        "Simulation",
+        "Relaxing",
+        "Real Time Tactics",
+        "Casual",
+        "Singleplayer",
+        "Minimalist",
+        "PvE",
+        "Indie",
+        "Level Editor"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=602320"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Touch Only Option",
+          "Steam Cloud",
+          "Includes level editor",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 76,
+          "source": "https://www.dekudeals.com/items/train-valley-switch"
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 2386,
+          "positive_count": 2148,
+          "negative_count": 238,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=602320",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 19,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/602320/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 19.5,
+          "source": "https://www.dekudeals.com/items/train-valley-switch",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 177,
+        "steam_median_hours": 2.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=602320",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Railroad Corporation",
+        "Train Station Renovation",
+        "Railway Empire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-04/Train Valley 2",
+        "images": [
+          {
+            "path": "2020-04/Train Valley 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/header.jpg?t=1787752851",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/capsule_231x87.jpg?t=1787752851",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/capsule_184x69.jpg?t=1787752851",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/ss_89d7e30e801ce6a6d65f4cbc6a757250060a1f5d.1920x1080.jpg?t=1787752851",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/ss_20b720981c3c9abd7e4c6b1968baba9ebef76a2d.1920x1080.jpg?t=1787752851",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/ss_2d63bc214ae1cbbb5562b343bdd8e107ca15ab84.1920x1080.jpg?t=1787752851",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-04/Train Valley 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602320/ss_fd39c649877726e49a5dcfb950af5b0882024be7.1920x1080.jpg?t=1787752851",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Train Valley 2 - Full Release Trailer",
+          "video_id": "L7ZFAcuI_KE",
+          "watch_url": "https://www.youtube.com/watch?v=L7ZFAcuI_KE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/L7ZFAcuI_KE",
+          "note": "Trailer published by Flazm."
+        },
+        "local_media_page": "2020-04/Train Valley 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Train Valley 2 - New Trailer_final packshot",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256871442/movie.293x165.jpg?t=1683102073",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/602320/435940/b49368e9f80c1d1e36b9e44683acd72745d95cef/1750560846/hls_264_master.m3u8?t=1683102073"
+          },
+          {
+            "title": "Train Valley 2 - Full Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746821/movie.293x165.jpg?t=1683102080",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/602320/216072/f21b1bea92434dea9bf737a564448396926ca521/1750560806/hls_264_master.m3u8?t=1683102080"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/4V3Cy/humble-bundle-april-2020-humble-choice-5-this-is-the-police-2-restocked",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=602320&cc=us&l=en"
+      }
+    }
+  ]
+}

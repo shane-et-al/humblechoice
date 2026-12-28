@@ -1,0 +1,1647 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-08",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/08/humble-choice-has-the-ascent-hot-wheels-unleashed-a-plague-tale-innocence/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "The Ascent",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 979690,
+      "release": {
+        "pc_release_date": "Jul 29, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Neon Giant"
+        ],
+        "publishers": [
+          "KRAFTON, Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/979690/",
+        "steam_listing_url": "https://store.steampowered.com/app/979690/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 29.99,
+        "source": "https://store.steampowered.com/app/979690/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Ascent is a solo and co-op Action-shooter RPG set in a cyberpunk world. The mega corporation that owns you and everyone, The Ascent Group, has just collapsed. Can you survive without it?",
+        "source": "https://store.steampowered.com/app/979690/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Top-Down Shooter",
+        "Cyberpunk",
+        "RPG",
+        "Co-op",
+        "Action",
+        "Shooter",
+        "Open World",
+        "Isometric",
+        "Indie",
+        "Adventure",
+        "Twin Stick Shooter",
+        "Action RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=979690"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "Save Anytime",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/the-ascent/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/the-ascent"
+        },
+        "steam": {
+          "positive_percent": 74.4,
+          "review_count": 19904,
+          "positive_count": 14808,
+          "negative_count": 5096,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=979690",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 57,
+            "review_count": 96,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/979690/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 26,
+          "source": "https://www.dekudeals.com/items/the-ascent",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 281,
+        "steam_median_hours": 4.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=979690",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Killsquad",
+        "Disjunction",
+        "American Fugitive"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/The Ascent",
+        "images": [
+          {
+            "path": "2022-08/The Ascent/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/header.jpg?t=1795056640",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/capsule_231x87.jpg?t=1795056640",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/capsule_184x69.jpg?t=1795056640",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_8632397359039045fc6c638f843272bf775b7efa.1920x1080.jpg?t=1795056640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_4c29d46c7240c99b5e755164196153a9797ceeb6.1920x1080.jpg?t=1795056640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/ss_3dc5f44c56f68f053d47a55e51751bf30c085b3c.1920x1080.jpg?t=1795056640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/The Ascent/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/a93ab31d7fd5c11a5f3b4affdca5c68002bec41f/ss_a93ab31d7fd5c11a5f3b4affdca5c68002bec41f.1920x1080.jpg?t=1795056640",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Ascent | Official Launch Trailer | Curve Digital",
+          "video_id": "Rs6yUebs-WA",
+          "watch_url": "https://www.youtube.com/watch?v=Rs6yUebs-WA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Rs6yUebs-WA",
+          "note": "Trailer published by Curve Games."
+        },
+        "local_media_page": "2022-08/The Ascent/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TheAscent_Launch_Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257296467/cd00c1b1f9e08b2ed0f19f116df194dee94f5576/movie_600x337.jpg?t=1772501598",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979690/981220677/590ea78907a4849862a590f25b4720cc47cb5271/1772414334/hls_264_master.m3u8?t=1772501598"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=979690&cc=us&l=en"
+      }
+    },
+    {
+      "name": "HOT WHEELS UNLEASHED™",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1271700,
+      "release": {
+        "pc_release_date": "Sep 30, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Milestone S.r.l."
+        ],
+        "publishers": [
+          "Milestone S.r.l."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1271700/",
+        "steam_listing_url": "https://store.steampowered.com/app/1271700/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 4.49,
+        "source": "https://store.steampowered.com/app/1271700/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Collect the best vehicles in the Hot Wheels™ universe, build spectacular tracks and dive into breathtaking races.",
+        "source": "https://store.steampowered.com/app/1271700/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Racing"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Arcade",
+        "Split Screen",
+        "Multiplayer",
+        "Driving",
+        "Family Friendly",
+        "Third Person",
+        "Local Multiplayer",
+        "Singleplayer",
+        "PvP",
+        "Controller",
+        "Level Editor"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1271700"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/hot-wheels-unleashed"
+        },
+        "steam": {
+          "positive_percent": 81.8,
+          "review_count": 5483,
+          "positive_count": 4485,
+          "negative_count": 998,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1271700",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 77,
+            "review_count": 27,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1271700/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": 35.5,
+          "source": "https://www.dekudeals.com/items/hot-wheels-unleashed",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 165,
+        "steam_median_hours": 2.75,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1271700",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hotshot Racing",
+        "GRIP: Combat Racing",
+        "GRID"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/HOT WHEELS UNLEASHED™",
+        "images": [
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/header.jpg?t=1785493574",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/capsule_231x87.jpg?t=1785493574",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/capsule_184x69.jpg?t=1785493574",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/ss_c403a12300c4d197803525ca1aca96b30654f8c6.1920x1080.jpg?t=1785493574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/ss_a427be278a71718e68a93b32057b41e6e1f333b8.1920x1080.jpg?t=1785493574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/ss_9cae5b5638ccaec588de71f549ba1a87a1c91f54.1920x1080.jpg?t=1785493574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/HOT WHEELS UNLEASHED™/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1271700/ss_c344b895d8f76a6d8969b31aac109bdc1d92a0f7.1920x1080.jpg?t=1785493574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Hot Wheels Unleashed - Launch Trailer | PS5, PS4",
+          "video_id": "vQFyQwryFkM",
+          "watch_url": "https://www.youtube.com/watch?v=vQFyQwryFkM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vQFyQwryFkM",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-08/HOT WHEELS UNLEASHED™/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "HOT WHEELS UNLEASHED™ - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822155/movie.293x165.jpg?t=1620726098",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1271700/347330/81a2f1fb9140a3febefd084ef0f30ec6cb91f862/1750658636/hls_264_master.m3u8?t=1620726098"
+          },
+          {
+            "title": "HOT WHEELS UNLEASHED™ - Diecast Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256904735/movie.293x165.jpg?t=1664519719",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1271700/494300/1b3634bc663950195e677e11a8e9109cf1da212b/1750658643/hls_264_master.m3u8?t=1664519719"
+          },
+          {
+            "title": "HOT WHEELS UNLEASHED™ - Track Builder Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846717/movie.293x165.jpg?t=1628869877",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1271700/392560/dfda1d3522f1f9dfdc86e397eddf99ff8e89d42b/1750658643/hls_264_master.m3u8?t=1628869877"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1271700&cc=us&l=en"
+      }
+    },
+    {
+      "name": "A Plague Tale: Innocence",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 752590,
+      "release": {
+        "pc_release_date": "May 14, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Asobo Studio"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/752590/",
+        "steam_listing_url": "https://store.steampowered.com/app/752590/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/752590/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Follow the grim tale of young Amicia and her little brother Hugo, in a heartrending journey through the darkest hours of history.",
+        "source": "https://store.steampowered.com/app/752590/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Adventure",
+        "Stealth",
+        "Female Protagonist",
+        "Medieval",
+        "Atmospheric",
+        "Singleplayer",
+        "Third Person",
+        "Action",
+        "Dark",
+        "Horror",
+        "Historical"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=752590"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/a-plague-tale-innocence?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/a-plague-tale-innocence"
+        },
+        "steam": {
+          "positive_percent": 93.1,
+          "review_count": 65448,
+          "positive_count": 60908,
+          "negative_count": 4540,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=752590",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 552,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/752590/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11,
+          "main_plus_extras_hours": 12.5,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/a-plague-tale-innocence",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 572,
+        "steam_median_hours": 9.53,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=752590",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Remothered: Broken Porcelain",
+        "Hellblade: Senua's Sacrifice",
+        "SONG OF HORROR COMPLETE EDITION"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/A Plague Tale- Innocence",
+        "images": [
+          {
+            "path": "2022-08/A Plague Tale- Innocence/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/header.jpg?t=1784712345",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/capsule_184x69.jpg?t=1784712345",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_8775c109d7303faf8aa94c532905107b75064d48.1920x1080.jpg?t=1784712345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_8433438bf03b7f524e6cf3ac81e99e96be2188c8.1920x1080.jpg?t=1784712345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_a1025722ac0dce88a3e63e88a34352fb73a403db.1920x1080.jpg?t=1784712345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/A Plague Tale- Innocence/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_d61367be06a8f92ca4331e58bd51dc1b45c9984a.1920x1080.jpg?t=1784712345",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "A Plague Tale: Innocence - Launch Trailer",
+          "video_id": "gjIb9dQgUF0",
+          "watch_url": "https://www.youtube.com/watch?v=gjIb9dQgUF0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gjIb9dQgUF0",
+          "note": "Trailer published by Focus Entertainment."
+        },
+        "local_media_page": "2022-08/A Plague Tale- Innocence/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "A Plague Tale: Innocence - Game Awards",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769762/movie.293x165.jpg?t=1576492399",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/752590/257171/68fb555a2dc7f226d69962647a0d0885295edde4/1750579071/hls_264_master.m3u8?t=1576492399"
+          },
+          {
+            "title": "A Plague Tale: Innocence - Spoiler Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761892/movie.293x165.jpg?t=1568376675",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/752590/242859/5d3dfb662f69c9004cbd08675f4ac4e6b16f15a7/1750579066/hls_264_master.m3u8?t=1568376675"
+          },
+          {
+            "title": "A Plague Tale: Innocence - A Little Boy Lost",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750770/movie.293x165.jpg?t=1558001122",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/752590/223438/60b2aa8a7c3644decd19b067ed56d66ae03d2610/1750579064/hls_264_master.m3u8?t=1558001122"
+          },
+          {
+            "title": "A Plague Tale: Innocence - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751444/movie.293x165.jpg?t=1558606121",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/752590/224655/eceb6d97d7e067247bb5f6fd170f6073307b9742/1750579066/hls_264_master.m3u8?t=1558606121"
+          },
+          {
+            "title": "A Plague Tale: Innocence - Overview Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749580/movie.293x165.jpg?t=1556803793",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/752590/221075/e44ffb5d8599e5fdfee8bb1d1a68727c78170c20/1750580693/hls_264_master.m3u8?t=1556803793"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=752590&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Gas Station Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1149620,
+      "release": {
+        "pc_release_date": "Sep 15, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "DRAGO entertainment"
+        ],
+        "publishers": [
+          "DRAGO entertainment",
+          "Shochiku"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1149620/",
+        "steam_listing_url": "https://store.steampowered.com/app/1149620/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1149620/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Buy an abandoned gas station and restore it to its full glory. Renovate, upgrade and expand upon the offered services to keep up with your clients demands.",
+        "source": "https://store.steampowered.com/app/1149620/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Economy",
+        "Management",
+        "Singleplayer",
+        "Building",
+        "Casual",
+        "First-Person",
+        "Base-Building",
+        "Open World",
+        "Realistic",
+        "Education",
+        "Relaxing"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1149620"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/gas-station-simulator-2021?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/gas-station-simulator"
+        },
+        "steam": {
+          "positive_percent": 88.1,
+          "review_count": 24206,
+          "positive_count": 21337,
+          "negative_count": 2869,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1149620",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 73,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1149620/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 17,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/gas-station-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 516,
+        "steam_median_hours": 8.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1149620",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Planet Coaster",
+        "PC Building Simulator",
+        "Planet Zoo"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/Gas Station Simulator",
+        "images": [
+          {
+            "path": "2022-08/Gas Station Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ba073f748dc99c26ea9bf8e2eacda8ef449802a2/header.jpg?t=1796920624",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/bfb3a18c743afda684929759fd8d5ff713c866c6/capsule_231x87.jpg?t=1796920624",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/bfb3a18c743afda684929759fd8d5ff713c866c6/capsule_184x69.jpg?t=1796920624",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_4707569d03521819ff41362e0923c36c58839b26.1920x1080.jpg?t=1796920624",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_94aa6330dab81dc306e55166f002c8840c4408de.1920x1080.jpg?t=1796920624",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_1f470c0c30f67b895c2caed1cae983d0fbb53a54.1920x1080.jpg?t=1796920624",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Gas Station Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ss_33d03da735eb77872c25169e1f3e1d70f4461b59.1920x1080.jpg?t=1796920624",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Gas Station Simulator - Launch Trailer | PS4 Games",
+          "video_id": "m7dbxLuHXwk",
+          "watch_url": "https://www.youtube.com/watch?v=m7dbxLuHXwk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/m7dbxLuHXwk",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-08/Gas Station Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gas Station Simulator Accolades",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887342/movie.293x165.jpg?t=1732727867",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1149620/464411/924ab93b9afb0ff6d96a18955730c3eba6be3afb/1750628590/hls_264_master.m3u8?t=1732727867"
+          },
+          {
+            "title": "Gas Station Simulator Revamp Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257077025/5cf3bcf5cd76054838bb944b07d51db568795d95/movie_600x337.jpg?t=1732727863",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1149620/791812/f7d8667af2eaafeea34e3589111ef63637ec4518/1750628597/hls_264_master.m3u8?t=1732727863"
+          },
+          {
+            "title": "GSS_SteamReleaseDateRevealTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846349/movie.293x165.jpg?t=1732727870",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1149620/391896/40a8283833248b201419cd11dc1d306102e4ccf2/1750628573/hls_264_master.m3u8?t=1732727870"
+          },
+          {
+            "title": "GSS_CarWash",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256871012/movie.293x165.jpg?t=1732727875",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1149620/435125/5af2cf903ed738e440c08247a9789d04e2b34dfa/1750628583/hls_264_master.m3u8?t=1732727875"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1149620&cc=us&l=en"
+      }
+    },
+    {
+      "name": "In Sound Mind",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1119980,
+      "release": {
+        "pc_release_date": "Sep 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "We Create Stuff"
+        ],
+        "publishers": [
+          "Black Lantern Collective"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1119980/",
+        "steam_listing_url": "https://store.steampowered.com/app/1119980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1119980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In Sound Mind is an imaginative first-person psychological horror with frenetic puzzles, unique boss fights, and original music by The Living Tombstone. Journey within the inner workings of the one place you can’t seem to escape—your own mind.",
+        "source": "https://store.steampowered.com/app/1119980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Psychological Horror",
+        "Story Rich",
+        "Puzzle",
+        "Action",
+        "Atmospheric",
+        "Singleplayer",
+        "First-Person",
+        "Indie",
+        "Action-Adventure",
+        "FPS",
+        "Shooter"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1119980"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/in-sound-mind?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/in-sound-mind"
+        },
+        "steam": {
+          "positive_percent": 94.9,
+          "review_count": 5605,
+          "positive_count": 5319,
+          "negative_count": 286,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1119980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 96,
+            "review_count": 56,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1119980/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 13.5,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/in-sound-mind",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 101,
+        "steam_median_hours": 1.68,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1119980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yuppie Psycho",
+        "Amnesia: Rebirth",
+        "Smile For Me"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/In Sound Mind",
+        "images": [
+          {
+            "path": "2022-08/In Sound Mind/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/211a4f40dcace3cd1ecb94337b66f342e05196cf/header.jpg?t=1788793144",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/64cccaa8ad23e46baa29eb810d80c36df7e89780/capsule_231x87.jpg?t=1788793144",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/64cccaa8ad23e46baa29eb810d80c36df7e89780/capsule_184x69.jpg?t=1788793144",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/ss_34b0a748124dd2c0816b04ee976cdc47bd7cd961.1920x1080.jpg?t=1788793144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/ss_05426e6fd5aea13f8948d06f5a4ee475bc88e5de.1920x1080.jpg?t=1788793144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/ss_39d2142026e5988f29f9ace30ef8e0a15f18a049.1920x1080.jpg?t=1788793144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/In Sound Mind/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119980/ss_d24a06eb05d7f984b599aaf576ee6f804618d051.1920x1080.jpg?t=1788793144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "In Sound Mind - Launch Trailer | PS5",
+          "video_id": "EydFQ_q5EIw",
+          "watch_url": "https://www.youtube.com/watch?v=EydFQ_q5EIw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EydFQ_q5EIw",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-08/In Sound Mind/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256852889/movie.293x165.jpg?t=1786203554",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1119980/403699/b8e63ebab2a7552978ead67c6358d3f60fa3c085/1751191181/hls_264_master.m3u8?t=1786203554"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857960/movie.293x165.jpg?t=1635438986",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1119980/412769/9edec915e3137135870ff7c4afbdbb1cc3a9cb6b/1751191182/hls_264_master.m3u8?t=1635438986"
+          },
+          {
+            "title": "Puzzle Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851420/movie.293x165.jpg?t=1631578244",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1119980/400967/8ffe8579b0ee7f88f13dfa08e57f5d55846feeda/1751191178/hls_264_master.m3u8?t=1631578244"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1119980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Mind Scanners",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1389550,
+      "release": {
+        "pc_release_date": "May 20, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "The Outer Zone"
+        ],
+        "publishers": [
+          "Brave At Night"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1389550/",
+        "steam_listing_url": "https://store.steampowered.com/app/1389550/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 16.99,
+        "current_base_game_price": 1.69,
+        "source": "https://store.steampowered.com/app/1389550/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Greetings. Your Mind Scanner request has been approved. Your duty is to diagnose and treat the citizens of The Structure. The patient list is long so don't waste your time. We’ll let you see your daughter soon...",
+        "source": "https://store.steampowered.com/app/1389550/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Choose Your Own Adventure",
+        "Simulation",
+        "Retro",
+        "Medical Sim",
+        "Management",
+        "Time Management",
+        "Dystopian ",
+        "Multiple Endings",
+        "2D",
+        "RPG",
+        "Futuristic",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1389550"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://gg.deals/game/mind-scanners/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/mind-scanners"
+        },
+        "steam": {
+          "positive_percent": 77.5,
+          "review_count": 1131,
+          "positive_count": 876,
+          "negative_count": 255,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1389550",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 58,
+            "review_count": 17,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1389550/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 7,
+          "completionist_hours": 13.5,
+          "source": "https://www.dekudeals.com/items/mind-scanners",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 218,
+        "steam_median_hours": 3.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1389550",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Two Point Hospital",
+        "Suzerain",
+        "The Henry Stickmin Collection"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/Mind Scanners",
+        "images": [
+          {
+            "path": "2022-08/Mind Scanners/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/9ff6d0f1d84d667b8614d3de5135b8c6abeb7cbc/header.jpg?t=1779784453",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/b96cf5cedc9bab8105d642278dc002979d5966b9/capsule_231x87.jpg?t=1779784453",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/b96cf5cedc9bab8105d642278dc002979d5966b9/capsule_184x69.jpg?t=1779784453",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/ss_82d92b2190d8647e48be9f7d6af936bd5278c971.1920x1080.jpg?t=1779784453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/ss_316abdbe8c48a5e3423fe4964ec00d928d57adac.1920x1080.jpg?t=1779784453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/ss_bcc5479a43f65fe81108af13bebeaa5be11ac03c.1920x1080.jpg?t=1779784453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Mind Scanners/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1389550/ss_ac80816c40068ee4f1a22168964c490b7015b351.1920x1080.jpg?t=1779784453",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mind Scanners - Launch Trailer",
+          "video_id": "I9bOLXnp_q0",
+          "watch_url": "https://www.youtube.com/watch?v=I9bOLXnp_q0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/I9bOLXnp_q0",
+          "note": "Trailer published by Brave At Night."
+        },
+        "local_media_page": "2022-08/Mind Scanners/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mind Scanners Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835146/movie.293x165.jpg?t=1621348721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1389550/370451/8cc0e79d7330bf1dbc1c7156946347c3234b1e08/1751231400/hls_264_master.m3u8?t=1621348721"
+          },
+          {
+            "title": "Mind Scanners Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802751/movie.293x165.jpg?t=1601389816",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1389550/315298/15043bff1e9f4c327d4d5434070b3aeebbd52952/1751231399/hls_264_master.m3u8?t=1601389816"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1389550&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Emily is Away <3",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 978460,
+      "release": {
+        "pc_release_date": "Apr 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Kyle Seeley"
+        ],
+        "publishers": [
+          "Kyle Seeley"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/978460/",
+        "steam_listing_url": "https://store.steampowered.com/app/978460/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 0.99,
+        "source": "https://store.steampowered.com/app/978460/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Emily <3 is a brand new story set on an old-new social media. Customize your facenook profile, send some friend requests and determine the outcome of your senior year.",
+        "source": "https://store.steampowered.com/app/978460/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Choices Matter",
+        "Simulation",
+        "Dating Sim",
+        "Indie",
+        "Multiple Endings",
+        "Casual",
+        "Singleplayer",
+        "Story Rich",
+        "Emotional",
+        "Visual Novel",
+        "Cute",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=978460"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 91.9,
+          "review_count": 6094,
+          "positive_count": 5601,
+          "negative_count": 493,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=978460",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 79,
+            "review_count": 48,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/978460/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 6.5,
+          "completionist_hours": 11.5,
+          "source": "https://www.dekudeals.com/items/emily-is-away-3",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 154,
+        "steam_median_hours": 2.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=978460",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Milky Way Prince – The Vampire Star",
+        "Werewolf: The Apocalypse — Heart of the Forest",
+        "Hiveswap Friendsim"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/Emily is Away -3",
+        "images": [
+          {
+            "path": "2022-08/Emily is Away -3/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/header.jpg?t=1621271998",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/capsule_231x87.jpg?t=1621271998",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/capsule_184x69.jpg?t=1621271998",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/ss_ea262c63739193713922b29a9692d374fcc0bedb.1920x1080.jpg?t=1621271998",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/ss_c6c55f5e66512aa34f79f9a6e975c2a65cea12e9.1920x1080.jpg?t=1621271998",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/ss_767b678b7f3151ed670f5daa336d53187510adbe.1920x1080.jpg?t=1621271998",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Emily is Away -3/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978460/ss_232c8f5f4c1185cee86cf16ecc60166d6b795cd4.1920x1080.jpg?t=1621271998",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Emily is Away 3 - Craft your online persona through nostalgia inducing gameplay!",
+          "video_id": "pH3PAesiCew",
+          "watch_url": "https://www.youtube.com/watch?v=pH3PAesiCew",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pH3PAesiCew",
+          "note": "Trailer published by itch.io."
+        },
+        "local_media_page": "2022-08/Emily is Away -3/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830818/movie.293x165.jpg?t=1621271994",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/978460/362419/a004ac40df56d8a8998d3c4cff8122873133c749/1750603534/hls_264_master.m3u8?t=1621271994"
+          },
+          {
+            "title": "Teaser Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256741681/movie.293x165.jpg?t=1551979181",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/978460/206875/d940d642e7de2abc7db55f6e1e8b75a65558ed75/1750603515/hls_264_master.m3u8?t=1551979181"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=978460&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Omno",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 969760,
+      "release": {
+        "pc_release_date": "Jul 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Studio Inkyfox"
+        ],
+        "publishers": [
+          "Future Friends Games",
+          "StudioInkyfox"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/969760/",
+        "steam_listing_url": "https://store.steampowered.com/app/969760/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 18.99,
+        "current_base_game_price": 3.79,
+        "source": "https://store.steampowered.com/app/969760/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A single-player journey of discovery through an ancient world of wonders, created by solo developer Jonas Manke.",
+        "source": "https://store.steampowered.com/app/969760/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Wholesome",
+        "Exploration",
+        "Cute",
+        "Relaxing",
+        "Puzzle-Platformer",
+        "Atmospheric",
+        "Third Person",
+        "Platformer",
+        "Puzzle",
+        "Story Rich",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=969760"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/omno?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/omno"
+        },
+        "steam": {
+          "positive_percent": 90.9,
+          "review_count": 1864,
+          "positive_count": 1694,
+          "negative_count": 170,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=969760",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 100,
+            "review_count": 10,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/969760/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 4.5,
+          "source": "https://www.dekudeals.com/items/omno",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 128,
+        "steam_median_hours": 2.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=969760",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "TOEM: A Photo Adventure",
+        "Wingspan",
+        "Carto"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-08/Omno",
+        "images": [
+          {
+            "path": "2022-08/Omno/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/header.jpg?t=1796915976",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/capsule_231x87.jpg?t=1796915976",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/capsule_184x69.jpg?t=1796915976",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/ss_67ffd9d3a0522577067477854ee62d28e88335a9.1920x1080.jpg?t=1796915976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/ss_bbd7875e1a1c0d89d77259e3d0e5f2ec9d3d6c47.1920x1080.jpg?t=1796915976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/ss_cab042447b6ce2d96ec98c686bbf6c340c43f156.1920x1080.jpg?t=1796915976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-08/Omno/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969760/ss_0a0e1ced7e6e977ba9c7ad45c1d55fd94ff085b6.1920x1080.jpg?t=1796915976",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Omno - Launch Trailer",
+          "video_id": "cOEQ99PBb5A",
+          "watch_url": "https://www.youtube.com/watch?v=cOEQ99PBb5A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cOEQ99PBb5A",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2022-08/Omno/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257548354/b8c2fd2f0628e6d1ed481cbedb90c7cf31ca80ea/movie_600x337.jpg?t=1796915975",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969760/1262689354/ea731dc65e93e4a5e0593270e00dc4284ae46a45/1796915322/hls_264_master.m3u8?t=1796915975"
+          },
+          {
+            "title": "Omno The Pilgrim Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256828388/movie.293x165.jpg?t=1796913926",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/969760/358252/e09f675d26354ee16126868f48077bb41ca71d0f/1751170212/hls_264_master.m3u8?t=1796913926"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/HPXFl/humble-bundle-august-2022-humble-choice-33-the-ascent-back-in-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=969760&cc=us&l=en"
+      }
+    }
+  ]
+}

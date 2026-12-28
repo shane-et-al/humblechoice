@@ -1,0 +1,2698 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-01",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/01/the-humble-choice-bundle-is-up-for-january-with-12-games-to-pick-from/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Middle-earth™: Shadow of War™",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 356190,
+      "release": {
+        "pc_release_date": "Oct 9, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Monolith Productions"
+        ],
+        "publishers": [
+          "WB Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/356190/",
+        "steam_listing_url": "https://store.steampowered.com/app/356190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/356190/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience an epic open-world brought to life by the award-winning Nemesis System. Forge a new Ring of Power, conquer Fortresses in massive battles and dominate Mordor with your personal orc army in Middle-earth™: Shadow of War™.",
+        "source": "https://store.steampowered.com/app/356190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Open World",
+        "Action",
+        "RPG",
+        "Singleplayer",
+        "Fantasy",
+        "Adventure",
+        "Third Person",
+        "Violent",
+        "Gore",
+        "Stealth",
+        "War",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=356190"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "In-App Purchases",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/middle-earth-shadow-of-war"
+        },
+        "steam": {
+          "positive_percent": 88.9,
+          "review_count": 89087,
+          "positive_count": 79210,
+          "negative_count": 9877,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=356190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 516,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/356190/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 36.5,
+          "completionist_hours": 57,
+          "source": "https://www.dekudeals.com/items/middle-earth-shadow-of-war",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1055,
+        "steam_median_hours": 17.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=356190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "HITMAN™ 2",
+        "Maneater",
+        "Remothered: Broken Porcelain"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Middle-earth™- Shadow of War™",
+        "images": [
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/header.jpg?t=1780594801",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/capsule_231x87.jpg?t=1780594801",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/capsule_184x69.jpg?t=1780594801",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/ss_d085a6cd49ed5bf4dcc67dfe0bba72ffc7ad6290.1920x1080.jpg?t=1780594801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/ss_10afae02830aee12600b55fedf05a10af070187c.1920x1080.jpg?t=1780594801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/ss_73e44d2d2282e0035beed3b78f565aa1f0f5f5b6.1920x1080.jpg?t=1780594801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Middle-earth™- Shadow of War™/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356190/ss_096538495a348e1bff5432353cbee8e28fb3cee8.1920x1080.jpg?t=1780594801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Middle-earth: Shadow of War - Official Launch Trailer",
+          "video_id": "QoPuTeFhsUw",
+          "watch_url": "https://www.youtube.com/watch?v=QoPuTeFhsUw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QoPuTeFhsUw",
+          "note": "Trailer published by Shadow of War."
+        },
+        "local_media_page": "2020-01/Middle-earth™- Shadow of War™/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Shadow of War - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697861/movie.293x165.jpg?t=1507837794",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/356190/127621/71af16a4d85ed743236045ced9cdd385aacb7f4e/1750514372/hls_264_master.m3u8?t=1507837794"
+          },
+          {
+            "title": "Shadow of War Definitive Edition Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256727084/movie.293x165.jpg?t=1535477900",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/356190/181609/b5bbba89f6a5ca01d6defd5624c1426497e81633/1750514374/hls_264_master.m3u8?t=1535477900"
+          },
+          {
+            "title": "Shadow of War - Gameplay Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256680977/movie.293x165.jpg?t=1489000972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/356190/93436/acc4b479d7bb3af043e6ff6d096e6686b4ff4aea/1750514371/hls_264_master.m3u8?t=1489000972"
+          },
+          {
+            "title": "Shadow of War - Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256680501/movie.293x165.jpg?t=1488326327",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/356190/92305/cc7289ff4d989eea54863ad0959142736ce34a1f/1750514364/hls_264_master.m3u8?t=1488326327"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=356190&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Graveyard Keeper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 599140,
+      "release": {
+        "pc_release_date": "Aug 15, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lazy Bear Games"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/599140/",
+        "steam_listing_url": "https://store.steampowered.com/app/599140/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/599140/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build and manage a medieval graveyard while facing ethical dilemmas and making questionable decisions. Welcome to Graveyard Keeper, the most inaccurate medieval cemetery sim of the year.",
+        "source": "https://store.steampowered.com/app/599140/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Pixel Graphics",
+        "Crafting",
+        "RPG",
+        "Simulation",
+        "Management",
+        "Sandbox",
+        "Singleplayer",
+        "Indie",
+        "Medieval",
+        "Building",
+        "Adventure",
+        "Dark Humor"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=599140"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/graveyard-keeper?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/graveyard-keeper"
+        },
+        "steam": {
+          "positive_percent": 86.2,
+          "review_count": 40608,
+          "positive_count": 34997,
+          "negative_count": 5611,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=599140",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 73,
+            "review_count": 167,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/599140/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 46,
+          "main_plus_extras_hours": 57,
+          "completionist_hours": 73,
+          "source": "https://www.dekudeals.com/items/graveyard-keeper",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 353,
+        "steam_median_hours": 5.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=599140",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fantasy Blacksmith",
+        "Swag and Sorcery",
+        "Forager"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Graveyard Keeper",
+        "images": [
+          {
+            "path": "2020-01/Graveyard Keeper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/cd8cb8097f236a6cfcaa2a08381f31775693fac1/capsule_231x87.jpg?t=1796125337",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/cd8cb8097f236a6cfcaa2a08381f31775693fac1/capsule_184x69.jpg?t=1796125337",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/ss_7616d4343808620c0853a9ee5f1e21597a20b042.1920x1080.jpg?t=1796125337",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/ss_9533ec3b7abd3300e9873dcd0d2bd5794a8fe54b.1920x1080.jpg?t=1796125337",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/ss_13f5648759859d6e681200be67581ca3cc4aecda.1920x1080.jpg?t=1796125337",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Graveyard Keeper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/ss_2edf1779ad9992da1ae8f0f982a80f8945506154.1920x1080.jpg?t=1796125337",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Graveyard Keeper Launch Trailer - PC Xbox One Mac Linux",
+          "video_id": "Zd5S5rlKf_M",
+          "watch_url": "https://www.youtube.com/watch?v=Zd5S5rlKf_M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Zd5S5rlKf_M",
+          "note": "Trailer published by tinyBuildGAMES."
+        },
+        "local_media_page": "2020-01/Graveyard Keeper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Graveyard Keeper Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256725667/movie.293x165.jpg?t=1534353298",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/599140/179067/fd6cc5eac29fe1f014f013f3ad6b67b33e3097a1/1750559880/hls_264_master.m3u8?t=1534353298"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256714657/movie.293x165.jpg?t=1524144503",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/599140/159044/d995cd52beec2f35dba67b04735605ba93e2aa6a/1750559863/hls_264_master.m3u8?t=1524144503"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=599140&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Two Point Hospital",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 535930,
+      "release": {
+        "pc_release_date": "Aug 29, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Two Point Studios"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/535930/",
+        "steam_listing_url": "https://store.steampowered.com/app/535930/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/535930/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Design stunning hospitals, cure peculiar illnesses and manage troublesome staff as you spread your budding healthcare organisation across Two Point County.",
+        "source": "https://store.steampowered.com/app/535930/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Management",
+        "Medical Sim",
+        "Building",
+        "Funny",
+        "Singleplayer",
+        "Strategy",
+        "Sandbox",
+        "Indie",
+        "Comedy",
+        "Casual",
+        "City Builder"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=535930"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/two-point-hospital?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/two-point-hospital"
+        },
+        "steam": {
+          "positive_percent": 92.7,
+          "review_count": 26948,
+          "positive_count": 24980,
+          "negative_count": 1968,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=535930",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 192,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/535930/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 37.5,
+          "main_plus_extras_hours": 72.5,
+          "completionist_hours": 128,
+          "source": "https://www.dekudeals.com/items/two-point-hospital",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 304,
+        "steam_median_hours": 5.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=535930",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Mind Scanners",
+        "Nebuchadnezzar",
+        "Tropico 6"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Two Point Hospital",
+        "images": [
+          {
+            "path": "2020-01/Two Point Hospital/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/header.jpg?t=1763648286",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/capsule_231x87.jpg?t=1763648286",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/capsule_184x69.jpg?t=1763648286",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/ss_513fe00a570aae8aa17f0c7c34441d900ecea67d.1920x1080.jpg?t=1763648286",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/ss_239c16a6a0faf1463d043503a828a1e443bd8d70.1920x1080.jpg?t=1763648286",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/ss_37b485ac8c86b35d0d28afbb9d2f8370db45c87c.1920x1080.jpg?t=1763648286",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Two Point Hospital/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535930/ss_d4eb2054ed07876863d049c741afe9c0c4b4b23d.1920x1080.jpg?t=1763648286",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Two Point Hospital: LAUNCH TRAILER (Full 60 second cut)",
+          "video_id": "SjrcU1gwkjc",
+          "watch_url": "https://www.youtube.com/watch?v=SjrcU1gwkjc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/SjrcU1gwkjc",
+          "note": "Trailer published by Two Point Studios."
+        },
+        "local_media_page": "2020-01/Two Point Hospital/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256727160/movie.293x165.jpg?t=1535609046",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/535930/181783/51b36f466e06d1956e338a319a707cbdecba246e/1750547354/hls_264_master.m3u8?t=1535609046"
+          },
+          {
+            "title": "[US-ESRB] TPH - Superbug Initiative - Attention Grabber",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748163/movie.293x165.jpg?t=1555424308",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/535930/218540/e4a41d9f89bcd9bd22f6f01d28965fe9252d4786/1750547492/hls_264_master.m3u8?t=1555424308"
+          },
+          {
+            "title": "TPH_Trial_of_Trevor_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722934/movie.293x165.jpg?t=1531923694",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/535930/173771/8968363d8822ca0cb73df6631fe15a0f1b08e48a/1750547253/hls_264_master.m3u8?t=1531923694"
+          },
+          {
+            "title": "TwoPoint_Announcement_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256705953/movie.293x165.jpg?t=1516114803",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/535930/142014/cb4cb47528a2bd2e06d9d690d2dd507c21e794e5/1750547038/hls_264_master.m3u8?t=1516114803"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=535930&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DiRT Rally 2.0",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "DiRT Rally 2.0 - H2 RWD Double Pack",
+          "storefront_url": "https://store.steampowered.com/app/988662/",
+          "regular_price_usd": 2.99
+        },
+        {
+          "name": "DiRT Rally 2.0 - Opel Manta 400",
+          "storefront_url": "https://store.steampowered.com/app/1004960/",
+          "regular_price_usd": 1.99
+        },
+        {
+          "name": "DiRT Rally 2.0 - Porsche 911 RGT Rally Spec",
+          "storefront_url": "https://store.steampowered.com/app/977660/",
+          "regular_price_usd": 1.99
+        }
+      ],
+      "steam_app_id": 690790,
+      "release": {
+        "pc_release_date": "Feb 25, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Codemasters"
+        ],
+        "publishers": [
+          "Codemasters",
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/690790/",
+        "steam_listing_url": "https://store.steampowered.com/app/690790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/690790/",
+        "included_content_regular_price": 6.97
+      },
+      "description": {
+        "short": "DiRT Rally 2.0 dares you to carve your way through a selection of iconic rally locations from across the globe, in the most powerful off-road vehicles ever made, knowing that the smallest mistake could end your stage.",
+        "source": "https://store.steampowered.com/app/690790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Automobile Sim",
+        "Simulation",
+        "Multiplayer",
+        "VR",
+        "Driving",
+        "Offroad",
+        "Sports",
+        "Realistic",
+        "Difficult",
+        "Singleplayer",
+        "Controller"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=690790"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "VR Supported",
+          "Steam Cloud",
+          "Valve Anti-Cheat enabled",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/dirt-rally-20?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/dirt-rally-20"
+        },
+        "steam": {
+          "positive_percent": 89.7,
+          "review_count": 39605,
+          "positive_count": 35512,
+          "negative_count": 4093,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=690790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 173,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/690790/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 73,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": 46.5,
+          "completionist_hours": 132.5,
+          "source": "https://www.dekudeals.com/items/dirt-rally-20",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 258,
+        "steam_median_hours": 4.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=690790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DIRT 5",
+        "F1® 2019",
+        "F1® 2020"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/DiRT Rally 2.0",
+        "images": [
+          {
+            "path": "2020-01/DiRT Rally 2.0/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/7a10c1ff13373845ff5c0bc4fc2421838043601e/header.jpg?t=1789553676",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/capsule_231x87.jpg?t=1789553676",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/capsule_184x69.jpg?t=1789553676",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/e484c8de9db381ffcbd89f473f37cc39b63dd482/ss_e484c8de9db381ffcbd89f473f37cc39b63dd482.1920x1080.jpg?t=1789553676",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/4e4f6f75bece9477cae3825d2e9a3ea1ea2bff8b/ss_4e4f6f75bece9477cae3825d2e9a3ea1ea2bff8b.1920x1080.jpg?t=1789553676",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/67befdbca7794c555ecb1d65becf3717154dae23/ss_67befdbca7794c555ecb1d65becf3717154dae23.1920x1080.jpg?t=1789553676",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/DiRT Rally 2.0/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690790/888d0f81cb02814ca163c3c8fcf00cff77e9cf80/ss_888d0f81cb02814ca163c3c8fcf00cff77e9cf80.1920x1080.jpg?t=1789553676",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Launch Trailer | DiRT Rally 2.0 [UK]",
+          "video_id": "VUxbGko06I8",
+          "watch_url": "https://www.youtube.com/watch?v=VUxbGko06I8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VUxbGko06I8",
+          "note": "Trailer published by EA SPORTS WRC."
+        },
+        "local_media_page": "2020-01/DiRT Rally 2.0/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": []
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=690790&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Street Fighter V",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 310950,
+      "release": {
+        "pc_release_date": "Feb 15, 2016",
+        "publication_year": 2016,
+        "original_publication_year": 2016,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "CAPCOM Co., Ltd."
+        ],
+        "publishers": [
+          "CAPCOM Co., Ltd."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/310950/",
+        "steam_listing_url": "https://store.steampowered.com/app/310950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 19.99,
+        "source": "https://store.steampowered.com/app/310950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Experience the intensity of head-to-head battles with Street Fighter® V! Choose from 16 iconic characters, then battle against friends online or offline with a robust variety of match options.",
+        "source": "https://store.steampowered.com/app/310950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Fighting",
+        "Action",
+        "2D Fighter",
+        "Multiplayer",
+        "Competitive",
+        "Arcade",
+        "Local Multiplayer",
+        "e-sports",
+        "Controller",
+        "Anime",
+        "2.5D",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=310950"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 89,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/street-fighter-v-arcade-edition?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/street-fighter-v"
+        },
+        "steam": {
+          "positive_percent": 72.3,
+          "review_count": 27942,
+          "positive_count": 20215,
+          "negative_count": 7727,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=310950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 61,
+            "review_count": 62,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/310950/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 58,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 24.5,
+          "completionist_hours": 151,
+          "source": "https://www.dekudeals.com/items/street-fighter-v",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 356,
+        "steam_median_hours": 5.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=310950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Lethal League Blaze",
+        "Them's Fightin' Herds",
+        "Nickelodeon All-Star Brawl"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Street Fighter V",
+        "images": [
+          {
+            "path": "2020-01/Street Fighter V/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/header.jpg?t=1797299184",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/capsule_231x87.jpg?t=1797299184",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/capsule_184x69.jpg?t=1797299184",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/ss_592728c4d9cd25645dcd5eae866d83e966db2246.1920x1080.jpg?t=1797299184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/ss_881d16ef1e10f152625bd1b0d785f278f74ccb4f.1920x1080.jpg?t=1797299184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/ss_6b7b8e703328f5a12fae77f42a513c8cc74006bc.1920x1080.jpg?t=1797299184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Street Fighter V/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/ss_30dc3cc5100e21e48be0145f27323e1559ac91e8.1920x1080.jpg?t=1797299184",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Street Fighter V Launch Trailer",
+          "video_id": "MsihqvcTZU0",
+          "watch_url": "https://www.youtube.com/watch?v=MsihqvcTZU0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/MsihqvcTZU0",
+          "note": "Trailer published by Street Fighter."
+        },
+        "local_media_page": "2020-01/Street Fighter V/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SFV_22March_ESRB_Multi_FIX.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256878417/movie.293x165.jpg?t=1647575790",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/447966/7b8b84b448fbedf95d2c46a001b4fdf54cac2380/1750505429/hls_264_master.m3u8?t=1647575790"
+          },
+          {
+            "title": "SFVCE_LUKE_ESRB_Multi_final2.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256862447/movie.293x165.jpg?t=1638147613",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/420522/9a7cd89fc692336ea858d56d250cbe68e3208597/1750505429/hls_264_master.m3u8?t=1638147613"
+          },
+          {
+            "title": "SFVCE_Akira Trailer_ESRB_Multi_FINAL.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846990/movie.293x165.jpg?t=1629081421",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/393014/1375e5eb4adf36ee9e7ae8b36e9a7a39150ec92a/1750505415/hls_264_master.m3u8?t=1629081421"
+          },
+          {
+            "title": "SFVCE_Oro Trailer_ESRB_Multi_FINAL.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846989/movie.293x165.jpg?t=1629081430",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/393013/6c8e4a93003b177434df88a6d867c19b7744c759/1750505414/hls_264_master.m3u8?t=1629081430"
+          },
+          {
+            "title": "SFVCE_ROSE_ESRB_Multi_final2.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256831070/movie.293x165.jpg?t=1618797779",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/362832/cc319a909404211bd1a1f366e85a468cea684b49/1750505410/hls_264_master.m3u8?t=1618797779"
+          },
+          {
+            "title": "SFVCE_DAN_ESRB_Multi_final_v3.mp4",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830537/movie.293x165.jpg?t=1618797793",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/361985/0ef9835eb57511b8a9031b574f68942ad32b32df/1750505376/hls_264_master.m3u8?t=1618797793"
+          },
+          {
+            "title": "SFVCE_LT_ESRB_Steam_v2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775169/movie.293x165.jpg?t=1581656676",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/266950/c34a959d74ef2b441e20802d66c7a1232c60e7db/1750505372/hls_264_master.m3u8?t=1581656676"
+          },
+          {
+            "title": "SFV CE Part-2 (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256770134/movie.293x165.jpg?t=1576518078",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/257705/1513fbd2248884ae4945d9cc275aeac4da91acc2/1750505371/hls_264_master.m3u8?t=1576518078"
+          },
+          {
+            "title": "Seth (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256770133/movie.293x165.jpg?t=1576518089",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/257704/520693a36c0c1820d4773297fa532f3e1db7891b/1750505353/hls_264_master.m3u8?t=1576518089"
+          },
+          {
+            "title": "SFV CE Part-1 (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767631/movie.293x165.jpg?t=1574128211",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/253339/f8c3fcc3a2fc5a5d7cd56dee258fd5f6ad5c3f1e/1750505352/hls_264_master.m3u8?t=1574128211"
+          },
+          {
+            "title": "Gill (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256767629/movie.293x165.jpg?t=1574128221",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/253337/b7771f0f9c48a7cb97f79de6a2a8ebdda3c49d8a/1750505346/hls_264_master.m3u8?t=1574128221"
+          },
+          {
+            "title": "EVO 2019 ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758178/movie.293x165.jpg?t=1564978524",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/236631/70afa02e55f48ae853189f17cd0e460cee486ed6/1750505335/hls_264_master.m3u8?t=1564978524"
+          },
+          {
+            "title": "Kage (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738584/movie.293x165.jpg?t=1545015362",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/201230/f6b0d6d62edfd71522aebff5541db1b75d291e6c/1750505332/hls_264_master.m3u8?t=1545015362"
+          },
+          {
+            "title": "Sagat (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724888/movie.293x165.jpg?t=1533674988",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/177531/1b37b0bdd041b42da56a93886845a3c8212dddab/1750505328/hls_264_master.m3u8?t=1533674988"
+          },
+          {
+            "title": "G Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724872/movie.293x165.jpg?t=1533674994",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/177385/723d4d06a4e8fdeb7d9ed0e7ce3df976509dcb68/1750505328/hls_264_master.m3u8?t=1533674994"
+          },
+          {
+            "title": "SFV AE Launch (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256706053/movie.293x165.jpg?t=1516128058",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/142189/03c9ee2316605b52f1a3da0a1b65a356f3d33ce6/1750505314/hls_264_master.m3u8?t=1516128058"
+          },
+          {
+            "title": "Vanilla Relaunch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721129/movie.293x165.jpg?t=1530037033",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/170396/85f03965e8c9a2d256ace47300f525d6615963e0/1750505314/hls_264_master.m3u8?t=1530037033"
+          },
+          {
+            "title": "SFV AE Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256702126/movie.293x165.jpg?t=1543854439",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/135282/c86f635944348c09624b99d9b841da0ce1f13179/1750505313/hls_264_master.m3u8?t=1543854439"
+          },
+          {
+            "title": "Zeku Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256698955/movie.293x165.jpg?t=1508800981",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/129593/d5f7a606954968e6b97d50ed18a5216e72f50f29/1750505290/hls_264_master.m3u8?t=1508800981"
+          },
+          {
+            "title": "Menat Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693923/movie.293x165.jpg?t=1503959775",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/120285/80790782c2362a38668ffc461eb5ba0716f6548f/1750505242/hls_264_master.m3u8?t=1503959775"
+          },
+          {
+            "title": "Abigail Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256691804/movie.293x165.jpg?t=1501606188",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/116322/8724068551d3959e12cd3913ce0a5a08dd3f2eae/1750505237/hls_264_master.m3u8?t=1501606188"
+          },
+          {
+            "title": "Ed Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256684558/movie.293x165.jpg?t=1494290154",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/101600/91239c403252645e69c7b6ff2b6fac7a07a10156/1750505207/hls_264_master.m3u8?t=1494290154"
+          },
+          {
+            "title": "Kolin Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256679326/movie.293x165.jpg?t=1486680012",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/89767/abe6a0425dbf0f9f1c99024d34f84a5230acb70d/1750505166/hls_264_master.m3u8?t=1486680012"
+          },
+          {
+            "title": "Akuma Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256679341/movie.293x165.jpg?t=1486686434",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/89803/fa1941d0a2ad9bda498d2f0253d5bbd12d185031/1750505194/hls_264_master.m3u8?t=1486686434"
+          },
+          {
+            "title": "Urien Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256671139/movie.293x165.jpg?t=1474497858",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/73519/bcc19aa8faa60f2482bf9ac410159b576b5e6f9d/1750505155/hls_264_master.m3u8?t=1474497858"
+          },
+          {
+            "title": "Juri Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256667377/movie.293x165.jpg?t=1469132275",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/65626/fe756ce9317527f7d3dfa4ae5f6fa9df88a7256c/1750505077/hls_264_master.m3u8?t=1469132275"
+          },
+          {
+            "title": "Story Mode Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256666253/movie.293x165.jpg?t=1467341479",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/63550/fe64ef543a4171d5de8d4e49c869d985d88b50bf/1750505048/hls_264_master.m3u8?t=1467341479"
+          },
+          {
+            "title": "Balrog (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256666184/movie.293x165.jpg?t=1467049444",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/63398/2c068582d316501c4475387d5435b958b4fc5169/1750504981/hls_264_master.m3u8?t=1467049444"
+          },
+          {
+            "title": "Ibuki (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256664850/movie.293x165.jpg?t=1465245324",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/60957/a36fc8549e765b79b7a7bfd93f2ec723092ed304/1750504960/hls_264_master.m3u8?t=1465245324"
+          },
+          {
+            "title": "Guile Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256663293/movie.293x165.jpg?t=1461222461",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/57050/460da68b143e28230f30256ba75d6748c379c857/1750504914/hls_264_master.m3u8?t=1461222461"
+          },
+          {
+            "title": "Alex Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256662379/movie.293x165.jpg?t=1459372976",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/55464/2983928ade67c0a44371d5466323f2c6714c3c60/1750504862/hls_264_master.m3u8?t=1459372976"
+          },
+          {
+            "title": "SFV Launch Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660665/movie.293x165.jpg?t=1455598748",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/52133/6d0b6693d6bdd28c74c5b28c3bf469499fac7e52/1750504817/hls_264_master.m3u8?t=1455598748"
+          },
+          {
+            "title": "Full CG Movie (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660596/movie.293x165.jpg?t=1455160680",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/51960/72257589f1b9ba284f29269f8e70ec758cfba223/1750504817/hls_264_master.m3u8?t=1455160680"
+          },
+          {
+            "title": "Story Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256660180/movie.293x165.jpg?t=1455160700",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/50977/11a053930ad219e15399ebc80cbe8534b7a3a1c8/1750504791/hls_264_master.m3u8?t=1455160700"
+          },
+          {
+            "title": "F.A.N.G Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256658969/movie.293x165.jpg?t=1455160721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/48371/2089822781198eefcd5bb11f5e8779911fbe2357/1750504778/hls_264_master.m3u8?t=1455160721"
+          },
+          {
+            "title": "Dhalsim Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256657927/movie.293x165.jpg?t=1455160738",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/46029/c5df83ece3d330d6e6f60d516e48a8a304d31c32/1750504761/hls_264_master.m3u8?t=1455160738"
+          },
+          {
+            "title": "Laura Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256657152/movie.293x165.jpg?t=1455160757",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/44459/884f159227b055fe505f958cfeed2c5fc05aeac3/1750504746/hls_264_master.m3u8?t=1455160757"
+          },
+          {
+            "title": "Zangief Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256657149/movie.293x165.jpg?t=1455160801",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/44456/7e262c4e18ef3cabd2c4259544ff4236c80e487c/1750504705/hls_264_master.m3u8?t=1455160801"
+          },
+          {
+            "title": "E3 Extended Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2040213/movie.293x165.jpg?t=1455160831",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/38024/71bb8e9af298d1e65e1c8e012f111e21911f4542/1750504632/hls_264_master.m3u8?t=1455160831"
+          },
+          {
+            "title": "Karin Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256656557/movie.293x165.jpg?t=1455160854",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/43305/8e43d18485a73d73a86473c0c9373559798e3c97/1750504704/hls_264_master.m3u8?t=1455160854"
+          },
+          {
+            "title": "Rashid Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256656429/movie.293x165.jpg?t=1455160877",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/43001/32887814568725ccea3208dac2ccaf9a1bdb5aaf/1750504690/hls_264_master.m3u8?t=1455160877"
+          },
+          {
+            "title": "R.Mika Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256655992/movie.293x165.jpg?t=1455160897",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/41879/0ceef8973133700d4fe3a6943c20ef87e6f46d82/1750504685/hls_264_master.m3u8?t=1455160897"
+          },
+          {
+            "title": "Vega Trailer (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256655988/movie.293x165.jpg?t=1455160906",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/41869/31c798d6ffbac3c248f4dc6e9188b8140574180f/1750504672/hls_264_master.m3u8?t=1455160906"
+          },
+          {
+            "title": "Necalli Trailer (Evo) (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256655987/movie.293x165.jpg?t=1455160913",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/41868/7f76cabdfb0d6f07cd4c373a546017ae7f1e3148/1750504665/hls_264_master.m3u8?t=1455160913"
+          },
+          {
+            "title": "Ken Reveal (ESRB)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256654910/movie.293x165.jpg?t=1455160933",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/310950/39566/6b83538f426805c61efa06ac7f3e271a840018d7/1750504646/hls_264_master.m3u8?t=1455160933"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=310950&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Bad North: Jotunn Edition",
+      "edition": "Jotunn Edition",
+      "included_dlc": [],
+      "steam_app_id": 688420,
+      "release": {
+        "pc_release_date": "Nov 16, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Plausible Concept",
+          "Oskar Stålberg"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/688420/",
+        "steam_listing_url": "https://store.steampowered.com/app/688420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/688420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bad North is a charming but brutal real-time tactics roguelite. Defend your idyllic island kingdom against a horde of Viking invaders, as you lead the desperate exodus of your people. Command your loyal subjects to take full tactical advantage of the unique shape of each island.",
+        "source": "https://store.steampowered.com/app/688420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Wargame",
+        "Vikings",
+        "Real Time Tactics",
+        "Tower Defense",
+        "Minimalist",
+        "Survival",
+        "Action Roguelike",
+        "RTS",
+        "War",
+        "Auto Battler",
+        "Rogue-like",
+        "Combat"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=688420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/bad-north"
+        },
+        "steam": {
+          "positive_percent": 93.8,
+          "review_count": 12686,
+          "positive_count": 11896,
+          "negative_count": 790,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=688420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 97,
+            "review_count": 110,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/688420/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 21.5,
+          "source": "https://www.dekudeals.com/items/bad-north",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 235,
+        "steam_median_hours": 3.92,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=688420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Legion TD 2 - Multiplayer Tower Defense",
+        "Kingdom Two Crowns",
+        "Möbius Front '83"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Bad North- Jotunn Edition",
+        "images": [
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/header.jpg?t=1792068496",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/capsule_231x87.jpg?t=1792068496",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/capsule_184x69.jpg?t=1792068496",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_8c3675db0a388f3717e530c93d0db27f526a5c0a.1920x1080.jpg?t=1792068496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_7378fcbe0eeb7194b5a8a218c1c49b8f8056b968.1920x1080.jpg?t=1792068496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_87ffd543439fb835b2ffac3ccec014fdd0c3e260.1920x1080.jpg?t=1792068496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Bad North- Jotunn Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/688420/ss_66e84cd65125d74fcad538bdc4c1585be8a957f1.1920x1080.jpg?t=1792068496",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Bad North: Jotunn Edition PC Launch Trailer",
+          "video_id": "F-hOvifHkW0",
+          "watch_url": "https://www.youtube.com/watch?v=F-hOvifHkW0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/F-hOvifHkW0",
+          "note": "Trailer published by Raw Fury."
+        },
+        "local_media_page": "2020-01/Bad North- Jotunn Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Bad North: Jotunn Edition Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757170/movie.293x165.jpg?t=1563970531",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/688420/234699/51c883912e9c1c319b567237836ad2e6a83575e4/1750571095/hls_264_master.m3u8?t=1563970531"
+          },
+          {
+            "title": "Bad North Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735819/movie.293x165.jpg?t=1542365809",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/688420/196370/98aeab9a8762a82bdcfd3c87e558d31833b7982c/1750571092/hls_264_master.m3u8?t=1542365809"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=688420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Trailmakers",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 585420,
+      "release": {
+        "pc_release_date": "Sep 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Flashbulb"
+        ],
+        "publishers": [
+          "Flashbulb"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/585420/",
+        "steam_listing_url": "https://store.steampowered.com/app/585420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/585420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build the ultimate vehicle and explore a vast open world filled with challenges and adventure. Play solo or team up with friends in multiplayer to conquer the toughest obstacles. With a thrilling campaign mode and endless creative possibilities, Trailmakers is the ultimate sandbox for adventurers.",
+        "source": "https://store.steampowered.com/app/585420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Racing",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Sandbox",
+        "Physics",
+        "Online Co-Op",
+        "Action",
+        "Action-Adventure",
+        "Space",
+        "Adventure",
+        "Family Friendly",
+        "Co-op Campaign",
+        "Singleplayer",
+        "Colorful",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=585420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/trailmakers"
+        },
+        "steam": {
+          "positive_percent": 92.4,
+          "review_count": 35391,
+          "positive_count": 32689,
+          "negative_count": 2702,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=585420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 589,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/585420/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 84,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 29,
+          "completionist_hours": 57.5,
+          "source": "https://www.dekudeals.com/items/trailmakers",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 516,
+        "steam_median_hours": 8.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=585420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Trine 4: The Nightmare Prince",
+        "Fun with Ragdolls: The Game",
+        "We Were Here Together"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Trailmakers",
+        "images": [
+          {
+            "path": "2020-01/Trailmakers/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/007e3884b218b63a0fdcd10a278bd07e179b4db1/header.jpg?t=1796906313",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/14bb7ef405602704b243b528114ce6090dcc6a87/capsule_231x87.jpg?t=1796906313",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/14bb7ef405602704b243b528114ce6090dcc6a87/capsule_184x69.jpg?t=1796906313",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/af362eef21db14f3987060f4172ca2072a9f189b/ss_af362eef21db14f3987060f4172ca2072a9f189b.1920x1080.jpg?t=1796906313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/18acda062d6655a6009574b98d9d0240290d08a1/ss_18acda062d6655a6009574b98d9d0240290d08a1.1920x1080.jpg?t=1796906313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/61498b93278244fdc6be160a9544c20ddffc2023/ss_61498b93278244fdc6be160a9544c20ddffc2023.1920x1080.jpg?t=1796906313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Trailmakers/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585420/e1f3f638855efe76d613605caebf30c5a7f4bc9b/ss_e1f3f638855efe76d613605caebf30c5a7f4bc9b.1920x1080.jpg?t=1796906313",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Trailmakers Official Launch Trailer",
+          "video_id": "L5imoirM2ek",
+          "watch_url": "https://www.youtube.com/watch?v=L5imoirM2ek",
+          "embed_url": "https://www.youtube-nocookie.com/embed/L5imoirM2ek",
+          "note": "Trailer published by Flashbulb Games."
+        },
+        "local_media_page": "2020-01/Trailmakers/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trailmakers | PVP & Sandbox for Engineers",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257372894/9ae71841ec7541d822c8f57f2f7258e249aabd51/movie_600x337.jpg?t=1783506141",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/585420/1516103881/d00d43315ba974553c7999741167552832f41896/1783505044/hls_264_master.m3u8?t=1783506141"
+          },
+          {
+            "title": "Trailmakers Trailer 2025",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257139128/9529581164225b43f19780c3a7db9954aca4cec3/movie_600x337.jpg?t=1777024044",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/585420/238821646/ae9059b3debf1b88baadf5574f30f92728e3c1d2/1750556552/hls_264_master.m3u8?t=1777024044"
+          },
+          {
+            "title": "What is Trailmakers? 2026",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257325554/a375bce24684882019d7b8afa6944261fc613baa/movie_600x337.jpg?t=1777025967",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/585420/1102548012/28b4beb7d469467beabfca434655badc5773f94b/1777018277/hls_264_master.m3u8?t=1777025967"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=585420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Unrailed!",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1016920,
+      "release": {
+        "pc_release_date": "Sep 23, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Indoor Astronaut"
+        ],
+        "publishers": [
+          "Daedalic Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1016920/",
+        "steam_listing_url": "https://store.steampowered.com/app/1016920/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1016920/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Unrailed! is a co-op multiplayer game where you have to work together with your friends to build a train track across endless procedurally generated worlds. Master random encounters with its inhabitants, upgrade your train and keep it from derailing!",
+        "source": "https://store.steampowered.com/app/1016920/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Co-op",
+        "Online Co-Op",
+        "Local Co-Op",
+        "Casual",
+        "Trains",
+        "Local Multiplayer",
+        "Action",
+        "Procedural Generation",
+        "Indie",
+        "4 Player Local",
+        "Voxel"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1016920"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Leaderboards",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/unrailed!?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/unrailed"
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 13895,
+          "positive_count": 12995,
+          "negative_count": 900,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1016920",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 37,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1016920/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 49,
+          "source": "https://isthereanydeal.com/game/unrailed/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 198,
+        "steam_median_hours": 3.3,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1016920",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Overcooked! 2",
+        "Boomerang Fu",
+        "Trine 4: The Nightmare Prince"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Unrailed!",
+        "images": [
+          {
+            "path": "2020-01/Unrailed!/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/header.jpg?t=1789381506",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/capsule_231x87.jpg?t=1789381506",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/capsule_184x69.jpg?t=1789381506",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/ss_718c17d9145a8f11eb99de457d513fc79bd82979.1920x1080.jpg?t=1789381506",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/ss_60264335a97af2987159e787635f39cb9f19f648.1920x1080.jpg?t=1789381506",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/ss_8496602ef1f242770f079665740f542aaa4eb638.1920x1080.jpg?t=1789381506",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Unrailed!/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/ss_71511b260173d62f1fbc43b56b97611335f08c60.1920x1080.jpg?t=1789381506",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Unrailed! Release Date Trailer",
+          "video_id": "QXmTZkgpFio",
+          "watch_url": "https://www.youtube.com/watch?v=QXmTZkgpFio",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QXmTZkgpFio",
+          "note": "Trailer published by Daedalic Entertainment."
+        },
+        "local_media_page": "2020-01/Unrailed!/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Release Gameplay Trailer_Daedalic",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256801370/movie.293x165.jpg?t=1600436813",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1016920/312901/b266cc2e2ce68811f45a405789ea6d91af728313/1750606549/hls_264_master.m3u8?t=1600436813"
+          },
+          {
+            "title": "Underwater Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256934722/movie.293x165.jpg?t=1678734155",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1016920/546446/19049c7f1b0a67ff2066b7cdbb73f47983fc989e/1750606579/hls_264_master.m3u8?t=1678734155"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1016920&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Whispers of a Machine",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 631570,
+      "release": {
+        "pc_release_date": "Apr 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Clifftop Games",
+          "Faravid Interactive"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/631570/",
+        "steam_listing_url": "https://store.steampowered.com/app/631570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/631570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Whispers of a Machine is a Sci-Fi Nordic Noir that tells the story of Vera, a cybernetically augmented detective in a post-AI world, who investigates a string of murders and unravels a dark conflict over forbidden technology.",
+        "source": "https://store.steampowered.com/app/631570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Point & Click",
+        "Detective",
+        "Sci-fi",
+        "Female Protagonist",
+        "Cyberpunk",
+        "Pixel Graphics",
+        "2D",
+        "Singleplayer",
+        "Mystery",
+        "Choices Matter",
+        "Puzzle"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=631570"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/whispers-of-a-machine?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 93.5,
+          "review_count": 1425,
+          "positive_count": 1332,
+          "negative_count": 93,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=631570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 9,
+          "source": "https://isthereanydeal.com/game/whispers-of-a-machine/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 181,
+        "steam_median_hours": 3.02,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=631570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Tales of the Neon Sea",
+        "Lacuna – A Sci-Fi Noir Adventure",
+        "ENCODYA"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Whispers of a Machine",
+        "images": [
+          {
+            "path": "2020-01/Whispers of a Machine/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/header.jpg?t=1726577495",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/capsule_231x87.jpg?t=1726577495",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/capsule_184x69.jpg?t=1726577495",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/ss_3bb9cde35cd7a74978875b47ced0e6c9e78495d1.1920x1080.jpg?t=1726577495",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/ss_56d9d93c116513861c8c52334172cc83c9d52650.1920x1080.jpg?t=1726577495",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/ss_13fa047825a4eca1be8cdce7de37ef06c432d9d9.1920x1080.jpg?t=1726577495",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Whispers of a Machine/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631570/ss_4f123f5bdc8692f5e7f90ecc65ec3abd4a3b5de6.1920x1080.jpg?t=1726577495",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Whispers of a Machine Launch Trailer",
+          "video_id": "9D4ZMe6AtQk",
+          "watch_url": "https://www.youtube.com/watch?v=9D4ZMe6AtQk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/9D4ZMe6AtQk",
+          "note": "Trailer published by Raw Fury."
+        },
+        "local_media_page": "2020-01/Whispers of a Machine/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Whispers of a Machine - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747631/movie.293x165.jpg?t=1555505901",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/631570/217573/374830fedb42eda3689a7e31400feb85f02d6f86/1751124667/hls_264_master.m3u8?t=1555505901"
+          },
+          {
+            "title": "Whispers of a Machine - Deep Dive Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748282/movie.293x165.jpg?t=1555517485",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/631570/218770/e636e4d18d9f9b8c3de6a3b1e95ade6178f7447e/1751124670/hls_264_master.m3u8?t=1555517485"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=631570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Them's Fightin' Herds",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 574980,
+      "release": {
+        "pc_release_date": "Apr 30, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Mane6, Inc."
+        ],
+        "publishers": [
+          "Gameplay Group International"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/574980/",
+        "steam_listing_url": "https://store.steampowered.com/app/574980/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/574980/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Them’s Fightin’ Herds is a 2D fighting game featuring a cast of adorable animals designed by acclaimed cartoon producer Lauren Faust. Beneath the cute and cuddly surface, a serious fighter awaits!",
+        "source": "https://store.steampowered.com/app/574980/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "2D Fighter",
+        "Action",
+        "Fighting",
+        "Cute",
+        "Indie",
+        "Cartoon",
+        "Multiplayer",
+        "Local Multiplayer",
+        "Singleplayer",
+        "PvP",
+        "Female Protagonist",
+        "Pixel Graphics"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=574980"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/thems-fightin-herds"
+        },
+        "steam": {
+          "positive_percent": 83.4,
+          "review_count": 3296,
+          "positive_count": 2748,
+          "negative_count": 548,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=574980",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/thems-fightin-herds",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 396,
+        "steam_median_hours": 6.6,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=574980",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Street Fighter V",
+        "Nickelodeon All-Star Brawl",
+        "Lethal League Blaze"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Them's Fightin' Herds",
+        "images": [
+          {
+            "path": "2020-01/Them's Fightin' Herds/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/header.jpg?t=1760039209",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/capsule_231x87.jpg?t=1760039209",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/capsule_184x69.jpg?t=1760039209",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/ss_17550fef5c0461fb60c210507900cc16a196cd1d.1920x1080.jpg?t=1760039209",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/ss_196b511a6272f48f64ace0a0176327adc60a033b.1920x1080.jpg?t=1760039209",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/ss_88c5328e78b1d72f3be3f6d575b436f3d301b6c3.1920x1080.jpg?t=1760039209",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Them's Fightin' Herds/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574980/ss_b5cd6861ce6ac73a7a2204bdfc6730e2a77462f9.1920x1080.jpg?t=1760039209",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Them’s Fightin’ Herds - Launch Trailer - Nintendo Switch",
+          "video_id": "NRE3pY4MfLQ",
+          "watch_url": "https://www.youtube.com/watch?v=NRE3pY4MfLQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/NRE3pY4MfLQ",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2020-01/Them's Fightin' Herds/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Them's Fightin' Herds - 3.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256889317/movie.293x165.jpg?t=1758246667",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/574980/467832/0ba7b38efd2c0f14c168840f94019f278a4f80f4/1750552432/hls_264_master.m3u8?t=1758246667"
+          },
+          {
+            "title": "Them's Fightin' Herds - 1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783834/movie.293x165.jpg?t=1588289103",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/574980/282461/fb47dca74f51361c42c1b42d359a695a94c72a8d/1750552430/hls_264_master.m3u8?t=1588289103"
+          },
+          {
+            "title": "Them's Fightin' Herds Trailer (Frosty Faustings XII)",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773690/movie.293x165.jpg?t=1580347437",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/574980/264275/5d1072a755aa6fb7c185d60ee68258746773bf51/1750552424/hls_264_master.m3u8?t=1580347437"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=574980&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Mages of Mystralia",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 529660,
+      "release": {
+        "pc_release_date": "May 18, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Borealys Games"
+        ],
+        "publishers": [
+          "Borealys Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/529660/",
+        "steam_listing_url": "https://store.steampowered.com/app/529660/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/529660/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "In a world of magic, your mind is your greatest weapon. Learn the ways of magic and design your own spells to fight enemies, navigate treacherous terrain, and right past wrongs in the kingdom of Mystralia.",
+        "source": "https://store.steampowered.com/app/529660/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Action",
+        "Indie",
+        "Magic",
+        "Female Protagonist",
+        "Fantasy",
+        "RPG",
+        "Singleplayer",
+        "Great Soundtrack",
+        "Puzzle",
+        "Controller",
+        "Action-Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=529660"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/mages-of-mystralia?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/mages-of-mystralia"
+        },
+        "steam": {
+          "positive_percent": 85.1,
+          "review_count": 914,
+          "positive_count": 778,
+          "negative_count": 136,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=529660",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 63,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/529660/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/mages-of-mystralia",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 393,
+        "steam_median_hours": 6.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=529660",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Wildfire",
+        "Trine 4: The Nightmare Prince",
+        "Spellcaster University"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/Mages of Mystralia",
+        "images": [
+          {
+            "path": "2020-01/Mages of Mystralia/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/header.jpg?t=1786456220",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/capsule_231x87.jpg?t=1786456220",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/capsule_184x69.jpg?t=1786456220",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/ss_ce3b4b47e616bb7e78a4ffcff0b81d144ca120a2.1920x1080.jpg?t=1786456220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/ss_316bd840aeea3e4966cb0fb03b4d0d5f2d12b31e.1920x1080.jpg?t=1786456220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/ss_bd3d4fcc3552efe2781ebe50b6b01a9b497f14a7.1920x1080.jpg?t=1786456220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/Mages of Mystralia/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529660/ss_53a3aca4c6affbcbc4e4ea479b187d8586c4c48c.1920x1080.jpg?t=1786456220",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Mages of Mystralia - Launch Trailer - HD",
+          "video_id": "6bsPf994Nt0",
+          "watch_url": "https://www.youtube.com/watch?v=6bsPf994Nt0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6bsPf994Nt0",
+          "note": "Trailer published by Borealys Games."
+        },
+        "local_media_page": "2020-01/Mages of Mystralia/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Mages of Mystralia - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256684856/movie.293x165.jpg?t=1503521574",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/529660/102461/939ac53aeccbae004c69a7b360e04e754fdd74ae/1751298001/hls_264_master.m3u8?t=1503521574"
+          },
+          {
+            "title": "Mages of Mystralia - Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693581/movie.293x165.jpg?t=1503521586",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/529660/119680/4ba2640e51f260716fb9cdd607c1c19efd0462d8/1751298002/hls_264_master.m3u8?t=1503521586"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=529660&cc=us&l=en"
+      }
+    },
+    {
+      "name": "GRIP: Combat Racing",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "GRIP: Combat Racing - Artifex Car Pack",
+          "storefront_url": "https://store.steampowered.com/app/1087830/",
+          "regular_price_usd": 4.99
+        }
+      ],
+      "steam_app_id": 396900,
+      "release": {
+        "pc_release_date": "Nov 6, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Caged Element"
+        ],
+        "publishers": [
+          "Wired Productions"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/396900/",
+        "steam_listing_url": "https://store.steampowered.com/app/396900/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/396900/",
+        "included_content_regular_price": 4.99
+      },
+      "description": {
+        "short": "Harness gravity-defying speed in classic combat racing taken to the EXTREME. Master wall-riding, ceiling-surfing tracks, and unleash devastating weapons across 29 blistering circuits. Race solo, split-screen, or online with up to 10 players. GRIP delivers white-knuckle racing like nothing else.",
+        "source": "https://store.steampowered.com/app/396900/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Racing"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Action",
+        "Indie",
+        "Automobile Sim",
+        "Futuristic",
+        "Multiplayer",
+        "Combat Racing",
+        "Fast-Paced",
+        "Split Screen",
+        "Local Multiplayer",
+        "Driving",
+        "Arcade"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=396900"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "VR Supported",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/grip?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/grip"
+        },
+        "steam": {
+          "positive_percent": 86.4,
+          "review_count": 3709,
+          "positive_count": 3204,
+          "negative_count": 505,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=396900",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 78,
+            "review_count": 23,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/396900/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 17.5,
+          "completionist_hours": 27.5,
+          "source": "https://www.dekudeals.com/items/grip",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 42,
+        "steam_median_hours": 0.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=396900",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "HOT WHEELS UNLEASHED™",
+        "F1® 2020",
+        "GRID"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-01/GRIP- Combat Racing",
+        "images": [
+          {
+            "path": "2020-01/GRIP- Combat Racing/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/5199ed76062146738bd1742f4660171cb33d6263/header_alt_assets_4.jpg?t=1797508971",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/f97cd8328e18c244922d9b7c65458aaac4b716f4/capsule_231x87_alt_assets_4.jpg?t=1797508971",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/f97cd8328e18c244922d9b7c65458aaac4b716f4/capsule_184x69_alt_assets_4.jpg?t=1797508971",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/ss_018fdacc626711896d6b46b104f5dbb61b554c7d.1920x1080.jpg?t=1797508971",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/ss_9862e1488b69569cef8f866f7e4e0130c74ca408.1920x1080.jpg?t=1797508971",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/ss_a7fcb0384e3249e21274af46439ac3b893a0542e.1920x1080.jpg?t=1797508971",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-01/GRIP- Combat Racing/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/ss_7fb294b1d489cd8a22eb7235f0501640fb949db8.1920x1080.jpg?t=1797508971",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GRIP: Combat Racing - Launch Trailer | PS4",
+          "video_id": "81UOQMNA_BY",
+          "watch_url": "https://www.youtube.com/watch?v=81UOQMNA_BY",
+          "embed_url": "https://www.youtube-nocookie.com/embed/81UOQMNA_BY",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2020-01/GRIP- Combat Racing/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Airblades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749966/movie.293x165.jpg?t=1795193586",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/396900/221828/781adffc7bbb4f7998cf947f08852a615954571b/1751275547/hls_264_master.m3u8?t=1795193586"
+          },
+          {
+            "title": "VR Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779708/movie.293x165.jpg?t=1585738532",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/396900/275215/123aa3c83e19f72ebd694bfd3dbc3ad71dcc642a/1751275551/hls_264_master.m3u8?t=1585738532"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749964/movie.293x165.jpg?t=1795193590",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/396900/221824/694e61885cd43eb1600bd2751fabfd63873f451f/1751275546/hls_264_master.m3u8?t=1795193590"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/iWrRd/humble-bundle-january-2020-humble-choice-2",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=396900&cc=us&l=en"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2461 @@
+{
+  "schema_version": "1.0",
+  "month": "2020-11",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2020/11/humble-choice-for-november-is-up-with-imperator-rome-darkwood-and-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available."
+  ],
+  "games": [
+    {
+      "name": "Darksiders III",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 606280,
+      "release": {
+        "pc_release_date": "Nov 27, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gunfire Games"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/606280/",
+        "steam_listing_url": "https://store.steampowered.com/app/606280/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/606280/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Return to an apocalyptic Earth in Darksiders III, a hack-n-slash Action Adventure where players assume the role of FURY in her quest to hunt down and dispose of the Seven Deadly Sins. The most enigmatic of the Four Horsemen, FURY must bring balance to the forces that now ravage Earth.",
+        "source": "https://store.steampowered.com/app/606280/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Hack and Slash",
+        "Action",
+        "Female Protagonist",
+        "Souls-like",
+        "Singleplayer",
+        "Adventure",
+        "RPG",
+        "Action-Adventure",
+        "Open World",
+        "Third Person",
+        "Violent",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=606280"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/darksiders-iii?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/darksiders-iii"
+        },
+        "steam": {
+          "positive_percent": 75.9,
+          "review_count": 12659,
+          "positive_count": 9612,
+          "negative_count": 3047,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=606280",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 76,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/606280/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 31.5,
+          "source": "https://www.dekudeals.com/items/darksiders-iii",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 676,
+        "steam_median_hours": 11.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=606280",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "ELDERBORN",
+        "Eldest Souls",
+        "Minoria"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Darksiders III",
+        "images": [
+          {
+            "path": "2020-11/Darksiders III/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/header.jpg?t=1754079090",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/capsule_231x87.jpg?t=1754079090",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/capsule_184x69.jpg?t=1754079090",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/ss_782974eee2d0585a3fb6facd14fba0c9f0408035.1920x1080.jpg?t=1754079090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/ss_df4720b3b83a1cfb6090df519dd0be5b13fc70f0.1920x1080.jpg?t=1754079090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/ss_da2dc568c548f39d44c99c0dbd98c879cbfaca2b.1920x1080.jpg?t=1754079090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksiders III/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/ss_a2a27ad685b70b8d683a376c1f05f8be6c721105.1920x1080.jpg?t=1754079090",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Darksiders III - Announcement Trailer",
+          "video_id": "Qc5OMX0RV0g",
+          "watch_url": "https://www.youtube.com/watch?v=Qc5OMX0RV0g",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Qc5OMX0RV0g",
+          "note": "Trailer published by THQ Nordic."
+        },
+        "local_media_page": "2020-11/Darksiders III/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Darksiders III Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256684334/movie.293x165.jpg?t=1498220875",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/100841/ac926393614dbd644670fa581afb8fa25330de99/1750561300/hls_264_master.m3u8?t=1498220875"
+          },
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256737937/movie.293x165.jpg?t=1544454612",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/200111/2094f5c7e4a625f09adebe4e6f47d784256fd7f0/1750561440/hls_264_master.m3u8?t=1544454612"
+          },
+          {
+            "title": "Darksiders III Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736754/movie.293x165.jpg?t=1543334299",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/197925/1b534c48b25a3d622911feff584852d30053ede4/1750561426/hls_264_master.m3u8?t=1543334299"
+          },
+          {
+            "title": "Apocalypse Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735823/movie.293x165.jpg?t=1542372920",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/196380/7ef24cc06562bb8a0bef748192e27320b1ffa545/1750561424/hls_264_master.m3u8?t=1542372920"
+          },
+          {
+            "title": "Force Fury Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256731079/movie.293x165.jpg?t=1538567373",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/188472/f8d208545281bd0f114364e29c1f5a7fba824c69/1750561378/hls_264_master.m3u8?t=1538567373"
+          },
+          {
+            "title": "Flame Hollow Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722358/movie.293x165.jpg?t=1531292663",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/172692/1c8c143212807ba4b91ef1059cef064f67fb9362/1750561377/hls_264_master.m3u8?t=1531292663"
+          },
+          {
+            "title": "Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722174/movie.293x165.jpg?t=1531146002",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/606280/172234/eaac3d4a5dc40aff2bd30ce395d9cadb329ef4b5/1750561365/hls_264_master.m3u8?t=1531146002"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=606280&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Yakuza Kiwami 2",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 927380,
+      "release": {
+        "pc_release_date": "May 9, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ryu Ga Gotoku Studio"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/927380/",
+        "steam_listing_url": "https://store.steampowered.com/app/927380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Kazuma Kiryu, the Dragon of Dojima, must face the ambitious Ryuji Goda, the Dragon of Kansai, in an all-out war between two rival yakuza clans. An extreme recreation of one of Yakuza’s most beloved entries, now in stunning 4K and unlocked framerates. There can be only one dragon.",
+        "source": "https://store.steampowered.com/app/927380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Action",
+        "Story Rich",
+        "RPG",
+        "Beat 'em up",
+        "Singleplayer",
+        "Adventure",
+        "Violent",
+        "Open World",
+        "Minigames",
+        "Sexual Content",
+        "Crime",
+        "Great Soundtrack"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=927380"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 82,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/yakuza-kiwami-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 86,
+          "source": "https://www.dekudeals.com/items/yakuza-kiwami-2"
+        },
+        "steam": {
+          "positive_percent": 95.3,
+          "review_count": 16661,
+          "positive_count": 15870,
+          "negative_count": 791,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=927380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 47,
+            "review_count": 36,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/927380/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.5,
+          "main_plus_extras_hours": 36.5,
+          "completionist_hours": 80,
+          "source": "https://www.dekudeals.com/items/yakuza-kiwami-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 2198,
+        "steam_median_hours": 36.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=927380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yakuza 3 Remastered",
+        "Mafia: Definitive Edition",
+        "GreedFall"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Yakuza Kiwami 2",
+        "images": [
+          {
+            "path": "2020-11/Yakuza Kiwami 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/header.jpg?t=1765536902",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/capsule_231x87.jpg?t=1765536902",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/capsule_184x69.jpg?t=1765536902",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/ss_c90b9d21ee15ffaec35395e9f2bf72ffb135fbb0.1920x1080.jpg?t=1765536902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/ss_b93a204285a873090fb9dd12eb4ac34f6f001984.1920x1080.jpg?t=1765536902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/ss_6103c41131961716d9d376b4c59525d18cfd5356.1920x1080.jpg?t=1765536902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Yakuza Kiwami 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/927380/ss_fd144358f7aee2fc33c653896c9fc5d32ef4eec4.1920x1080.jpg?t=1765536902",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Yakuza Kiwami 2 | Launch Trailer | PS4",
+          "video_id": "WuIDxjeIuVo",
+          "watch_url": "https://www.youtube.com/watch?v=WuIDxjeIuVo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WuIDxjeIuVo",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2020-11/Yakuza Kiwami 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch without DLC endslate ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256750702/movie.293x165.jpg?t=1558022417",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/927380/223198/5079bdcc8fc104a0982b98752f5361d470480fff/1750597539/hls_264_master.m3u8?t=1558022417"
+          },
+          {
+            "title": "Pre-Purchase ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747645/movie.293x165.jpg?t=1557410462",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/927380/217594/d073e7c52458db701e0c8ea5222ded38091feca9/1750597470/hls_264_master.m3u8?t=1557410462"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=927380&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Imperator: Rome",
+      "edition": "Deluxe Edition",
+      "included_dlc": [
+        {
+          "name": "Imperator: Rome - Deluxe Edition Upgrade Pack",
+          "storefront_url": "https://store.steampowered.com/app/1016070/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 859580,
+      "release": {
+        "pc_release_date": "Apr 25, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Paradox Development Studio"
+        ],
+        "publishers": [
+          "Paradox Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/859580/",
+        "steam_listing_url": "https://store.steampowered.com/app/859580/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/859580/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Dominate the classical Mediterranean in Imperator: Rome, a grand strategy game from Paradox Interactive. Navigate the dangerous waters of politics and diplomacy as you build up your provinces and conquer foreign lands. Now available with special content and the digital artbook.",
+        "source": "https://store.steampowered.com/app/859580/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Grand Strategy",
+        "Simulation",
+        "Rome",
+        "Historical",
+        "Political Sim",
+        "Singleplayer",
+        "Management",
+        "Multiplayer",
+        "Economy",
+        "War",
+        "Moddable"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=859580"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/imperator-rome?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/imperator-rome"
+        },
+        "steam": {
+          "positive_percent": 65.3,
+          "review_count": 19597,
+          "positive_count": 12800,
+          "negative_count": 6797,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=859580",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 41,
+            "review_count": 81,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/859580/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 52,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 114.5,
+          "completionist_hours": 664.5,
+          "source": "https://www.dekudeals.com/items/imperator-rome",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 566,
+        "steam_median_hours": 9.43,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=859580",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Sigma Theory: Global Cold War",
+        "Crusader Kings III",
+        "Sid Meier’s Civilization® VI"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Imperator- Rome",
+        "images": [
+          {
+            "path": "2020-11/Imperator- Rome/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/header.jpg?t=1714031927",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/capsule_231x87.jpg?t=1714031927",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/capsule_184x69.jpg?t=1714031927",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/ss_089d0c5b1905d8fdee9325ea52efdd5914ddc339.1920x1080.jpg?t=1714031927",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/ss_8b91d7b236ac233dab358276b255a2776591959f.1920x1080.jpg?t=1714031927",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/ss_5671187d2097cc939064f0ab892b49d2393221bc.1920x1080.jpg?t=1714031927",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Imperator- Rome/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859580/ss_8518bb1ab4d0950be1cf108d70e553e842ac2ec2.1920x1080.jpg?t=1714031927",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Imperator: Rome - Launch Trailer",
+          "video_id": "y7rLbP0_0dg",
+          "watch_url": "https://www.youtube.com/watch?v=y7rLbP0_0dg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/y7rLbP0_0dg",
+          "note": "Trailer published by Paradox Interactive."
+        },
+        "local_media_page": "2020-11/Imperator- Rome/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "2.0 Marius Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822551/movie.293x165.jpg?t=1613480341",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/348071/888b76bb46dbb8aa987369394df185236720e553/1750590341/hls_264_master.m3u8?t=1613480341"
+          },
+          {
+            "title": "1.5 Menander Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256795216/movie.293x165.jpg?t=1597161846",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/302440/318997f0fead2367367741ca3f26c8c32911db3e/1750590319/hls_264_master.m3u8?t=1597161846"
+          },
+          {
+            "title": "1.4 Archimedes Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779445/movie.293x165.jpg?t=1585642082",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/274725/edaf0ad40b61b1b66f2dbc009991bc24a9dcc9ce/1750590312/hls_264_master.m3u8?t=1585642082"
+          },
+          {
+            "title": "Improvements Trailer 1.3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256768103/movie.293x165.jpg?t=1575363875",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/254287/c13e2409a2868667be230b4335506c5230880d93/1750590300/hls_264_master.m3u8?t=1575363875"
+          },
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748982/movie.293x165.jpg?t=1556551113",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/220083/4d16d6ba3bec584287c60f9e5f49c08939449acc/1750590254/hls_264_master.m3u8?t=1556551113"
+          },
+          {
+            "title": "Release Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256742294/movie.293x165.jpg?t=1555500344",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/207988/8257547e3cbfbab950a21b4e96db3edc474c3dec/1750590227/hls_264_master.m3u8?t=1555500344"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256717084/movie.293x165.jpg?t=1526723961",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859580/163286/63fc2656a9db6f72cf59c55699c96353f7a43509/1750590226/hls_264_master.m3u8?t=1526723961"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=859580&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Crying Suns",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 873940,
+      "release": {
+        "pc_release_date": "Sep 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Alt Shift"
+        ],
+        "publishers": [
+          "Alt Shift"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/873940/",
+        "steam_listing_url": "https://store.steampowered.com/app/873940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 6.24,
+        "source": "https://store.steampowered.com/app/873940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Crying Suns is a tactical rogue-lite that puts you in the role of a space fleet commander as you explore a mysteriously fallen empire. In this story rich experience inspired by Dune and Foundation, each successful run will uncover the truth about the Empire... and yourself as well.",
+        "source": "https://store.steampowered.com/app/873940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Space",
+        "Pixel Graphics",
+        "Indie",
+        "Rogue-lite",
+        "Sci-fi",
+        "Rogue-like",
+        "Real-Time with Pause",
+        "Tactical",
+        "Post-apocalyptic",
+        "Story Rich",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=873940"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/crying-suns?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/crying-suns"
+        },
+        "steam": {
+          "positive_percent": 85.6,
+          "review_count": 3172,
+          "positive_count": 2714,
+          "negative_count": 458,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=873940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 15,
+          "main_plus_extras_hours": 21.5,
+          "completionist_hours": 45,
+          "source": "https://www.dekudeals.com/items/crying-suns",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 304,
+        "steam_median_hours": 5.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=873940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Battlestar Galactica Deadlock",
+        "Legend of Keepers: Career of a Dungeon Manager",
+        "ENDLESS Space™ 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Crying Suns",
+        "images": [
+          {
+            "path": "2020-11/Crying Suns/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/header.jpg?t=1797929396",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/capsule_231x87.jpg?t=1797929396",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/capsule_184x69.jpg?t=1797929396",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/ss_6b9f98cb9395cd5aa9cb9134090c43f417183b5b.1920x1080.jpg?t=1797929396",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/ss_21dc04eb2a200d566a32b9cba650489c21e4c0c1.1920x1080.jpg?t=1797929396",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/ss_91c2850974b45e63b1acf88b1925280db06f02ee.1920x1080.jpg?t=1797929396",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Crying Suns/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873940/ss_7548fa6835c9388e082d8ad2e75d016b9fffc073.1920x1080.jpg?t=1797929396",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Presented by Humble Bundle: Crying Suns - Launch Trailer",
+          "video_id": "cmwFRlxMhW0",
+          "watch_url": "https://www.youtube.com/watch?v=cmwFRlxMhW0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/cmwFRlxMhW0",
+          "note": "Trailer published by Humble Bundle."
+        },
+        "local_media_page": "2020-11/Crying Suns/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Crying Suns - Last Orders final update - Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256947223/movie.293x165.jpg?t=1684241849",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/873940/568420/26bd55606c002c5fac2befe37f4fca3cdf7974ae/1751156737/hls_264_master.m3u8?t=1684241849"
+          },
+          {
+            "title": "Official trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762290/movie.293x165.jpg?t=1568751537",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/873940/243534/160553acb86868ab398e26797ce9d9df97696b46/1751156733/hls_264_master.m3u8?t=1568751537"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=873940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Darksburg",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 939100,
+      "release": {
+        "pc_release_date": "Sep 23, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Shiro Games"
+        ],
+        "publishers": [
+          "Shiro Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/939100/",
+        "steam_listing_url": "https://store.steampowered.com/app/939100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 1.94,
+        "source": "https://store.steampowered.com/app/939100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DARKSBURG is a co-op roguelite in which you must escape a procedurally generated medieval city overwhelmed by undead forces. Fight alongside up to 3 friends, overcome the revenants and get out while you can...",
+        "source": "https://store.steampowered.com/app/939100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Rogue-like",
+        "Co-op",
+        "Action",
+        "Zombies",
+        "Medieval",
+        "Action Roguelike",
+        "Multiplayer",
+        "Replay Value",
+        "PvE",
+        "Dark Fantasy",
+        "Dark",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=939100"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 61,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/darksburg?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 57,
+          "source": "https://www.dekudeals.com/items/darksburg"
+        },
+        "steam": {
+          "positive_percent": 63.1,
+          "review_count": 1662,
+          "positive_count": 1049,
+          "negative_count": 613,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=939100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1.5,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 103.5,
+          "source": "https://www.dekudeals.com/items/darksburg",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 321,
+        "steam_median_hours": 5.35,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=939100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "West of Dead",
+        "Strange Brigade",
+        "One Step From Eden"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Darksburg",
+        "images": [
+          {
+            "path": "2020-11/Darksburg/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/header.jpg?t=1716563826",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/capsule_231x87.jpg?t=1716563826",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/capsule_184x69.jpg?t=1716563826",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/ss_0423a47de5e841c55326603e3874629acd6ab527.1920x1080.jpg?t=1716563826",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/ss_cdcdeb2b2ca2aaae55638ea32b1eba7b907f1938.1920x1080.jpg?t=1716563826",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/ss_ecc01c6fa58d6a79ceef8019fdce682167a9da37.1920x1080.jpg?t=1716563826",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darksburg/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939100/ss_6418fadf9f0566ce39448fd272007906af221d3d.1920x1080.jpg?t=1716563826",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Darksburg - Early Access Launch Trailer",
+          "video_id": "5zHBQp073Jo",
+          "watch_url": "https://www.youtube.com/watch?v=5zHBQp073Jo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5zHBQp073Jo",
+          "note": "Trailer published by Shiro Games."
+        },
+        "local_media_page": "2020-11/Darksburg/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Official Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802146/movie.293x165.jpg?t=1600869782",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/939100/314194/fa49d0b347060f9dcac2fcfdc8c3c310d8c4a219/1751166476/hls_264_master.m3u8?t=1600869782"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256774306/movie.293x165.jpg?t=1580912598",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/939100/265421/5e4e84eb7dbbf555f6a53ab77afdb0a71dd27276/1751166474/hls_264_master.m3u8?t=1580912598"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=939100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Little Misfortune",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 714120,
+      "release": {
+        "pc_release_date": "Sep 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Killmonday Games AB"
+        ],
+        "publishers": [
+          "Killmonday Games AB"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/714120/",
+        "steam_listing_url": "https://store.steampowered.com/app/714120/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/714120/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Led by her new friend, Mr. Voice, Misfortune ventures into the woods, where mysteries are unraveled and a little bad luck unfolds.",
+        "source": "https://store.steampowered.com/app/714120/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Psychological Horror",
+        "Point & Click",
+        "Indie",
+        "Story Rich",
+        "Choices Matter",
+        "Adventure",
+        "Horror",
+        "Female Protagonist",
+        "Singleplayer",
+        "Cute",
+        "Dark Humor",
+        "Dark"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=714120"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 57,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/little-misfortune?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/little-misfortune"
+        },
+        "steam": {
+          "positive_percent": 92.3,
+          "review_count": 12113,
+          "positive_count": 11180,
+          "negative_count": 933,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=714120",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 116,
+            "label": "Overwhelmingly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/714120/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 87,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3.5,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/little-misfortune",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 166,
+        "steam_median_hours": 2.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=714120",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SIMULACRA",
+        "Smile For Me",
+        "Yuppie Psycho"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Little Misfortune",
+        "images": [
+          {
+            "path": "2020-11/Little Misfortune/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/header.jpg?t=1667210698",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/capsule_231x87.jpg?t=1667210698",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/capsule_184x69.jpg?t=1667210698",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/ss_acca2d568ca0761c2a95df5cedfb7cd901f3f576.1920x1080.jpg?t=1667210698",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/ss_82bed1c5492c1cf64ed9e5f9c08d7199b063c644.1920x1080.jpg?t=1667210698",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/ss_7e9c66476d1ea1f5a4109a512163cfcaedb80382.1920x1080.jpg?t=1667210698",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Little Misfortune/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714120/ss_7a10b57ff81c087afe368044de85f51600c3b43b.1920x1080.jpg?t=1667210698",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Little Misfortune Official Trailer",
+          "video_id": "ScO3SsbcFSU",
+          "watch_url": "https://www.youtube.com/watch?v=ScO3SsbcFSU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ScO3SsbcFSU",
+          "note": "Trailer published by Killmonday Games."
+        },
+        "local_media_page": "2020-11/Little Misfortune/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Little Misfortune Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256760937/movie.293x165.jpg?t=1567439416",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/714120/241234/9db77ef1363238f6ca520444527a5d97b9d0f5d0/1750574633/hls_264_master.m3u8?t=1567439416"
+          },
+          {
+            "title": "This Is Misfortune - Character Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749180/movie.293x165.jpg?t=1567438854",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/714120/220395/d410c353dce90e8cf375cbbdce44816d35662cb7/1750574622/hls_264_master.m3u8?t=1567438854"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=714120&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Smile For Me",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1018850,
+      "release": {
+        "pc_release_date": "May 31, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "LimboLane"
+        ],
+        "publishers": [
+          "Serenity Forge",
+          "LimboLane"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1018850/",
+        "steam_listing_url": "https://store.steampowered.com/app/1018850/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 12.99,
+        "current_base_game_price": 7.79,
+        "source": "https://store.steampowered.com/app/1018850/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A heartbroken clown, wayward souls, and juicy mechanical lips. As “The Big Event\" draws near, help the troubled residents of the Habitat and de-mask the mysterious Doctor Habit... before it's too late.",
+        "source": "https://store.steampowered.com/app/1018850/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Point & Click",
+        "Cute",
+        "First-Person",
+        "2D",
+        "Psychological Horror",
+        "LGBTQ+",
+        "Funny",
+        "Horror",
+        "Surreal",
+        "3D",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1018850"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Playable without Timed Input",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/smile-for-me"
+        },
+        "steam": {
+          "positive_percent": 98.3,
+          "review_count": 2095,
+          "positive_count": 2060,
+          "negative_count": 35,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1018850",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 99,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/smile-for-me",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 219,
+        "steam_median_hours": 3.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1018850",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Superliminal",
+        "TSIOQUE",
+        "TOHU"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Smile For Me",
+        "images": [
+          {
+            "path": "2020-11/Smile For Me/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/header.jpg?t=1746734374",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/capsule_231x87.jpg?t=1746734374",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/capsule_184x69.jpg?t=1746734374",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/ss_688f4238f5c1937d9bf172493a12744dd6161a52.1920x1080.jpg?t=1746734374",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/ss_fa6bb4d850a658672bd9a143039941adad3f758b.1920x1080.jpg?t=1746734374",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/ss_6ff38ee6f3ac07f04b38ecbcf983b8670984286e.1920x1080.jpg?t=1746734374",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Smile For Me/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1018850/ss_81c9120d2571d42a5635647a59fd3e3a8f890029.1920x1080.jpg?t=1746734374",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Smile For Me Console Launch Trailer",
+          "video_id": "-avQL4bM8r8",
+          "watch_url": "https://www.youtube.com/watch?v=-avQL4bM8r8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/-avQL4bM8r8",
+          "note": "Trailer published by Serenity Forge."
+        },
+        "local_media_page": "2020-11/Smile For Me/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer 2022",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256922292/movie.293x165.jpg?t=1671728960",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1018850/524140/0d824bafb756b7e091259faeba2bed8c97d622b5/1750607008/hls_264_master.m3u8?t=1671728960"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1018850&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Darkwood",
+      "edition": "Deluxe Edition",
+      "included_dlc": [
+        {
+          "name": "Darkwood - Soundtrack",
+          "storefront_url": "https://store.steampowered.com/app/1140120/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Darkwood - Artbook",
+          "storefront_url": "https://store.steampowered.com/app/1161370/",
+          "regular_price_usd": 9.99
+        }
+      ],
+      "steam_app_id": 274520,
+      "release": {
+        "pc_release_date": "Aug 17, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Acid Wizard Studio"
+        ],
+        "publishers": [
+          "Hooded Horse",
+          "Acid Wizard Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/274520/",
+        "steam_listing_url": "https://store.steampowered.com/app/274520/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/274520/",
+        "included_content_regular_price": 19.98
+      },
+      "description": {
+        "short": "Darkwood - a new perspective on survival horror. Scavenge and explore a rich, ever-changing free-roam world by day, then hunker down in your hideout and pray for the morning light.",
+        "source": "https://store.steampowered.com/app/274520/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Survival Horror",
+        "Adventure",
+        "Psychological Horror",
+        "Dark",
+        "Atmospheric",
+        "Action",
+        "RPG",
+        "Survival",
+        "Exploration",
+        "Story Rich",
+        "Dark Fantasy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=274520"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/darkwood?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/darkwood"
+        },
+        "steam": {
+          "positive_percent": 94.9,
+          "review_count": 22906,
+          "positive_count": 21740,
+          "negative_count": 1166,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=274520",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 245,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/274520/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 18.5,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 40.5,
+          "source": "https://www.dekudeals.com/items/darkwood",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 193,
+        "steam_median_hours": 3.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=274520",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Dark Pictures Anthology: Little Hope",
+        "The Beast Inside",
+        "Maid of Sker"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Darkwood",
+        "images": [
+          {
+            "path": "2020-11/Darkwood/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/18f5a6c6452d6292ebf9e4fcc199ce0759fb9a98/header.jpg?t=1797518107",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/b2902056c13270bba1d4aba1c91a2cb36beb175e/capsule_231x87.jpg?t=1797518107",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/b2902056c13270bba1d4aba1c91a2cb36beb175e/capsule_184x69.jpg?t=1797518107",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/67c867f75005a2786fcfab6741c17061dbef5e3f/ss_67c867f75005a2786fcfab6741c17061dbef5e3f.1920x1080.jpg?t=1797518107",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/5b6bdd5ebe2f4f0d816aa2e46c26325e88066fab/ss_5b6bdd5ebe2f4f0d816aa2e46c26325e88066fab.1920x1080.jpg?t=1797518107",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/5b92f40bd9c44c5abdd18b1d8358c7c72eba4809/ss_5b92f40bd9c44c5abdd18b1d8358c7c72eba4809.1920x1080.jpg?t=1797518107",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Darkwood/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274520/af1e995c592fb08e2c3ceb785359f1f0f5ff01ef/ss_af1e995c592fb08e2c3ceb785359f1f0f5ff01ef.1920x1080.jpg?t=1797518107",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Darkwood | Launch Trailer | PS4",
+          "video_id": "uuv6Zy3FIZM",
+          "watch_url": "https://www.youtube.com/watch?v=uuv6Zy3FIZM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uuv6Zy3FIZM",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2020-11/Darkwood/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762253/8652747a317071990b84474297b425e0bd7dc980/movie_600x337.jpg?t=1764597553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/274520/243462/a3de8a3d7142a5b2374ebdf9d32e211cfc26934f/1750500236/hls_264_master.m3u8?t=1764597553"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256693133/2c1eb6dbafae4860206eb296740fd983430f14f2/movie_600x337.jpg?t=1764597554",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/274520/118869/01b777b38b00d4b55f4bab90eb2b116821e70be5/1750500236/hls_264_master.m3u8?t=1764597554"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=274520&cc=us&l=en"
+      }
+    },
+    {
+      "name": "TSIOQUE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 393190,
+      "release": {
+        "pc_release_date": "Nov 7, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "OhNoo Studio",
+          "Smile"
+        ],
+        "publishers": [
+          "OhNoo Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/393190/",
+        "steam_listing_url": "https://store.steampowered.com/app/393190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 13.99,
+        "current_base_game_price": 6.99,
+        "source": "https://store.steampowered.com/app/393190/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "TSIOQUE (pronounced: \"chiock\") is a dark but playful Point & Click adventure, hand-animated in meticulous, frame-by-frame 2D. Escape the clutches of an Evil Wizard and discover the secrets hidden within the spellbound castle of your ancestors.",
+        "source": "https://store.steampowered.com/app/393190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Point & Click",
+        "Puzzle",
+        "Hand-drawn",
+        "Story Rich",
+        "Adventure",
+        "Surreal",
+        "Funny",
+        "Mystery",
+        "Atmospheric",
+        "Comedy",
+        "Colorful",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=393190"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/tsioque/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 68,
+          "source": "https://www.dekudeals.com/items/tsioque"
+        },
+        "steam": {
+          "positive_percent": 95.1,
+          "review_count": 859,
+          "positive_count": 817,
+          "negative_count": 42,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=393190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 3.5,
+          "source": "https://www.dekudeals.com/items/tsioque",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 129,
+        "steam_median_hours": 2.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=393190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Genesis Noir",
+        "TOHU",
+        "Smile For Me"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/TSIOQUE",
+        "images": [
+          {
+            "path": "2020-11/TSIOQUE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/header.jpg?t=1787304182",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/capsule_231x87.jpg?t=1787304182",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/capsule_184x69.jpg?t=1787304182",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/ss_6b4c6e92e7b5bdfc65d1cb63afcd18960a257936.1920x1080.jpg?t=1787304182",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/ss_6c9a4f2994e6a333e1066dba08f61a331f5875b5.1920x1080.jpg?t=1787304182",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/ss_6428968b50ad4d5e59ea3055f3e7b25dee018b2b.1920x1080.jpg?t=1787304182",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/TSIOQUE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393190/ss_ab233bbbf7a9fb97f46775562016b88d1bc2082a.1920x1080.jpg?t=1787304182",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "TSIOQUE – Launch Trailer",
+          "video_id": "tRRT6dKYy8s",
+          "watch_url": "https://www.youtube.com/watch?v=tRRT6dKYy8s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/tRRT6dKYy8s",
+          "note": "Trailer published by OhNoo Studio."
+        },
+        "local_media_page": "2020-11/TSIOQUE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "TSIOQUE - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734914/movie.293x165.jpg?t=1779732394",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/393190/194922/14110a7af6fc5057af0f259be33b5c132e745885/1751274987/hls_264_master.m3u8?t=1779732394"
+          },
+          {
+            "title": "TSIOQUE - Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256734783/movie.293x165.jpg?t=1779732395",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/393190/194687/a1b0c7018595c22c1eff949976f82aacce9f3bf8/1751274986/hls_264_master.m3u8?t=1779732395"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=393190&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Rover Mechanic Simulator",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 864680,
+      "release": {
+        "pc_release_date": "Nov 12, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "▲ Pyramid Games"
+        ],
+        "publishers": [
+          "Pyramid Games S.A.",
+          "PlayWay S.A."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/864680/",
+        "steam_listing_url": "https://store.steampowered.com/app/864680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 11.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/864680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "As an Engineer - crew member of one of the first Mars colonies - you are responsible for repairing and maintaining Mars Rovers. In this advanced simulator you will learn the internal details of various Mars Rovers and their components.",
+        "source": "https://store.steampowered.com/app/864680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Indie",
+        "Relaxing",
+        "Singleplayer",
+        "Minimalist",
+        "Education",
+        "Space",
+        "Realistic",
+        "Mars",
+        "Sci-fi",
+        "Science",
+        "Space Sim"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=864680"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 58,
+          "source": "https://www.dekudeals.com/items/rover-mechanic-simulator"
+        },
+        "steam": {
+          "positive_percent": 82.7,
+          "review_count": 381,
+          "positive_count": 315,
+          "negative_count": 66,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=864680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 17,
+          "source": "https://www.dekudeals.com/items/rover-mechanic-simulator",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 133,
+        "steam_median_hours": 2.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=864680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "SimpleRockets 2 (Juno: New Origins)",
+        "Size Matters",
+        "Between the Stars"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Rover Mechanic Simulator",
+        "images": [
+          {
+            "path": "2020-11/Rover Mechanic Simulator/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/header.jpg?t=1779448273",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/capsule_231x87.jpg?t=1779448273",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/capsule_184x69.jpg?t=1779448273",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/ss_5558345aaa53692d153aa083b658fad7b560e603.1920x1080.jpg?t=1779448273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/ss_38060fbc3bc367fc962c83fd78e81b0503fce7fa.1920x1080.jpg?t=1779448273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/ss_14bbc255734e096c0a07b6b44a3cbdaa78cde8f7.1920x1080.jpg?t=1779448273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Rover Mechanic Simulator/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864680/ss_8d3b463520f9ca7065d5495fb23857c64e8c0fae.1920x1080.jpg?t=1779448273",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Rover Mechanic Simulator — Full Release Trailer",
+          "video_id": "lywJdc8vgP0",
+          "watch_url": "https://www.youtube.com/watch?v=lywJdc8vgP0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lywJdc8vgP0",
+          "note": "Trailer published by PyramidGames."
+        },
+        "local_media_page": "2020-11/Rover Mechanic Simulator/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "FullReleaseTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256808538/movie.293x165.jpg?t=1604782890",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/864680/324984/75f56c3944b854a08f4315a2cc66184ced6db20b/1751155151/hls_264_master.m3u8?t=1604782890"
+          },
+          {
+            "title": "RMS_0.2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256761662/movie.293x165.jpg?t=1604782898",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/864680/242491/400ec2cb04b3aa5432c249c8e5c73514e23ab4e6/1751155150/hls_264_master.m3u8?t=1604782898"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=864680&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Youropa",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 640120,
+      "release": {
+        "pc_release_date": "Jun 27, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "frecle"
+        ],
+        "publishers": [
+          "frecle"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/640120/",
+        "steam_listing_url": "https://store.steampowered.com/app/640120/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/640120/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A platform puzzle paint adventure about breaking rules, being upside down and thinking outside the box.",
+        "source": "https://store.steampowered.com/app/640120/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Puzzle Platformer",
+        "3D Platformer",
+        "Metroidvania",
+        "Exploration",
+        "Level Editor",
+        "Character Customization",
+        "Parkour",
+        "Character Action Game",
+        "Platformer",
+        "Driving",
+        "Building",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=640120"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Stats",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/youropa?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/youropa"
+        },
+        "steam": {
+          "positive_percent": 93.1,
+          "review_count": 289,
+          "positive_count": 269,
+          "negative_count": 20,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=640120",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 97,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 7.5,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/youropa",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 23,
+        "steam_median_hours": 0.38,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=640120",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Blue Fire",
+        "Verlet Swing",
+        "Cyber Hook"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Youropa",
+        "images": [
+          {
+            "path": "2020-11/Youropa/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/header.jpg?t=1671044415",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/capsule_231x87.jpg?t=1671044415",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/capsule_184x69.jpg?t=1671044415",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/ss_2d9a44f3bccd60e23cb9714193a826887fd01f7d.1920x1080.jpg?t=1671044415",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/ss_bb4dfa824d6e305e5504587fad2b6c051b211b77.1920x1080.jpg?t=1671044415",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/ss_35a5b2371a01f721cd695a0709c2c30d1c07aba4.1920x1080.jpg?t=1671044415",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Youropa/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640120/ss_09f7871e033522fccc70f4d4abe4538284527a75.1920x1080.jpg?t=1671044415",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Youropa - Announcement Trailer - Nintendo Switch",
+          "video_id": "BFHFsGNqgOI",
+          "watch_url": "https://www.youtube.com/watch?v=BFHFsGNqgOI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/BFHFsGNqgOI",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2020-11/Youropa/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256716010/movie.293x165.jpg?t=1525445072",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/640120/161384/039e68e9351c77f0612973855ea18cc28d3edd60/1751126561/hls_264_master.m3u8?t=1525445072"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=640120&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Townsmen - A Kingdom Rebuilt",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 938380,
+      "release": {
+        "pc_release_date": "Feb 26, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "HandyGames"
+        ],
+        "publishers": [
+          "THQ Nordic Mobile"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/938380/",
+        "steam_listing_url": "https://store.steampowered.com/app/938380/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/938380/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Townsmen – A Kingdom Rebuilt hands the crown to you: Guide your people from their first steps in a small village to a massive medieval metropolis with thousands of inhabitants.",
+        "source": "https://store.steampowered.com/app/938380/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Casual",
+        "Colony Sim",
+        "City Builder",
+        "Medieval",
+        "Building",
+        "Economy",
+        "Resource Management",
+        "Sandbox",
+        "Singleplayer",
+        "2D"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=938380"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 60,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/townsmen---a-kingdom-rebuilt?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 63,
+          "source": "https://www.dekudeals.com/items/townsmen"
+        },
+        "steam": {
+          "positive_percent": 79.4,
+          "review_count": 896,
+          "positive_count": 711,
+          "negative_count": 185,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=938380",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 25,
+          "completionist_hours": 92,
+          "source": "https://www.dekudeals.com/items/townsmen",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 67,
+        "steam_median_hours": 1.12,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=938380",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "As Far As The Eye",
+        "Aven Colony"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2020-11/Townsmen - A Kingdom Rebuilt",
+        "images": [
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/75603e9b7fc6f884d578de0ed85d3b9b59f92a0a/header.jpg?t=1793712574",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/1ee5103b93d1b2a2bf94d2a76ff3908aef427d80/capsule_231x87.jpg?t=1793712574",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/1ee5103b93d1b2a2bf94d2a76ff3908aef427d80/capsule_184x69.jpg?t=1793712574",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/ss_e9116831abb23cf0cf46e1e32ca04417adabb459.1920x1080.jpg?t=1793712574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/ss_a6fdaa27dcc28c550b3df3666013b5edaf7c991c.1920x1080.jpg?t=1793712574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/ss_53c12e8b0978c65912a58b5ef3c49f089753d830.1920x1080.jpg?t=1793712574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2020-11/Townsmen - A Kingdom Rebuilt/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/938380/ss_a1039fb07ca06cfc896b5c3cf02b7d01da08fc35.1920x1080.jpg?t=1793712574",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Townsmen - A Kingdom Rebuilt // Launch Trailer",
+          "video_id": "zWXi2ZZm6cA",
+          "watch_url": "https://www.youtube.com/watch?v=zWXi2ZZm6cA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zWXi2ZZm6cA",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2020-11/Townsmen - A Kingdom Rebuilt/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Townsmen - A Kingdom Rebuilt Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256743954/movie.293x165.jpg?t=1683894613",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/938380/210931/7aeea2a1e52a4ee487b83747e6a17b4eca728242/1750598656/hls_264_master.m3u8?t=1683894613"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/w5nD5/humble-bundle-november-2020-humble-choice-12-smile-for-me-darksiders-iii-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=938380&cc=us&l=en"
+      }
+    }
+  ]
+}

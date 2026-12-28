@@ -1,0 +1,2595 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-06",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://attackofthefanboy.com/news/the-humble-choice-june-2021-bundle-is-now-available/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Disjunction used a GOG key. Steam compatibility and reviews apply to the Steam version.",
+    "Stubbs the Zombie in Rebel Without a Pulse PC launch: https://store.steampowered.com/app/7800/Stubbs_the_Zombie_in_Rebel_Without_a_Pulse/"
+  ],
+  "games": [
+    {
+      "name": "Sid Meier’s Civilization® VI",
+      "edition": "Platinum Edition",
+      "included_dlc": [
+        {
+          "name": "Sid Meier’s Civilization® VI: Rise and Fall",
+          "storefront_url": "https://store.steampowered.com/app/645402/",
+          "regular_price_usd": 29.99
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Nubia Civilization & Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/645400/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Persia and Macedon Civilization & Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/512035/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Australia Civilization & Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/512034/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Vikings Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/512032/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Civilization VI: Aztec Civilization Pack",
+          "storefront_url": "https://store.steampowered.com/app/512030/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Poland Civilization & Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/512033/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Khmer and Indonesia Civilization & Scenario Pack",
+          "storefront_url": "https://store.steampowered.com/app/645401/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Sid Meier's Civilization® VI: Gathering Storm",
+          "storefront_url": "https://store.steampowered.com/app/947510/",
+          "regular_price_usd": 39.99
+        }
+      ],
+      "steam_app_id": 289070,
+      "release": {
+        "pc_release_date": "Oct 20, 2016",
+        "publication_year": 2016,
+        "original_publication_year": 2016,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Firaxis Games",
+          "Aspyr (Mac)",
+          "Aspyr (Linux)"
+        ],
+        "publishers": [
+          "2K",
+          "Aspyr (Mac)",
+          "Aspyr (Linux)"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/289070/",
+        "steam_listing_url": "https://store.steampowered.com/app/289070/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/289070/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
+        "source": "https://store.steampowered.com/app/289070/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Turn-Based Strategy",
+        "Multiplayer",
+        "Historical",
+        "Grand Strategy",
+        "Singleplayer",
+        "Turn-Based",
+        "4X",
+        "City Builder",
+        "War",
+        "Simulation",
+        "Tactical"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=289070"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "LAN PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "In-App Purchases",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Playable at your own pace",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Save Anytime",
+          "Steam Input API Support",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Surround Sound",
+          "Touch Only Option",
+          "Steam Turn Notifications",
+          "Remote Play on Tablet",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 88,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/sid-meiers-civilization-vi?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 88,
+          "source": "https://www.dekudeals.com/items/sid-meiers-civilization-vi"
+        },
+        "steam": {
+          "positive_percent": 86.3,
+          "review_count": 278947,
+          "positive_count": 240793,
+          "negative_count": 38154,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=289070",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 1028,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/289070/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 23.5,
+          "main_plus_extras_hours": 102,
+          "completionist_hours": 399.5,
+          "source": "https://www.dekudeals.com/items/sid-meiers-civilization-vi",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1415,
+        "steam_median_hours": 23.58,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=289070",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Age of Wonders: Planetfall",
+        "ENDLESS Space™ 2",
+        "Driftland: The Magic Revival"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Sid Meier’s Civilization® VI",
+        "images": [
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/45313f1ddb68c91c639ae4c9c6938e7dcf214b82/header.jpg?t=1797456354",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_184x69.jpg?t=1797456354",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.1920x1080.jpg?t=1797456354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.1920x1080.jpg?t=1797456354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_b2bf12299c38214fe520af0f724a6349d17ed330.1920x1080.jpg?t=1797456354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Sid Meier’s Civilization® VI/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_7f598198526afc260d939a98af4d76d95f5349e4.1920x1080.jpg?t=1797456354",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "CIVILIZATION VI Launch Trailer",
+          "video_id": "5KdE0p2joJw",
+          "watch_url": "https://www.youtube.com/watch?v=5KdE0p2joJw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5KdE0p2joJw",
+          "note": "Trailer published by Sid Meier's Civilization."
+        },
+        "local_media_page": "2021-06/Sid Meier’s Civilization® VI/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Civilization VI Launch Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256672694/movie.293x165.jpg?t=1797456348",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/289070/76616/f09b19535e8ceef09ce6548300cd27f949b52678/1750500599/hls_264_master.m3u8?t=1797456348"
+          },
+          {
+            "title": "Sid Meier's Civilization® VI - E3",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256666316/movie.293x165.jpg?t=1467410103",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/289070/63688/7be06d450decd1a0501dd76f021cf38fdb276da9/1750500589/hls_264_master.m3u8?t=1467410103"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=289070&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Secret Neighbor: Hello Neighbor Multiplayer",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 859570,
+      "release": {
+        "pc_release_date": "Oct 24, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hologryph",
+          "Eerie Guest Studios"
+        ],
+        "publishers": [
+          "tinyBuild"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/859570/",
+        "steam_listing_url": "https://store.steampowered.com/app/859570/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/859570/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hello Neighbor Multiplayer. Secret Neighbor is a Multiplayer Social Horror Game where a group of intruders try to rescue their friend from the Neighbor's creepy basement. Only problem is one of the intruders is the Neighbor in disguise.",
+        "source": "https://store.steampowered.com/app/859570/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Horror",
+        "Online Co-Op",
+        "PvP",
+        "Co-op",
+        "Cartoony",
+        "Survival Horror",
+        "First-Person",
+        "Stealth",
+        "Adventure",
+        "Family Friendly",
+        "Mystery"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=859570"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "In-App Purchases",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 86.7,
+          "review_count": 15271,
+          "positive_count": 13236,
+          "negative_count": 2035,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=859570",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 85,
+            "review_count": 364,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/859570/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/secret-neighbor/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 222,
+        "steam_median_hours": 3.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=859570",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hello Neighbor",
+        "Maid of Sker",
+        "The Dark Pictures Anthology: Little Hope"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer",
+        "images": [
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/header.jpg?t=1784143260",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/cc3c90360bfb7048cdb676a9d703a7c5f842a2dc/capsule_231x87.jpg?t=1784143260",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/cc3c90360bfb7048cdb676a9d703a7c5f842a2dc/capsule_184x69.jpg?t=1784143260",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/ss_0cf9a70ae04c9727e8157d369ba7e0c8cd782b01.1920x1080.jpg?t=1784143260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/ss_be7b9580678a0fc26e6302b5ff1fa69782eb0b1c.1920x1080.jpg?t=1784143260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/ss_0d65a18df6aab46f0deb15dbfb0b35d5ad9b4686.1920x1080.jpg?t=1784143260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/ss_3cc623f19199c9db6e8a8a9ed43547f1d08408a5.1920x1080.jpg?t=1784143260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Secret Neighbor Launch Trailer",
+          "video_id": "hEK3pg5yzYE",
+          "watch_url": "https://www.youtube.com/watch?v=hEK3pg5yzYE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hEK3pg5yzYE",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-06/Secret Neighbor- Hello Neighbor Multiplayer/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Secret Neighbor - Halloween Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256912790/movie.293x165.jpg?t=1686844987",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/508047/5f8fabe3f504c7a70987a282656007cdc9f00a6c/1750590202/hls_264_master.m3u8?t=1686844987"
+          },
+          {
+            "title": "Secret Neighbor - Happy Holidays!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256989978/movie.293x165.jpg?t=1703071026",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/642338/903530be1066f46a64d315cb72085a6734fdd8e0/1750590216/hls_264_master.m3u8?t=1703071026"
+          },
+          {
+            "title": "Secret Neighbor - Happy Halloween!",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256978439/movie.293x165.jpg?t=1698336305",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/622948/cbfb7715d7aa9bcbb26f6cc9eabd05dcc9ebabf6/1750590215/hls_264_master.m3u8?t=1698336305"
+          },
+          {
+            "title": "Secret Neighbor - Winter Wonders and Gadgets",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256921453/movie.293x165.jpg?t=1686844983",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/522655/626dc49c60d8a3e0bb304a931cb7e48a5e1a42d1/1750590204/hls_264_master.m3u8?t=1686844983"
+          },
+          {
+            "title": "Secret Neighbor - Original Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765389/movie.293x165.jpg?t=1686844991",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/249398/de4545beab2ae7fa8db001074396adb8f7ee8233/1750590049/hls_264_master.m3u8?t=1686844991"
+          },
+          {
+            "title": "How To Play Secret Neighbor: A Beginner Tutorial",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765409/movie.293x165.jpg?t=1571954300",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/249434/39dfef8886d5796faecf2645a1985bf22f4e0c5d/1750590069/hls_264_master.m3u8?t=1571954300"
+          },
+          {
+            "title": "Secret Neighbor - Summer Camp",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256953107/movie.293x165.jpg?t=1698336310",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/578594/02fdc013d57229d1bc657f52fb7c957d97967587/1750590215/hls_264_master.m3u8?t=1698336310"
+          },
+          {
+            "title": "Secret Neighbor - Paranormal Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857732/movie.293x165.jpg?t=1635361931",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/412432/933c966d5ab101cbcca305325299f04f37f041ae/1750590200/hls_264_master.m3u8?t=1635361931"
+          },
+          {
+            "title": "Secret Neighbor - Xmas 2020 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256816020/movie.293x165.jpg?t=1608638967",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/336508/49246e8aeba0976426c336dcaa56a081f4bfc718/1750590133/hls_264_master.m3u8?t=1608638967"
+          },
+          {
+            "title": "Secret Neighbor Halloween 2020 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806470/movie.293x165.jpg?t=1635362285",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/321774/4a34f14cce3b7dffd380e98e05a54fc3642452ea/1750590124/hls_264_master.m3u8?t=1635362285"
+          },
+          {
+            "title": "Secret Neighbor Rocket Science Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797639/movie.293x165.jpg?t=1599247230",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/306490/ddd0b8c43aad5d4b6f0187fa92401095b4044645/1750590112/hls_264_master.m3u8?t=1599247230"
+          },
+          {
+            "title": "Summer 2020 update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791112/movie.293x165.jpg?t=1593286410",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/295379/461b5d9a785a19c220b586db71828154b4b62fad/1750590112/hls_264_master.m3u8?t=1593286410"
+          },
+          {
+            "title": "Secret Neighbor Easter Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781304/movie.293x165.jpg?t=1586546967",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/277750/3548dca9f442190b313e8d2ea4d7a4d46cbb7d8b/1750590110/hls_264_master.m3u8?t=1586546967"
+          },
+          {
+            "title": "Secret Neighbor X-Mas Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256770725/movie.293x165.jpg?t=1576863933",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/258656/c8d4654dba8cce7ffeb30941510a79efbda7ca84/1750590072/hls_264_master.m3u8?t=1576863933"
+          },
+          {
+            "title": "Secret Neighbor PAX West 2019",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762387/movie.293x165.jpg?t=1568914070",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/243722/e6ed6d14e77ceb79585267feccf64ff5c2a3141b/1750590047/hls_264_master.m3u8?t=1568914070"
+          },
+          {
+            "title": "Secret Neighbor Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256762385/movie.293x165.jpg?t=1568914079",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/243719/7cf0b7745cb6a05607b81a4e4f9f4cde5cd25062/1750590044/hls_264_master.m3u8?t=1568914079"
+          },
+          {
+            "title": "Secret Neighbor Easter",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256748508/movie.293x165.jpg?t=1555713325",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/219166/4fafc6ca314f4b0cbe83de4c141f9ee86046cb4a/1750590040/hls_264_master.m3u8?t=1555713325"
+          },
+          {
+            "title": "Secret Neighbor Christmas Alpha",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256738869/movie.293x165.jpg?t=1570715713",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/201699/2cfb77f119709a85587a2bef2cc83028c1b9f3de/1750590039/hls_264_master.m3u8?t=1570715713"
+          },
+          {
+            "title": "Secret Neighbor - Xmas 2020 Reel",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256816078/movie.293x165.jpg?t=1608678522",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/336581/bf70d75fd30a1856ab8783a41fd68bf230a35709/1750590135/hls_264_master.m3u8?t=1608678522"
+          },
+          {
+            "title": "Secret Neighbor Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719200/movie.293x165.jpg?t=1570715722",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/167224/380f7a0b10a02d93fca07f705fbb75c7a70643fd/1750590027/hls_264_master.m3u8?t=1570715722"
+          },
+          {
+            "title": "E3 Musical Reveal",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719442/movie.293x165.jpg?t=1570637491",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/167618/61cb2d0a7be81f5d5de9ba5d54ad34abf9ab5109/1750590031/hls_264_master.m3u8?t=1570637491"
+          },
+          {
+            "title": "Gameplay Rundown",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256719447/movie.293x165.jpg?t=1570715733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/859570/167624/2ae6c8b36fcb8ee6b344398af24f08af0800fd41/1750590038/hls_264_master.m3u8?t=1570715733"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=859570&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Stubbs the Zombie in Rebel Without a Pulse",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 7800,
+      "release": {
+        "pc_release_date": "Nov 15, 2005",
+        "publication_year": 2005,
+        "original_publication_year": 2005,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aspyr"
+        ],
+        "publishers": [
+          "Aspyr"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/7800/",
+        "steam_listing_url": "https://store.steampowered.com/app/7800/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/7800/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Be the Zombie. Kick A** and Take Brains.",
+        "source": "https://store.steampowered.com/app/7800/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Zombies",
+        "Funny",
+        "Villain Protagonist",
+        "Violent",
+        "Cartoony",
+        "Action",
+        "Action-Adventure",
+        "Singleplayer",
+        "Third Person",
+        "3D",
+        "Adventure",
+        "Arcade"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=7800"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/stubbs-the-zombie-in-rebel-without-a-pulse?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 57,
+          "source": "https://www.dekudeals.com/items/stubbs-the-zombie-in-rebel-without-a-pulse"
+        },
+        "steam": {
+          "positive_percent": 89.7,
+          "review_count": 1822,
+          "positive_count": 1635,
+          "negative_count": 187,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=7800",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 19,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/7800/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6,
+          "main_plus_extras_hours": 8,
+          "completionist_hours": 10,
+          "source": "https://www.dekudeals.com/items/stubbs-the-zombie-in-rebel-without-a-pulse",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 184,
+        "steam_median_hours": 3.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=7800",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Strange Brigade",
+        "Red Solstice 2: Survivors",
+        "Destroy All Humans!"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Stubbs the Zombie in Rebel Without a Pulse",
+        "images": [
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/header.jpg?t=1680629661",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/capsule_231x87.jpg?t=1680629661",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/capsule_184x69.jpg?t=1680629661",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/ss_abe1f0eb433b4e91e797af792f9c826f8337f1cf.1920x1080.jpg?t=1680629661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/ss_bedd32d9fca5a2fbbbe247cdf72c6e4fb67be284.1920x1080.jpg?t=1680629661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/ss_c08edcc18cb15c4bad5e3b8be84620dd5b916997.1920x1080.jpg?t=1680629661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7800/ss_98852b421cfb3dda171cedde389c379749ab254f.1920x1080.jpg?t=1680629661",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Stubbs the Zombie in Rebel Without a Pulse - Launch Trailer - Nintendo Switch",
+          "video_id": "LK3h13VIJGw",
+          "watch_url": "https://www.youtube.com/watch?v=LK3h13VIJGw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/LK3h13VIJGw",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-06/Stubbs the Zombie in Rebel Without a Pulse/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Stubbs - Launch Trailer - ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826185/movie.293x165.jpg?t=1615921964",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/7800/354549/36df00a1e7adc9f44bed3f0d98b73e6498d79d2b/1751245949/hls_264_master.m3u8?t=1615921964"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=7800&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Worms Rumble",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Worms Rumble - Legends Pack",
+          "storefront_url": "https://store.steampowered.com/app/1440191/",
+          "regular_price_usd": 7.99
+        }
+      ],
+      "steam_app_id": 1186040,
+      "release": {
+        "pc_release_date": "Dec 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Team17"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1186040/",
+        "steam_listing_url": "https://store.steampowered.com/app/1186040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1186040/",
+        "included_content_regular_price": 7.99
+      },
+      "description": {
+        "short": "Worms Rumble is Worms like you’ve never played it before, with intense, real-time, arena-based 32 player cross-platform combat. Get ready for Deathmatch and Last Worm Standing modes where you’re only ever a Holy Hand Grenade away from death!",
+        "source": "https://store.steampowered.com/app/1186040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Multiplayer",
+        "Battle Royale",
+        "2.5D",
+        "Arena Shooter",
+        "Character Customization",
+        "Action",
+        "PvP",
+        "Third-Person Shooter",
+        "Casual",
+        "Shooter",
+        "Funny",
+        "Gun Customization"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1186040"
+        },
+        "controller_support": "full",
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://gg.deals/game/worms-rumble/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/worms-rumble"
+        },
+        "steam": {
+          "positive_percent": 60.7,
+          "review_count": 1703,
+          "positive_count": 1033,
+          "negative_count": 670,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1186040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 78,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 103,
+          "source": "https://isthereanydeal.com/game/worms-rumble/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 22,
+        "steam_median_hours": 0.37,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1186040",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "GOAT OF DUTY",
+        "Yooka-Laylee and the Impossible Lair",
+        "WRATH: Aeon of Ruin"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Worms Rumble",
+        "images": [
+          {
+            "path": "2021-06/Worms Rumble/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/header.jpg?t=1798034512",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/capsule_231x87.jpg?t=1798034512",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/capsule_184x69.jpg?t=1798034512",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/ss_f7406704266469e83a0688057d50af9c9fd3b586.1920x1080.jpg?t=1798034512",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/ss_4b904933b210bbb2f350533eebcb76caa8051ea1.1920x1080.jpg?t=1798034512",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/ss_352de82048adecfa87f79dfc71a4089ca7821ee9.1920x1080.jpg?t=1798034512",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Worms Rumble/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186040/ss_b2dac556b11ee53c8a84c354a43c8aa439175617.1920x1080.jpg?t=1798034512",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Worms Rumble Launch Trailer",
+          "video_id": "pbNWUMnC328",
+          "watch_url": "https://www.youtube.com/watch?v=pbNWUMnC328",
+          "embed_url": "https://www.youtube-nocookie.com/embed/pbNWUMnC328",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2021-06/Worms Rumble/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Spaceport Showdown",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256840193/movie.293x165.jpg?t=1624462210",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186040/379460/71fe055cdb323028a6b03a9513e402f3d05e6b3e/1750636063/hls_264_master.m3u8?t=1624462210"
+          },
+          {
+            "title": "Battlegrounds bank",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822939/movie.293x165.jpg?t=1613653848",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186040/348804/f76034f9ff4694e4eb23871c1c4a6cd1a06ac341/1750636049/hls_264_master.m3u8?t=1613653848"
+          },
+          {
+            "title": "Worms Rumble Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256811634/movie.293x165.jpg?t=1606822743",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186040/330300/34d552fe48cc3cc4bf108a22f81b88d3f4d34e91/1750636013/hls_264_master.m3u8?t=1606822743"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1186040&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Going Under",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1154810,
+      "release": {
+        "pc_release_date": "Sep 24, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Aggro Crab"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1154810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1154810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1154810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Going Under is a satirical dungeon crawler about exploring the cursed ruins of failed tech startups. As an unpaid intern in the dystopian city of Neo-Cascadia, you’ll wield office junk as weaponry as you make your way through the offbeat procedural dungeons beneath your company campus.",
+        "source": "https://store.steampowered.com/app/1154810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Dungeon Crawler",
+        "Beat 'em up",
+        "Rogue-lite",
+        "Hack and Slash",
+        "Female Protagonist",
+        "Difficult",
+        "Rogue-like",
+        "Souls-like",
+        "Cute",
+        "Action RPG",
+        "Funny"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1154810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/going-under"
+        },
+        "steam": {
+          "positive_percent": 92.1,
+          "review_count": 2739,
+          "positive_count": 2523,
+          "negative_count": 216,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1154810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 71,
+            "review_count": 14,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1154810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9.5,
+          "main_plus_extras_hours": 14,
+          "completionist_hours": 26,
+          "source": "https://www.dekudeals.com/items/going-under",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 214,
+        "steam_median_hours": 3.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1154810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Children of Morta",
+        "One Step From Eden",
+        "Voidigo"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Going Under",
+        "images": [
+          {
+            "path": "2021-06/Going Under/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/header.jpg?t=1797948526",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/capsule_231x87.jpg?t=1797948526",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/capsule_184x69.jpg?t=1797948526",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/ss_8f0a8f20fc5b04639f5b7d95c879298eb17202d2.1920x1080.jpg?t=1797948526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/ss_dbdad08719ba5c5506c9bc198c776ba1a6a75b29.1920x1080.jpg?t=1797948526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/ss_44c45c7d011aa70f34bb7cdcbd925311fc9069d2.1920x1080.jpg?t=1797948526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Going Under/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154810/ss_4b6196508d0e93c0bfdf171fd5da8acebf91f5e6.1920x1080.jpg?t=1797948526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Going Under - Launch Trailer",
+          "video_id": "aObb65_3I-M",
+          "watch_url": "https://www.youtube.com/watch?v=aObb65_3I-M",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aObb65_3I-M",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2021-06/Going Under/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Working From Home Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819100/movie.293x165.jpg?t=1611253530",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1154810/342170/71923ae56446afaf83cf1a708c92e076523dd9d3/1750629796/hls_264_master.m3u8?t=1611253530"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802322/movie.293x165.jpg?t=1600960931",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1154810/314534/8dcf38637b81702d0fdc59a5b00252a096066369/1750629778/hls_264_master.m3u8?t=1600960931"
+          },
+          {
+            "title": "Date Announce Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256780225/movie.293x165.jpg?t=1600915006",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1154810/275998/59c920dd0492142c4368823a4e2c8562f5a4cceb/1750630242/hls_264_master.m3u8?t=1600915006"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1154810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Panzer Paladin",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 975510,
+      "release": {
+        "pc_release_date": "Jul 21, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tribute Games Inc."
+        ],
+        "publishers": [
+          "Tribute Games Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/975510/",
+        "steam_listing_url": "https://store.steampowered.com/app/975510/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 13.39,
+        "source": "https://store.steampowered.com/app/975510/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Hop in the Paladin power armor, seize melee weapons from the demonic invaders and give them a taste of their own medicine!",
+        "source": "https://store.steampowered.com/app/975510/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "2D Platformer",
+        "Mechs",
+        "Retro",
+        "Action",
+        "Pixel Graphics",
+        "Platformer",
+        "Hack and Slash",
+        "Swordplay",
+        "2D",
+        "Old School",
+        "Anime",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=975510"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 76,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/panzer-paladin?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/panzer-paladin"
+        },
+        "steam": {
+          "positive_percent": 76.9,
+          "review_count": 334,
+          "positive_count": 257,
+          "negative_count": 77,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=975510",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 16,
+          "source": "https://www.dekudeals.com/items/panzer-paladin",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 170,
+        "steam_median_hours": 2.83,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=975510",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Messenger",
+        "Narita Boy",
+        "Blade Assault"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Panzer Paladin",
+        "images": [
+          {
+            "path": "2021-06/Panzer Paladin/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/header.jpg?t=1727902279",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/capsule_231x87.jpg?t=1727902279",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/capsule_184x69.jpg?t=1727902279",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/ss_33d2583584504868e4bc2098384ac2fc01fd78cc.1920x1080.jpg?t=1727902279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/ss_347ff706b7e51940befdc8bbee0ab4c954f965ae.1920x1080.jpg?t=1727902279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/ss_c389837c7ef70d44bab26f9e5fa1b4f2b0b40c16.1920x1080.jpg?t=1727902279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Panzer Paladin/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975510/ss_97dfb1c9c7f02e29eac4de0fed88ae25bfe65156.1920x1080.jpg?t=1727902279",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Panzer Paladin - Launch Trailer",
+          "video_id": "nCypd9pDkoQ",
+          "watch_url": "https://www.youtube.com/watch?v=nCypd9pDkoQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/nCypd9pDkoQ",
+          "note": "Trailer published by Tribute Games."
+        },
+        "local_media_page": "2021-06/Panzer Paladin/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Panzer Paladin Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256793782/movie.293x165.jpg?t=1595520218",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/975510/300123/2be9603e7be22164aee7e97477e749517cfcf36c/1751171019/hls_264_master.m3u8?t=1595520218"
+          },
+          {
+            "title": "Panzer Paladin Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785470/movie.293x165.jpg?t=1589551752",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/975510/285922/e378ab57b32c293c374766c874216ba6476d59c1/1751171018/hls_264_master.m3u8?t=1589551752"
+          },
+          {
+            "title": "Challenge Core Content Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256809735/movie.293x165.jpg?t=1606147869",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/975510/327034/a03d7017b511c2f3f57234fa0493bbcbd4cafb49/1751171020/hls_264_master.m3u8?t=1606147869"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=975510&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Milky Way Prince – The Vampire Star",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1302050,
+      "release": {
+        "pc_release_date": "Aug 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eyeguys",
+          "Lorenzo Redaelli"
+        ],
+        "publishers": [
+          "Santa Ragione"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1302050/",
+        "steam_listing_url": "https://store.steampowered.com/app/1302050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 1.94,
+        "source": "https://store.steampowered.com/app/1302050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A visual novel about an abusive relationship, idealization, and intimacy. Live a summer of dysfunctional love through branching storylines, twists, sudden changes, and an innovative mechanic where you choose which senses to use with your boyfriend.",
+        "source": "https://store.steampowered.com/app/1302050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Visual Novel",
+        "LGBTQ+",
+        "Story Rich",
+        "Anime",
+        "Indie",
+        "Psychological Horror",
+        "Singleplayer",
+        "Dating Sim",
+        "Cute",
+        "Horror",
+        "Romance",
+        "Soundtrack"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1302050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/milky-way-prince-the-vampire-star"
+        },
+        "steam": {
+          "positive_percent": 83.4,
+          "review_count": 296,
+          "positive_count": 247,
+          "negative_count": 49,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1302050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2.5,
+          "main_plus_extras_hours": 4,
+          "completionist_hours": 5,
+          "source": "https://www.dekudeals.com/items/milky-way-prince-the-vampire-star",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 154,
+        "steam_median_hours": 2.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1302050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Vampire: The Masquerade - Shadows of New York",
+        "If Found...",
+        "Hiveswap Friendsim"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Milky Way Prince – The Vampire Star",
+        "images": [
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/header.jpg?t=1727787635",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/capsule_231x87.jpg?t=1727787635",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/capsule_184x69.jpg?t=1727787635",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/ss_fd161d3c3bbfba7a01ccd4522aec0c456e011264.1920x1080.jpg?t=1727787635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/ss_07cda2c1f05e0a01da78157e58fa725efeceafe4.1920x1080.jpg?t=1727787635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/ss_66174726a47dcacd9cda23634663f3117248ad19.1920x1080.jpg?t=1727787635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Milky Way Prince – The Vampire Star/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302050/ss_8dbd21853726a4e5df847febc66a2ab340f43bad.1920x1080.jpg?t=1727787635",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Milky Way Prince – The Vampire Star | Launch Trailer",
+          "video_id": "HUhbwNUAUlA",
+          "watch_url": "https://www.youtube.com/watch?v=HUhbwNUAUlA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/HUhbwNUAUlA",
+          "note": "Trailer published by Epic Games."
+        },
+        "local_media_page": "2021-06/Milky Way Prince – The Vampire Star/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256796399/movie.293x165.jpg?t=1608193055",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1302050/304524/7130091e61a810347384c9dd3d514dc14989f28e/1751218244/hls_264_master.m3u8?t=1608193055"
+          },
+          {
+            "title": "Announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256787223/movie.293x165.jpg?t=1689752240",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1302050/289140/4924013e78190cf912046dc1d34f4dc4f22bd93f/1751218238/hls_264_master.m3u8?t=1689752240"
+          },
+          {
+            "title": "Release Date",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792023/movie.293x165.jpg?t=1689752236",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1302050/297075/9be58fa6efcf00326be477da531434901acd6285/1751218241/hls_264_master.m3u8?t=1689752236"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1302050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "DESOLATE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 671510,
+      "release": {
+        "pc_release_date": "Jan 17, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nearga"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/671510/",
+        "steam_listing_url": "https://store.steampowered.com/app/671510/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/671510/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DESOLATE is a first person horror survival experience. Form a research team with up to 4 players and explore an open world filled with mysteries and unsolved questions, or do it all on your own.",
+        "source": "https://store.steampowered.com/app/671510/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Open World",
+        "Horror",
+        "Zombies",
+        "First-Person",
+        "Adventure",
+        "Action",
+        "Gore",
+        "Atmospheric",
+        "Singleplayer",
+        "Stealth",
+        "Survival Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=671510"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 68.2,
+          "review_count": 6250,
+          "positive_count": 4260,
+          "negative_count": 1990,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=671510",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 40,
+            "review_count": 10,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/671510/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 70,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13.5,
+          "main_plus_extras_hours": 29.5,
+          "completionist_hours": 52,
+          "source": "https://www.dekudeals.com/items/desolate",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 254,
+        "steam_median_hours": 4.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=671510",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Cepheus Protocol",
+        "Hello Neighbor",
+        "Remothered: Broken Porcelain"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/DESOLATE",
+        "images": [
+          {
+            "path": "2021-06/DESOLATE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/header.jpg?t=1672159128",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/capsule_231x87.jpg?t=1672159128",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/capsule_184x69.jpg?t=1672159128",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/ss_fad971172c73d8f723b7783b9119a5953f6f53a2.1920x1080.jpg?t=1672159128",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/ss_33bdf293746defd61f49ef74238232e1996d8a14.1920x1080.jpg?t=1672159128",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/ss_eb9e09bdb6dc87e1cbbbea4e6a3031f8b76be3f6.1920x1080.jpg?t=1672159128",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/DESOLATE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671510/ss_d737c8949e60193e54dcbc9606fbcebc08f0a4fa.1920x1080.jpg?t=1672159128",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DESOLATE - Launch Trailer (Steam)",
+          "video_id": "8R0hcYPk8QI",
+          "watch_url": "https://www.youtube.com/watch?v=8R0hcYPk8QI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8R0hcYPk8QI",
+          "note": "Trailer published by HypeTrain Digital."
+        },
+        "local_media_page": "2021-06/DESOLATE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "New Gameplay trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256708277/movie.293x165.jpg?t=1518087001",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671510/146175/061dffabc666a05ecdebd72c2b978c0cc8cb7c3e/1751129003/hls_264_master.m3u8?t=1518087001"
+          },
+          {
+            "title": "Cinematic Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256740702/movie.293x165.jpg?t=1547747045",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671510/205027/f3699fc14f07084a7c16b8666672f92a60caee91/1751129005/hls_264_master.m3u8?t=1547747045"
+          },
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256708089/movie.293x165.jpg?t=1517945913",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671510/145861/a1b0211ab4cb4e7ce102f83f32842bc87088e2de/1751129002/hls_264_master.m3u8?t=1517945913"
+          },
+          {
+            "title": "The Takeover update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256724523/movie.293x165.jpg?t=1533360320",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/671510/176574/3cc42ac65f252728dc7383f77c09fa7f1e3c56c9/1751129005/hls_264_master.m3u8?t=1533360320"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=671510&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Ikenfell",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 854940,
+      "release": {
+        "pc_release_date": "Oct 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Happy Ray Games"
+        ],
+        "publishers": [
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/854940/",
+        "steam_listing_url": "https://store.steampowered.com/app/854940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 5.99,
+        "source": "https://store.steampowered.com/app/854940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A turn-based tactical RPG about a group of troublesome magic students. Use timing mechanics to power your spells and block attacks, explore the twisted halls of a vast magic school, fight challenging monsters and bosses, and uncover dark secrets never meant to be found.",
+        "source": "https://store.steampowered.com/app/854940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Indie",
+        "RPG",
+        "LGBTQ+",
+        "Pixel Graphics",
+        "Female Protagonist",
+        "Story Rich",
+        "Singleplayer",
+        "Fantasy",
+        "Great Soundtrack",
+        "Turn-Based",
+        "Retro",
+        "JRPG"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=854940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ikenfell?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/ikenfell"
+        },
+        "steam": {
+          "positive_percent": 93.4,
+          "review_count": 709,
+          "positive_count": 662,
+          "negative_count": 47,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=854940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17.5,
+          "main_plus_extras_hours": 20.5,
+          "completionist_hours": 23.5,
+          "source": "https://www.dekudeals.com/items/ikenfell",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 734,
+        "steam_median_hours": 12.23,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=854940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "If Found...",
+        "Vampire: The Masquerade - Shadows of New York",
+        "Milky Way Prince – The Vampire Star"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Ikenfell",
+        "images": [
+          {
+            "path": "2021-06/Ikenfell/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/header.jpg?t=1773693986",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/capsule_231x87.jpg?t=1773693986",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/capsule_184x69.jpg?t=1773693986",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/ss_619c03930722c4850953c74132dbc37f4fd4ee86.1920x1080.jpg?t=1773693986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/ss_1c2ccfddce641fab3f102f1243f07d74b67495b1.1920x1080.jpg?t=1773693986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/ss_8dc8b7a61091aebd82385364a0efd87d29a6b29d.1920x1080.jpg?t=1773693986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Ikenfell/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/854940/ss_9f99e9391f334e6c24d15242fc540a6a195bc778.1920x1080.jpg?t=1773693986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ikenfell - Launch Trailer - Nintendo Switch",
+          "video_id": "kiWvNwuBbEE",
+          "watch_url": "https://www.youtube.com/watch?v=kiWvNwuBbEE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/kiWvNwuBbEE",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-06/Ikenfell/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Ikenfell - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803675/movie.293x165.jpg?t=1641858160",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/854940/317168/ca0dc10709f34b1a250694895503e6c95b1a1977/1751153854/hls_264_master.m3u8?t=1641858160"
+          },
+          {
+            "title": "Ikenfell - Gamescom 2020 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799303/movie.293x165.jpg?t=1641930242",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/854940/309238/ebe3cf3b54e0172524595ab8aecbfcc79def7f03/1751154208/hls_264_master.m3u8?t=1641930242"
+          },
+          {
+            "title": "Ikenfell Trailer - Paint the Future",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256715247/movie.293x165.jpg?t=1641930248",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/854940/160088/2f122895609b026f8800f6288d8294d76098e5dc/1751153851/hls_264_master.m3u8?t=1641930248"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=854940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Paw Paw Paw",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1037910,
+      "release": {
+        "pc_release_date": "Nov 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Simpleton"
+        ],
+        "publishers": [
+          "GrabTheGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1037910/",
+        "steam_listing_url": "https://store.steampowered.com/app/1037910/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 0.89,
+        "source": "https://store.steampowered.com/app/1037910/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Paw Paw Paw was a peaceful and prosperous kingdom. Until one day, when the King had decided to enforce everyone to wear pants. We are the resistance. We are the Antipants.",
+        "source": "https://store.steampowered.com/app/1037910/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Platformer",
+        "Action RPG",
+        "Action",
+        "Beat 'em up",
+        "Action-Adventure",
+        "2D",
+        "Hack and Slash",
+        "Funny",
+        "Fantasy",
+        "Co-op",
+        "Comedy",
+        "Combat"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1037910"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 71.5,
+          "review_count": 186,
+          "positive_count": 133,
+          "negative_count": 53,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1037910",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 7.5,
+          "source": "https://www.dekudeals.com/items/paw-paw-paw",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 104,
+        "steam_median_hours": 1.73,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1037910",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Going Under",
+        "Kingdoms of Amalur: Re-Reckoning",
+        "Yakuza 3 Remastered"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Paw Paw Paw",
+        "images": [
+          {
+            "path": "2021-06/Paw Paw Paw/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/header.jpg?t=1798037946",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/capsule_231x87.jpg?t=1798037946",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/capsule_184x69.jpg?t=1798037946",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/ss_4a36f24c96bfd3e2095548b1aa71c7a68bb1a7bb.1920x1080.jpg?t=1798037946",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/ss_22558f9007ca3d5049a75b22d08308fbd73b780c.1920x1080.jpg?t=1798037946",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/ss_f34a1e05efe66c54a06a4467821185bc7e2d62ff.1920x1080.jpg?t=1798037946",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Paw Paw Paw/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037910/ss_19dfea33e9a3161d046c5ba2373cc01b87eaf4e7.1920x1080.jpg?t=1798037946",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Paw Paw Paw - Launch Trailer | PS4",
+          "video_id": "JVSUMxYxpDw",
+          "watch_url": "https://www.youtube.com/watch?v=JVSUMxYxpDw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JVSUMxYxpDw",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-06/Paw Paw Paw/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Story Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256773467/movie.293x165.jpg?t=1580124434",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1037910/263812/c2c703b87a23b3a9e655379c095c0e434f69e863/1751179894/hls_264_master.m3u8?t=1580124434"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1037910&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Effie",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 975950,
+      "release": {
+        "pc_release_date": "Jan 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Inverge Studios"
+        ],
+        "publishers": [
+          "Inverge Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/975950/",
+        "steam_listing_url": "https://store.steampowered.com/app/975950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/975950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Effie is a 3D action-adventure game that combines classic elements from the genre, such as combat, platforming, and puzzles, with the exploration of an expanded world. Live a unique fantasy adventure and relive the look and feel of old-school video-games!",
+        "source": "https://store.steampowered.com/app/975950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "3D Platformer",
+        "Collectathon",
+        "Colorful",
+        "Cute",
+        "Cartoony",
+        "Fantasy",
+        "Cartoon",
+        "Adventure",
+        "Platformer",
+        "Family Friendly",
+        "Story Rich",
+        "Stylized"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=975950"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 70,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/effie?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 70,
+          "source": "https://www.dekudeals.com/items/effie"
+        },
+        "steam": {
+          "positive_percent": 79.4,
+          "review_count": 107,
+          "positive_count": 85,
+          "negative_count": 22,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=975950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 6,
+          "source": "https://www.dekudeals.com/items/effie",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 107,
+        "steam_median_hours": 1.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=975950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Pumpkin Jack",
+        "I Am Fish",
+        "Skully"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Effie",
+        "images": [
+          {
+            "path": "2021-06/Effie/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/header.jpg?t=1709802996",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/capsule_231x87.jpg?t=1709802996",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/capsule_184x69.jpg?t=1709802996",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/ss_f30a15dccf1bb4d349d3cc0673b6e22091b16d5f.1920x1080.jpg?t=1709802996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/ss_5e9d385e9c8cec86941d5a45a011f3c4a756e17d.1920x1080.jpg?t=1709802996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/ss_9ff73197e87c941e44eb1e0481652648ec282d33.1920x1080.jpg?t=1709802996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-06/Effie/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975950/ss_8855da73cb3108bb83d6da927e7f021b749777d5.1920x1080.jpg?t=1709802996",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Effie - Launch Trailer - Nintendo Switch",
+          "video_id": "P5FkxkfgXvA",
+          "watch_url": "https://www.youtube.com/watch?v=P5FkxkfgXvA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/P5FkxkfgXvA",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-06/Effie/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Effie Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751849/movie.293x165.jpg?t=1559033447",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/975950/225348/7519c82cbd8d777eb476b632439ad5c427192030/1751171071/hls_264_master.m3u8?t=1559033447"
+          },
+          {
+            "title": "Effie Beta Gameplay",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746469/movie.293x165.jpg?t=1553695797",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/975950/215448/813a1085e95628a37a51e37fd6cf19c98dbdbb14/1751171070/hls_264_master.m3u8?t=1553695797"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=975950&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Disjunction",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 979310,
+      "release": {
+        "pc_release_date": "Jan 28, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Ape Tribe Games"
+        ],
+        "publishers": [
+          "Fireshine Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "GOG",
+        "listing_url": "https://www.gog.com/en/game/disjunction",
+        "steam_listing_url": "https://store.steampowered.com/app/979310/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 15.99,
+        "current_base_game_price": 1.89,
+        "source": "https://www.gog.com/en/game/disjunction",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "2048. Following the arrest of a prominent community leader, New York stands in disarray. Suspicions and allegations run rife throughout the city, as an insidious drug known as ‘Shard’ spreads throughout the underworld.",
+        "source": "https://www.gog.com/en/game/disjunction",
+        "source_storefront": "GOG",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Choices Matter",
+        "Story Rich",
+        "Detective",
+        "Top-Down Shooter",
+        "Shooter",
+        "Action RPG",
+        "Cyberpunk",
+        "2D",
+        "Top-Down",
+        "Multiple Endings",
+        "Pixel Graphics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=979310"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 67,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/disjunction?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 69,
+          "source": "https://www.dekudeals.com/items/disjunction"
+        },
+        "steam": {
+          "positive_percent": 72.1,
+          "review_count": 136,
+          "positive_count": 98,
+          "negative_count": 38,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=979310",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/disjunction",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 719,
+        "steam_median_hours": 11.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=979310",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Ascent",
+        "Lacuna – A Sci-Fi Noir Adventure",
+        "Gamedec - Definitive Edition"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-06/Disjunction",
+        "images": [
+          {
+            "path": "2021-06/Disjunction/header_image.jpg",
+            "source_url": "https://images.gog-statics.com/14647961f22a482b1078416dfd54ddd81bd504e7fb18f16598c56dd7bad3584c.jpg",
+            "type": "header_image",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-06/Disjunction/screenshot_01.jpg",
+            "source_url": "https://images.gog-statics.com/a777717be5c5461d21f8176030d6262ab5dc697f55a0223820e862ae66e2b4be.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-06/Disjunction/screenshot_02.jpg",
+            "source_url": "https://images.gog-statics.com/b6ffa315bffd49d0c63f49bf3a726ead59281285fb727fc224922eaa846b5814.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-06/Disjunction/screenshot_03.jpg",
+            "source_url": "https://images.gog-statics.com/9f498b8e36e61788be5bc831acab1000187257a02797125456c275e75d70954f.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          },
+          {
+            "path": "2021-06/Disjunction/screenshot_04.jpg",
+            "source_url": "https://images.gog-statics.com/b6154029bde9b3829d7b3fa5038a4a518e12c56bd2f40b6346f55268242dcfe9.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "GOG"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Disjunction - Gameplay Trailer",
+          "video_id": "ofUAWjkqhXg",
+          "watch_url": "https://www.youtube.com/watch?v=ofUAWjkqhXg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ofUAWjkqhXg",
+          "note": "Trailer published by Fireshine Games."
+        },
+        "local_media_page": "2021-06/Disjunction/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Disjunction - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822321/movie.293x165.jpg?t=1613142721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979310/347652/cdad349ab50a59bd33533d5d652d769b76ae6ea8/1751171559/hls_264_master.m3u8?t=1613142721"
+          },
+          {
+            "title": "Disjunction - Launch Day Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820060/movie.293x165.jpg?t=1611847063",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979310/343920/340e6280b98678a2d4418c56301a3188c84070aa/1751171558/hls_264_master.m3u8?t=1611847063"
+          },
+          {
+            "title": "Disjunction - Gameplay Walkthrough Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256817816/movie.293x165.jpg?t=1610379468",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/979310/339759/2e1e29d1843515f357c751eae92dcb810ed5adbf/1751171555/hls_264_master.m3u8?t=1610379468"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/paRrm/humble-bundle-june-2021-humble-choice-19-milky-way-prince-out-of-stock-again",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=979310&cc=us&l=en"
+      }
+    }
+  ]
+}

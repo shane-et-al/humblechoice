@@ -1,0 +1,1673 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-06",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://barter.vg/bundle/6230/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "STAR WARS: Squadrons used Origin. EA now hosts the listing. The original key deadline was January 13, 2023.",
+    "Phoenix Point PC launch: https://forums.snapshotgames.com/t/phoenix-point-release-date-and-dlc/5001"
+  ],
+  "games": [
+    {
+      "name": "STAR WARS™: Squadrons",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1222730,
+      "release": {
+        "pc_release_date": "Oct 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "MOTIVE"
+        ],
+        "publishers": [
+          "Electronic Arts"
+        ]
+      },
+      "redemption": {
+        "storefront": "Origin",
+        "listing_url": "https://www.ea.com/games/starwars/squadrons",
+        "steam_listing_url": "https://store.steampowered.com/app/1222730/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://www.ea.com/games/starwars/squadrons",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Master the art of starfighter combat in the authentic piloting experience STAR WARS™: Squadrons.",
+        "source": "https://www.ea.com/games/starwars/squadrons",
+        "source_storefront": "EA",
+        "note": "EA hosts the former Origin listing."
+      },
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Flight",
+        "Space",
+        "VR",
+        "Multiplayer",
+        "Singleplayer",
+        "Sci-fi",
+        "Action",
+        "Simulation",
+        "First-Person",
+        "PvP",
+        "Spaceships",
+        "Online Co-Op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1222730"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "VR Supported",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Chat Speech-to-text",
+          "Adjustable Difficulty",
+          "Keyboard Only Option",
+          "Stereo Sound",
+          "Surround Sound"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/star-wars-squadrons?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/star-wars-squadrons"
+        },
+        "steam": {
+          "positive_percent": 66.5,
+          "review_count": 25278,
+          "positive_count": 16809,
+          "negative_count": 8469,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1222730",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 51,
+            "review_count": 83,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1222730/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": null,
+          "bundle_release_source": null
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 9,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 41.5,
+          "source": "https://www.dekudeals.com/items/star-wars-squadrons",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 183,
+        "steam_median_hours": 3.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1222730",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Wingman",
+        "Bee Simulator",
+        "Overload"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/STAR WARS™- Squadrons",
+        "images": [
+          {
+            "path": "2022-06/STAR WARS™- Squadrons/header_image.jpg",
+            "source_url": "https://drop-assets.ea.com/images/2P7qaJYODRUGRrYFhLfbr5/633917df1221b5a99c87f22a5fd569db/SWS_16x9_key_art_4k.jpg",
+            "type": "header_image",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-06/STAR WARS™- Squadrons/screenshot_01.jpg",
+            "source_url": "https://drop-assets.ea.com/images/2U9BLlMx3pZuPdUvkXzJd6/be832584e7c15f5fd5bc72b008fa60b4/sws-screenshot-piloting.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-06/STAR WARS™- Squadrons/screenshot_02.jpg",
+            "source_url": "https://drop-assets.ea.com/images/6VgWzFEMHZJXgwos6tZJ3O/a37aacdd8a134faee3ebaf5bb97c46c9/sws-screenshot-tie-action.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-06/STAR WARS™- Squadrons/screenshot_03.jpg",
+            "source_url": "https://drop-assets.ea.com/images/5lsUlh3gzFlT3h6B3cRHX8/7222ce7ee96ddafd7c84b7f16dd2f478/sws-screenshot-briefing.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          },
+          {
+            "path": "2022-06/STAR WARS™- Squadrons/screenshot_04.jpg",
+            "source_url": "https://drop-assets.ea.com/images/1ioA9lgNDn4tGeBbVMhubF/4c3d034d7e640f6041437c1037c30644/sws-screenshot-empire-hangar.jpg",
+            "type": "gameplay_screenshot",
+            "source_storefront": "EA",
+            "note": "Official EA imagery for the former Origin listing."
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Star Wars: Squadrons – Official Reveal Trailer",
+          "video_id": "w0eRkhR1z6A",
+          "watch_url": "https://www.youtube.com/watch?v=w0eRkhR1z6A",
+          "embed_url": "https://www.youtube-nocookie.com/embed/w0eRkhR1z6A",
+          "note": "Trailer published by EA Star Wars."
+        },
+        "local_media_page": "2022-06/STAR WARS™- Squadrons/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": false,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804642/movie.293x165.jpg?t=1602596098",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222730/318775/655e45c20f357bc1bc10767b1d3396c9cf650f80/1750644824/hls_264_master.m3u8?t=1602596098"
+          },
+          {
+            "title": "Star Was Squadrons #2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256790047/movie.293x165.jpg?t=1592536047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222730/293615/8dc060e4c9b378255aa13e7b8fa74d597c624dd3/1750644811/hls_264_master.m3u8?t=1592536047"
+          },
+          {
+            "title": "Gamescom Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256798776/movie.293x165.jpg?t=1598623414",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222730/308386/8a5cf130d83e2cbe09fb4da9d9d49b804a733aba/1750644823/hls_264_master.m3u8?t=1598623414"
+          },
+          {
+            "title": "Star Was Squadrons #1",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788603/movie.293x165.jpg?t=1592233596",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1222730/291455/f22990d3421919a293245053b6054832713aa6b4/1750644777/hls_264_master.m3u8?t=1592233596"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1222730&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Phoenix Point",
+      "edition": "Year One Edition",
+      "included_dlc": [
+        {
+          "name": "Phoenix Point - Blood and Titanium DLC",
+          "storefront_url": "https://store.steampowered.com/app/1357370/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Phoenix Point - Legacy of the Ancients DLC",
+          "storefront_url": "https://store.steampowered.com/app/1357371/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Phoenix Point - Living Weapons Pack",
+          "storefront_url": "https://store.steampowered.com/app/1357360/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Phoenix Point - Digital Extras",
+          "storefront_url": "https://store.steampowered.com/app/1357480/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 839770,
+      "release": {
+        "pc_release_date": "Dec 3, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Snapshot Games Inc."
+        ],
+        "publishers": [
+          "Snapshot Games Inc."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/839770/",
+        "steam_listing_url": "https://store.steampowered.com/app/839770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/839770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The acclaimed strategy game from the creator of X-COM. Fight tactical battles on procedural maps against a foe that adapts to your tactics. Manage diplomacy and economy on a global scale. Research, explore, overcome. Now includes Steam Workshop support for mods!",
+        "source": "https://store.steampowered.com/app/839770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Tactical",
+        "Turn-Based Strategy",
+        "Grand Strategy",
+        "RPG",
+        "Strategy",
+        "Procedural Generation",
+        "Perma Death",
+        "Third-Person Shooter",
+        "PvE",
+        "Aliens",
+        "Character Customization",
+        "Post-apocalyptic"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=839770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/phoenix-point?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 73.4,
+          "review_count": 5444,
+          "positive_count": 3996,
+          "negative_count": 1448,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=839770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 36,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/839770/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 32,
+          "main_plus_extras_hours": 39,
+          "completionist_hours": 54,
+          "source": "https://isthereanydeal.com/game/phoenix-point-year-one-edition/history/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 1628,
+        "steam_median_hours": 27.13,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=839770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "XCOM®: Chimera Squad",
+        "Sid Meier’s Civilization® VI",
+        "XCOM® 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/Phoenix Point",
+        "images": [
+          {
+            "path": "2022-06/Phoenix Point/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/c224a4d9c657d03f9876d6301fa24dd48bb18c9a/header_alt_assets_1.jpg?t=1797420416",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/29be1b3d209f2bf98d248d912398daab9b527557/capsule_231x87.jpg?t=1797420416",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/29be1b3d209f2bf98d248d912398daab9b527557/capsule_184x69.jpg?t=1797420416",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_da83e15b8c09bf72c40557073a6e2095fd6177b6.1920x1080.jpg?t=1797420416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_04c547f2ff2ac7f51140e9709632f0f98414f38b.1920x1080.jpg?t=1797420416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_5677befa846aed4289292e5ef53344c72b527a1c.1920x1080.jpg?t=1797420416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Phoenix Point/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/839770/ss_a7b231ff7eca6ee90e0fde62b17c85c16d1dad5f.1920x1080.jpg?t=1797420416",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Phoenix Point: Year One Edition Announcement Trailer | Game Now Available To Download",
+          "video_id": "54vklXbS8kg",
+          "watch_url": "https://www.youtube.com/watch?v=54vklXbS8kg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/54vklXbS8kg",
+          "note": "Trailer published by Snapshot Games."
+        },
+        "local_media_page": "2022-06/Phoenix Point/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Complete Edition - Now Available",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256895401/movie.293x165.jpg?t=1658422553",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/839770/478099/c0571fc0126b93051d4c4d65fbf694dc95892f7a/1750588226/hls_264_master.m3u8?t=1658422553"
+          },
+          {
+            "title": "Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256895403/movie.293x165.jpg?t=1658422560",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/839770/478101/3bf41fc204224efd54266172c633b4cdde7abb66/1750588231/hls_264_master.m3u8?t=1658422560"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=839770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Call of the Sea",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1042490,
+      "release": {
+        "pc_release_date": "Dec 8, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Out of the Blue Games"
+        ],
+        "publishers": [
+          "Raw Fury"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1042490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1042490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1042490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Join Norah, a woman plagued by a mysterious illness, in her search for her missing husband in this adventure puzzle game set on a lush island paradise. Immerse yourself in stunning visuals and unlock forbidden secrets in a moving tale of mystery and love.",
+        "source": "https://store.steampowered.com/app/1042490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Puzzle",
+        "Story Rich",
+        "Lovecraftian",
+        "First-Person",
+        "Female Protagonist",
+        "Indie",
+        "Atmospheric",
+        "Mystery",
+        "Exploration",
+        "Casual",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1042490"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/call-of-the-sea?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/call-of-the-sea"
+        },
+        "steam": {
+          "positive_percent": 87.3,
+          "review_count": 4644,
+          "positive_count": 4053,
+          "negative_count": 591,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1042490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 46,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1042490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/call-of-the-sea",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 324,
+        "steam_median_hours": 5.4,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1042490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Amnesia: Rebirth",
+        "Call of Cthulhu®",
+        "SUNLESS SEA"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/Call of the Sea",
+        "images": [
+          {
+            "path": "2022-06/Call of the Sea/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/header.jpg?t=1790255071",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/capsule_231x87.jpg?t=1790255071",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/capsule_184x69.jpg?t=1790255071",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/ss_12e4c56ed2209d5b5254ae100802fd9aea3946a6.1920x1080.jpg?t=1790255071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/ss_9ee097e40c75c69f62a1fdf4bea0224fe9eadb1c.1920x1080.jpg?t=1790255071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/ss_6e4eb6acd6a3fa9ea94c141c00f2597b997cab76.1920x1080.jpg?t=1790255071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Call of the Sea/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1042490/ss_2bee8f6ab94bc761bd151738be1cf140b91df3e8.1920x1080.jpg?t=1790255071",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Call of the Sea - Launch Trailer",
+          "video_id": "w39ml-My7qM",
+          "watch_url": "https://www.youtube.com/watch?v=w39ml-My7qM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/w39ml-My7qM",
+          "note": "Trailer published by XBOX."
+        },
+        "local_media_page": "2022-06/Call of the Sea/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Call of the Sea Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822645/movie.293x165.jpg?t=1685435928",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1042490/348255/a74846ae839846e425c1e8af5419bc5e1573a93b/1750609227/hls_264_master.m3u8?t=1685435928"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1042490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Gamedec - Definitive Edition",
+      "edition": "Definitive Edition",
+      "included_dlc": [],
+      "steam_app_id": 917720,
+      "release": {
+        "pc_release_date": "Sep 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Anshar Studios"
+        ],
+        "publishers": [
+          "Anshar Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/917720/",
+        "steam_listing_url": "https://store.steampowered.com/app/917720/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/917720/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Gamedec is a single-player cyberpunk isometric RPG. You are a game detective, who solves crimes inside virtual worlds. Use your wits to gather info from your witnesses and suspects, getting to the bottom of deceptive schemes. The game continually adapts to your decisions and never judges.",
+        "source": "https://store.steampowered.com/app/917720/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Story Rich",
+        "Cyberpunk",
+        "Exploration",
+        "RPG",
+        "Choices Matter",
+        "Adventure",
+        "Detective",
+        "Atmospheric",
+        "Espionage",
+        "Mystery",
+        "Nonlinear"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=917720"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Adjustable Text Size",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Mouse Only Option",
+          "Save Anytime",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/gamedec?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 78.7,
+          "review_count": 1136,
+          "positive_count": 894,
+          "negative_count": 242,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=917720",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10.5,
+          "main_plus_extras_hours": 15,
+          "completionist_hours": 20.5,
+          "source": "https://www.dekudeals.com/items/gamedec-switch",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 160,
+        "steam_median_hours": 2.67,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=917720",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Orwell: Ignorance is Strength",
+        "Disjunction",
+        "Tales of the Neon Sea"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/Gamedec - Definitive Edition",
+        "images": [
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/c07a2a8b5aa06b042347698ed5eec1ffed826929/header_alt_assets_3.jpg?t=1796989511",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ade86df477802140fda71a1e001a167ceb332560/capsule_231x87_alt_assets_3.jpg?t=1796989511",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ade86df477802140fda71a1e001a167ceb332560/capsule_184x69_alt_assets_3.jpg?t=1796989511",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ss_579fbe24596262c7c33d3355999fd203982c238e.1920x1080.jpg?t=1796989511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ss_fabdc472ca32350e5c3fe2b2484cdb7d97cacbfc.1920x1080.jpg?t=1796989511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ss_11de309cf6040bb08301069c0418940f0c1b6a8b.1920x1080.jpg?t=1796989511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Gamedec - Definitive Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917720/ss_ea059b1a38420136f0446fa369e1b4a8c7ad427b.1920x1080.jpg?t=1796989511",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Gamedec - Definitive Edition | Launch Trailer",
+          "video_id": "AlNltSMwMe8",
+          "watch_url": "https://www.youtube.com/watch?v=AlNltSMwMe8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/AlNltSMwMe8",
+          "note": "Trailer published by Anshar Publishing."
+        },
+        "local_media_page": "2022-06/Gamedec - Definitive Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Gamedec - 5th Anniversary Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257442364/883665241a1201a44e6342bfee78b200a175d35f/movie_600x337.jpg?t=1790856303",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/917720/1870201630/087c4427d86789718d272c9aa276c1d11472ce5c/1790846391/hls_264_master.m3u8?t=1790856303"
+          },
+          {
+            "title": "Gamedec - Definitive Edition | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256908366/movie.293x165.jpg?t=1708698972",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/917720/500662/48156060c5bebb2d4125d230396bc06c2f1b42f5/1750595922/hls_264_master.m3u8?t=1708698972"
+          },
+          {
+            "title": "Gamedec - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851692/movie.293x165.jpg?t=1686038675",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/917720/401530/8c9094e0663a74266898bd209017a8c2632c34df/1750595890/hls_264_master.m3u8?t=1686038675"
+          },
+          {
+            "title": "Gamedec - Narrative Branching Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256841088/movie.293x165.jpg?t=1708698981",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/917720/381141/ff92a612852906cb60c9b0e319c6b8190e953396/1750595876/hls_264_master.m3u8?t=1708698981"
+          },
+          {
+            "title": "Gamedec - Official Cinematic Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256827587/movie.293x165.jpg?t=1686038683",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/917720/356899/7b8f8b0636e39253d6bb2c469b2e5ac833638889/1750595869/hls_264_master.m3u8?t=1686038683"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=917720&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Pumpkin Jack",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1186640,
+      "release": {
+        "pc_release_date": "Oct 23, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Evil Raptor"
+        ],
+        "publishers": [
+          "Headup",
+          "Beep Japan"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1186640/",
+        "steam_listing_url": "https://store.steampowered.com/app/1186640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.09,
+        "source": "https://store.steampowered.com/app/1186640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Pumpkin Jack is a Spooky Scary 3D platformer in which you embody Jack, the Mythical Pumpkin Lord! Dive into an Epic Adventure through otherworldly landscapes and help the Evil annihilate the Good!",
+        "source": "https://store.steampowered.com/app/1186640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Action",
+        "3D Platformer",
+        "Colorful",
+        "Indie",
+        "Collectathon",
+        "Third Person",
+        "Singleplayer",
+        "Villain Protagonist",
+        "Platformer",
+        "Atmospheric",
+        "Action-Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1186640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 71,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/pumpkin-jack?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/pumpkin-jack"
+        },
+        "steam": {
+          "positive_percent": 91.7,
+          "review_count": 7889,
+          "positive_count": 7238,
+          "negative_count": 651,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1186640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 83,
+            "review_count": 197,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1186640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5.5,
+          "completionist_hours": 6.5,
+          "source": "https://www.dekudeals.com/items/pumpkin-jack",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 168,
+        "steam_median_hours": 2.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1186640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Effie",
+        "Skully",
+        "Blue Fire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/Pumpkin Jack",
+        "images": [
+          {
+            "path": "2022-06/Pumpkin Jack/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/header.jpg?t=1792509363",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/capsule_231x87.jpg?t=1792509363",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/capsule_184x69.jpg?t=1792509363",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/ss_dab3ac623119d1ea5d29d40c52cdacbe3b34cba5.1920x1080.jpg?t=1792509363",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/ss_4745f3354893cbc1977f652250adc50bbbb53272.1920x1080.jpg?t=1792509363",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/ss_135333cd5edb17ed08117173573905528c8e6d5c.1920x1080.jpg?t=1792509363",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Pumpkin Jack/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1186640/ss_90cf5254b15368e8ea6b6f071e7e0afdc451b412.1920x1080.jpg?t=1792509363",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Pumpkin Jack - Launch Trailer - Nintendo Switch",
+          "video_id": "bZ-bqqDVOU8",
+          "watch_url": "https://www.youtube.com/watch?v=bZ-bqqDVOU8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bZ-bqqDVOU8",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2022-06/Pumpkin Jack/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Pumpkin Jack - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805673/movie.293x165.jpg?t=1603381190",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186640/320408/7450b67670c4f0292ccd637cd7704638df510675/1750636252/hls_264_master.m3u8?t=1603381190"
+          },
+          {
+            "title": "Pumpkin Jack - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775643/movie.293x165.jpg?t=1601393643",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186640/267704/3a70bb1070308c5c43be9b9793f1485fbab77cca/1750636135/hls_264_master.m3u8?t=1601393643"
+          },
+          {
+            "title": "Pumpkin Jack - Christmas Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775820/movie.293x165.jpg?t=1582196373",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1186640/268048/61578d09f245eaf615bdc5b21b8c6efaf853bc28/1750636168/hls_264_master.m3u8?t=1582196373"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1186640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Siege Survival: Gloria Victis",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1167140,
+      "release": {
+        "pc_release_date": "May 18, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Black Eye Games"
+        ],
+        "publishers": [
+          "Ravenscourt"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1167140/",
+        "steam_listing_url": "https://store.steampowered.com/app/1167140/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1167140/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A medieval city under siege and a handful of civilians are all that keep the walls from falling. Mixing survival strategy and resource management, build your camp, craft supplies, and scavenge the occupied city to supply the last troops holding back the invaders.",
+        "source": "https://store.steampowered.com/app/1167140/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "City Builder",
+        "Immersive Sim",
+        "Resource Management",
+        "Survival",
+        "Strategy",
+        "Economy",
+        "Isometric",
+        "Time Management",
+        "Medieval",
+        "War",
+        "Management"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1167140"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 79.9,
+          "review_count": 1389,
+          "positive_count": 1110,
+          "negative_count": 279,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1167140",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 8,
+          "main_plus_extras_hours": 16,
+          "completionist_hours": 75,
+          "source": "https://isthereanydeal.com/game/siege-survival-gloria-victis/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 158,
+        "steam_median_hours": 2.63,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1167140",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Frostpunk",
+        "Rise of Industry",
+        "Nebuchadnezzar"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/Siege Survival- Gloria Victis",
+        "images": [
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/header.jpg?t=1726631358",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/capsule_231x87.jpg?t=1726631358",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/capsule_184x69.jpg?t=1726631358",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/ss_8c9addd29f94a9ba3602fa4cfee0308e0226bf9a.1920x1080.jpg?t=1726631358",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/ss_5034ac5493e2803b8f56874d4132fb046fc1427a.1920x1080.jpg?t=1726631358",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/ss_1d51f22db78ce32a8ec8cae300593fcf234828c1.1920x1080.jpg?t=1726631358",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/Siege Survival- Gloria Victis/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167140/ss_68d4c2f9ad2574d3ff2ce4e96d08a126ffecb82e.1920x1080.jpg?t=1726631358",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Siege Survival: Gloria Victis - Launch Trailer",
+          "video_id": "L1bTdz2hNFg",
+          "watch_url": "https://www.youtube.com/watch?v=L1bTdz2hNFg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/L1bTdz2hNFg",
+          "note": "Trailer published by Ravenscourt."
+        },
+        "local_media_page": "2022-06/Siege Survival- Gloria Victis/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835126/movie.293x165.jpg?t=1621342184",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167140/370418/e87ad10e1040f5d40ad5e7c23dbc457b1a7d0e0e/1750631518/hls_264_master.m3u8?t=1621342184"
+          },
+          {
+            "title": "Siege of Edring Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830803/movie.293x165.jpg?t=1618928373",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167140/362396/16aca792bee4c62744c4ce9a666bdf75dbb3a94e/1750631514/hls_264_master.m3u8?t=1618928373"
+          },
+          {
+            "title": "Gloria Victis: Siege Reveal Cinematic",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256778978/movie.293x165.jpg?t=1586193834",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1167140/273800/9f32322b5206bc1fac91675fcf22177431ea03a0/1750631511/hls_264_master.m3u8?t=1586193834"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1167140&cc=us&l=en"
+      }
+    },
+    {
+      "name": "I Am Fish",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1472560,
+      "release": {
+        "pc_release_date": "Sep 16, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Bossa Studios"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1472560/",
+        "steam_listing_url": "https://store.steampowered.com/app/1472560/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1472560/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "I Am Fish is a charming, physics-based adventure starring four intrepid fish friends, forcibly separated from their home in a pet shop fish tank. Swim, fly, roll and chomp your way to the open ocean in a bid for freedom and to re-unite once again.",
+        "source": "https://store.steampowered.com/app/1472560/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Adventure",
+        "Simulation",
+        "3D Platformer",
+        "Physics",
+        "Cartoon",
+        "Difficult",
+        "Cute",
+        "Precision Platformer",
+        "3D",
+        "Colorful",
+        "Fishing",
+        "Third Person"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1472560"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://gg.deals/game/i-am-fish/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 66,
+          "source": "https://www.dekudeals.com/items/i-am-fish"
+        },
+        "steam": {
+          "positive_percent": 75.7,
+          "review_count": 3025,
+          "positive_count": 2289,
+          "negative_count": 736,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1472560",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 77,
+            "review_count": 35,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1472560/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 6.5,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 14,
+          "source": "https://www.dekudeals.com/items/i-am-fish",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 106,
+        "steam_median_hours": 1.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1472560",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Effie",
+        "Blue Fire",
+        "Skully"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/I Am Fish",
+        "images": [
+          {
+            "path": "2022-06/I Am Fish/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/header.jpg?t=1780484387",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/capsule_231x87.jpg?t=1780484387",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/capsule_184x69.jpg?t=1780484387",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/ss_448c5e50d0f663660dceb92279f0480b1a55806b.1920x1080.jpg?t=1780484387",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/ss_30de2e5d50bcb4a0460f5ef6858019665b9bc8d9.1920x1080.jpg?t=1780484387",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/ss_0480024d03a454dbd12178b35b5b10e8619c83e1.1920x1080.jpg?t=1780484387",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/I Am Fish/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1472560/ss_1afa229bd43a56ddc114983fb6e2c824f1dd3c3d.1920x1080.jpg?t=1780484387",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "I Am Fish | Out Now Trailer | Curve Digital",
+          "video_id": "EqqTpOOEAK0",
+          "watch_url": "https://www.youtube.com/watch?v=EqqTpOOEAK0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/EqqTpOOEAK0",
+          "note": "Trailer published by Curve Games."
+        },
+        "local_media_page": "2022-06/I Am Fish/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolate trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256854603/movie.293x165.jpg?t=1633532608",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1472560/406769/454237bb1bed0bca8a31f2168c8a5117433a21c2/1750693012/hls_264_master.m3u8?t=1633532608"
+          },
+          {
+            "title": "I Am Fish Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851657/movie.293x165.jpg?t=1631800807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1472560/401465/696c870ab62aa5ee672875f1d6d0a5f78f045129/1750692972/hls_264_master.m3u8?t=1631800807"
+          },
+          {
+            "title": "IAF_DevDiary_V2",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256854473/movie.293x165.jpg?t=1633446111",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1472560/406498/845bded5084e1a1dd604da2fc653bc94dec243dd/1750693008/hls_264_master.m3u8?t=1633446111"
+          },
+          {
+            "title": "5278_IAF_August Trailer_4K_SFX_EN_Steam",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256847990/movie.293x165.jpg?t=1629806578",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1472560/394950/50af4516af47d094c115d1f500370f54fba98288/1750692902/hls_264_master.m3u8?t=1629806578"
+          },
+          {
+            "title": "5139_I Am Fish_Trailer_Steam store version EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836135/movie.293x165.jpg?t=1633532622",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1472560/372381/1156ef4b87b829c68e1534b5284058f87919fa1e/1750692888/hls_264_master.m3u8?t=1633532622"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1472560&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SUPERHOT: MIND CONTROL DELETE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 690040,
+      "release": {
+        "pc_release_date": "Jul 16, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SUPERHOT Team"
+        ],
+        "publishers": [
+          "SUPERHOT Team"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/690040/",
+        "steam_listing_url": "https://store.steampowered.com/app/690040/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/690040/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The long-awaited third game in the groundbreaking SUPERHOT franchise - MIND CONTROL DELETE gives you more insight into the world of SUPERHOT, more story, more signature gameplay. Keep dancing the slow-motion ballet of destruction for so much longer than ever before.",
+        "source": "https://store.steampowered.com/app/690040/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Time Manipulation",
+        "Action Roguelike",
+        "Bullet Time",
+        "Shooter",
+        "Action",
+        "Difficult",
+        "Experimental",
+        "Minimalist",
+        "First-Person",
+        "Puzzle",
+        "Stylized"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=690040"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/superhot-mind-control-delete?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/superhot-mind-control-delete"
+        },
+        "steam": {
+          "positive_percent": 85.1,
+          "review_count": 9307,
+          "positive_count": 7921,
+          "negative_count": 1386,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=690040",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 35,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/690040/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 12,
+          "completionist_hours": 14.5,
+          "source": "https://www.dekudeals.com/items/superhot-mind-control-delete",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 103,
+        "steam_median_hours": 1.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=690040",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "DEATHLOOP",
+        "Void Bastards",
+        "Roboquest"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-06/SUPERHOT- MIND CONTROL DELETE",
+        "images": [
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/header.jpg?t=1726508997",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/b2f19804e41edd4d9fdbe28bf60724e792abf95d/capsule_231x87.jpg?t=1726508997",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/b2f19804e41edd4d9fdbe28bf60724e792abf95d/capsule_184x69.jpg?t=1726508997",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/ss_2aa74cc135fcc68fca7d18cbcf5233a73fd6fa25.1920x1080.jpg?t=1726508997",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/ss_3534fce79a0dc8899451a081c2c9deae674e9b7d.1920x1080.jpg?t=1726508997",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/ss_ab67cbe1377e73eb7c0375f454c00d2f636cae3f.1920x1080.jpg?t=1726508997",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-06/SUPERHOT- MIND CONTROL DELETE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690040/ss_d1b37ceb67d8916a719fad1af842bc7a315dac00.1920x1080.jpg?t=1726508997",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "SUPERHOT: MIND CONTROL DELETE | Launch Trailer | Out Now",
+          "video_id": "rFAqvOASQrs",
+          "watch_url": "https://www.youtube.com/watch?v=rFAqvOASQrs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rFAqvOASQrs",
+          "note": "Trailer published by SUPERHOT."
+        },
+        "local_media_page": "2022-06/SUPERHOT- MIND CONTROL DELETE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "SUPERHOT: MIND CONTROL DELETE | Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791704/movie.293x165.jpg?t=1683786658",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690040/296502/c01a996e336b853bbad3f6b126160b77b202f91b/1750571143/hls_264_master.m3u8?t=1683786658"
+          },
+          {
+            "title": "SUPERHOT: MIND CONTROL DELETE | Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791702/movie.293x165.jpg?t=1683786662",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690040/296500/1e4d99b21191266d928d64c162bff338abab7ad9/1750571142/hls_264_master.m3u8?t=1683786662"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/e1NRV/humble-bundle-june-2022-humble-choice-31-includes-star-wars-squadron-origin-key",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=690040&cc=us&l=en"
+      }
+    }
+  ]
+}

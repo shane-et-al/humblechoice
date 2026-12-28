@@ -1,0 +1,2049 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-11",
+  "retrieved_on": "2026-12-27",
+  "game_count": 10,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2021/11/humble-choice-for-november-has-project-wingman-wrath-aeon-of-ruin-plus-more/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "SimpleRockets 2 was subsequently renamed Juno: New Origins."
+  ],
+  "games": [
+    {
+      "name": "Due Process",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 753650,
+      "release": {
+        "pc_release_date": "Nov 3, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": true
+      },
+      "credits": {
+        "developers": [
+          "Giant Enemy Crab"
+        ],
+        "publishers": [
+          "Giant Enemy Crab"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/753650/",
+        "steam_listing_url": "https://store.steampowered.com/app/753650/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/753650/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A PVP tactical FPS about PLANNING & EXECUTION. Sound strategy and good teamwork are essential for victory because new PROCEDURALLY-GENERATED MAPS are delivered every week. You'll face a new tactical challenge every round.",
+        "source": "https://store.steampowered.com/app/753650/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation",
+        "Strategy",
+        "Early Access"
+      ],
+      "steam_tags": [
+        "Early Access",
+        "Adventure",
+        "3D",
+        "Futuristic",
+        "Tactical",
+        "FPS",
+        "Cyberpunk",
+        "Team-Based",
+        "PvP",
+        "Simulation",
+        "Multiplayer",
+        "eSports"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=753650"
+        },
+        "controller_support": null,
+        "features": [
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Cloud"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 83.0,
+          "review_count": 6563,
+          "positive_count": 5449,
+          "negative_count": 1114,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=753650",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/due-process/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 108,
+        "steam_median_hours": 1.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=753650",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Winter",
+        "Red Solstice 2: Survivors",
+        "Ghostrunner"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Due Process",
+        "images": [
+          {
+            "path": "2021-11/Due Process/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/header.jpg?t=1774098752",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/capsule_231x87.jpg?t=1774098752",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/capsule_184x69.jpg?t=1774098752",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/ss_fd8868c3c05486c633dc3e9977d55b39b50fe801.1920x1080.jpg?t=1774098752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/ss_69a3b90a305cbf09df9a3c50158cbdfe96231fcb.1920x1080.jpg?t=1774098752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/ss_fb5754d32f69dadb1e2e3ad2e0ba646786b1f37a.1920x1080.jpg?t=1774098752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Due Process/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753650/ss_c3c5609e4fe5c0ed1bf9efa61d9d9e7f117af73d.1920x1080.jpg?t=1774098752",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "DUE PROCESS | Early Access Launch Trailer",
+          "video_id": "gJdI0_lncq0",
+          "watch_url": "https://www.youtube.com/watch?v=gJdI0_lncq0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gJdI0_lncq0",
+          "note": "Trailer published by Due Process."
+        },
+        "local_media_page": "2021-11/Due Process/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Due Process | EA Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256806661/movie.293x165.jpg?t=1603812806",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/753650/322097/f53432369855d76fbc5adb2ae415467b0224608b/1751140232/hls_264_master.m3u8?t=1603812806"
+          },
+          {
+            "title": "Due Process | KILLDOME USA",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822982/movie.293x165.jpg?t=1613692291",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/753650/348870/f372d5504a5c2f7a1c1213565e864f44353de9d2/1751140234/hls_264_master.m3u8?t=1613692291"
+          },
+          {
+            "title": "Due Process | SecuBank",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856851/movie.293x165.jpg?t=1634837274",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/753650/410796/08ef557809fed27a2d29dd4346d80666fc664264/1751140236/hls_264_master.m3u8?t=1634837274"
+          },
+          {
+            "title": "Due Process | Gunplay 3.0",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256844671/movie.293x165.jpg?t=1634837281",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/753650/388731/7fc7a71ffd92826888ce379e437f3c1bee93b6c5/1751140234/hls_264_master.m3u8?t=1634837281"
+          },
+          {
+            "title": "Due Process | Beta Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256797567/movie.293x165.jpg?t=1608228050",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/753650/306370/23d085b6eba5584f03cda80004d202db572495df/1751140231/hls_264_master.m3u8?t=1608228050"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=753650&cc=us&l=en"
+      }
+    },
+    {
+      "name": "House Flipper",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 613100,
+      "release": {
+        "pc_release_date": "May 17, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Empyrean"
+        ],
+        "publishers": [
+          "Frozen District",
+          "PlayWay S.A."
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/613100/",
+        "steam_listing_url": "https://store.steampowered.com/app/613100/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/613100/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "House Flipper is a unique chance to become a one-man renovation crew. Buy, repair and remodel devastated houses. Give them a second life and sell them at a profit!",
+        "source": "https://store.steampowered.com/app/613100/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Massively Multiplayer",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Cleaning",
+        "Simulation",
+        "Design & Illustration",
+        "Singleplayer",
+        "Multiplayer",
+        "Building",
+        "Relaxing",
+        "Sandbox",
+        "Casual",
+        "Decorating",
+        "Immersive Sim",
+        "Education"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=613100"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 67,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/house-flipper?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 62,
+          "source": "https://www.dekudeals.com/items/house-flipper"
+        },
+        "steam": {
+          "positive_percent": 94.0,
+          "review_count": 93347,
+          "positive_count": 87746,
+          "negative_count": 5601,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=613100",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 93,
+            "review_count": 459,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/613100/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13,
+          "main_plus_extras_hours": 27.5,
+          "completionist_hours": 50,
+          "source": "https://www.dekudeals.com/items/house-flipper",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 399,
+        "steam_median_hours": 6.65,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=613100",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "PC Building Simulator",
+        "Planet Coaster",
+        "SimpleRockets 2 (Juno: New Origins)"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/House Flipper",
+        "images": [
+          {
+            "path": "2021-11/House Flipper/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/6cee40fe293f0bab47534e78bcda64487902efc1/header.jpg?t=1797367252",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/446e6c6faa35dd9303ae58753b532bdb4ff42960/capsule_231x87.jpg?t=1797367252",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/446e6c6faa35dd9303ae58753b532bdb4ff42960/capsule_184x69.jpg?t=1797367252",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_66b4628cedb499f8c72661125cc9c800eef17ae1.1920x1080.jpg?t=1797367252",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_3f556347267bfb571fbdba2eca76a83888570682.1920x1080.jpg?t=1797367252",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_47c2f0a7765e97ff531acac0be7481eaf0084d8f.1920x1080.jpg?t=1797367252",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/House Flipper/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_d60e717912e65c85243393552c96b96efe949d96.1920x1080.jpg?t=1797367252",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "House Flipper - Launch Trailer | PS4",
+          "video_id": "qhgdPcXoUko",
+          "watch_url": "https://www.youtube.com/watch?v=qhgdPcXoUko",
+          "embed_url": "https://www.youtube-nocookie.com/embed/qhgdPcXoUko",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-11/House Flipper/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "House Flipper Gameplay Trailer - 2023",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256961093/movie.293x165.jpg?t=1690812063",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/613100/592605/0e44f06dd7e7b76bdcfb241c5df76a967616c498/1750836156/hls_264_master.m3u8?t=1690812063"
+          },
+          {
+            "title": "Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256720507/movie.293x165.jpg?t=1683110261",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/613100/169429/59e7a5e88e81ceebe8897876ffaf538dbd94048a/1750562500/hls_264_master.m3u8?t=1683110261"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=613100&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Project Wingman",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 895870,
+      "release": {
+        "pc_release_date": "Dec 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sector D2"
+        ],
+        "publishers": [
+          "Sector D2",
+          "Balor Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/895870/",
+        "steam_listing_url": "https://store.steampowered.com/app/895870/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 12.49,
+        "source": "https://store.steampowered.com/app/895870/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Project Wingman is a flight action game that lets you take the seat of advanced fighter jets and become a true ace. Fight in various missions and gamemodes ranging from intense aerial dogfights to large scale ground assault in an alternate scorched earth setting.",
+        "source": "https://store.steampowered.com/app/895870/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Flight",
+        "Action",
+        "Military",
+        "War",
+        "Indie",
+        "Singleplayer",
+        "Arcade",
+        "VR",
+        "Great Soundtrack",
+        "Simulation",
+        "Controller",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=895870"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "VR Supported",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 75,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/project-wingman?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/project-wingman"
+        },
+        "steam": {
+          "positive_percent": 94.0,
+          "review_count": 19191,
+          "positive_count": 18049,
+          "negative_count": 1142,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=895870",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 91,
+            "review_count": 259,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/895870/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 15.5,
+          "completionist_hours": 44.5,
+          "source": "https://www.dekudeals.com/items/project-wingman",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 450,
+        "steam_median_hours": 7.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=895870",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "STAR WARS™: Squadrons",
+        "Bee Simulator",
+        "Möbius Front '83"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Project Wingman",
+        "images": [
+          {
+            "path": "2021-11/Project Wingman/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/header.jpg?t=1773695705",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/capsule_231x87.jpg?t=1773695705",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/capsule_184x69.jpg?t=1773695705",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/ss_a198aed40e8109bc44144a7aa693fc167d2b7487.1920x1080.jpg?t=1773695705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/ss_0c3c1e3d9f6365b4545920512feb7113110caeef.1920x1080.jpg?t=1773695705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/ss_2cc7e34fa8efc4bb4d4a5a385ac8d69c37941335.1920x1080.jpg?t=1773695705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Project Wingman/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895870/ss_23a41b7a931ebcc2e3c916ddf3fe69adc854cac9.1920x1080.jpg?t=1773695705",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Project Wingman | Launch Trailer",
+          "video_id": "rc6S4H7SspA",
+          "watch_url": "https://www.youtube.com/watch?v=rc6S4H7SspA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rc6S4H7SspA",
+          "note": "Trailer published by ID@XBOX."
+        },
+        "local_media_page": "2021-11/Project Wingman/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Project Wingman - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256811731/movie.293x165.jpg?t=1606847174",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895870/330457/b653e2a65dab229a6aacce64fa2b48d80b929a1e/1750594551/hls_264_master.m3u8?t=1606847174"
+          },
+          {
+            "title": "Project Wingman - Gamescom 2020 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256799304/movie.293x165.jpg?t=1598927321",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895870/309240/0c504dd6614ff13479f6e7dcc4f8aca69aec507d/1750594538/hls_264_master.m3u8?t=1598927321"
+          },
+          {
+            "title": "Project Wingman - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789169/movie.293x165.jpg?t=1592163822",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/895870/292270/b35616cf0029636841a8c282843088930620aae4/1750594523/hls_264_master.m3u8?t=1592163822"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=895870&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Wingspan",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1054490,
+      "release": {
+        "pc_release_date": "Sep 17, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Monster Couch"
+        ],
+        "publishers": [
+          "Monster Couch",
+          "Stonemaier Games",
+          "indienova"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1054490/",
+        "steam_listing_url": "https://store.steampowered.com/app/1054490/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1054490/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Wingspan is a relaxing, award-winning strategy card game about birds for 1 to 5 players. Each bird you play extends a chain of powerful combinations in one of your three habitats. Your goal is to discover and attract the best birds to your network of wildlife preserves.",
+        "source": "https://store.steampowered.com/app/1054490/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Building",
+        "Board Game",
+        "Card Game",
+        "Strategy",
+        "Relaxing",
+        "Nature",
+        "Wholesome",
+        "Casual",
+        "Tabletop",
+        "Turn-Based Strategy",
+        "Cute",
+        "PvP"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1054490"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Custom Volume Controls",
+          "Mouse Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Steam Leaderboards",
+          "Steam Turn Notifications",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 84,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wingspan?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/wingspan"
+        },
+        "steam": {
+          "positive_percent": 94.8,
+          "review_count": 10028,
+          "positive_count": 9502,
+          "negative_count": 526,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1054490",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 89,
+            "review_count": 259,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1054490/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 11.5,
+          "completionist_hours": 76.5,
+          "source": "https://www.dekudeals.com/items/wingspan",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 197,
+        "steam_median_hours": 3.28,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1054490",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Nowhere Prophet",
+        "Chess Ultra",
+        "Tabletop Playground"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Wingspan",
+        "images": [
+          {
+            "path": "2021-11/Wingspan/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/header.jpg?t=1793267658",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/573ceea5fe51726012c42da425d3e120917be51a/capsule_231x87.jpg?t=1793267658",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/573ceea5fe51726012c42da425d3e120917be51a/capsule_184x69.jpg?t=1793267658",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/ss_1b94d6aaf9550715516a0f28a5cfcb76d48cf367.1920x1080.jpg?t=1793267658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/ss_513e0c6f6d0a185b3673884df1fe6246f9df4be1.1920x1080.jpg?t=1793267658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/ss_a3d342ed702b9872a9dd01f9e99054645bb5733d.1920x1080.jpg?t=1793267658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Wingspan/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/ss_d8003fd0fbd5f3a558b05098346ad50f2ff7757e.1920x1080.jpg?t=1793267658",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wingspan - Launch Date Reveal Trailer | PS5 & PS4 Games",
+          "video_id": "aSMtpPNv8nU",
+          "watch_url": "https://www.youtube.com/watch?v=aSMtpPNv8nU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aSMtpPNv8nU",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-11/Wingspan/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "British Birds & Season Pass Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257362257/5b0d57c5b49d925d8680a0d9bfde53adac1a6285/movie_600x337.jpg?t=1781858915",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054490/1736739858/8185e39cbdb878fa7a99c9f8d302023bcc98fe56/1781858535/hls_264_master.m3u8?t=1781858915"
+          },
+          {
+            "title": "ReworkedTrailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903769/movie.293x165.jpg?t=1662037615",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054490/492713/79a54ec804fe028216d3dd71d6b9e5ab1fde42f8/1750610081/hls_264_master.m3u8?t=1662037615"
+          },
+          {
+            "title": "Wingspan: Asia Expansion Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257157360/8252ac17c646df692bde43c38da122c8581785d6/movie_600x337.jpg?t=1750075214",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054490/983080275/0a3d1f896ba0e49979e1a9613e4a6edd400ba799/1750610100/hls_264_master.m3u8?t=1750075214"
+          },
+          {
+            "title": "Launch trailer oceania",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256989894/movie.293x165.jpg?t=1702989010",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1054490/642171/cb003ee036325d4dd7d007a77dbff6f43ba8c8ca/1750610085/hls_264_master.m3u8?t=1702989010"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1054490&cc=us&l=en"
+      }
+    },
+    {
+      "name": "BPM: BULLETS PER MINUTE",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1286350,
+      "release": {
+        "pc_release_date": "Sep 15, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Awe Interactive"
+        ],
+        "publishers": [
+          "Awe Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1286350/",
+        "steam_listing_url": "https://store.steampowered.com/app/1286350/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1286350/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "BPM is a rhythm-action FPS rogue-like where you must shoot, jump and dodge to the beat of an epic rock soundtrack. Delve into a randomly generated dungeon where one missed note can lead to your death. Gain game-changing abilities and loot powerful weaponry to defeat your ancient enemy: Nidhogg.",
+        "source": "https://store.steampowered.com/app/1286350/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Rhythm",
+        "Rogue-like",
+        "Action",
+        "Indie",
+        "Shooter",
+        "Adventure",
+        "Action Roguelike",
+        "Music",
+        "Great Soundtrack",
+        "Rock Music",
+        "Difficult"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1286350"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 74,
+          "platform": "PC",
+          "source": "https://gg.deals/game/bpm-bullets-per-minute/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/bpm-bullets-per-minute"
+        },
+        "steam": {
+          "positive_percent": 91.8,
+          "review_count": 9619,
+          "positive_count": 8834,
+          "negative_count": 785,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1286350",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 17,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1286350/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 93,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 11,
+          "completionist_hours": 40,
+          "source": "https://www.dekudeals.com/items/bpm-bullets-per-minute",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 253,
+        "steam_median_hours": 4.22,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1286350",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Beat Hazard 2",
+        "Everhood",
+        "Void Bastards"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/BPM- BULLETS PER MINUTE",
+        "images": [
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/header.jpg?t=1667228772",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/capsule_231x87.jpg?t=1667228772",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/capsule_184x69.jpg?t=1667228772",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/ss_1ea80f173a9c2a7881d46a2a277f2839ce644193.1920x1080.jpg?t=1667228772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/ss_4bb27e9c468fe6c3b241859737b03ee199b1ca68.1920x1080.jpg?t=1667228772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/ss_0a33fd48f1828324241d2f9a02600c207832025a.1920x1080.jpg?t=1667228772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/BPM- BULLETS PER MINUTE/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286350/ss_e2d17ba5745d00e41065aa145bea60e6f8a663e2.1920x1080.jpg?t=1667228772",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "BPM: Bullets Per Minute - Launch Trailer | PS4",
+          "video_id": "v2SGSVY0dws",
+          "watch_url": "https://www.youtube.com/watch?v=v2SGSVY0dws",
+          "embed_url": "https://www.youtube-nocookie.com/embed/v2SGSVY0dws",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-11/BPM- BULLETS PER MINUTE/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783829/movie.293x165.jpg?t=1588262796",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1286350/282446/0dffd25e7312ca4041cc7a88fae6084ee54f1d87/1750666734/hls_264_master.m3u8?t=1588262796"
+          },
+          {
+            "title": "BPM Overdrive Content Update",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256821183/movie.293x165.jpg?t=1612548443",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1286350/345855/6af3812fbb1d95af27de1e13ad2a9983d54b3a1d/1750666735/hls_264_master.m3u8?t=1612548443"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1286350&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Turnip Boy Commits Tax Evasion",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1205450,
+      "release": {
+        "pc_release_date": "Apr 22, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Snoozy Kazoo"
+        ],
+        "publishers": [
+          "Graffiti Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1205450/",
+        "steam_listing_url": "https://store.steampowered.com/app/1205450/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1205450/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Play as an adorable yet trouble-making turnip. Avoid paying taxes, solve plantastic puzzles, harvest crops and battle massive beasts all in a journey to tear down a corrupt vegetable government!",
+        "source": "https://store.steampowered.com/app/1205450/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Exploration",
+        "Puzzle",
+        "RPG",
+        "Top-Down",
+        "Funny",
+        "Cute",
+        "Psychological Horror",
+        "Story Rich",
+        "Action",
+        "Comedy",
+        "2D",
+        "Casual"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1205450"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/turnip-boy-commits-tax-evasion?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/turnip-boy-commits-tax-evasion"
+        },
+        "steam": {
+          "positive_percent": 95.0,
+          "review_count": 9933,
+          "positive_count": 9435,
+          "negative_count": 498,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1205450",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 95,
+            "review_count": 60,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1205450/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 94,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": 2.5,
+          "completionist_hours": 3.5,
+          "source": "https://www.dekudeals.com/items/turnip-boy-commits-tax-evasion",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 91,
+        "steam_median_hours": 1.52,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1205450",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Yuppie Psycho",
+        "Smile For Me",
+        "Carto"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Turnip Boy Commits Tax Evasion",
+        "images": [
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/header.jpg?t=1791332191",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/capsule_231x87.jpg?t=1791332191",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/capsule_184x69.jpg?t=1791332191",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/ss_d2223475a9f1a9fcfca9d8f723c326db6fc02360.1920x1080.jpg?t=1791332191",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/ss_d92fbab485ac5314981052c03620a339dc22f21a.1920x1080.jpg?t=1791332191",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/ss_41c3aaf2c787b050845cba3593829e4537d7f381.1920x1080.jpg?t=1791332191",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Turnip Boy Commits Tax Evasion/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205450/ss_16b2e9d5a6e7eb2365315e2fcaca1d1acab149a8.1920x1080.jpg?t=1791332191",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Turnip Boy Commits Tax Evasion Launch Trailer",
+          "video_id": "ET__b6HXZD0",
+          "watch_url": "https://www.youtube.com/watch?v=ET__b6HXZD0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ET__b6HXZD0",
+          "note": "Trailer published by Graffiti Games."
+        },
+        "local_media_page": "2021-11/Turnip Boy Commits Tax Evasion/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Sunset Station",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256848027/movie.293x165.jpg?t=1629991632",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205450/395045/4161b0c6cdb757547e3affc0d057fa1cf07b677c/1751203958/hls_264_master.m3u8?t=1629991632"
+          },
+          {
+            "title": "Launch",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832074/movie.293x165.jpg?t=1619296042",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205450/364684/ac2f16ee6205369f3c382a0267fa6729250073df/1751203954/hls_264_master.m3u8?t=1619296042"
+          },
+          {
+            "title": "MIX NEXT Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804876/movie.293x165.jpg?t=1602713407",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1205450/319164/4a826af18d7280196312816f895d394ef4c19e4a/1751203948/hls_264_master.m3u8?t=1602713407"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1205450&cc=us&l=en"
+      }
+    },
+    {
+      "name": "SimpleRockets 2 (Juno: New Origins)",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 870200,
+      "release": {
+        "pc_release_date": "Jan 26, 2023",
+        "publication_year": 2023,
+        "original_publication_year": 2023,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Jundroo, LLC"
+        ],
+        "publishers": [
+          "Jundroo, LLC"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/870200/",
+        "steam_listing_url": "https://store.steampowered.com/app/870200/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/870200/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Bring to life anything you can imagine from rockets and airplanes to cars and more. Automate them with a visual programming language. Explore 3D planets and make your own. Share your creations online. Complete contracts, conquer milestones, and unlock technology in the newly added Career Mode.",
+        "source": "https://store.steampowered.com/app/870200/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Building",
+        "Science",
+        "Space Sim",
+        "Programming",
+        "Flight",
+        "Education",
+        "Base-Building",
+        "Sandbox",
+        "Physics",
+        "Realistic",
+        "Space",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=870200"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 90.0,
+          "review_count": 3132,
+          "positive_count": 2820,
+          "negative_count": 312,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=870200",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 94,
+            "review_count": 35,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/870200/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 92,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 26,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/juno-new-origins/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 63,
+        "steam_median_hours": 1.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=870200",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Rover Mechanic Simulator",
+        "Main Assembly",
+        "Size Matters"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/SimpleRockets 2 (Juno- New Origins)",
+        "images": [
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/header.jpg?t=1794945132",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/capsule_231x87.jpg?t=1794945132",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/capsule_184x69.jpg?t=1794945132",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/ss_964fd3e9df4c82f8062ab96e0313b80454fcf331.1920x1080.jpg?t=1794945132",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/9037fe9add635058f9770177f7f9b2435bdef426/ss_9037fe9add635058f9770177f7f9b2435bdef426.1920x1080.jpg?t=1794945132",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/ss_89bc31eee127040af0e4fbc3b059e1e52f6993dd.1920x1080.jpg?t=1794945132",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/SimpleRockets 2 (Juno- New Origins)/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870200/fa9c3f4aa037abb8fa21711606dd44663f1d7b86/ss_fa9c3f4aa037abb8fa21711606dd44663f1d7b86.1920x1080.jpg?t=1794945132",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Juno: New Origins Launch Trailer",
+          "video_id": "i2TRFGGtLig",
+          "watch_url": "https://www.youtube.com/watch?v=i2TRFGGtLig",
+          "embed_url": "https://www.youtube-nocookie.com/embed/i2TRFGGtLig",
+          "note": "Trailer published by Jundroo."
+        },
+        "local_media_page": "2021-11/SimpleRockets 2 (Juno- New Origins)/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Juno: New Origins Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256926047/movie.293x165.jpg?t=1699902358",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/870200/531065/bf6a626a118e679dec6370e76fda736e59925bdc/1750591863/hls_264_master.m3u8?t=1699902358"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=870200&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Timelie",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1150950,
+      "release": {
+        "pc_release_date": "May 20, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Urnique Studio"
+        ],
+        "publishers": [
+          "Urnique Studio"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1150950/",
+        "steam_listing_url": "https://store.steampowered.com/app/1150950/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 8.99,
+        "source": "https://store.steampowered.com/app/1150950/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Timelie is a stealth puzzle adventure, where you control time like a media player. Perceive future events to plan your escape strategy from the past, sneak an enemy, and manipulate time through this companionship journey of a mysterious cat and a little girl with a precognitive power.",
+        "source": "https://store.steampowered.com/app/1150950/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Puzzle",
+        "Puzzle Platformer",
+        "Female Protagonist",
+        "Time Manipulation",
+        "Isometric",
+        "Cute",
+        "Singleplayer",
+        "Point & Click",
+        "Indie",
+        "Relaxing",
+        "Atmospheric",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1150950"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/timelie?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 79,
+          "source": "https://www.dekudeals.com/items/timelie"
+        },
+        "steam": {
+          "positive_percent": 95.5,
+          "review_count": 1790,
+          "positive_count": 1709,
+          "negative_count": 81,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1150950",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 7,
+          "source": "https://www.dekudeals.com/items/timelie",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 93,
+        "steam_median_hours": 1.55,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1150950",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "TOHU",
+        "Carto",
+        "SUPERHOT: MIND CONTROL DELETE"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Timelie",
+        "images": [
+          {
+            "path": "2021-11/Timelie/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/header.jpg?t=1669958187",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/capsule_231x87.jpg?t=1669958187",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/capsule_184x69.jpg?t=1669958187",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/ss_31d52aeb891ef0c8016bfd903b8734a66ea86807.1920x1080.jpg?t=1669958187",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/ss_9a1b89c58d9b154f843fc6664602dcb0605b3d0b.1920x1080.jpg?t=1669958187",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/ss_2793ec63baa51d3816b4a97e3472341f9a7432ab.1920x1080.jpg?t=1669958187",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Timelie/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150950/ss_206fc68a63e0188633df3563b88de62ab45926b3.1920x1080.jpg?t=1669958187",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Timelie - Launch Trailer | PC",
+          "video_id": "GfAORIS3Dqg",
+          "watch_url": "https://www.youtube.com/watch?v=GfAORIS3Dqg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/GfAORIS3Dqg",
+          "note": "Trailer published by Urnique Studio."
+        },
+        "local_media_page": "2021-11/Timelie/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Timelie - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791578/movie.293x165.jpg?t=1593714047",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150950/296286/20f7e4798660daf6bf40118659c17547700bb7b7/1751195741/hls_264_master.m3u8?t=1593714047"
+          },
+          {
+            "title": "Timelie - Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784074/movie.293x165.jpg?t=1589567603",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150950/282865/f124fc5dd1500d33b751e3564d6fb61af14a78dd/1751195736/hls_264_master.m3u8?t=1589567603"
+          },
+          {
+            "title": "Timelie - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256785608/movie.293x165.jpg?t=1589567612",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150950/286214/5e944f21c66a53100e7a87fd8d5e70f431ddc749/1751195740/hls_264_master.m3u8?t=1589567612"
+          },
+          {
+            "title": "Timelie - Gameplay Video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256779597/movie.293x165.jpg?t=1589567628",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1150950/274981/edb1f0def882264ac11e2651041b55cb0f2b288e/1751195736/hls_264_master.m3u8?t=1589567628"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1150950&cc=us&l=en"
+      }
+    },
+    {
+      "name": "WRATH: Aeon of Ruin",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1000410,
+      "release": {
+        "pc_release_date": "Feb 27, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "KillPixel Games",
+          "Slipgate Ironworks"
+        ],
+        "publishers": [
+          "3D Realms",
+          "Fulqrum Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1000410/",
+        "steam_listing_url": "https://store.steampowered.com/app/1000410/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 3.74,
+        "source": "https://store.steampowered.com/app/1000410/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Blast, slice and shred through your enemies in this hardcore FPS inspired by the icons of the '90s, powered by the legendary Quake-1 Tech. Taking place in a realm left to rot, take up arms, unearth long-forgotten secrets and hunt down the Guardians of the Old World.",
+        "source": "https://store.steampowered.com/app/1000410/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Action",
+        "Boomer Shooter",
+        "FPS",
+        "Retro",
+        "Violent",
+        "Gore",
+        "Old School",
+        "First-Person",
+        "Shooter",
+        "Horror",
+        "Arena Shooter",
+        "Singleplayer"
+      ],
+      "operating_systems": [
+        "windows",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1000410"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/wrath-aeon-of-ruin?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/wrath"
+        },
+        "steam": {
+          "positive_percent": 75.1,
+          "review_count": 1994,
+          "positive_count": 1498,
+          "negative_count": 496,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1000410",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 63,
+            "review_count": 19,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1000410/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 18,
+          "completionist_hours": 35,
+          "source": "https://www.dekudeals.com/items/wrath",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 210,
+        "steam_median_hours": 3.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1000410",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Project Warlock",
+        "Forgive Me Father",
+        "Turok"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/WRATH- Aeon of Ruin",
+        "images": [
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/header.jpg?t=1760693677",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/capsule_231x87.jpg?t=1760693677",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/capsule_184x69.jpg?t=1760693677",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/ss_120dad19c104c03e907de65631c07e93c0a33f57.1920x1080.jpg?t=1760693677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/ss_3bde284abbdafa186b0be8b8fcaa1e3c6d76ea40.1920x1080.jpg?t=1760693677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/ss_e2caa831925864698c5b7f6909cb356864b5e94a.1920x1080.jpg?t=1760693677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/WRATH- Aeon of Ruin/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1000410/ss_204e3cf48930d62c3549dbbeaa022b2a1f388d3f.1920x1080.jpg?t=1760693677",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Wrath: Aeon of Ruin - Launch Trailer | PS5 & PS4 Games",
+          "video_id": "6x97Bzoz3xM",
+          "watch_url": "https://www.youtube.com/watch?v=6x97Bzoz3xM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6x97Bzoz3xM",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-11/WRATH- Aeon of Ruin/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "WRATH Full launch trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257004115/movie.293x165.jpg?t=1709061802",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1000410/667853/de94fba23e66f100d3de7e5977af86b74991b296/1751174524/hls_264_master.m3u8?t=1709061802"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1000410&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Möbius Front '83",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 971160,
+      "release": {
+        "pc_release_date": "Nov 5, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Zachtronics"
+        ],
+        "publishers": [
+          "Zachtronics"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/971160/",
+        "steam_listing_url": "https://store.steampowered.com/app/971160/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/971160/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Defend America from an alternate-universe America using state-of-the-art 1980s military hardware in this intricate and tactical turn-based strategy game.",
+        "source": "https://store.steampowered.com/app/971160/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Turn-Based Tactics",
+        "Military",
+        "Wargame",
+        "Cold War",
+        "Hex Grid",
+        "Sci-fi",
+        "Alternate History",
+        "War",
+        "1980s",
+        "Story Rich",
+        "Tactical",
+        "Turn-Based Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=971160"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 74.5,
+          "review_count": 330,
+          "positive_count": 246,
+          "negative_count": 84,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=971160",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 17,
+          "main_plus_extras_hours": 22,
+          "completionist_hours": 31,
+          "source": "https://isthereanydeal.com/game/mobius-front-83/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 118,
+        "steam_median_hours": 1.97,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=971160",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Warhammer 40,000: Gladius - Relics of War",
+        "Bad North: Jotunn Edition",
+        "XCOM® 2"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-11/Möbius Front '83",
+        "images": [
+          {
+            "path": "2021-11/Möbius Front '83/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/header.jpg?t=1667071753",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/capsule_231x87.jpg?t=1667071753",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/capsule_184x69.jpg?t=1667071753",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/ss_cce52182efac8e2b298ea18596a561cedc9ca4ae.1920x1080.jpg?t=1667071753",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/ss_c2d6a5aa70f905ff8cfd626fa6eb60f34f4d6e7f.1920x1080.jpg?t=1667071753",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/ss_488af4895dcce792673e9f043e443ab3b860f5e4.1920x1080.jpg?t=1667071753",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-11/Möbius Front '83/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971160/ss_a14961e8715a55587e8ce416574a894a483d90af.1920x1080.jpg?t=1667071753",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Möbius Front '83, by Zachtronics",
+          "video_id": "ivN7txHWoOI",
+          "watch_url": "https://www.youtube.com/watch?v=ivN7txHWoOI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ivN7txHWoOI",
+          "note": "Trailer published by Zachtronics."
+        },
+        "local_media_page": "2021-11/Möbius Front '83/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Möbius Front '83 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256802905/movie.293x165.jpg?t=1603730639",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/971160/315597/d9231cca3b8b04843267d228a2f8ded77350f3bc/1751170392/hls_264_master.m3u8?t=1603730639"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/K0rJ9/humble-bundle-november-2021-humble-choice-24",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=971160&cc=us&l=en"
+      }
+    }
+  ]
+}

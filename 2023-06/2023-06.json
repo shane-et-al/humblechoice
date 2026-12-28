@@ -1,0 +1,1702 @@
+{
+  "schema_version": "1.0",
+  "month": "2023-06",
+  "retrieved_on": "2026-12-26",
+  "game_count": 8,
+  "notes": [
+    "Lineup cross-check https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/",
+    "Temporary subscriptions and non-game offers excluded. Prices are in USD at retrieval. Historical Steam percentages come from launch coverage. Null indicates unavailable or unverified information.",
+    "Original publication year refers to the first full release of this version. Steam data covers the Steam edition.",
+    "Remnant Complete Edition includes two expansions and a bonus cosmetic. https://steamdb.info/sub/538496/apps/",
+    "Turbo Golf Racing was in early access when bundled. Release information reflects version 1.0.",
+    "Meeple Station uses Steam store reviews and a screenshot slideshow. No official YouTube trailer was verified."
+  ],
+  "games": [
+    {
+      "name": "Ghostwire: Tokyo",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1475810,
+      "release": {
+        "pc_release_date": "Mar 24, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Tango Gameworks"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1475810/",
+        "steam_listing_url": "https://store.steampowered.com/app/1475810/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 14.99,
+        "source": "https://store.steampowered.com/app/1475810/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Tokyo's population has vanished, and deadly supernatural forces prowl the streets. Use an arsenal of elemental abilities to unravel the truth behind the disappearance and save Tokyo.",
+        "source": "https://store.steampowered.com/app/1475810/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "Singleplayer",
+        "Open World",
+        "Supernatural",
+        "First-Person",
+        "Horror",
+        "Action-Adventure",
+        "Action",
+        "Story Rich",
+        "Atmospheric",
+        "Surreal",
+        "Lore-Rich",
+        "Mystery"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1475810"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/ghostwire-tokyo?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/ghostwire-tokyo"
+        },
+        "steam": {
+          "positive_percent": 83.6,
+          "review_count": 13302,
+          "positive_count": 11124,
+          "negative_count": 2178,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1475810",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 84,
+            "review_count": 92,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1475810/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 81,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 11.5,
+          "main_plus_extras_hours": 23,
+          "completionist_hours": 42.5,
+          "source": "https://www.dekudeals.com/items/ghostwire-tokyo",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 481,
+        "steam_median_hours": 8.02,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1475810",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Control",
+        "The Evil Within 2",
+        "Prey"
+      ],
+      "similar_games_source": "Editorial recommendations based on supernatural first-person exploration.",
+      "media": {
+        "directory": "2023-06/Ghostwire- Tokyo",
+        "images": [
+          {
+            "path": "2023-06/Ghostwire- Tokyo/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/header.jpg?t=1750779600",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/capsule_231x87.jpg?t=1750779600",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/capsule_184x69.jpg?t=1750779600",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_67c79411e5b14f370cefce560e84553027d210db.1920x1080.jpg?t=1750779600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_b62b51519d10a281d2d97a636e6952005b65fa32.1920x1080.jpg?t=1750779600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_eb2642ee902c4a34db5489fec084d1ee6db78105.1920x1080.jpg?t=1750779600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Ghostwire- Tokyo/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1475810/ss_c360bb24b6eee9ab0b313b512530c32ebebc19b5.1920x1080.jpg?t=1750779600",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Ghostwire Tokyo - Official Launch Trailer | State of Play",
+          "video_id": "1iSkFk67_do",
+          "watch_url": "https://www.youtube.com/watch?v=1iSkFk67_do",
+          "embed_url": "https://www.youtube-nocookie.com/embed/1iSkFk67_do"
+        },
+        "local_media_page": "2023-06/Ghostwire- Tokyo/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Deep Dive - Spiders Thread EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940816/movie.293x165.jpg?t=1681311601",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1475810/557327/69decaedcf3a881cd6da7a0e37051c14d130933e/1750693216/hls_264_master.m3u8?t=1681311601"
+          },
+          {
+            "title": "Spiders Thread EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256940628/movie.293x165.jpg?t=1681258413",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1475810/556977/e85663814aab9a0f4857dffc6daa45018132debf/1750693209/hls_264_master.m3u8?t=1681258413"
+          },
+          {
+            "title": "Accolade Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256879292/movie.293x165.jpg?t=1648166731",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1475810/449733/04292c8c7144d1cb9e378c3817b4def3ffe41af3/1750693203/hls_264_master.m3u8?t=1648166731"
+          },
+          {
+            "title": "Hannya Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256871508/movie.293x165.jpg?t=1643929088",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1475810/436103/f03a9b84e76b76f5291322ed7ea322499e9ec1e0/1750693187/hls_264_master.m3u8?t=1643929088"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1475810&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Remnant: From the Ashes",
+      "edition": "Complete Edition",
+      "included_dlc": [
+        {
+          "name": "Swamps of Corsus",
+          "storefront_url": "https://store.steampowered.com/app/1245150/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Subject 2923",
+          "storefront_url": "https://store.steampowered.com/app/1344680/",
+          "regular_price_usd": 9.99
+        },
+        {
+          "name": "Bomber Hat",
+          "storefront_url": "https://store.steampowered.com/app/1147300/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 617290,
+      "release": {
+        "pc_release_date": "Aug 19, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gunfire Games"
+        ],
+        "publishers": [
+          "Arc Games",
+          "THQ Nordic"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/617290/",
+        "steam_listing_url": "https://store.steampowered.com/app/617290/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 7.99,
+        "source": "https://store.steampowered.com/app/617290/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The world has been thrown into chaos by an ancient evil from another dimension. As one of the last remnants of humanity, you must set out alone or alongside up to two other survivors to face down hordes of deadly enemies to try to carve a foothold, rebuild, and retake what was lost.",
+        "source": "https://store.steampowered.com/app/617290/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Souls-like",
+        "Action",
+        "Co-op",
+        "RPG",
+        "Adventure",
+        "Third-Person Shooter",
+        "Multiplayer",
+        "Online Co-Op",
+        "Shooter",
+        "Post-apocalyptic",
+        "Survival",
+        "Difficult"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=617290"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/remnant-from-the-ashes?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/remnant-from-the-ashes"
+        },
+        "steam": {
+          "positive_percent": 84.6,
+          "review_count": 47847,
+          "positive_count": 40475,
+          "negative_count": 7372,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=617290",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 168,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/617290/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 13.5,
+          "main_plus_extras_hours": 21,
+          "completionist_hours": 60,
+          "source": "https://www.dekudeals.com/items/remnant-from-the-ashes",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 891,
+        "steam_median_hours": 14.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=617290",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Remnant II",
+        "Outriders",
+        "Returnal"
+      ],
+      "similar_games_source": "Editorial recommendations based on cooperative gunplay and boss encounters.",
+      "media": {
+        "directory": "2023-06/Remnant- From the Ashes",
+        "images": [
+          {
+            "path": "2023-06/Remnant- From the Ashes/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/header.jpg?t=1764657526",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/capsule_231x87.jpg?t=1764657526",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/capsule_184x69.jpg?t=1764657526",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/ss_6d234391191327ff664161d190ef2eb0118d3477.1920x1080.jpg?t=1764657526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/ss_6a3c7966f9e2409b6ec089ad310f5abcdbbbef68.1920x1080.jpg?t=1764657526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/ss_aa51593d90511e17d043c0bee2fdca252fcced17.1920x1080.jpg?t=1764657526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Remnant- From the Ashes/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/ss_452648c888ce4a031e5fdd6c5322ab554b8d0e51.1920x1080.jpg?t=1764657526",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Remnant: From the Ashes - Gamescom 2019 Official Launch Trailer | PS4",
+          "video_id": "emLEsdK19PE",
+          "watch_url": "https://www.youtube.com/watch?v=emLEsdK19PE",
+          "embed_url": "https://www.youtube-nocookie.com/embed/emLEsdK19PE"
+        },
+        "local_media_page": "2023-06/Remnant- From the Ashes/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Remnant: From the Ashes | Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765309/movie.293x165.jpg?t=1572641045",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/617290/249275/4c4d3ba137026e9365f1950a6d5dcb0ae71358c1/1750563031/hls_264_master.m3u8?t=1572641045"
+          },
+          {
+            "title": "Remnant: From the Ashes | Official Launch Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256759492/movie.293x165.jpg?t=1566273580",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/617290/238977/7d7c2baa8f9fa19098e2c69153cd00fd879dab3b/1750563024/hls_264_master.m3u8?t=1566273580"
+          },
+          {
+            "title": "Can You Survive ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747579/movie.293x165.jpg?t=1566273585",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/617290/217488/74e79b03f25cc282e249ef880b15ab267197e6e5/1750562934/hls_264_master.m3u8?t=1566273585"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=617290&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Curse of the Dead Gods",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1123770,
+      "release": {
+        "pc_release_date": "Feb 23, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Passtech Games"
+        ],
+        "publishers": [
+          "Focus Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1123770/",
+        "steam_listing_url": "https://store.steampowered.com/app/1123770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1123770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "You seek untold riches, eternal life, divine powers - it leads to this accursed temple, a seemingly-infinite labyrinth of bottomless pits, deadly traps, and monsters.",
+        "source": "https://store.steampowered.com/app/1123770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Action Roguelike",
+        "Isometric",
+        "Dark Fantasy",
+        "Rogue-lite",
+        "Difficult",
+        "Action",
+        "Rogue-like",
+        "Souls-like",
+        "Fighting",
+        "Dungeon Crawler",
+        "Singleplayer",
+        "Adventure"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1123770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Gamepad Recommended",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://gg.deals/game/curse-of-the-dead-gods/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/curse-of-the-dead-gods"
+        },
+        "steam": {
+          "positive_percent": 84.2,
+          "review_count": 7848,
+          "positive_count": 6607,
+          "negative_count": 1241,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1123770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 75,
+            "review_count": 24,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1123770/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 85,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 21,
+          "main_plus_extras_hours": 39,
+          "completionist_hours": 83.5,
+          "source": "https://www.dekudeals.com/items/curse-of-the-dead-gods",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 288,
+        "steam_median_hours": 4.8,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1123770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Hades",
+        "Dead Cells",
+        "Children of Morta"
+      ],
+      "similar_games_source": "Editorial recommendations based on isometric roguelike combat and risk management.",
+      "media": {
+        "directory": "2023-06/Curse of the Dead Gods",
+        "images": [
+          {
+            "path": "2023-06/Curse of the Dead Gods/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/header.jpg?t=1727864458",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/capsule_231x87.jpg?t=1727864458",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/capsule_184x69.jpg?t=1727864458",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/ss_fac6ee241791c00c581678417d271ced4f83f489.1920x1080.jpg?t=1727864458",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/ss_bff784ecfe30e477e613e752f6dd28127b712ce5.1920x1080.jpg?t=1727864458",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/ss_8c74d954e6e9492b160dc18b5f91b13e37ad9ddb.1920x1080.jpg?t=1727864458",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Curse of the Dead Gods/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123770/ss_d106fc8a04f493335efb18d3fe8c53cb77cd3ba4.1920x1080.jpg?t=1727864458",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Curse of the Dead Gods - Launch Trailer",
+          "video_id": "opi0yOWUcKc",
+          "watch_url": "https://www.youtube.com/watch?v=opi0yOWUcKc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/opi0yOWUcKc"
+        },
+        "local_media_page": "2023-06/Curse of the Dead Gods/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Curse of the Dead Gods - Curse of the Dead Cells Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830113/movie.293x165.jpg?t=1618419607",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123770/361369/44d61a0c65ccbfc15be5672f3487bee80455d612/1750623836/hls_264_master.m3u8?t=1618419607"
+          },
+          {
+            "title": "Curse of the Dead Gods - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822794/movie.293x165.jpg?t=1614173607",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123770/348561/ef728f082162114766e589cecb087693ea6385df/1750624279/hls_264_master.m3u8?t=1614173607"
+          },
+          {
+            "title": "Curse of the Dead Gods - Gameplay Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822801/movie.293x165.jpg?t=1613576243",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123770/348569/63a2e1a5201ea324bbc3849855a7be87bc6823cb/1750623829/hls_264_master.m3u8?t=1613576243"
+          },
+          {
+            "title": "Curse of the Dead Gods - Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256818187/movie.293x165.jpg?t=1618419614",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123770/340478/0e1b438880daae6062c341fc2fb4284af85f65e1/1750623816/hls_264_master.m3u8?t=1618419614"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1123770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Honey, I Joined a Cult",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 841190,
+      "release": {
+        "pc_release_date": "Nov 3, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Sole Survivor Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/841190/",
+        "steam_listing_url": "https://store.steampowered.com/app/841190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 21.99,
+        "current_base_game_price": 5.49,
+        "source": "https://store.steampowered.com/app/841190/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "It's time to start working towards that ultimate goal of enlightenment, faith and money…lots and lots of money! Become the ultimate tycoon - create, customise, and manage your own cult whilst listening to funky music. Welcome to Honey, I Joined a Cult!",
+        "source": "https://store.steampowered.com/app/841190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Base-Building",
+        "Resource Management",
+        "Management",
+        "Cult",
+        "Strategy",
+        "Sandbox",
+        "Funny",
+        "Faith",
+        "Comedy",
+        "Building",
+        "Political Sim"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=841190"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 72,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/honey-i-joined-a-cult?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/honey-i-joined-a-cult?platform=all"
+        },
+        "steam": {
+          "positive_percent": 73.1,
+          "review_count": 1401,
+          "positive_count": 1024,
+          "negative_count": 377,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=841190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 79,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14.5,
+          "main_plus_extras_hours": 23.5,
+          "completionist_hours": 43,
+          "source": "https://www.dekudeals.com/items/honey-i-joined-a-cult?platform=all",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 64,
+        "steam_median_hours": 1.07,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=841190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Two Point Hospital",
+        "Evil Genius 2",
+        "Prison Architect"
+      ],
+      "similar_games_source": "Editorial recommendations based on satirical base management and staff scheduling.",
+      "media": {
+        "directory": "2023-06/Honey, I Joined a Cult",
+        "images": [
+          {
+            "path": "2023-06/Honey, I Joined a Cult/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/header.jpg?t=1778529333",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/capsule_231x87.jpg?t=1778529333",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/capsule_184x69.jpg?t=1778529333",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/ss_c5fdb6c8b85f01ea27ef1b553ec743fc6a0ffdff.1920x1080.jpg?t=1778529333",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/ss_6f9ccebdf4cb0095afe5ce4c9292f3a20fe6d6b0.1920x1080.jpg?t=1778529333",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/ss_348ec1c7e8d295a1f9cb1083340497fe0a757a66.1920x1080.jpg?t=1778529333",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Honey, I Joined a Cult/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/841190/ss_61b848ad5f288fde4afb7d6dafcafe2ade96edef.1920x1080.jpg?t=1778529333",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Honey, I Joined a Cult | Launch Trailer",
+          "video_id": "5C1lZ_dQlcU",
+          "watch_url": "https://www.youtube.com/watch?v=5C1lZ_dQlcU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/5C1lZ_dQlcU"
+        },
+        "local_media_page": "2023-06/Honey, I Joined a Cult/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Version 1.0 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256914249/movie.293x165.jpg?t=1667494704",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/510487/fc529217e622a60aac3e6b54682a8ec508c7aed5/1750588364/hls_264_master.m3u8?t=1667494704"
+          },
+          {
+            "title": "Launch Date Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256907192/movie.293x165.jpg?t=1667494708",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/498634/e7d98b5461eae4b2c814c1c0819e7ce958f7be21/1750588346/hls_264_master.m3u8?t=1667494708"
+          },
+          {
+            "title": "Peace & Love Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256899093/movie.293x165.jpg?t=1659445185",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/484506/ae600496c2880e59be009fe253a6c449dd5c93b6/1750588346/hls_264_master.m3u8?t=1659445185"
+          },
+          {
+            "title": "Futurist Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256880293/movie.293x165.jpg?t=1648731592",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/451403/dddddf944d46718935c13b29d79e6857e257b3ce/1750588305/hls_264_master.m3u8?t=1648731592"
+          },
+          {
+            "title": "Burt Biscuit's Past",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256886998/movie.293x165.jpg?t=1652796172",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/463753/9b22335bd5ec3175a26d85fc447d9a8264d947f9/1750588323/hls_264_master.m3u8?t=1652796172"
+          },
+          {
+            "title": "Easter Update Video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256882004/movie.293x165.jpg?t=1649854889",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/454941/5821b589ce7d5ef74aa33016db4a09e18a01a97b/1750588309/hls_264_master.m3u8?t=1649854889"
+          },
+          {
+            "title": "Update 1 Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256865216/movie.293x165.jpg?t=1639576807",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/424989/27f61617a2029ef8cf1bda8269a29307515ab37a/1750588300/hls_264_master.m3u8?t=1639576807"
+          },
+          {
+            "title": "Halloween Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256857927/movie.293x165.jpg?t=1639576811",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/412731/3c223f5424c53c65dd2058f43bc5151667c634c2/1750588297/hls_264_master.m3u8?t=1639576811"
+          },
+          {
+            "title": "Early Access Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851369/movie.293x165.jpg?t=1631635206",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/841190/400875/2510005618f0f027f2fe80a5200b74bed8c522f5/1750588291/hls_264_master.m3u8?t=1631635206"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=841190&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Eternal Threads",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1046790,
+      "release": {
+        "pc_release_date": "May 19, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cosmonaut Studios"
+        ],
+        "publishers": [
+          "Secret Mode"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1046790/",
+        "steam_listing_url": "https://store.steampowered.com/app/1046790/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/1046790/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
+        "source": "https://store.steampowered.com/app/1046790/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Time Manipulation",
+        "Story Rich",
+        "Choices Matter",
+        "Puzzle",
+        "Dynamic Narration",
+        "Detective",
+        "Choose Your Own Adventure",
+        "Interactive Fiction",
+        "Investigation",
+        "Mystery",
+        "Singleplayer",
+        "Time Travel"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1046790"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 73,
+          "platform": "PC",
+          "source": "https://gg.deals/game/second-chance/",
+          "retrieved_via": "GG.deals PC listing"
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/eternal-threads"
+        },
+        "steam": {
+          "positive_percent": 86.6,
+          "review_count": 554,
+          "positive_count": 480,
+          "negative_count": 74,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1046790",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 60,
+            "review_count": 10,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1046790/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7,
+          "main_plus_extras_hours": 8.5,
+          "completionist_hours": 9.5,
+          "source": "https://www.dekudeals.com/items/eternal-threads",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 407,
+        "steam_median_hours": 6.78,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1046790",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Invisible Hours",
+        "Return of the Obra Dinn",
+        "Life is Strange"
+      ],
+      "similar_games_source": "Editorial recommendations based on reconstructing events through time manipulation.",
+      "media": {
+        "directory": "2023-06/Eternal Threads",
+        "images": [
+          {
+            "path": "2023-06/Eternal Threads/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/header.jpg?t=1785358350",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/capsule_231x87.jpg?t=1785358350",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/capsule_184x69.jpg?t=1785358350",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/ss_e636a872ca796c6fe5f6cf795c880a687a55debc.1920x1080.jpg?t=1785358350",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/ss_8bdd242966caec309bd2db29b76b2ca4d03e8629.1920x1080.jpg?t=1785358350",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/ss_0d783e17ef601eb1d37f8f7f5a2631c40ce4023b.1920x1080.jpg?t=1785358350",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Eternal Threads/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046790/ss_e19d9954231a01e03947cb78925d1b7e76af25a2.1920x1080.jpg?t=1785358350",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Eternal Threads Official Launch Trailer",
+          "video_id": "hv7I6gJYfnA",
+          "watch_url": "https://www.youtube.com/watch?v=hv7I6gJYfnA",
+          "embed_url": "https://www.youtube-nocookie.com/embed/hv7I6gJYfnA"
+        },
+        "local_media_page": "2023-06/Eternal Threads/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256892280/movie.293x165.jpg?t=1655392088",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/472654/bd1cf241be045383be4bbb531733d46d67674b1a/1750609737/hls_264_master.m3u8?t=1655392088"
+          },
+          {
+            "title": "Eternal Threads: Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887136/movie.293x165.jpg?t=1652968692",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/464057/cfe5ec30c9eedc4b51ee32df3c2a4ed78dd179d4/1750609724/hls_264_master.m3u8?t=1652968692"
+          },
+          {
+            "title": "Eternal Threads: Date Announce",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256882028/movie.293x165.jpg?t=1649944150",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/454990/b6447a2c809626e4e6c3b73edefa0adab8a4c0ef/1750609697/hls_264_master.m3u8?t=1649944150"
+          },
+          {
+            "title": "How to Play - Eternal Threads",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256885994/movie.293x165.jpg?t=1652199771",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/461885/97b506f576e879d20013435771971b883f9571c4/1750612596/hls_264_master.m3u8?t=1652199771"
+          },
+          {
+            "title": "Eternal Threads: Teaser",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820311/movie.293x165.jpg?t=1612018529",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/344391/53ea2042bb3b5b164e9d8a172590a0ab48180816/1750609695/hls_264_master.m3u8?t=1612018529"
+          },
+          {
+            "title": "Eternal Threads: Time manipulation",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256820310/movie.293x165.jpg?t=1612018557",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1046790/344390/f2d3bec9a334eee7872698d79c2f007fa1ff3731/1750609687/hls_264_master.m3u8?t=1612018557"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1046790&cc=us&l=en"
+      }
+    },
+    {
+      "name": "GRIME",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1123050,
+      "release": {
+        "pc_release_date": "Aug 2, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Clover Bite"
+        ],
+        "publishers": [
+          "Akupara Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1123050/",
+        "steam_listing_url": "https://store.steampowered.com/app/1123050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1123050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Destroy... Absorb... Grow... GRIME is a fast and unforgiving Action-Adventure RPG in which you crush your foes with living weapons that mutate form and function, and then consume their remains with a black hole to strengthen your vessel as you break apart a world of anatomical horror and intrigue.",
+        "source": "https://store.steampowered.com/app/1123050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Metroidvania",
+        "Souls-like",
+        "Platformer",
+        "Dark Fantasy",
+        "Difficult",
+        "Action-Adventure",
+        "Exploration",
+        "2.5D",
+        "Action RPG",
+        "Surreal",
+        "Action",
+        "Atmospheric"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1123050"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/grime?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/grime"
+        },
+        "steam": {
+          "positive_percent": 85.6,
+          "review_count": 4730,
+          "positive_count": 4049,
+          "negative_count": 681,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1123050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 79,
+            "review_count": 29,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1123050/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 12.5,
+          "main_plus_extras_hours": 19,
+          "completionist_hours": 29.5,
+          "source": "https://www.dekudeals.com/items/grime",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 196,
+        "steam_median_hours": 3.27,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1123050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Blasphemous",
+        "Hollow Knight",
+        "Salt and Sanctuary"
+      ],
+      "similar_games_source": "Editorial recommendations based on parry-focused combat and interconnected areas.",
+      "media": {
+        "directory": "2023-06/GRIME",
+        "images": [
+          {
+            "path": "2023-06/GRIME/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/847de52f4d3843a864d4cf79676a60b7e4384211/header.jpg?t=1790957628",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/8419746a13fb1dc44a79cdcfe775f94078ccf792/capsule_231x87.jpg?t=1790957628",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/8419746a13fb1dc44a79cdcfe775f94078ccf792/capsule_184x69.jpg?t=1790957628",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/ss_1fb017222b76bd68d25640077b8933fb4e8cb4fc.1920x1080.jpg?t=1790957628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/ss_db43ca191ce4adba1501a719ff7ec5c3b7a586a3.1920x1080.jpg?t=1790957628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/ss_bf92e50899016c43083c2e1f75646246999907c5.1920x1080.jpg?t=1790957628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/GRIME/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123050/ss_9e4567daf2897cf9ff7713639bec6710417ed1dd.1920x1080.jpg?t=1790957628",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "GRIME | Launch Trailer",
+          "video_id": "D0u__DXn9iU",
+          "watch_url": "https://www.youtube.com/watch?v=D0u__DXn9iU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/D0u__DXn9iU"
+        },
+        "local_media_page": "2023-06/GRIME/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "GRIME - Colors of Rot LAUNCH",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256921475/movie.293x165.jpg?t=1713268019",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123050/522689/15a07bb58bc70b9bb0ff26fdf7c0259c66702ebb/1750623769/hls_264_master.m3u8?t=1713268019"
+          },
+          {
+            "title": "GRIME - Colors of Rot FREE DLC",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256913288/movie.293x165.jpg?t=1713267839",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123050/508888/cd7083fe335ee3ee8f47a2768503817dff6312cd/1750623762/hls_264_master.m3u8?t=1713267839"
+          },
+          {
+            "title": "GRIME - Wargaming",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256846265/movie.293x165.jpg?t=1713267693",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123050/391719/c428a4d85ccfcb8386864e4bf2958010f5a5f764/1750623761/hls_264_master.m3u8?t=1713267693"
+          },
+          {
+            "title": "Tinge of Terror Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256951444/movie.293x165.jpg?t=1686154976",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1123050/575783/ea58579a7cad5ed876b7e6d52a8b5e2e4801f151/1750623793/hls_264_master.m3u8?t=1686154976"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1123050&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Turbo Golf Racing",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1324350,
+      "release": {
+        "pc_release_date": "Apr 4, 2024",
+        "publication_year": 2024,
+        "original_publication_year": 2024,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Hugecalf Studios"
+        ],
+        "publishers": [
+          "Hugecalf Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1324350/",
+        "steam_listing_url": "https://store.steampowered.com/app/1324350/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.69,
+        "source": "https://store.steampowered.com/app/1324350/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "An action-packed fusion of racing and golf. Traverse across a diverse range of courses, using your car to skilfully putt your ball in the hole. Face off against 7 opponents in Race mode, make every shot count in golf mode, or test your skills against the clock in Time Trials.",
+        "source": "https://store.steampowered.com/app/1324350/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Racing",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Racing",
+        "Golf",
+        "Sports",
+        "Multiplayer",
+        "Driving",
+        "Arcade",
+        "Combat Racing",
+        "e-sports",
+        "Party Game",
+        "Action",
+        "Mini Golf",
+        "Controller"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1324350"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Gamepad Recommended",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 85.1,
+          "review_count": 638,
+          "positive_count": 543,
+          "negative_count": 95,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1324350",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 2,
+          "main_plus_extras_hours": null,
+          "completionist_hours": 35,
+          "source": "https://isthereanydeal.com/game/turbo-golf-racing/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 157,
+        "steam_median_hours": 2.62,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1324350",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Rocket League",
+        "Golf With Your Friends",
+        "Trackmania"
+      ],
+      "similar_games_source": "Editorial recommendations based on vehicle physics and competitive sports.",
+      "media": {
+        "directory": "2023-06/Turbo Golf Racing",
+        "images": [
+          {
+            "path": "2023-06/Turbo Golf Racing/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/header.jpg?t=1716977886",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/capsule_231x87.jpg?t=1716977886",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/capsule_184x69.jpg?t=1716977886",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/ss_fb7c2ae20d5310055d362edafed047007d64e808.1920x1080.jpg?t=1716977886",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/ss_1f2c59e45bce912339758832e72294404248cb36.1920x1080.jpg?t=1716977886",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/ss_89ad6344423b7e83374bb5e43c783f1af71ac8b5.1920x1080.jpg?t=1716977886",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Turbo Golf Racing/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1324350/ss_c2e4f7da8e4c40de1c94919ad087fe44aa4a8f80.1920x1080.jpg?t=1716977886",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Turbo Golf Racing | Official Launch Trailer",
+          "video_id": "aXvHDa99hng",
+          "watch_url": "https://www.youtube.com/watch?v=aXvHDa99hng",
+          "embed_url": "https://www.youtube-nocookie.com/embed/aXvHDa99hng"
+        },
+        "local_media_page": "2023-06/Turbo Golf Racing/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Turbo Golf Racing | Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256994606/movie.293x165.jpg?t=1711445732",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324350/651188/b492e440726885a442095fff4713cb966d59fe61/1750672385/hls_264_master.m3u8?t=1711445732"
+          },
+          {
+            "title": "Golf Mode Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256972943/movie.293x165.jpg?t=1710764594",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1324350/613557/29ddcc3a03ebdeece10f06af8703090ecbec307d/1750672377/hls_264_master.m3u8?t=1710764594"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1324350&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Meeple Station",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 900010,
+      "release": {
+        "pc_release_date": "Apr 10, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Gameclaw Studio"
+        ],
+        "publishers": [
+          "Modularity",
+          "WhisperGames"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/900010/",
+        "steam_listing_url": "https://store.steampowered.com/app/900010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 13.99,
+        "source": "https://store.steampowered.com/app/900010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Build your way to success! Trade your way to the top! Explore your way to infamy! Do it all your way!",
+        "source": "https://store.steampowered.com/app/900010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Simulation",
+        "Space",
+        "Indie",
+        "Pixel Graphics",
+        "Isometric",
+        "Base Building",
+        "Building",
+        "Colony Sim",
+        "Resource Management",
+        "Management",
+        "Survival"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=900010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Includes level editor",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 57,
+          "review_count": 645,
+          "positive_count": null,
+          "negative_count": null,
+          "source": "https://store.steampowered.com/app/900010/",
+          "scope": "Steam all-time reviews for this game",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 59,
+          "bundle_release_source": "https://www.reddit.com/r/humblebundles/comments/142mi3w/june_2023_humble_choice_overview_discussion/"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": null,
+          "main_plus_extras_hours": 28,
+          "completionist_hours": null,
+          "source": "https://isthereanydeal.com/game/meeple-station/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 52,
+        "steam_median_hours": 0.87,
+        "steam_median_source": "https://steamspy.com/app/900010",
+        "steam_median_scope": "SteamSpy total playtime including unfinished games, archived listing crawled about 18 months before collection"
+      },
+      "similar_games": [
+        "Space Haven",
+        "Oxygen Not Included",
+        "RimWorld"
+      ],
+      "similar_games_source": "Editorial recommendations based on space station construction and crew simulation.",
+      "media": {
+        "directory": "2023-06/Meeple Station",
+        "images": [
+          {
+            "path": "2023-06/Meeple Station/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/header.jpg?t=1664495001",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/capsule_231x87.jpg?t=1664495001",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/capsule_184x69.jpg?t=1664495001",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/ss_ff54d51edbdd54ccee16878d9470267f7643e219.1920x1080.jpg?t=1664495001",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/ss_276263c25e3245f4fc7b100ed9e1a21e1e00301f.1920x1080.jpg?t=1664495001",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/ss_928020539786c02915e58d7aae3fc701408d2d4c.1920x1080.jpg?t=1664495001",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2023-06/Meeple Station/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900010/ss_7e0724e6162a6f35a07bee80a63bbb4f73e409e9.1920x1080.jpg?t=1664495001",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": null,
+        "local_media_page": "2023-06/Meeple Station/trailer.html",
+        "slideshow_fallback": true,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Meeple Station Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256780970/movie.293x165.jpg?t=1586324080",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/900010/277166/3274d649907986b64f8559592eafe84c7fb6328c/1751160370/hls_264_master.m3u8?t=1586324080"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.gamingonlinux.com/2023/06/humble-choice-for-june-2023-has-ghostwire-tokyo-and-remnant-from-the-ashes/",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=900010&cc=us&l=en"
+      }
+    }
+  ]
+}

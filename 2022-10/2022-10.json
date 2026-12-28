@@ -1,0 +1,1686 @@
+{
+  "schema_version": "1.0",
+  "month": "2022-10",
+  "retrieved_on": "2026-12-27",
+  "game_count": 8,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://www.gamingonlinux.com/2022/10/deathloop-and-monster-train-are-in-the-new-humble-choice-bundle/",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "DEATHLOOP keys expired January 2, 2024. Silver Chains was a regional replacement."
+  ],
+  "games": [
+    {
+      "name": "DEATHLOOP",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1252330,
+      "release": {
+        "pc_release_date": "Sep 13, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Arkane Studios"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1252330/",
+        "steam_listing_url": "https://store.steampowered.com/app/1252330/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 59.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1252330/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "DEATHLOOP is a next-gen FPS from Arkane Lyon, the award-winning studio behind Dishonored. In DEATHLOOP, two rival assassins are trapped in a mysterious timeloop on the island of Blackreef, doomed to repeat the same day for eternity.",
+        "source": "https://store.steampowered.com/app/1252330/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action"
+      ],
+      "steam_tags": [
+        "FPS",
+        "Action",
+        "Stealth",
+        "Immersive Sim",
+        "First-Person",
+        "Shooter",
+        "Singleplayer",
+        "Multiplayer",
+        "Assassins",
+        "Time Manipulation",
+        "Rogue-lite",
+        "Story Rich"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1252330"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Color Alternatives",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Surround Sound",
+          "Partial Controller Support",
+          "Steam Cloud",
+          "HDR available",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 87,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/deathloop?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 88,
+          "source": "https://www.dekudeals.com/items/deathloop"
+        },
+        "steam": {
+          "positive_percent": 76.9,
+          "review_count": 20036,
+          "positive_count": 15403,
+          "negative_count": 4633,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1252330",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 60,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1252330/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 77,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 16.5,
+          "main_plus_extras_hours": 24.5,
+          "completionist_hours": 36,
+          "source": "https://www.dekudeals.com/items/deathloop",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 328,
+        "steam_median_hours": 5.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1252330",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Void Bastards",
+        "SUPERHOT: MIND CONTROL DELETE",
+        "Sniper Ghost Warrior Contracts"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/DEATHLOOP",
+        "images": [
+          {
+            "path": "2022-10/DEATHLOOP/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg?t=1750785409",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/capsule_231x87.jpg?t=1750785409",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/capsule_184x69.jpg?t=1750785409",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/ss_26bfb9a442924c466a844086646727f5d6191810.1920x1080.jpg?t=1750785409",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/ss_b05a1ef5c5a43860f7728637c7047695d0d52236.1920x1080.jpg?t=1750785409",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/ss_b18d58a9b6a161bf3b253044b9b3edb91802be0c.1920x1080.jpg?t=1750785409",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/DEATHLOOP/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/ss_75c463b64181b9607076ec65bb79e7c507a2abd4.1920x1080.jpg?t=1750785409",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Deathloop - Launch Trailer | PS5",
+          "video_id": "FxgwIP4Cqpc",
+          "watch_url": "https://www.youtube.com/watch?v=FxgwIP4Cqpc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/FxgwIP4Cqpc",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-10/DEATHLOOP/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Launch Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851423/movie.293x165.jpg?t=1631592164",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1252330/400979/2440efeefd5f0b5ba267dcffa50533e29932b87d/1751209912/hls_264_master.m3u8?t=1631592164"
+          },
+          {
+            "title": "Story Trailer EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256851503/movie.293x165.jpg?t=1631625377",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1252330/401114/2a1c8c6f5c361c4c05f13cc31d18844187be9633/1751209912/hls_264_master.m3u8?t=1631625377"
+          },
+          {
+            "title": "Gameplay Trailer 3 EN",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256824468/movie.293x165.jpg?t=1614868304",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1252330/351581/fd781ab7d02ab37c12d75edf16e0e96bb078f705/1751209901/hls_264_master.m3u8?t=1614868304"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1252330&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Monster Train",
+      "edition": "First Class – Collector’s Edition",
+      "included_dlc": [
+        {
+          "name": "Monster Train: The Last Divinity DLC",
+          "storefront_url": "https://store.steampowered.com/app/1359320/",
+          "regular_price_usd": 11.99
+        }
+      ],
+      "steam_app_id": 1102190,
+      "release": {
+        "pc_release_date": "May 21, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Shiny Shoe"
+        ],
+        "publishers": [
+          "Good Shepherd Entertainment"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1102190/",
+        "steam_listing_url": "https://store.steampowered.com/app/1102190/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.99,
+        "source": "https://store.steampowered.com/app/1102190/",
+        "included_content_regular_price": 11.99
+      },
+      "description": {
+        "short": "Monster Train is a strategic roguelike deck building game with a twist. Set on a train to hell, you’ll use tactical decision making to defend multiple vertical battlegrounds. With real time competitive multiplayer and endless replayability, Monster Train is always on time.",
+        "source": "https://store.steampowered.com/app/1102190/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Card Battler",
+        "Roguelite",
+        "Card Game",
+        "Deckbuilding",
+        "Turn-Based Tactics",
+        "Roguelike",
+        "Turn-Based Strategy",
+        "Difficult",
+        "Strategy",
+        "Roguelike Deckbuilder",
+        "PvP",
+        "Turn-Based Combat"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1102190"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/monster-train?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 83,
+          "source": "https://www.dekudeals.com/items/monster-train"
+        },
+        "steam": {
+          "positive_percent": 96.0,
+          "review_count": 20020,
+          "positive_count": 19211,
+          "negative_count": 809,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1102190",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 90,
+            "review_count": 21,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1102190/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 96,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3.5,
+          "main_plus_extras_hours": 32.5,
+          "completionist_hours": 99.5,
+          "source": "https://www.dekudeals.com/items/monster-train",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 514,
+        "steam_median_hours": 8.57,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1102190",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Iris and the Giant",
+        "Banners of Ruin",
+        "NEOVERSE"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Monster Train",
+        "images": [
+          {
+            "path": "2022-10/Monster Train/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/header.jpg?t=1779381275",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/capsule_231x87.jpg?t=1779381275",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/capsule_184x69.jpg?t=1779381275",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/ss_edce778e9006c559cc347542ba2a61ed1461c945.1920x1080.jpg?t=1779381275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/ss_de1c1453ce68155196cf15143047a615f28aee34.1920x1080.jpg?t=1779381275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/ss_622feb3c33c2c6cd07dc8bab01809183e0b9dce0.1920x1080.jpg?t=1779381275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Monster Train/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/ss_cd1c375e15c677f1d79a5dcd59692f918b19ebde.1920x1080.jpg?t=1779381275",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Monster Train - Launch Trailer | PS5 Games",
+          "video_id": "PMM-Mt8ydN0",
+          "watch_url": "https://www.youtube.com/watch?v=PMM-Mt8ydN0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/PMM-Mt8ydN0",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-10/Monster Train/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Verticality",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784313/movie.293x165.jpg?t=1631008952",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1102190/283371/b1599797d1f84b74f466c741e3563c2c068d1175/1750619474/hls_264_master.m3u8?t=1631008952"
+          },
+          {
+            "title": "Monster Train The Last Divinity",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256826357/movie.293x165.jpg?t=1631008961",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1102190/354851/774606051402b1c0703a1ca5f4a0929d54e544e4/1750619489/hls_264_master.m3u8?t=1631008961"
+          },
+          {
+            "title": "Wild Mutations",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792970/movie.293x165.jpg?t=1613577151",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1102190/298742/ca0121ea57505f952b8388888b11e62a3361cfd9/1750619480/hls_264_master.m3u8?t=1613577151"
+          },
+          {
+            "title": "Mod Support",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256805947/movie.293x165.jpg?t=1666054272",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1102190/320913/5c7a9063e009a34f6e75b476fe6f09b0cf95fad3/1750619480/hls_264_master.m3u8?t=1666054272"
+          },
+          {
+            "title": "Story trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786051/movie.293x165.jpg?t=1590666657",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1102190/287071/f9bc042ccaa1a2496f8d37f69836a051dc1098e8/1750619480/hls_264_master.m3u8?t=1590666657"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1102190&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Dark Pictures Anthology: Little Hope",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1194630,
+      "release": {
+        "pc_release_date": "Oct 29, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Supermassive Games"
+        ],
+        "publishers": [
+          "BANDAI NAMCO Entertainment Europe"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1194630/",
+        "steam_listing_url": "https://store.steampowered.com/app/1194630/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 19.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/1194630/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Trapped and isolated in the abandoned town of Little Hope, 4 college students and their teacher must escape the nightmarish apparitions that relentlessly pursue them through an impenetrable fog.",
+        "source": "https://store.steampowered.com/app/1194630/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Multiple Endings",
+        "Story Rich",
+        "Co-op",
+        "Psychological Horror",
+        "Survival Horror",
+        "Multiplayer",
+        "Survival",
+        "Psychological",
+        "Mythology",
+        "Mystery",
+        "Quick-Time Events"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unsupported",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1194630"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Shared/Split Screen PvP",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/the-dark-pictures-anthology-little-hope"
+        },
+        "steam": {
+          "positive_percent": 74.6,
+          "review_count": 7341,
+          "positive_count": 5476,
+          "negative_count": 1865,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1194630",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 79,
+            "review_count": 39,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/1194630/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5,
+          "main_plus_extras_hours": 6,
+          "completionist_hours": 24,
+          "source": "https://isthereanydeal.com/game/the-dark-pictures-anthology-little-hope/info/",
+          "scope": "Game via IsThereAnyDeal"
+        },
+        "steam_median_minutes": 343,
+        "steam_median_hours": 5.72,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1194630",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Darkwood",
+        "The Beast Inside",
+        "Hellblade: Senua's Sacrifice"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/The Dark Pictures Anthology- Little Hope",
+        "images": [
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/header.jpg?t=1731918218",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/capsule_231x87.jpg?t=1731918218",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/capsule_184x69.jpg?t=1731918218",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/ss_580e1caf12ff6fc9dd0ebcc7a67b113d0a9d0b57.1920x1080.jpg?t=1731918218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/ss_54189a6f51e17cc83d8f631d6ef5dd7adf0e0725.1920x1080.jpg?t=1731918218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/ss_c0863c524933b50766285e15e644f4a54e843d8f.1920x1080.jpg?t=1731918218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/The Dark Pictures Anthology- Little Hope/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194630/ss_f057f49b300f2423fdbf6ba3d42778bea29d6997.1920x1080.jpg?t=1731918218",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Dark Pictures Anthology: Little Hope - Launch Trailer | PS4",
+          "video_id": "_HwEuNql-aI",
+          "watch_url": "https://www.youtube.com/watch?v=_HwEuNql-aI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/_HwEuNql-aI",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-10/The Dark Pictures Anthology- Little Hope/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "ESRB The Dark Pictures Anthology: Man of Medan & Little Hope – New Updates Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256919448/movie.293x165.jpg?t=1670602592",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1194630/519406/868aa6acc73c780babeb18eaf17b0f3b14d37f96/1750636922/hls_264_master.m3u8?t=1670602592"
+          },
+          {
+            "title": "LittleHope_StoryTrailer_Steam_ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256796309/movie.293x165.jpg?t=1598274286",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1194630/304339/f41de4e78d3dfebb76d053916a7fda0e37ee5619/1750636875/hls_264_master.m3u8?t=1598274286"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1194630&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Disciples: Liberation",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1287840,
+      "release": {
+        "pc_release_date": "Oct 21, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frima Studio"
+        ],
+        "publishers": [
+          "Kalypso Media"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1287840/",
+        "steam_listing_url": "https://store.steampowered.com/app/1287840/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 11.99,
+        "source": "https://store.steampowered.com/app/1287840/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Disciples: Liberation is a mature, dark fantasy strategy RPG with turn-based combat. Liberate the land of Nevendaar and uncover the endless stories hidden within this richly detailed world where every decision has a consequence, and every wrong move could be deadly.",
+        "source": "https://store.steampowered.com/app/1287840/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Strategy",
+        "Dark Fantasy",
+        "Female Protagonist",
+        "Tactical RPG",
+        "Turn-Based Strategy",
+        "Multiple Endings",
+        "Turn-Based Tactics",
+        "Tactical",
+        "Isometric",
+        "Singleplayer",
+        "Gore"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1287840"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 74,
+          "source": "https://www.dekudeals.com/items/disciples-liberation"
+        },
+        "steam": {
+          "positive_percent": 73.1,
+          "review_count": 2724,
+          "positive_count": 1991,
+          "negative_count": 733,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1287840",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 55.5,
+          "main_plus_extras_hours": 63.5,
+          "completionist_hours": 87,
+          "source": "https://www.dekudeals.com/items/disciples-liberation",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 897,
+        "steam_median_hours": 14.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1287840",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Iron Danger",
+        "Fae Tactics",
+        "Wargroove"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Disciples- Liberation",
+        "images": [
+          {
+            "path": "2022-10/Disciples- Liberation/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/header.jpg?t=1769442052",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/capsule_231x87.jpg?t=1769442052",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/capsule_184x69.jpg?t=1769442052",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/ss_76a07afc9dc8b613f082c890be2d4e01aafe71e4.1920x1080.jpg?t=1769442052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/ss_a9f15d6d68c18afb97f7cfa37db61bf3b81fb8f7.1920x1080.jpg?t=1769442052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/ss_9dec5b55e3992046c8bd79c8b4d296b0e28e9559.1920x1080.jpg?t=1769442052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Disciples- Liberation/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1287840/ss_3fad6c35eb88c324e75eb12802b58a57a35916c4.1920x1080.jpg?t=1769442052",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Disciples: Liberation - Launch Trailer | PS5, PS4",
+          "video_id": "lCuyB8sgLNM",
+          "watch_url": "https://www.youtube.com/watch?v=lCuyB8sgLNM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/lCuyB8sgLNM",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2022-10/Disciples- Liberation/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Accolades Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860535/movie.293x165.jpg?t=1637074971",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1287840/417186/5ae3df4a08849c7070d5968802f20b40fc237181/1751215377/hls_264_master.m3u8?t=1637074971"
+          },
+          {
+            "title": "Launch Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856886/movie.293x165.jpg?t=1634835147",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1287840/410854/6f02b9272b1cd318d618e30ed6ed6bb476c5e720/1751215375/hls_264_master.m3u8?t=1634835147"
+          },
+          {
+            "title": "Dev Diary US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838784/movie.293x165.jpg?t=1623684273",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1287840/377010/756394e9318ce131ff6014939b3a2e6ff65e101a/1751215367/hls_264_master.m3u8?t=1623684273"
+          },
+          {
+            "title": "Gameplay Reveal Trailer US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838783/movie.293x165.jpg?t=1623684282",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1287840/377009/93d2e8b2fdacf3ae2c1f69765ce5292018aeca16/1751215366/hls_264_master.m3u8?t=1623684282"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1287840&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Maid of Sker",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 826940,
+      "release": {
+        "pc_release_date": "Jul 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Wales Interactive"
+        ],
+        "publishers": [
+          "Wales Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/826940/",
+        "steam_listing_url": "https://store.steampowered.com/app/826940/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 4.74,
+        "source": "https://store.steampowered.com/app/826940/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Maid of Sker is a first-person survival horror, set in a remote hotel with a gory and macabre history from Welsh folklore. Brave the nightmares of the Quiet Ones. Do not panic…don’t even breathe!",
+        "source": "https://store.steampowered.com/app/826940/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Horror",
+        "Adventure",
+        "Action",
+        "Gore",
+        "Psychological Horror",
+        "Violent",
+        "Stealth",
+        "Story Rich",
+        "Mystery",
+        "First-Person",
+        "Indie",
+        "Survival Horror"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=826940"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 69,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/maid-of-sker?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 65,
+          "source": "https://www.dekudeals.com/items/maid-of-sker"
+        },
+        "steam": {
+          "positive_percent": 80.3,
+          "review_count": 1789,
+          "positive_count": 1437,
+          "negative_count": 352,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=826940",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 58,
+            "review_count": 12,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/826940/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": 5,
+          "completionist_hours": 8,
+          "source": "https://www.dekudeals.com/items/maid-of-sker",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 205,
+        "steam_median_hours": 3.42,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=826940",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Remothered: Broken Porcelain",
+        "The Dark Pictures Anthology: Little Hope",
+        "Hello Neighbor"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Maid of Sker",
+        "images": [
+          {
+            "path": "2022-10/Maid of Sker/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/header.jpg?t=1793283789",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/capsule_231x87.jpg?t=1793283789",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/capsule_184x69.jpg?t=1793283789",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/ss_53fb46c3a556dda048a59f14097d5cec9b59912d.1920x1080.jpg?t=1793283789",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/ss_e75d28d1773541b0c6945c09d523ccfd0377c0f9.1920x1080.jpg?t=1793283789",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/ss_d9b56fc7b740c2b77efedd2d3459c5580643fb21.1920x1080.jpg?t=1793283789",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Maid of Sker/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826940/ss_2220978b215cbd4fde8ba441aad5d123b3232dfd.1920x1080.jpg?t=1793283789",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Maid of Sker | Official Trailer - Suo Gân (Welsh Lullaby)",
+          "video_id": "8I2d0uk7u5c",
+          "watch_url": "https://www.youtube.com/watch?v=8I2d0uk7u5c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8I2d0uk7u5c",
+          "note": "Trailer published by Wales Interactive."
+        },
+        "local_media_page": "2022-10/Maid of Sker/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Maid of Sker Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783377/movie.293x165.jpg?t=1780396731",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826940/281633/3ff3d0c5a8c45630dfe9376cbcb76f29a325f6b7/1751149658/hls_264_master.m3u8?t=1780396731"
+          },
+          {
+            "title": "Maid of Sker Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256791717/movie.293x165.jpg?t=1780396732",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826940/296554/0340efeac1b7d105d6f97ba7cb767818cce9d115/1751149660/hls_264_master.m3u8?t=1780396732"
+          },
+          {
+            "title": "Challenge Modes",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256822842/048529e3391d128652a85148c29457358f984841/movie_600x337.jpg?t=1780396733",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/826940/348632/4b22674b223ced5429af2de7727747b874ffee07/1751149661/hls_264_master.m3u8?t=1780396733"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=826940&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Epic Chef",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1312960,
+      "release": {
+        "pc_release_date": "Nov 11, 2021",
+        "publication_year": 2021,
+        "original_publication_year": 2021,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Infinigon Games"
+        ],
+        "publishers": [
+          "Team17 "
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1312960/",
+        "steam_listing_url": "https://store.steampowered.com/app/1312960/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/1312960/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Get ready to embark on a comedic culinary quest unlike any other as you take on the role of Zest in this story-driven adventure game; from humble beginnings you will build a farm, grow delectable ingredients, craft machinery and cook your way to becoming the most Epic Chef in Ambrosia!",
+        "source": "https://store.steampowered.com/app/1312960/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Cooking",
+        "Story Rich",
+        "Comedy",
+        "Funny",
+        "Farming Sim",
+        "Adventure",
+        "Simulation",
+        "Crafting",
+        "RPG",
+        "Life Sim",
+        "Singleplayer",
+        "Colorful"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1312960"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 71,
+          "source": "https://www.dekudeals.com/items/epic-chef"
+        },
+        "steam": {
+          "positive_percent": 78.7,
+          "review_count": 489,
+          "positive_count": 385,
+          "negative_count": 104,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1312960",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 80,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 32,
+          "main_plus_extras_hours": 52,
+          "completionist_hours": 54,
+          "source": "https://www.dekudeals.com/items/epic-chef",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 90,
+        "steam_median_hours": 1.5,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1312960",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Overcooked! 2",
+        "Farmer’s Dynasty",
+        "Automachef"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Epic Chef",
+        "images": [
+          {
+            "path": "2022-10/Epic Chef/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/header.jpg?t=1761833679",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/capsule_231x87.jpg?t=1761833679",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/capsule_184x69.jpg?t=1761833679",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/ss_6b15e92a817bdb4984fddd9dd787b44e9a2ac5ca.1920x1080.jpg?t=1761833679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/ss_aa1a36aee8e5331f29f6727fb022b54abe75e94b.1920x1080.jpg?t=1761833679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/ss_c45acd8e5ec5301a4338eaae246fcc70f283f1a4.1920x1080.jpg?t=1761833679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Epic Chef/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1312960/ss_539844ca42d7055299a82e1d93dc7c2fb5dc884c.1920x1080.jpg?t=1761833679",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Epic Chef | Launch Trailer",
+          "video_id": "2yGQjroGguU",
+          "watch_url": "https://www.youtube.com/watch?v=2yGQjroGguU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2yGQjroGguU",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2022-10/Epic Chef/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Epic Chef - Accolades Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256866362/movie.293x165.jpg?t=1640254820",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1312960/426906/251727908ee7d76e244e06b0462ecc03e156125e/1750671618/hls_264_master.m3u8?t=1640254820"
+          },
+          {
+            "title": "Epic Chef - Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256860004/movie.293x165.jpg?t=1636645775",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1312960/416310/a4e18c016005040e4b9d7d43d355819e26879288/1750671604/hls_264_master.m3u8?t=1636645775"
+          },
+          {
+            "title": "Visit Ambrosia - Gastro Delights",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256855783/movie.293x165.jpg?t=1635240446",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1312960/408923/7bec4c6620c2561a3b7677a5b549f80e54f583ff/1750672285/hls_264_master.m3u8?t=1635240446"
+          },
+          {
+            "title": "Visit Ambrosia - Welcome to Ambrosia",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256830625/movie.293x165.jpg?t=1634217215",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1312960/362107/7c0bdbd454068021b76a11fe9bfb9d6d68847574/1750671585/hls_264_master.m3u8?t=1634217215"
+          },
+          {
+            "title": "Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786062/movie.293x165.jpg?t=1590584365",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1312960/287092/00a9c0ce4429be8f4ebfb586e047526b447bf12a/1750671578/hls_264_master.m3u8?t=1590584365"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1312960&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Railroad Corporation",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 797400,
+      "release": {
+        "pc_release_date": "Nov 18, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Corbie Games"
+        ],
+        "publishers": [
+          "Iceberg Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/797400/",
+        "steam_listing_url": "https://store.steampowered.com/app/797400/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 35.99,
+        "current_base_game_price": 5.39,
+        "source": "https://store.steampowered.com/app/797400/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Relive the pioneering spirit of the Golden Age of Steam by establishing your own railroad empire across 19th century North America. Bring settlements together, produce and trade goods and develop new technologies to stay ahead of the competition. Want more? RAILROAD CORPORATION 2 Out Now!",
+        "source": "https://store.steampowered.com/app/797400/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Trains",
+        "Management",
+        "Simulation",
+        "Historical",
+        "Transportation",
+        "Multiplayer",
+        "Economy",
+        "Real-Time with Pause",
+        "Sandbox",
+        "Building",
+        "Competitive"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=797400"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 75.1,
+          "review_count": 1101,
+          "positive_count": 827,
+          "negative_count": 274,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=797400",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 30.5,
+          "main_plus_extras_hours": 64,
+          "completionist_hours": 69.5,
+          "source": "https://www.dekudeals.com/items/railroad-corporation",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 162,
+        "steam_median_hours": 2.7,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=797400",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Railway Empire",
+        "Train Valley 2",
+        "Nebuchadnezzar"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Railroad Corporation",
+        "images": [
+          {
+            "path": "2022-10/Railroad Corporation/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/header.jpg?t=1732033436",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/capsule_231x87.jpg?t=1732033436",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/capsule_184x69.jpg?t=1732033436",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/ss_95468b70744472dd747537c2203b326e7e73898c.1920x1080.jpg?t=1732033436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/ss_08323dbc25a7c81c45c4880ea4910984731d927d.1920x1080.jpg?t=1732033436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/ss_bf5150380cca2fa2434ceb0d74709d1980b8cb9a.1920x1080.jpg?t=1732033436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Railroad Corporation/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/ss_5be8a1146989534c74eabcde09e02201becc3975.1920x1080.jpg?t=1732033436",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Railroad Corporation - Launch Trailer",
+          "video_id": "E25O2CKMxe8",
+          "watch_url": "https://www.youtube.com/watch?v=E25O2CKMxe8",
+          "embed_url": "https://www.youtube-nocookie.com/embed/E25O2CKMxe8",
+          "note": "Trailer published by Iceberg Interactive."
+        },
+        "local_media_page": "2022-10/Railroad Corporation/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Railroad Corporation - Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765865/movie.293x165.jpg?t=1574092343",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/797400/250290/5513f248528ef49939826c9d63b48294e8d84a30/1751146031/hls_264_master.m3u8?t=1574092343"
+          },
+          {
+            "title": "Railroad Corporation - Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256735079/movie.293x165.jpg?t=1542288605",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/797400/195203/c5dd482c7164f0e70b711cd02f80f34350c878db/1751146030/hls_264_master.m3u8?t=1542288605"
+          },
+          {
+            "title": "Railroad Corporation - Gameplay Video",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256749962/movie.293x165.jpg?t=1557240098",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/797400/221815/e62091ea43d7d1f317e392a95a8504e979a9e83b/1751148698/hls_264_master.m3u8?t=1557240098"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=797400&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Golf Gang",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1151050,
+      "release": {
+        "pc_release_date": "May 19, 2022",
+        "publication_year": 2022,
+        "original_publication_year": 2022,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Lazy Monday Games"
+        ],
+        "publishers": [
+          "Curve Games"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1151050/",
+        "steam_listing_url": "https://store.steampowered.com/app/1151050/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 9.99,
+        "current_base_game_price": 1.99,
+        "source": "https://store.steampowered.com/app/1151050/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Golf Gang is a racing game. It’s a party game. It’s the fastest game of minigolf you'll ever play! Blend precision with speed to dominate in 8-player online mayhem or your solo speed runs.",
+        "source": "https://store.steampowered.com/app/1151050/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Racing",
+        "Sports"
+      ],
+      "steam_tags": [
+        "Mini Golf",
+        "Multiplayer",
+        "PvP",
+        "Arcade",
+        "Racing",
+        "Sports",
+        "Physics",
+        "Indie",
+        "Family Friendly",
+        "Funny",
+        "Combat Racing",
+        "Co-op"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1151050"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Steam Workshop",
+          "Custom Volume Controls",
+          "Keyboard Only Option",
+          "Mouse Only Option",
+          "Save Anytime",
+          "Steam Cloud",
+          "Stats",
+          "Steam Leaderboards",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 84.9,
+          "review_count": 787,
+          "positive_count": 668,
+          "negative_count": 119,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1151050",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 4.5,
+          "main_plus_extras_hours": null,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/golf-gang",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 117,
+        "steam_median_hours": 1.95,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1151050",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Golf With Your Friends",
+        "HOT WHEELS UNLEASHED™",
+        "Fling to the Finish"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2022-10/Golf Gang",
+        "images": [
+          {
+            "path": "2022-10/Golf Gang/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/header.jpg?t=1753707986",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/capsule_231x87.jpg?t=1753707986",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/capsule_184x69.jpg?t=1753707986",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/ss_6af022de98dbbe79fd46cd6fcb08a7e9b370fb76.1920x1080.jpg?t=1753707986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/ss_f59fe277aaff0a32a47256780d757316fc89b7c4.1920x1080.jpg?t=1753707986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/ss_8b903ecd6cf40c044a2b2fc7d4b1bacd87a1fcdb.1920x1080.jpg?t=1753707986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2022-10/Golf Gang/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151050/ss_64ec258300a6b9cc0d74316491598abad9658fcc.1920x1080.jpg?t=1753707986",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Golf Gang - Launch Trailer",
+          "video_id": "XXaUMru_Llo",
+          "watch_url": "https://www.youtube.com/watch?v=XXaUMru_Llo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/XXaUMru_Llo",
+          "note": "Trailer published by Curve Games."
+        },
+        "local_media_page": "2022-10/Golf Gang/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Golf Gang Launch - Out Now",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887149/movie.293x165.jpg?t=1652950721",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151050/464083/740051d2468e04dfe329e0032c614f48df3e3984/1750628972/hls_264_master.m3u8?t=1652950721"
+          },
+          {
+            "title": "Golf Gang Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256882205/movie.293x165.jpg?t=1650361128",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151050/455305/21ab77ab1a0f34b894ca6a9bde97b2dcfb7e295b/1750628942/hls_264_master.m3u8?t=1650361128"
+          },
+          {
+            "title": "Golf Gang Announcement Trailer | Curve Games",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256877762/movie.293x165.jpg?t=1647444822",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1151050/446851/6de8cf2513eead2c44ffbc2d83d7692cbc38627b/1750628929/hls_264_master.m3u8?t=1647444822"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/PeHST/humble-bundle-october-2022-humble-choice-35-02-jan-2024-deathloop-expires",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1151050&cc=us&l=en"
+      }
+    }
+  ]
+}

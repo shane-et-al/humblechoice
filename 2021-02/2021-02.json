@@ -1,0 +1,2539 @@
+{
+  "schema_version": "1.0",
+  "month": "2021-02",
+  "retrieved_on": "2026-12-27",
+  "game_count": 12,
+  "notes": [
+    "US Choice lineup, including all offered selections irrespective of plan limits. Regional replacements, Trove access, demos, coupons, temporary subscriptions and non-game offers are excluded.",
+    "Lineup cross-checks: https://dangarbri.tech/humblechoice and https://primagames.com/gaming/humble-choice-february-2021-endless-space-2",
+    "Prices and review metrics reflect the retrieval date. Historical Steam percentages come from the dated SteamGifts bundle table. Missing or unverified values are null. Release dates refer to the full version where available.",
+    "Outward included The Soroboreans and the soundtrack. The current Steam listing describes the Definitive Edition. ENDLESS Space 2 did not include the expansion collection.",
+    "Outward PC launch: https://www.gematsu.com/games/outward",
+    "The Valkyria Chronicles 4 Complete Edition package price is not assigned to each individual DLC."
+  ],
+  "games": [
+    {
+      "name": "Outward",
+      "edition": null,
+      "included_dlc": [
+        {
+          "name": "Outward - The Soroboreans",
+          "storefront_url": "https://store.steampowered.com/app/1194010/",
+          "regular_price_usd": 7.99
+        },
+        {
+          "name": "Outward Soundtrack",
+          "storefront_url": "https://store.steampowered.com/app/1244560/",
+          "regular_price_usd": 7.99
+        }
+      ],
+      "steam_app_id": 794260,
+      "release": {
+        "pc_release_date": "Mar 26, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Nine Dots Studio"
+        ],
+        "publishers": [
+          "Prime Matter",
+          "Deep Silver"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/794260/",
+        "steam_listing_url": "https://store.steampowered.com/app/794260/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": null,
+        "current_base_game_price": null,
+        "source": null,
+        "included_content_regular_price": 15.98
+      },
+      "description": {
+        "short": "No remarkable journey is achieved without great effort. In Outward, the cold of the night or an infected wound can be as dangerous as a predator lurking in the dark. Explore the vast world of Aurai solo or in Co-op. The Definitive Edition features both DLCs and quality of life improvements.",
+        "source": "https://store.steampowered.com/app/794260/",
+        "source_storefront": "Steam",
+        "note": "Current Steam listing for the same app. The edition and name reflect the historical offer."
+      },
+      "genres": [
+        "RPG"
+      ],
+      "steam_tags": [
+        "RPG",
+        "Open World",
+        "Survival",
+        "Co-op",
+        "Online Co-Op",
+        "Local Co-Op",
+        "Split Screen",
+        "Souls-like",
+        "Fantasy",
+        "Adventure",
+        "Exploration",
+        "Multiplayer"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=794260"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stats",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 64,
+          "source": "https://www.dekudeals.com/items/outward"
+        },
+        "steam": {
+          "positive_percent": 72.6,
+          "review_count": 25098,
+          "positive_count": 18232,
+          "negative_count": 6866,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=794260",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 66,
+            "review_count": 99,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/794260/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 75,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 32.5,
+          "main_plus_extras_hours": 52.5,
+          "completionist_hours": 97.5,
+          "source": "https://www.dekudeals.com/items/outward",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 303,
+        "steam_median_hours": 5.05,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=794260",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Wild Eight",
+        "Drake Hollow",
+        "Trine 4: The Nightmare Prince"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Outward",
+        "images": [
+          {
+            "path": "2021-02/Outward/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/header.jpg?t=1787229712",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/capsule_231x87.jpg?t=1787229712",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/capsule_184x69.jpg?t=1787229712",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/ss_251c8ef1c93a999d05572b16886224d8aab95f27.1920x1080.jpg?t=1787229712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/ss_abd9187020fa918e56539455dd6d1ac9d3f3e212.1920x1080.jpg?t=1787229712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/ss_2e15a19569ad372956f49d321e83ce40666401a6.1920x1080.jpg?t=1787229712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Outward/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/ss_6000b33a7e54f602ac99784df8c17de7baab3c33.1920x1080.jpg?t=1787229712",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Outward | Launch Trailer | PS4",
+          "video_id": "rD0vqPnbQPc",
+          "watch_url": "https://www.youtube.com/watch?v=rD0vqPnbQPc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/rD0vqPnbQPc",
+          "note": "Trailer published by PlayStation Europe."
+        },
+        "local_media_page": "2021-02/Outward/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Outward Definitive Edition Launch Trailer ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256887008/movie.293x165.jpg?t=1656944178",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/794260/463765/5920e701abf5f24324dd19b2cc7419204e19fb61/1750584896/hls_264_master.m3u8?t=1656944178"
+          },
+          {
+            "title": "Outward Definitive Edition ESRB",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256885510/movie.293x165.jpg?t=1652804084",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/794260/460944/be567eebc81f78662b02cd96d4541a04c3f65ce1/1750584887/hls_264_master.m3u8?t=1652804084"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=794260&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Valkyria Chronicles 4 Complete Edition",
+      "edition": "Complete Edition",
+      "included_dlc": [
+        {
+          "name": "Valkyria Chronicles 4 - Expert Level Skirmishes",
+          "storefront_url": "https://store.steampowered.com/app/790830/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Valkyria Chronicles 4 - The Two Valkyria",
+          "storefront_url": "https://store.steampowered.com/app/790831/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Valkyria Chronicles 4 - Advance Ops",
+          "storefront_url": "https://store.steampowered.com/app/790832/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Valkyria Chronicles 4 - A United Front with Squad 7",
+          "storefront_url": "https://store.steampowered.com/app/792330/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Valkyria Chronicles 4 - Squad E, to the Beach!",
+          "storefront_url": "https://store.steampowered.com/app/792331/",
+          "regular_price_usd": null
+        },
+        {
+          "name": "Valkyria Chronicles 4 - A Captainless Squad",
+          "storefront_url": "https://store.steampowered.com/app/792332/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 790820,
+      "release": {
+        "pc_release_date": "Sep 25, 2018",
+        "publication_year": 2018,
+        "original_publication_year": 2018,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SEGA"
+        ],
+        "publishers": [
+          "SEGA"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/790820/",
+        "steam_listing_url": "https://store.steampowered.com/app/790820/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 49.99,
+        "current_base_game_price": 9.99,
+        "source": "https://store.steampowered.com/app/790820/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "A Continent Engulfed in the Bitter Flames of War! Commander Claude Wallace and his childhood friends set out to fight in a desperate war, but bone-chilling blizzards, waves of imperial soldiers, and the godlike powers of the Valkyria stand between them and victory.",
+        "source": "https://store.steampowered.com/app/790820/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Anime",
+        "Turn-Based",
+        "RPG",
+        "War",
+        "Strategy RPG",
+        "Singleplayer",
+        "Turn-Based Tactics",
+        "Tactical",
+        "JRPG",
+        "Story Rich",
+        "Action"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=790820"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "DualShock Controller Support",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 83,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/valkyria-chronicles-4?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 84,
+          "source": "https://www.dekudeals.com/items/valkyria-chronicles-4"
+        },
+        "steam": {
+          "positive_percent": 86.4,
+          "review_count": 5752,
+          "positive_count": 4968,
+          "negative_count": 784,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=790820",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 76,
+            "review_count": 30,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/790820/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 88,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 37,
+          "main_plus_extras_hours": 50.5,
+          "completionist_hours": 73.5,
+          "source": "https://www.dekudeals.com/items/valkyria-chronicles-4",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 1022,
+        "steam_median_hours": 17.03,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=790820",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fae Tactics",
+        "Wargroove",
+        "Black Book"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Valkyria Chronicles 4 Complete Edition",
+        "images": [
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/header.jpg?t=1763675801",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/capsule_231x87.jpg?t=1763675801",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/capsule_184x69.jpg?t=1763675801",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/ss_7f426c69d4f27dff1e19aea7560c89bc27421104.1920x1080.jpg?t=1763675801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/ss_eb0780f959ba11021d961e04fa30a878c656dfc1.1920x1080.jpg?t=1763675801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/ss_20a063ed7ed1cb36b877b0532cc3f2f306ab3ad5.1920x1080.jpg?t=1763675801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valkyria Chronicles 4 Complete Edition/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/790820/ss_1c4e49ff56e3b13e722022c2a4300cdfa296dd1d.1920x1080.jpg?t=1763675801",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Valkyria Chronicles 4 Launch Trailer",
+          "video_id": "COm0gNo2-T0",
+          "watch_url": "https://www.youtube.com/watch?v=COm0gNo2-T0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/COm0gNo2-T0",
+          "note": "Trailer published by SEGA."
+        },
+        "local_media_page": "2021-02/Valkyria Chronicles 4 Complete Edition/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "VC4_CompleteEdition_ESRB_US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256766394/movie.293x165.jpg?t=1573060046",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/790820/251228/73fff5aba2cec6d2025f0568fec623cb42bf1a3d/1750584534/hls_264_master.m3u8?t=1573060046"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=790820&cc=us&l=en"
+      }
+    },
+    {
+      "name": "ENDLESS Space™ 2",
+      "edition": "Digital Deluxe Edition",
+      "included_dlc": [
+        {
+          "name": "ENDLESS Space 2 - Digital Deluxe Upgrade",
+          "storefront_url": "https://store.steampowered.com/app/539430/",
+          "regular_price_usd": null
+        }
+      ],
+      "steam_app_id": 392110,
+      "release": {
+        "pc_release_date": "May 18, 2017",
+        "publication_year": 2017,
+        "original_publication_year": 2017,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "AMPLITUDE Studios"
+        ],
+        "publishers": [
+          "AMPLITUDE Studios"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/392110/",
+        "steam_listing_url": "https://store.steampowered.com/app/392110/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 39.99,
+        "current_base_game_price": 3.99,
+        "source": "https://store.steampowered.com/app/392110/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "ENDLESS Space™ 2 is a Strategic Space Opera, featuring the compelling “just one more turn” gameplay, set in the mysterious ENDLESS Universe™. As the leader of your civilization, will you impose your vision and build the greatest stellar empire?",
+        "source": "https://store.steampowered.com/app/392110/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Strategy",
+        "Space",
+        "Sci-fi",
+        "4X",
+        "Turn-Based Strategy",
+        "Multiplayer",
+        "Turn-Based",
+        "Grand Strategy",
+        "Great Soundtrack",
+        "Singleplayer",
+        "Action",
+        "Open World"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=392110"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Online PvP",
+          "Cross-Platform Multiplayer",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Workshop",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 80,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/endless-space-2?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 82,
+          "source": "https://www.dekudeals.com/items/endless-space-2"
+        },
+        "steam": {
+          "positive_percent": 83.9,
+          "review_count": 17419,
+          "positive_count": 14610,
+          "negative_count": 2809,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=392110",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 70,
+            "review_count": 71,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/392110/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 19.5,
+          "main_plus_extras_hours": 48,
+          "completionist_hours": 153.5,
+          "source": "https://www.dekudeals.com/items/endless-space-2",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 448,
+        "steam_median_hours": 7.47,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=392110",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "AI War 2",
+        "Age of Wonders: Planetfall",
+        "Warhammer 40,000: Gladius - Relics of War"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/ENDLESS Space™ 2",
+        "images": [
+          {
+            "path": "2021-02/ENDLESS Space™ 2/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/header.jpg?t=1789465620",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/capsule_231x87.jpg?t=1789465620",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/capsule_184x69.jpg?t=1789465620",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/ss_5e59d20c1b6e0313e6f2d8dff89e720769a122f6.1920x1080.jpg?t=1789465620",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/ss_63c14920b0dcdde6a2c528c85365d725f2f7ee9f.1920x1080.jpg?t=1789465620",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/ss_7d2d235869f246c26a01f934dc7f4e263529f555.1920x1080.jpg?t=1789465620",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/ENDLESS Space™ 2/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392110/ss_566f1494bee4a561f60820800c7bb115cf395973.1920x1080.jpg?t=1789465620",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Endless Space 2 - Pathfinders Launch Trailer",
+          "video_id": "QBo-4f3b90o",
+          "watch_url": "https://www.youtube.com/watch?v=QBo-4f3b90o",
+          "embed_url": "https://www.youtube-nocookie.com/embed/QBo-4f3b90o",
+          "note": "Trailer published by Endless Universe."
+        },
+        "local_media_page": "2021-02/ENDLESS Space™ 2/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Endless Space 2 - Pathfinders Launch Trailer UK",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256685332/movie.293x165.jpg?t=1567713294",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/392110/103554/a6958258cc2971322f18c691ab8a20883d078cf4/1750524361/hls_264_master.m3u8?t=1567713294"
+          },
+          {
+            "title": "Your Vision. Their Future.",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746008/movie.293x165.jpg?t=1567713360",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/392110/214609/b7a598bca0d24851056d9eb2cbcbba952a8dedc9/1750524575/hls_264_master.m3u8?t=1567713360"
+          },
+          {
+            "title": "First Look US",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256701292/movie.293x165.jpg?t=1567713374",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/392110/133835/c76e58929a5c7efae9ec72579fbaa8ce909c8f29/1750524434/hls_264_master.m3u8?t=1567713374"
+          },
+          {
+            "title": "THANK YOU",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256701298/movie.293x165.jpg?t=1567713401",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/392110/133843/429129998116cc38b232028262410119efbd7e14/1750524511/hls_264_master.m3u8?t=1567713401"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=392110&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Moving Out",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 996770,
+      "release": {
+        "pc_release_date": "Apr 28, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "SMG Studio",
+          "Devm Games"
+        ],
+        "publishers": [
+          "Team17"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/996770/",
+        "steam_listing_url": "https://store.steampowered.com/app/996770/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/996770/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Moving Out is a ridiculous physics-based moving simulator that brings new meaning to \"couch co-op\"! Are you ready for an exciting career in furniture? As a newly certified Furniture Arrangement & Relocation Technician, you’ll take on moving jobs all across the busy town of Packmore.",
+        "source": "https://store.steampowered.com/app/996770/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Casual",
+        "Indie",
+        "Action",
+        "Simulation",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Multiplayer",
+        "4 Player Local",
+        "Funny",
+        "Family Friendly",
+        "Comedy"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=996770"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Adjustable Text Size",
+          "Camera Comfort",
+          "Color Alternatives",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Playable without Timed Input",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 79,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/moving-out?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 77,
+          "source": "https://www.dekudeals.com/items/moving-out"
+        },
+        "steam": {
+          "positive_percent": 82.6,
+          "review_count": 1700,
+          "positive_count": 1404,
+          "negative_count": 296,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=996770",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 80,
+            "review_count": 15,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/996770/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 82,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 19.5,
+          "source": "https://www.dekudeals.com/items/moving-out",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 109,
+        "steam_median_hours": 1.82,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=996770",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Boomerang Fu",
+        "Overcooked! 2",
+        "Heave Ho"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Moving Out",
+        "images": [
+          {
+            "path": "2021-02/Moving Out/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/header.jpg?t=1797958806",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/capsule_231x87.jpg?t=1797958806",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/capsule_184x69.jpg?t=1797958806",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/ss_17984d719e442ba6863288e3c1ebedea216005b2.1920x1080.jpg?t=1797958806",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/ss_7ac336466088cdac14c27870dd770aa30ed11a08.1920x1080.jpg?t=1797958806",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/ss_af3a9c0c6cdd913fdf35bb163fc4b259aae006af.1920x1080.jpg?t=1797958806",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Moving Out/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/ss_17897597ec533d34644e83b86095200aa60b5fd0.1920x1080.jpg?t=1797958806",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Moving Out | Launch Trailer",
+          "video_id": "Bmq2NmJ5XB0",
+          "watch_url": "https://www.youtube.com/watch?v=Bmq2NmJ5XB0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Bmq2NmJ5XB0",
+          "note": "Trailer published by Team17."
+        },
+        "local_media_page": "2021-02/Moving Out/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Tips and Tricks",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256786916/movie.293x165.jpg?t=1590656126",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/996770/288620/c3c181e367e0020fb85a133bbdb0589787260836/1750605206/hls_264_master.m3u8?t=1590656126"
+          },
+          {
+            "title": "Accolade Sting",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256784464/movie.293x165.jpg?t=1588769279",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/996770/283660/7878b3c2a474121ede151b440f4cd97920169836/1750605197/hls_264_master.m3u8?t=1588769279"
+          },
+          {
+            "title": "Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256783465/movie.293x165.jpg?t=1590656134",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/996770/281813/0f04fe0ae99b8b07fd7023ec33ceb1bec5f7f1e2/1750605165/hls_264_master.m3u8?t=1590656134"
+          },
+          {
+            "title": "Release date announcement",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256774191/movie.293x165.jpg?t=1580826770",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/996770/265232/0cecede621ddd0a05a6e76a65767069dc2e6744b/1750605158/hls_264_master.m3u8?t=1580826770"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=996770&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Trine 4: The Nightmare Prince",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 690640,
+      "release": {
+        "pc_release_date": "Oct 8, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Frozenbyte"
+        ],
+        "publishers": [
+          "Frozenbyte"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/690640/",
+        "steam_listing_url": "https://store.steampowered.com/app/690640/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 29.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/690640/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The best-selling Trine series returns to the magic of 2.5D! Join three iconic heroes as they set off on a quest through fantastical fairytale landscapes to save the world from the Nightmare Prince's shadows.",
+        "source": "https://store.steampowered.com/app/690640/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Puzzle-Platformer",
+        "Local Co-Op",
+        "Online Co-Op",
+        "Action-Adventure",
+        "Co-op",
+        "Fantasy",
+        "2.5D",
+        "Co-op Campaign",
+        "Family Friendly",
+        "Magic",
+        "Colorful",
+        "4 Player Local"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=690640"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Adjustable Text Size",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Stereo Sound",
+          "Subtitle Options",
+          "Steam Cloud",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 81,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/trine-4-the-nightmare-prince?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 80,
+          "source": "https://www.dekudeals.com/items/trine-4-the-nightmare-prince"
+        },
+        "steam": {
+          "positive_percent": 88.5,
+          "review_count": 11865,
+          "positive_count": 10502,
+          "negative_count": 1363,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=690640",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 57,
+            "review_count": 92,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/690640/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 13,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/trine-4-the-nightmare-prince",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 296,
+        "steam_median_hours": 4.93,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=690640",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Overcooked! 2",
+        "Trailmakers",
+        "We Were Here Together"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Trine 4- The Nightmare Prince",
+        "images": [
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/64169d6388ed69eb94b7c9d77e4e7fb80f597025/header.jpg?t=1793616299",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_184x69.jpg?t=1793616299",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/ss_161a3f2c785839b25c4e0b992faa59c214def18b.1920x1080.jpg?t=1793616299",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/ss_b5102032d5d378f96a247b8c6ecaa8bd5a6f8cbc.1920x1080.jpg?t=1793616299",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/ss_8b631c2d9da13ef9976860a19a8e156466771035.1920x1080.jpg?t=1793616299",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Trine 4- The Nightmare Prince/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/ss_9052181aade8422f4da59ea76357dd82b14fd5f3.1920x1080.jpg?t=1793616299",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Trine 4: The Nightmare Prince – Official Launch Trailer | PS4",
+          "video_id": "IFzTe6Sn-bw",
+          "watch_url": "https://www.youtube.com/watch?v=IFzTe6Sn-bw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IFzTe6Sn-bw",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-02/Trine 4- The Nightmare Prince/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Trine 4: The Nightmare Prince Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763950/movie.293x165.jpg?t=1570539731",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690640/246590/13adc090c74d585f7fb3ee44e8da1cd20e9eef41/1750571211/hls_264_master.m3u8?t=1570539731"
+          },
+          {
+            "title": "Trine 4 - Release Date Reveal Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256758670/movie.293x165.jpg?t=1565337358",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690640/237503/abd6667b9c941041a31a75cc3e8b7053936820ca/1750571179/hls_264_master.m3u8?t=1565337358"
+          },
+          {
+            "title": "Trine 4 -  Overview Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763478/movie.293x165.jpg?t=1570004216",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690640/245787/bc95f6d213aba487bf95b66fbd714c8c01f4d0b0/1750571203/hls_264_master.m3u8?t=1570004216"
+          },
+          {
+            "title": "Trine 4: The Nightmare Prince Announcement Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256744076/movie.293x165.jpg?t=1551707932",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/690640/211138/b381b4db3168491f91e9930b788a5dad60cf0d2f/1750571163/hls_264_master.m3u8?t=1551707932"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=690640&cc=us&l=en"
+      }
+    },
+    {
+      "name": "The Wild Eight",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 526160,
+      "release": {
+        "pc_release_date": "Oct 3, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Eight Points"
+        ],
+        "publishers": [
+          "HypeTrain Digital"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/526160/",
+        "steam_listing_url": "https://store.steampowered.com/app/526160/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/526160/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "The Wild Eight is an intense survival action-adventure set in the frozen wilderness of Alaska. Team up with friends in online co-op or go solo, explore the mysterious land, craft weapons and fight to live another day.",
+        "source": "https://store.steampowered.com/app/526160/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Survival",
+        "Open World Survival Craft",
+        "Multiplayer",
+        "Open World",
+        "Co-op",
+        "Mystery",
+        "Adventure",
+        "Crafting",
+        "Online Co-Op",
+        "Sandbox",
+        "Indie",
+        "RPG"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=526160"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "Co-op",
+          "Online Co-op",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Captions available",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 72,
+          "source": "https://www.dekudeals.com/items/the-wild-eight"
+        },
+        "steam": {
+          "positive_percent": 69.3,
+          "review_count": 6668,
+          "positive_count": 4622,
+          "negative_count": 2046,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=526160",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 54,
+            "review_count": 11,
+            "label": "Mixed",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/526160/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 72,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 10,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 27,
+          "source": "https://www.dekudeals.com/items/the-wild-eight",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 255,
+        "steam_median_hours": 4.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=526160",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "The Survivalists",
+        "Ancestors: The Humankind Odyssey",
+        "Boundless"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/The Wild Eight",
+        "images": [
+          {
+            "path": "2021-02/The Wild Eight/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/header.jpg?t=1749735284",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/capsule_231x87.jpg?t=1749735284",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/capsule_184x69.jpg?t=1749735284",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/ss_1cb7829c3ecfed1e410c18877c18380ada45709e.1920x1080.jpg?t=1749735284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/ss_1f217e47c805f23ba5e040f67f1b0b47dd8cfcf8.1920x1080.jpg?t=1749735284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/ss_7b6d69f79fcb040a7d31b19452d75df337ad0e79.1920x1080.jpg?t=1749735284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/The Wild Eight/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526160/ss_29d6d3112f8c293d52e252fcdd3005c111aba340.1920x1080.jpg?t=1749735284",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "The Wild Eight - Version 1.0 Launch Trailer",
+          "video_id": "REpXw679XsI",
+          "watch_url": "https://www.youtube.com/watch?v=REpXw679XsI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/REpXw679XsI",
+          "note": "Trailer published by HypeTrain Digital."
+        },
+        "local_media_page": "2021-02/The Wild Eight/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Version 1.0 Launch Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763043/movie.293x165.jpg?t=1569950927",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/526160/244917/434a60f608cc566dd31b8dd846d575b68c5faaeb/1750544127/hls_264_master.m3u8?t=1569950927"
+          },
+          {
+            "title": "Cinematic",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746438/movie.293x165.jpg?t=1553682665",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/526160/215401/f284bccebbfca79c9bdaaa1175038d5888388c63/1750544119/hls_264_master.m3u8?t=1553682665"
+          },
+          {
+            "title": "Beyond The Door",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256682798/movie.293x165.jpg?t=1491554298",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/526160/97435/06c6b59dfb6829ccac2380bf66d0a2279cd6eb02/1750544098/hls_264_master.m3u8?t=1491554298"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=526160&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Train Station Renovation",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 914010,
+      "release": {
+        "pc_release_date": "Oct 1, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Live Motion Games"
+        ],
+        "publishers": [
+          "Live Motion Games",
+          "Frozen Way",
+          "PlayWay S.A.",
+          "Frozen District"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/914010/",
+        "steam_listing_url": "https://store.steampowered.com/app/914010/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 18.99,
+        "current_base_game_price": 1.51,
+        "source": "https://store.steampowered.com/app/914010/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Welcome to an old, ruined train station. A place that will give you a lot of fun! In Train Station Renovation you play as a renovation company specialized in restoring old and damaged railway stations.",
+        "source": "https://store.steampowered.com/app/914010/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "steam_tags": [
+        "Simulation",
+        "Casual",
+        "Indie",
+        "Trains",
+        "First-Person",
+        "Singleplayer",
+        "Building",
+        "Relaxing",
+        "Realistic",
+        "Family Friendly",
+        "Adventure",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Playable",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=914010"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 68,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/train-station-renovation?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 67,
+          "source": "https://www.dekudeals.com/items/train-station-renovation"
+        },
+        "steam": {
+          "positive_percent": 84.0,
+          "review_count": 1994,
+          "positive_count": 1675,
+          "negative_count": 319,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=914010",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 72,
+            "review_count": 11,
+            "label": "Mostly Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/914010/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 83,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 14,
+          "main_plus_extras_hours": 14.5,
+          "completionist_hours": 20,
+          "source": "https://www.dekudeals.com/items/train-station-renovation",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 429,
+        "steam_median_hours": 7.15,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=914010",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Train Valley 2",
+        "Railroad Corporation",
+        "Railway Empire"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Train Station Renovation",
+        "images": [
+          {
+            "path": "2021-02/Train Station Renovation/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/header.jpg?t=1781086180",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/capsule_231x87.jpg?t=1781086180",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/capsule_184x69.jpg?t=1781086180",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/ss_3a853795d196e1e4cd1a471152781b50ed4b6477.1920x1080.jpg?t=1781086180",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/ss_ff269d75774ee1de662bdc9fff554971ae4f1b6f.1920x1080.jpg?t=1781086180",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/ss_11e6d360d3747075df31fb6ed6d34df254bf9217.1920x1080.jpg?t=1781086180",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Train Station Renovation/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/ss_94892fcca23be8ef7919cd283d3ffcec7f81f587.1920x1080.jpg?t=1781086180",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Train Station Renovation - Official Trailer",
+          "video_id": "Ngd__QHuL3E",
+          "watch_url": "https://www.youtube.com/watch?v=Ngd__QHuL3E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Ngd__QHuL3E",
+          "note": "Trailer published by ThePlayWay."
+        },
+        "local_media_page": "2021-02/Train Station Renovation/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Official Trailer 2.0",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803117/movie.293x165.jpg?t=1601554187",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/914010/316082/15f144753f5537c28c8e1a5a31d9960827fb1109/1750595485/hls_264_master.m3u8?t=1601554187"
+          },
+          {
+            "title": "Official Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256780086/movie.293x165.jpg?t=1586162224",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/914010/275818/8378f66484dadc83f5691b10c8fbe3140e3aeee8/1750595485/hls_264_master.m3u8?t=1586162224"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=914010&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Valfaris",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 600130,
+      "release": {
+        "pc_release_date": "Oct 10, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Steel Mantis"
+        ],
+        "publishers": [
+          "Silver Lining Interactive"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/600130/",
+        "steam_listing_url": "https://store.steampowered.com/app/600130/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 24.99,
+        "current_base_game_price": 2.49,
+        "source": "https://store.steampowered.com/app/600130/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Set in a far corner of space, Valfaris is a heavy metal infused 2D action-platformer and the next game from the team behind Unity Awards finalist, Slain: Back From Hell. Brutal combat. Deadly enemies. Stunning pixel art. Savage soundtrack. Get ready to rip the galaxy a new wormhole.",
+        "source": "https://store.steampowered.com/app/600130/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "steam_tags": [
+        "Action",
+        "Indie",
+        "Gore",
+        "Platformer",
+        "Pixel Graphics",
+        "2D",
+        "Great Soundtrack",
+        "Side Scroller",
+        "Violent",
+        "Retro",
+        "Sci-fi",
+        "Difficult"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=600130"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Remote Play on Phone",
+          "Remote Play on Tablet",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 86,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/valfaris?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 81,
+          "source": "https://www.dekudeals.com/items/valfaris"
+        },
+        "steam": {
+          "positive_percent": 85.8,
+          "review_count": 1817,
+          "positive_count": 1559,
+          "negative_count": 258,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=600130",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 92,
+            "review_count": 13,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/600130/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 91,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 7.5,
+          "main_plus_extras_hours": 9.5,
+          "completionist_hours": 20,
+          "source": "https://www.dekudeals.com/items/valfaris",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 59,
+        "steam_median_hours": 0.98,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=600130",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "My Friend Pedro",
+        "The Messenger",
+        "MO: Astray"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Valfaris",
+        "images": [
+          {
+            "path": "2021-02/Valfaris/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/header.jpg?t=1738686818",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/capsule_184x69.jpg?t=1738686818",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/ss_578ad07f931b1e9372c7de7bf91e989f65c7cc79.1920x1080.jpg?t=1738686818",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/ss_a3ea6397b536cacae876d0c3daeb086bb11a94bc.1920x1080.jpg?t=1738686818",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/ss_ef87e49bbc13c05463de55424fc496375a3ae2a0.1920x1080.jpg?t=1738686818",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Valfaris/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600130/ss_a623461cb027b3651145e2fa981fde6553ff85c2.1920x1080.jpg?t=1738686818",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Valfaris - Gameplay Trailer | PS4",
+          "video_id": "758YGA4Rp3Y",
+          "watch_url": "https://www.youtube.com/watch?v=758YGA4Rp3Y",
+          "embed_url": "https://www.youtube-nocookie.com/embed/758YGA4Rp3Y",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-02/Valfaris/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Full Metal Mode",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769075/movie.293x165.jpg?t=1575740185",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/600130/256026/f9f66702ab8dccc34cdd3618775e9cae1b2a0785/1750559971/hls_264_master.m3u8?t=1575740185"
+          },
+          {
+            "title": "Accolades",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769086/movie.293x165.jpg?t=1575740195",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/600130/256042/e39b361110666844616c06342b4fa386e1c50751/1750559979/hls_264_master.m3u8?t=1575740195"
+          },
+          {
+            "title": "Valfaris Gameplay Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256753008/movie.293x165.jpg?t=1560190902",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/600130/227342/7a5eae0252c0f87f66e607eac747bfe90654ed45/1750559921/hls_264_master.m3u8?t=1560190902"
+          },
+          {
+            "title": "Valfaris Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256763014/movie.293x165.jpg?t=1569510178",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/600130/244866/73b173773efde16297394d672fc92f32c958830d/1750559938/hls_264_master.m3u8?t=1569510178"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=600130&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Werewolf: The Apocalypse — Heart of the Forest",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1342620,
+      "release": {
+        "pc_release_date": "Oct 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Different Tales"
+        ],
+        "publishers": [
+          "Different Tales",
+          "Pretty Soon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1342620/",
+        "steam_listing_url": "https://store.steampowered.com/app/1342620/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/1342620/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Explore the myths and monsters of Europe’s last primeval wilderness. Play as Maia, who arrives at the ancient Białowieża Forest looking to explore her family history. Discover Rage in an adventure game inspired by the experience of the legendary tabletop roleplaying game Werewolf: The Apocalypse.",
+        "source": "https://store.steampowered.com/app/1342620/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Story Rich",
+        "Visual Novel",
+        "Choices Matter",
+        "RPG",
+        "Multiple Endings",
+        "Interactive Fiction",
+        "Surreal",
+        "Choose Your Own Adventure",
+        "Dark Fantasy",
+        "Thriller",
+        "Werewolves",
+        "Female Protagonist"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Unknown",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1342620"
+        },
+        "controller_support": null,
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 78,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/werewolf-the-apocalypse---heart-of-the-forest?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 75,
+          "source": "https://www.dekudeals.com/items/werewolf-the-apocalypse-heart-of-the-forest"
+        },
+        "steam": {
+          "positive_percent": 82.9,
+          "review_count": 821,
+          "positive_count": 681,
+          "negative_count": 140,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1342620",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 89,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 3,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 9,
+          "source": "https://www.dekudeals.com/items/werewolf-the-apocalypse-heart-of-the-forest",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 135,
+        "steam_median_hours": 2.25,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1342620",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Suzerain",
+        "A Case of Distrust",
+        "Vampire: The Masquerade - Coteries of New York"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Werewolf- The Apocalypse — Heart of the Forest",
+        "images": [
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/header.jpg?t=1729175144",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/capsule_231x87.jpg?t=1729175144",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/capsule_184x69.jpg?t=1729175144",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/ss_6492d015dbeee07c873fd45178057207625d23de.1920x1080.jpg?t=1729175144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/ss_e70023b98ea6a25cb8b2949f2daba724d3abb184.1920x1080.jpg?t=1729175144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/ss_f26ed52e9cad91c4ca6bd7f38a4f9ab0332a8622.1920x1080.jpg?t=1729175144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342620/ss_aae440053dbe1ff439fb65e64171edf49216e523.1920x1080.jpg?t=1729175144",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Werewolf: The Apocalypse - Heart of the Forest - Launch Trailer | PS4",
+          "video_id": "sEhcZYsfW4E",
+          "watch_url": "https://www.youtube.com/watch?v=sEhcZYsfW4E",
+          "embed_url": "https://www.youtube-nocookie.com/embed/sEhcZYsfW4E",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-02/Werewolf- The Apocalypse — Heart of the Forest/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804670/movie.293x165.jpg?t=1602611629",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1342620/318828/04706938c1dbaaf320187114e8ef5f1d80f60bc5/1751224886/hls_264_master.m3u8?t=1602611629"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1342620&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Lovecraft's Untold Stories",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 871420,
+      "release": {
+        "pc_release_date": "Jan 31, 2019",
+        "publication_year": 2019,
+        "original_publication_year": 2019,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "LLC Blini Games"
+        ],
+        "publishers": [
+          "Fulqrum Publishing"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/871420/",
+        "steam_listing_url": "https://store.steampowered.com/app/871420/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 2.99,
+        "source": "https://store.steampowered.com/app/871420/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Lovecraft’s Untold Stories is an action roguelite with RPG elements. Explore randomly generated levels based in Lovecraft's stories, fight cultists and all kinds of monsters from the Mythos, improve your gear, solve puzzles, and find clues and knowledge to defeat the Great Old Ones.",
+        "source": "https://store.steampowered.com/app/871420/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "steam_tags": [
+        "Lovecraftian",
+        "Action",
+        "Adventure",
+        "Action Roguelike",
+        "Indie",
+        "RPG",
+        "Rogue-lite",
+        "Pixel Graphics",
+        "Horror",
+        "Atmospheric",
+        "Singleplayer",
+        "Dungeon Crawler"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=871420"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Remote Play on TV",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": 77,
+          "platform": "PC",
+          "source": "https://www.metacritic.com/game/pc/lovecrafts-untold-stories?ftag=MCD-06-10aaa1f",
+          "retrieved_via": "Steam metadata"
+        },
+        "opencritic": {
+          "score": 73,
+          "source": "https://www.dekudeals.com/items/lovecrafts-untold-stories"
+        },
+        "steam": {
+          "positive_percent": 77.9,
+          "review_count": 683,
+          "positive_count": 532,
+          "negative_count": 151,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=871420",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 86,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 28.5,
+          "completionist_hours": null,
+          "source": "https://www.dekudeals.com/items/lovecrafts-untold-stories",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 113,
+        "steam_median_hours": 1.88,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=871420",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Call of Cthulhu®",
+        "Going Under",
+        "Stygian: Reign of the Old Ones"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Lovecraft's Untold Stories",
+        "images": [
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/header.jpg?t=1760103639",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/capsule_231x87.jpg?t=1760103639",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/capsule_184x69.jpg?t=1760103639",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/ss_b55988571ab848692b8b45b28f7fa4f3d9dbe75b.1920x1080.jpg?t=1760103639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/ss_e4684b46aa0d4898ad7a8b3610ba6fbc5dc3fafc.1920x1080.jpg?t=1760103639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/ss_0a02ef2dab6253d2503691c4a538e1427b06a8a0.1920x1080.jpg?t=1760103639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Lovecraft's Untold Stories/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871420/ss_32b82c769ef7dffd1ef39dcc3a60ad4066f3ddb5.1920x1080.jpg?t=1760103639",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Lovecraft’s Untold Stories - Epic Games Store Launch Trailer",
+          "video_id": "WsldafGtEx0",
+          "watch_url": "https://www.youtube.com/watch?v=WsldafGtEx0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/WsldafGtEx0",
+          "note": "Trailer published by Epic Games."
+        },
+        "local_media_page": "2021-02/Lovecraft's Untold Stories/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Lovecraft's Untold Stories new trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256751869/movie.293x165.jpg?t=1559068369",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/871420/225371/ad3cdf331656c392d28efad1273dd2140522a8c3/1751156448/hls_264_master.m3u8?t=1559068369"
+          },
+          {
+            "title": "Lovecraft's Untold Stories Intro",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256742736/movie.293x165.jpg?t=1549882933",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/871420/208773/df77e319421f3a6a6b1807656b091785a07a8b50/1751156447/hls_264_master.m3u8?t=1549882933"
+          },
+          {
+            "title": "Lovecraft's Untold Stories",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256717822/movie.293x165.jpg?t=1549882940",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/871420/164657/a9487353dfefea15832cb2dcd0136c1225156aa1/1751156444/hls_264_master.m3u8?t=1549882940"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=871420&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Iris and the Giant",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 1127610,
+      "release": {
+        "pc_release_date": "Feb 27, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Louis Rigaud"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Maple Whispering Limited",
+          "Mugen Creations"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/1127610/",
+        "steam_listing_url": "https://store.steampowered.com/app/1127610/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 17.99,
+        "current_base_game_price": 2.69,
+        "source": "https://store.steampowered.com/app/1127610/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Iris and The Giant is a fusion of the CCG, RPG and roguelike genres. You play as Iris, who must brave her fears in her imaginary world. Dive into a melancholic and gripping adventure, filled with cute monsters and buried memories. Ready to face your inner demons?",
+        "source": "https://store.steampowered.com/app/1127610/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "steam_tags": [
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Card Battler",
+        "Roguelike",
+        "Deckbuilding",
+        "Turn-Based",
+        "Dungeon Crawler",
+        "Roguelite",
+        "Mystery",
+        "Turn-Based Strategy",
+        "Replay Value",
+        "Strategy"
+      ],
+      "operating_systems": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=1127610"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Trading Cards",
+          "Steam Cloud",
+          "Stats",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": null,
+          "source": null
+        },
+        "steam": {
+          "positive_percent": 87.5,
+          "review_count": 703,
+          "positive_count": 615,
+          "negative_count": 88,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=1127610",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": null,
+            "review_count": null,
+            "label": null,
+            "window_days": 30,
+            "source": null,
+            "language_scope": null
+          },
+          "bundle_release_positive_percent": 90,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 5.5,
+          "main_plus_extras_hours": 9,
+          "completionist_hours": 15.5,
+          "source": "https://www.dekudeals.com/items/iris-and-the-giant",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 231,
+        "steam_median_hours": 3.85,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=1127610",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Banners of Ruin",
+        "Monster Train",
+        "Book of Demons"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Iris and the Giant",
+        "images": [
+          {
+            "path": "2021-02/Iris and the Giant/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/header.jpg?t=1729323715",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/capsule_231x87.jpg?t=1729323715",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/capsule_184x69.jpg?t=1729323715",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/ss_37cf5f6605d324ed2f819e27979c0752c2e2364e.1920x1080.jpg?t=1729323715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/ss_f60ab93070621cdf1fdb41e9a0ee8cceeff04337.1920x1080.jpg?t=1729323715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/ss_db44c7bb917697690cd81369c9d547697266e164.1920x1080.jpg?t=1729323715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Iris and the Giant/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127610/ss_327d3fdf8e3773b882927592523733f23d0d92f9.1920x1080.jpg?t=1729323715",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Iris and the Giant - Release Date Trailer | PS5 & PS4 Games",
+          "video_id": "asSfPZ_4KkI",
+          "watch_url": "https://www.youtube.com/watch?v=asSfPZ_4KkI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/asSfPZ_4KkI",
+          "note": "Trailer published by PlayStation."
+        },
+        "local_media_page": "2021-02/Iris and the Giant/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256775106/movie.293x165.jpg?t=1581677758",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1127610/266839/34fa74e8ae6c0ea6c74224f3a837332a6c8f6568/1751192331/hls_264_master.m3u8?t=1581677758"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=1127610&cc=us&l=en"
+      }
+    },
+    {
+      "name": "Boomerang Fu",
+      "edition": null,
+      "included_dlc": [],
+      "steam_app_id": 965680,
+      "release": {
+        "pc_release_date": "Aug 13, 2020",
+        "publication_year": 2020,
+        "original_publication_year": 2020,
+        "early_access": false
+      },
+      "credits": {
+        "developers": [
+          "Cranky Watermelon"
+        ],
+        "publishers": [
+          "Cranky Watermelon"
+        ]
+      },
+      "redemption": {
+        "storefront": "Steam",
+        "listing_url": "https://store.steampowered.com/app/965680/",
+        "steam_listing_url": "https://store.steampowered.com/app/965680/"
+      },
+      "pricing": {
+        "currency": "USD",
+        "regular_base_game_price": 14.99,
+        "current_base_game_price": 7.49,
+        "source": "https://store.steampowered.com/app/965680/",
+        "included_content_regular_price": null
+      },
+      "description": {
+        "short": "Slice and dice your friends with boomerangs in this frantic physics party game. Join a crew of your favorite foods as you grill, chill and spill your enemies. Discover ridiculous power-ups and stack them together in deadly combinations.",
+        "source": "https://store.steampowered.com/app/965680/",
+        "source_storefront": "Steam",
+        "note": null
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "steam_tags": [
+        "4 Player Local",
+        "Local Multiplayer",
+        "Party Game",
+        "Family Friendly",
+        "Fighting",
+        "Competitive",
+        "Local Co-Op",
+        "PvP",
+        "Team-Based",
+        "Co-op",
+        "Top-Down",
+        "Physics"
+      ],
+      "operating_systems": [
+        "windows"
+      ],
+      "compatibility": {
+        "steam_deck": {
+          "rating": "Verified",
+          "source": "https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=965680"
+        },
+        "controller_support": "full",
+        "features": [
+          "Single-player",
+          "Multi-player",
+          "PvP",
+          "Shared/Split Screen PvP",
+          "Co-op",
+          "Shared/Split Screen Co-op",
+          "Shared/Split Screen",
+          "Steam Achievements",
+          "Full controller support",
+          "Camera Comfort",
+          "Custom Volume Controls",
+          "Adjustable Difficulty",
+          "Gamepad Recommended",
+          "Keyboard Only Option",
+          "Playable without Timed Input",
+          "DualShock Controller Support",
+          "DualSense Controller Support",
+          "Stereo Sound",
+          "Steam Cloud",
+          "Remote Play Together",
+          "Family Sharing"
+        ]
+      },
+      "ratings": {
+        "metacritic": {
+          "score": null,
+          "platform": null,
+          "source": null,
+          "retrieved_via": null
+        },
+        "opencritic": {
+          "score": 78,
+          "source": "https://www.dekudeals.com/items/boomerang-fu"
+        },
+        "steam": {
+          "positive_percent": 97.8,
+          "review_count": 1870,
+          "positive_count": 1829,
+          "negative_count": 41,
+          "source": "https://steamspy.com/api.php?request=appdetails&appid=965680",
+          "scope": "All-time SteamSpy positive/negative review counts",
+          "recent": {
+            "positive_percent": 87,
+            "review_count": 24,
+            "label": "Very Positive",
+            "window_days": 30,
+            "source": "https://store.steampowered.com/app/965680/",
+            "language_scope": "As displayed on the US Steam store in English"
+          },
+          "bundle_release_positive_percent": 95,
+          "bundle_release_source": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock"
+        }
+      },
+      "playtime": {
+        "howlongtobeat": {
+          "main_story_hours": 1,
+          "main_plus_extras_hours": 3,
+          "completionist_hours": 3.5,
+          "source": "https://www.dekudeals.com/items/boomerang-fu",
+          "scope": "Game via Deku Deals"
+        },
+        "steam_median_minutes": 226,
+        "steam_median_hours": 3.77,
+        "steam_median_source": "https://steamspy.com/api.php?request=appdetails&appid=965680",
+        "steam_median_scope": "Estimated all-time Steam playtime, including unfinished games"
+      },
+      "similar_games": [
+        "Fling to the Finish",
+        "Heave Ho",
+        "Tools Up!"
+      ],
+      "similar_games_source": "Shared Steam tags and genres in the 2020–2022 Choice archive, weighted by tag rank and rarity.",
+      "media": {
+        "directory": "2021-02/Boomerang Fu",
+        "images": [
+          {
+            "path": "2021-02/Boomerang Fu/header_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/header.jpg?t=1795047260",
+            "type": "header_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/capsule_image.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/fcd444abd3b9d593bc15a0818dfffc80a1887399/capsule_231x87.jpg?t=1795047260",
+            "type": "capsule_image",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/capsule_imagev5.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/fcd444abd3b9d593bc15a0818dfffc80a1887399/capsule_184x69.jpg?t=1795047260",
+            "type": "capsule_imagev5",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/screenshot_01.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/ss_ff8629d683e8b5b584430f7cdae568bfebb74f84.1920x1080.jpg?t=1795047260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/screenshot_02.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/ss_98df23bc221ec49594871d7ee3c02b8288e70508.1920x1080.jpg?t=1795047260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/screenshot_03.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/ss_13efe9d3857f289c19f3530672b291c78a3fe5f2.1920x1080.jpg?t=1795047260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          },
+          {
+            "path": "2021-02/Boomerang Fu/screenshot_04.jpg",
+            "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/ss_fb142724f81d0fd093c275776b12c2a89ac7ffbd.1920x1080.jpg?t=1795047260",
+            "type": "gameplay_screenshot",
+            "source_storefront": "Steam"
+          }
+        ],
+        "youtube_trailer": {
+          "title": "Boomerang Fu - Launch Trailer - Nintendo Switch",
+          "video_id": "R6PXlvEtNKc",
+          "watch_url": "https://www.youtube.com/watch?v=R6PXlvEtNKc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/R6PXlvEtNKc",
+          "note": "Trailer published by Nintendo of America."
+        },
+        "local_media_page": "2021-02/Boomerang Fu/trailer.html",
+        "slideshow_fallback": false,
+        "storefront_media_verified": true,
+        "steam_trailers": [
+          {
+            "title": "Release Date Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256792103/movie.293x165.jpg?t=1693966679",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/965680/297214/52581fad69116d20a4b67de9a67501222b45fcd6/1750602156/hls_264_master.m3u8?t=1693966679"
+          },
+          {
+            "title": "Grilling Spree Update Trailer",
+            "thumbnail_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256829429/movie.293x165.jpg?t=1693966684",
+            "stream_url": "https://video.akamai.steamstatic.com/store_trailers/965680/360053/de71187e2d3e21fffac486922a3c739892daf544/1750602184/hls_264_master.m3u8?t=1693966684"
+          }
+        ]
+      },
+      "sources": {
+        "lineup": "https://www.steamgifts.com/discussion/MTTyB/humble-bundle-february-2021-humble-choice-15-werewolf-boomerang-fu-out-of-stock",
+        "steam_metadata": "https://store.steampowered.com/api/appdetails?appids=965680&cc=us&l=en"
+      }
+    }
+  ]
+}
